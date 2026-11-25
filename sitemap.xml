@@ -137,4 +137,9 @@
   <url>
     <loc>https://launchmeapp.com/dock/</loc>
   </url>
+  <url>
+    <loc>https://launchmeapp.com/notch/</loc>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+  </url>
 </urlset>

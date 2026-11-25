@@ -23,6 +23,7 @@ const FOOTER_PAGES = [
   'index.html',
   'changelog/index.html',
   'music/index.html',
+  'notch/index.html',
   'dock/index.html',
   'pricing/index.html',
   'support/index.html',
