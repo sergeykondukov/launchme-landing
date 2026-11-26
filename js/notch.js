@@ -48,3 +48,49 @@
   reduceMotion.addEventListener('change', requestRender);
   render();
 })();
+
+// Pocket slides crossfade without scaling or shifting.
+(() => {
+  const root = document.querySelector('.notch-page .dock-workflow');
+  if (!root || !Element.prototype.animate) return;
+  const scenes = [...root.querySelectorAll('[data-workflow-scene]')];
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const running = new Map();
+  root.classList.add('has-pocket-motion');
+
+  function clear() {
+    running.forEach(animation => animation.cancel());
+    running.clear();
+    scenes.forEach(scene => { scene.style.zIndex = ''; scene.style.willChange = ''; });
+  }
+  root.addEventListener('workflow:change', ({ detail }) => {
+    const outgoing = scenes.find(scene => scene.dataset.workflowScene === detail.previous);
+    const incoming = scenes.find(scene => scene.dataset.workflowScene === detail.next);
+    if (!outgoing || !incoming) return;
+    // Capture the current visual state before canceling an interrupted transition.
+    const states = new Map(scenes.map(scene => {
+      const style = getComputedStyle(scene);
+      return [scene, { opacity: style.opacity, transform: style.transform }];
+    }));
+    clear();
+    if (reduceMotion.matches) return;
+    outgoing.style.zIndex = '1';
+    incoming.style.zIndex = '2';
+    [outgoing, incoming].forEach(scene => { scene.style.willChange = 'transform, opacity'; });
+    const incomingState = states.get(incoming);
+    const visibleIncoming = Number(incomingState.opacity) > .01;
+    const options = { duration: 780, easing: 'cubic-bezier(.22,.61,.36,1)', fill: 'both' };
+    const exit = outgoing.animate([
+      states.get(outgoing),
+      { opacity: 0, transform: 'translate3d(0, 0, 0) scale(1)' }
+    ], options);
+    const enter = incoming.animate([
+      visibleIncoming ? incomingState : { opacity: 0, transform: 'translate3d(0, 0, 0) scale(1)' },
+      { opacity: 1, transform: 'translate3d(0, 0, 0) scale(1)' }
+    ], options);
+    running.set(outgoing, exit);
+    running.set(incoming, enter);
+    enter.onfinish = () => { if (running.get(incoming) === enter) clear(); };
+  });
+  reduceMotion.addEventListener('change', clear);
+})();

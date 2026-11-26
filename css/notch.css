@@ -148,3 +148,13 @@
 
 .notch-music-grid .notch-card,
 .notch-music-grid .notch-card .lm-card__title { color: #fff; }
+
+.notch-page .has-pocket-motion .dock-workflow__scenes { border-radius: inherit; }
+.notch-page .has-pocket-motion .dock-workflow__scene {
+ transition: none;
+ transform-origin: center;
+ border-radius: inherit;
+ overflow: hidden;
+ backface-visibility: hidden;
+ -webkit-backface-visibility: hidden;
+}

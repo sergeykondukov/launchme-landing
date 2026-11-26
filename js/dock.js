@@ -308,7 +308,11 @@
     const before = buttons.map(geometry);
     animations.forEach(animation => animation.cancel());
     animations.clear();
-    active = (index + buttons.length) % buttons.length;
+    const next = (index + buttons.length) % buttons.length;
+    root.dispatchEvent(new CustomEvent('workflow:change', {
+      detail: { previous: buttons[active].dataset.workflowSelect, next: buttons[next].dataset.workflowSelect }
+    }));
+    active = next;
     const key = buttons[active].dataset.workflowSelect;
     buttons.forEach((button, i) => button.setAttribute('aria-expanded', String(i === active)));
     items.forEach(item => {
