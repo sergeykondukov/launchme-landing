@@ -145,3 +145,6 @@
 .notch-clipboard .notch-customize { margin-top: 0; }
 .notch-page .notch-customize .notch-card--bottom > [data-notch-asset="clipboard-code"] { aspect-ratio: 1121 / 616; }
 .notch-page .notch-customize .notch-card--bottom > [data-notch-asset="clipboard-code"] > img { transform: translate(-1.133391%, -2.024922%); }
+
+.notch-music-grid .notch-card,
+.notch-music-grid .notch-card .lm-card__title { color: #fff; }
