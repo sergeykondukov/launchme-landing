@@ -31,7 +31,7 @@
 @media (max-width: 767px) {
  .notch-intro__artwork { margin-bottom: 44px; }
  .notch-intro { padding-bottom: 42px; }
- .notch-page .notch-grid, .notch-page .notch-music-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+ .notch-page .notch-grid, .notch-page .notch-music-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
  .notch-card { border-radius: 24px; }
  .notch-card .lm-card__content { padding: 18px 8px; }
  .notch-card .lm-card__title { font-size: 8px; }
@@ -158,3 +158,50 @@
  backface-visibility: hidden;
  -webkit-backface-visibility: hidden;
 }
+
+/* Full-width iMac color previews follow the Clipboard cards. */
+.notch-imac .dock-heading p { max-width: 850px; }
+.notch-imac__slides { display: grid; width: 100%; }
+.notch-imac__slides img {
+ grid-area: 1 / 1;
+ display: block;
+ width: 100%;
+ height: auto;
+ align-self: start;
+ opacity: 0;
+ transition: opacity .6s ease;
+ pointer-events: none;
+}
+.notch-imac__slides img.is-active { opacity: 1; }
+.notch-imac .dock-switch { margin-top: 28px; }
+@media (prefers-reduced-motion: reduce) {
+ .notch-imac__slides img { transition: none; }
+}
+
+/* Keep the complete card background underneath until the lower screen video plays. */
+.notch-page .notch-messages__video {
+ position: absolute;
+ left: 0;
+ bottom: 0;
+ z-index: 1;
+ display: block;
+ width: 100%;
+ height: auto;
+ opacity: 0;
+ pointer-events: none;
+ transition: opacity .3s ease;
+}
+.notch-page .notch-card.is-video-ready > .notch-messages__video { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+ .notch-page .notch-messages__video { transition: none; }
+}
+
+@media (max-width: 767px) {
+ .notch-page :is(.notch-grid, .notch-music-grid) .notch-card:not(.dock-card--wide):not(.dock-card--strip) .lm-card__title { font-size: 11px; }
+ .notch-page :is(.notch-grid, .notch-music-grid) .notch-card:not(.dock-card--wide):not(.dock-card--strip) .lm-card__subtitle { font-size: clamp(20px, 5vw, 28px); }
+}
+
+.notch-page .notch-together-video { aspect-ratio: auto; }
+.notch-together-video > video { display: block; width: 100%; height: auto; opacity: 0; transition: opacity .3s ease; }
+.notch-together-video.is-video-ready > video { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .notch-together-video > video { transition: none; } }

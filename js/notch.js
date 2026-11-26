@@ -94,3 +94,19 @@
   });
   reduceMotion.addEventListener('change', clear);
 })();
+
+// iMac colors, in the same order as the segmented control.
+(() => {
+  const root = document.querySelector('.notch-imac');
+  if (!root) return;
+  const buttons = [...root.querySelectorAll('[data-imac-color]')];
+  const panels = [...root.querySelectorAll('[data-imac-panel]')];
+  buttons.forEach(button => button.addEventListener('click', () => {
+    buttons.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+    panels.forEach(panel => {
+      const selected = panel.dataset.imacPanel === button.dataset.imacColor;
+      panel.classList.toggle('is-active', selected);
+      panel.setAttribute('aria-hidden', String(!selected));
+    });
+  }));
+})();
