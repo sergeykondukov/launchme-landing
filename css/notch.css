@@ -209,3 +209,10 @@
 .notch-together-video > video { position: relative; z-index: 1; display: block; width: 100%; height: auto; opacity: 0; transition: opacity .3s ease; }
 .notch-together-video.is-video-ready > video { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .notch-together-video > video { transition: none; } }
+
+.notch-page .dock-heading > .notch-music-link {
+ display: inline-block;
+ margin-top: 1.5em;
+ color: #026096;
+ font-weight: 700;
+}
