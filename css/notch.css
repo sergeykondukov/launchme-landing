@@ -51,7 +51,7 @@
 /* Dark navigation follows the hero's actual viewport visibility. */
 .notch-page .lp-header { transition: transform .28s cubic-bezier(.22,.61,.36,1), background-color .25s ease, border-color .25s ease; }
 .notch-hero-visible .lp-header { background: #000; border-bottom-color: #000; backdrop-filter: none; -webkit-backdrop-filter: none; }
-.notch-hero-visible .lp-logo img { filter: invert(1) hue-rotate(180deg); }
+.notch-hero-visible .lp-logo img { content: url('/images/logoicontext-white.png'); }
 .notch-hero-visible .lp-nav a { color: #b5b5ba; }
 .notch-hero-visible .lp-nav a:hover { color: #fff; }
 .notch-hero-visible .lp-nav .lp-btn { background: #fff; color: #111; }
