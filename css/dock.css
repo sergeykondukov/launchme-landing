@@ -63,8 +63,10 @@
 @media (max-width: 767px) {
  .dock-hero { padding-top: 38px; padding-bottom: 36px; overflow: clip; }
  .dock-hero__brand { font-size: 27px; margin-bottom: 22px; }
- .dock-hero__brand img { width: 36px; height: 36px; }
- .dock-hero :is(h1, .dock-hero__title) { font-size: clamp(29px, 5.8vw, 44px); }
+ .notch-home__brand { font-size: 27px; }
+ .notch-home__title { margin-top: 22px; }
+ :is(.dock-hero__brand, .notch-home__brand) img { width: 36px; height: 36px; }
+ :is(.dock-hero h1, .dock-hero .dock-hero__title, .notch-home__title) { font-size: clamp(29px, 5.8vw, 44px); }
  .dock-hero__stage { width: 145%; max-width: none; margin: 13px 0 0 -22.5%; }
  .dock-hero__copy { margin-top: calc(100vw * -.247567); }
  .dock-hero__copy h2 { font-size: 30px; margin-bottom: 14px; }
@@ -322,18 +324,18 @@
 .dock-home__cta { position: absolute; top: 61%; left: 0; width: 100%; z-index: 3; }
 .dock-home :is(a, button):focus-visible { outline: 3px solid #00aabe; outline-offset: 4px; }
 @media (max-width: 767px) {
- .dock-home__cta .lp-btn { font-size: 14px; padding: 12px 22px; }
+ :is(.dock-home__cta .lp-btn, .notch-home__button) { font-size: 14px; padding: 12px 22px; }
 }
 
 /* Keep scroll reveal on transform; use scale for button interaction. */
-.dock-home__cta .lp-btn {
+:is(.dock-home__cta .lp-btn, .notch-home__button) {
  transition: opacity .7s cubic-bezier(.22,.61,.36,1), transform .7s cubic-bezier(.22,.61,.36,1), scale .18s ease, box-shadow .18s ease;
 }
 @media (hover: hover) {
- .dock-home__cta .lp-btn:hover { scale: 1.04; box-shadow: 0 8px 22px rgb(0 0 0 / .16); }
+ :is(.dock-home__cta .lp-btn, .notch-home__button):hover { scale: 1.04; box-shadow: 0 8px 22px rgb(0 0 0 / .16); }
 }
-.dock-home__cta .lp-btn:active { scale: .96; box-shadow: 0 2px 6px rgb(0 0 0 / .12); }
+:is(.dock-home__cta .lp-btn, .notch-home__button):active { scale: .96; box-shadow: 0 2px 6px rgb(0 0 0 / .12); }
 @media (prefers-reduced-motion: reduce) {
- .dock-home__cta .lp-btn { transition: none; }
- .dock-home__cta .lp-btn:is(:hover, :active) { scale: 1; }
+ :is(.dock-home__cta .lp-btn, .notch-home__button) { transition: none; }
+ :is(.dock-home__cta .lp-btn, .notch-home__button):is(:hover, :active) { scale: 1; }
 }
