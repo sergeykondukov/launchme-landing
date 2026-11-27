@@ -12,38 +12,16 @@
     });
   });
   function loadVideo(video) {
-    if (document.hidden) return;
-    const sources = [...video.querySelectorAll('source[data-src]')];
-    if (!sources.length) return;
-    sources.forEach(source => {
-      source.src = source.dataset.src;
-      source.removeAttribute('data-src');
-    });
-    video.preload = 'auto';
-    video.load();
+    window.LaunchMeVideoPlayback.warm(video);
   }
   function isNearViewport(element, margin = 400) {
     const rect = element.getBoundingClientRect();
     return rect.bottom > -margin && rect.top < innerHeight + margin
       && rect.right > -margin && rect.left < innerWidth + margin;
   }
-  const videoStates = new WeakMap();
-  const pendingVideos = new WeakSet();
   function syncVideo(target, visibleRatio) {
     const video = target.matches('video') ? target : target.querySelector('video');
-    if (!video) return;
-    const shouldPlay = !document.hidden && visibleRatio >= .2;
-    videoStates.set(video, shouldPlay);
-    if (shouldPlay) loadVideo(video);
-    if (!shouldPlay) {
-      video.pause();
-    } else if (video.paused && !pendingVideos.has(video) && !video.error) {
-      pendingVideos.add(video);
-      video.play().then(() => {
-        // Scrolling away while play() is pending must not restart a hidden video.
-        if (!videoStates.get(video)) video.pause();
-      }).catch(() => {}).finally(() => pendingVideos.delete(video));
-    }
+    if (video) window.LaunchMeVideoPlayback.setVisibility(video, visibleRatio);
   }
   document.querySelectorAll('.music-style video, .music-macbook__screen video').forEach(video => {
     const card = video.closest('.music-style, .music-macbook__screen');

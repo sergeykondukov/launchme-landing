@@ -159,9 +159,12 @@
  -webkit-backface-visibility: hidden;
 }
 
-/* Full-width iMac color previews follow the Clipboard cards. */
+/* iMac color previews follow the Clipboard cards. */
 .notch-imac .dock-heading p { max-width: 850px; }
 .notch-imac__slides { display: grid; width: 100%; }
+@media (min-width: 768px) {
+ .notch-imac__slides { width: 70%; margin-inline: auto; }
+}
 .notch-imac__slides img {
  grid-area: 1 / 1;
  display: block;
@@ -201,7 +204,8 @@
  .notch-page :is(.notch-grid, .notch-music-grid) .notch-card:not(.dock-card--wide):not(.dock-card--strip) .lm-card__subtitle { font-size: clamp(20px, 5vw, 28px); }
 }
 
-.notch-page .notch-together-video { aspect-ratio: auto; }
-.notch-together-video > video { display: block; width: 100%; height: auto; opacity: 0; transition: opacity .3s ease; }
+.notch-page .notch-together-video { position: relative; aspect-ratio: 4 / 3; }
+.notch-together-video > .notch-video-poster { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
+.notch-together-video > video { position: relative; z-index: 1; display: block; width: 100%; height: auto; opacity: 0; transition: opacity .3s ease; }
 .notch-together-video.is-video-ready > video { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .notch-together-video > video { transition: none; } }

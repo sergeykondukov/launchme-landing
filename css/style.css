@@ -3303,3 +3303,28 @@ a.space-card__download:focus-visible {
   .home-page main :is(.hero-eyebrow, .section-kicker, .ai-vi__eyebrow) { font-size: 13px; }
   .home-page main :is(.hero-sub, .section-sub, .ai-vi__sub) { font-size: 15px; }
 }
+
+/* Shown only after the browser explicitly rejects autoplay (for example Low Power Mode). */
+.video-play-fallback-host { position: relative; }
+.video-play-fallback {
+ position: absolute;
+ left: 50%;
+ top: 50%;
+ transform: translate(-50%, -50%);
+ z-index: 5;
+ display: grid;
+ place-items: center;
+ width: 36px;
+ height: 36px;
+ padding: 8px;
+ border: 1px solid rgb(255 255 255 / .4);
+ border-radius: 50%;
+ background: rgb(20 20 24 / .75);
+ color: #fff;
+ cursor: pointer;
+}
+.video-play-fallback[hidden] { display: none; }
+.video-play-fallback svg { display: block; width: 100%; height: 100%; }
+.video-play-fallback:hover { background: rgb(20 20 24 / .95); }
+.video-play-fallback:focus-visible { outline: 3px solid #00aabe; outline-offset: 3px; }
+@media (pointer: coarse) { .video-play-fallback { width: 44px; height: 44px; padding: 11px; } }
