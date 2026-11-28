@@ -1,17 +1,19 @@
 # 3.03.0 | 2026-11-28
 
-![LaunchMe 3.03 — Floating music player](/images/changelog/3.03/changelog-3-03-0.png)
-![LaunchMe 3.03 — Synced lyrics](/images/changelog/3.03/changelog-3-03-1.png)
-![LaunchMe 3.03 — Notch and Dynamic Island search](/images/changelog/3.03/changelog-3-03-2.png)
-![LaunchMe 3.03 — Apple Notes in search](/images/changelog/3.03/changelog-3-03-3.png)
-![LaunchMe 3.03 — Configurable global shortcuts](/images/changelog/3.03/changelog-3-03-4.png)
-![LaunchMe 3.03 — Quick file actions in Notch Pocket](/images/changelog/3.03/changelog-3-03-5.png)
-![LaunchMe 3.03 — Expanded image conversion](/images/changelog/3.03/changelog-3-03-6.png)
-![LaunchMe 3.03 — Voice replies to iMessage](/images/changelog/3.03/changelog-3-03-7.png)
-![LaunchMe 3.03 — Interactive timer and Pomodoro](/images/changelog/3.03/changelog-3-03-8.png)
-![LaunchMe 3.03 — Glowing wallpaper styles](/images/changelog/3.03/changelog-3-03-9.png)
-![LaunchMe 3.03 — Interactive calendar notifications](/images/changelog/3.03/changelog-3-03-10.png)
-![LaunchMe 3.03 — AirPods and battery notifications](/images/changelog/3.03/changelog-3-03-11.png)
+![LaunchMe 3.03 — Notch and Dynamic Island with music, widgets and search](/images/changelog/3.03/changelog-3-03-0.png)
+![LaunchMe 3.03 — Battery, Messages and Notch search overview](/images/changelog/3.03/changelog-3-03-1.png)
+![LaunchMe 3.03 — iMessage video, photo and voice messages in the Notch](/images/changelog/3.03/changelog-3-03-2.png)
+![LaunchMe 3.03 — Timer, download, AirPods and HUD notifications](/images/changelog/3.03/changelog-3-03-3.png)
+![LaunchMe 3.03 — Apps, folders, music widgets and lyrics in the Notch](/images/changelog/3.03/changelog-3-03-4.png)
+![LaunchMe 3.03 — Notch clipboard with screenshots, colors and links](/images/changelog/3.03/changelog-3-03-5.png)
+![LaunchMe 3.03 — Clipboard code preview and saved images](/images/changelog/3.03/changelog-3-03-6.png)
+![LaunchMe 3.03 — Floating music player with lyrics](/images/changelog/3.03/changelog-3-03-7.png)
+![LaunchMe 3.03 — Beautiful on any screen with Notch and Dynamic Island](/images/changelog/3.03/changelog-3-03-8.png)
+![LaunchMe 3.03 — Make it all truly yours customization](/images/changelog/3.03/changelog-3-03-9.png)
+![LaunchMe 3.03 — Customizable widgets for the Notch and Dynamic Island](/images/changelog/3.03/changelog-3-03-10.png)
+![LaunchMe 3.03 — LaunchMe Pocket with Convert and Remove Background](/images/changelog/3.03/changelog-3-03-11.png)
+![LaunchMe 3.03 — LaunchMe Pocket with Archive and AirDrop](/images/changelog/3.03/changelog-3-03-12.png)
+![LaunchMe 3.03 — Explore more at launchmeapp.com](/images/changelog/3.03/changelog-3-03-13.png)
 
 ## New Features
 - Floating desktop music player: launch from music widgets in the grid, Notch, or Dock, including dragging a widget out of the Notch. Includes positioning, window modes, multiple layouts, volume controls, all Music Widget styles, and an independent editor.
@@ -22,7 +24,7 @@
 - Quick file actions in Notch Pocket: background removal, image conversion, AirDrop, and archiving.
 - Multi-file operations in the Notch Pocket: multiple selection, batch actions, and dragging selected files together.
 - Expanded image conversion: batch conversion for all supported formats, combining images into PDF, animated GIF creation with adjustable frame timing, PNG compression, output-size estimates, and size comparisons.
-- Voice replies to iMessage: record, preview, discard, and send voice messages from the Notch.
+- iMessage: Get notification, listen Voice messages, open received photo and video. Reply with Video messages, Voice messages, text, and send files right from the Notch.
 - Configurable Notch notifications: individual notification toggles and previews.
 - System HUD for Direct builds: volume, display brightness, and keyboard backlight indicators in the Notch.
 - Interactive timer and Pomodoro: circular progress, pause, resume, timer cancellation, and skipping Pomodoro stages.
