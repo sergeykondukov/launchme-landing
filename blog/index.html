@@ -40,12 +40,27 @@
       - All article pages are in the same blog/ folder
       - Root resources (images, css, js) use ../
     -->
-    <header class="lp-header lp-header--minimal">
+    <header class="lp-header">
         <div class="container lp-header__inner">
-            <a class="lp-logo" href="/"><img src="/images/logoicontext.png" alt="LaunchMe"></a>
+            <a href="/" class="lp-logo"><img src="/images/logoicontext.png" alt="LaunchMe"></a>
+            <!-- Mobile only: opens nav links below the bar (see header-menu.js) -->
+            <button class="lp-nav-toggle" type="button" aria-expanded="false" aria-controls="lp-nav-menu" aria-label="Open menu">
+                <span class="lp-nav-toggle__bar" aria-hidden="true"></span>
+                <span class="lp-nav-toggle__bar" aria-hidden="true"></span>
+                <span class="lp-nav-toggle__bar" aria-hidden="true"></span>
+            </button>
+            <nav class="lp-nav" id="lp-nav-menu" aria-label="Main">
+                <a class="lp-nav__link" href="/dock/" data-ga="nav-dock" data-ga-area="header">Dock</a>
+                <a class="lp-nav__link" href="/notch/" data-ga="nav-notch" data-ga-area="header">Notch</a>
+                <a class="lp-nav__link" href="/music/" data-ga="nav-music" data-ga-area="header">Music</a>
+                <a class="lp-nav__link" href="/spaces-themes/" data-ga="nav-spaces" data-ga-area="header">Spaces</a>
+                <a class="lp-nav__link" href="/pricing/" data-ga="nav-pricing" data-ga-area="header">Pricing</a>
+                <a class="lp-btn lp-nav__download" href="/updates/LaunchMeDirect-3.03.0.dmg" data-ga="direct-dmg" data-ga-area="blog-header">Download</a>
+            </nav>
         </div>
     </header>
     <script src="/js/header-scroll.js" defer></script>
+    <script src="/js/header-menu.js" defer></script>
 
 
 
@@ -57,6 +72,22 @@
         <div class="help-layout blog-layout">
             <!-- Articles column -->
             <div class="help-content blog-articles">
+                <article class="blog-card">
+                    <a class="blog-card__inner" href="/blog/launchme-update-3-03.html">
+                        <div class="blog-card__thumb">
+                            <img src="/images/changelog/3.03/changelog-3-03-0.png" alt="LaunchMe 3.03 Notch: personal, powerful, and seamlessly integrated into macOS" width="1506" height="1882" decoding="async">
+                        </div>
+                        <div class="blog-card__content">
+                            <h2 class="blog-card__title">LaunchMe Update 3.03: Floating Music Player and Synced Lyrics</h2>
+                            <p class="blog-card__excerpt">A floating desktop music player, synced lyrics in the Notch, unified Notch and Dynamic Island search with Apple Notes, quick file actions, and a wave of new notifications.</p>
+                            <div class="blog-card__footer">
+                                <span class="blog-card__read">Read article</span>
+                                <span class="blog-card__meta">Nov 28, 2026 · 7 min read</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
                 <article class="blog-card">
                     <a class="blog-card__inner" href="/blog/launchme-update-3-0-dock.html">
                         <div class="blog-card__thumb">
@@ -268,7 +299,7 @@
             <!-- Sidebar -->
             <aside class="help-sidebar blog-sidebar" aria-label="Blog articles">
                 <section class="blog-subscribe" style="margin-bottom: 20px;">
-                    <a class="lp-btn lp-btn--lg" href="/updates/LaunchMeDirect-3.02.1.dmg" data-ga="direct-dmg" data-ga-area="blog-sidebar">
+                    <a class="lp-btn lp-btn--lg" href="/updates/LaunchMeDirect-3.03.0.dmg" data-ga="direct-dmg" data-ga-area="blog-sidebar">
                         <svg class="apple-glyph" viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
                         Download for macOS
                     </a>
@@ -277,6 +308,7 @@
                 <nav class="help-nav blog-nav" aria-label="Blog navigation">
                     <h2 class="blog-nav-title">Articles</h2>
                     <ul class="help-nav-list blog-nav-list">
+                        <li><a href="/blog/launchme-update-3-03.html" class="help-nav-link">LaunchMe Update 3.03: Floating Player and Lyrics</a></li>
                         <li><a href="/blog/launchme-update-3-0-dock.html" class="help-nav-link">LaunchMe Update v3.0: Hello Dock</a></li>
                         <li><a href="/blog/launchme-update-2-0-notch.html" class="help-nav-link">LaunchMe Update 2.0: Hello Notch</a></li>
                         <li><a href="/blog/launchme-update-1-118.html" class="help-nav-link">LaunchMe Update 1.118: New Widgets</a></li>
@@ -310,7 +342,7 @@
                 <a href="/" class="footer-logo"><img src="/images/logoicontext.png" alt="LaunchMe"></a>
                 <p class="footer-tagline">Your Mac Workspace manager</p>
                 <p class="footer-desc">LaunchMe brings Full Screen Launcher, Notch, Dock, full screen Music Player, automation, file search, widgets, and deep customization into one beautiful app built for macOS 27.</p>
-                <a class="lp-btn lp-btn--lg footer-cta" href="/updates/LaunchMeDirect-3.02.1.dmg" data-ga="direct-dmg" data-ga-area="footer">
+                <a class="lp-btn lp-btn--lg footer-cta" href="/updates/LaunchMeDirect-3.03.0.dmg" data-ga="direct-dmg" data-ga-area="footer">
                     <svg class="apple-glyph" viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
                     Download for macOS
                 </a>

@@ -28,7 +28,7 @@ function loadPartial(name) {
   return fs.readFileSync(p, 'utf8');
 }
 
-function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria, dockAria, downloadGa }) {
+function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria, dockAria, notchAria, downloadGa }) {
   // On the home page nav anchors are same-page (#features); elsewhere they jump home (/#features).
   const navPrefix = homeHref.startsWith('#') ? '' : '/';
   return template
@@ -36,6 +36,7 @@ function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria
     .replaceAll('__NAV_PREFIX__', navPrefix)
     .replaceAll('__PRICING_ARIA__', pricingAria ? ' aria-current="page"' : '')
     .replaceAll('__DOCK_ARIA__', dockAria ? ' aria-current="page"' : '')
+    .replaceAll('__NOTCH_ARIA__', notchAria ? ' aria-current="page"' : '')
     .replaceAll('__MUSIC_ARIA__', musicAria ? ' aria-current="page"' : '')
     .replaceAll('__SPACES_ARIA__', spacesAria ? ' aria-current="page"' : '')
     .replaceAll('__DOWNLOAD_GA_AREA__', downloadGa)
@@ -79,6 +80,7 @@ const PAGE_HEADERS = {
   'changelog/index.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'changelog-header' },
   'index.html': { variant: 'marketing', homeHref: '#top', pricingAria: false, downloadGa: 'header' },
   'dock/index.html': { variant: 'marketing', homeHref: '/', dockAria: true, downloadGa: 'dock-header' },
+  'notch/index.html': { variant: 'marketing', homeHref: '/', notchAria: true, downloadGa: 'notch-header' },
   'music/index.html': { variant: 'marketing', homeHref: '/', musicAria: true, downloadGa: 'music-header' },
   'pricing/index.html': {
     variant: 'marketing',
@@ -105,25 +107,26 @@ const PAGE_HEADERS = {
     pricingAria: false,
     downloadGa: 'press-header',
   },
+  'blog/index.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
 
   // Account (LaunchMe Direct / Supabase)
   'account/index.html': { variant: 'account' },
 
-  // Minimal (same partial for all)
-  'blog/launchme-update-3-0-dock.html': { variant: 'minimal' },
-  'blog/index.html': { variant: 'minimal' },
-  'blog/how-to-get-launchpad-back-on-macos-26-tahoe.html': { variant: 'minimal' },
-  'blog/launchme-update-1-111.html': { variant: 'minimal' },
-  'blog/launchme-update-1-118.html': { variant: 'minimal' },
-  'blog/launchme-vs-appgrid.html': { variant: 'minimal' },
-  'blog/launchme-vs-apphub.html': { variant: 'minimal' },
-  'blog/launchme-vs-buho-launchpad.html': { variant: 'minimal' },
-  'blog/launchme-vs-folderx.html': { variant: 'minimal' },
-  'blog/launchme-vs-hotlaunch.html': { variant: 'minimal' },
-  'blog/launchme-vs-launchie.html': { variant: 'minimal' },
-  'blog/launchme-vs-launchos.html': { variant: 'minimal' },
-  'blog/launchme-vs-qal-pro.html': { variant: 'minimal' },
-  'blog/launchme-vs-raycast.html': { variant: 'minimal' },
+  // Blog pages use the same marketing header as the rest of the site.
+  'blog/launchme-update-3-03.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-update-3-0-dock.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/how-to-get-launchpad-back-on-macos-26-tahoe.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-update-1-111.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-update-1-118.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-appgrid.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-apphub.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-buho-launchpad.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-folderx.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-hotlaunch.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-launchie.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-launchos.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-qal-pro.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-raycast.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'help/index.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'help-header' },
   'help/direct/index.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'help-direct-header' },
   'terms/index.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'terms-header' },
