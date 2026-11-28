@@ -1,3 +1,71 @@
+# 3.03.0 | 2026-11-28
+
+![LaunchMe 3.03 — Floating music player](/images/changelog/3.03/changelog-3-03-0.png)
+![LaunchMe 3.03 — Synced lyrics](/images/changelog/3.03/changelog-3-03-1.png)
+![LaunchMe 3.03 — Notch and Dynamic Island search](/images/changelog/3.03/changelog-3-03-2.png)
+![LaunchMe 3.03 — Apple Notes in search](/images/changelog/3.03/changelog-3-03-3.png)
+![LaunchMe 3.03 — Configurable global shortcuts](/images/changelog/3.03/changelog-3-03-4.png)
+![LaunchMe 3.03 — Quick file actions in Notch Pocket](/images/changelog/3.03/changelog-3-03-5.png)
+![LaunchMe 3.03 — Expanded image conversion](/images/changelog/3.03/changelog-3-03-6.png)
+![LaunchMe 3.03 — Voice replies to iMessage](/images/changelog/3.03/changelog-3-03-7.png)
+![LaunchMe 3.03 — Interactive timer and Pomodoro](/images/changelog/3.03/changelog-3-03-8.png)
+![LaunchMe 3.03 — Glowing wallpaper styles](/images/changelog/3.03/changelog-3-03-9.png)
+![LaunchMe 3.03 — Interactive calendar notifications](/images/changelog/3.03/changelog-3-03-10.png)
+![LaunchMe 3.03 — AirPods and battery notifications](/images/changelog/3.03/changelog-3-03-11.png)
+
+## New Features
+- Floating desktop music player: launch from music widgets in the grid, Notch, or Dock, including dragging a widget out of the Notch. Includes positioning, window modes, multiple layouts, volume controls, all Music Widget styles, and an independent editor.
+- Synced lyrics: available in the Notch, fullscreen vinyl player, and floating player, including both Minimal styles. Supports seeking by line, scrolling, and text-size controls.
+- Unified Notch and Dynamic Island search: apps, files, calculator results, and optional Apple Notes search, with keyboard navigation, paginated file results, and recently launched apps. Shortcut to open by default Cmd F.
+- Apple Notes integration to Notch search: permission-based indexing, result snippets, and opening matching notes. Password-protected notes are excluded.
+- Configurable global shortcuts: shared Dock and Notch settings for the main grid, Notch Search, and fullscreen music player, with conflict detection and a default ⌘F shortcut for Notch Search. More coming soon.
+- Quick file actions in Notch Pocket: background removal, image conversion, AirDrop, and archiving.
+- Multi-file operations in the Notch Pocket: multiple selection, batch actions, and dragging selected files together.
+- Expanded image conversion: batch conversion for all supported formats, combining images into PDF, animated GIF creation with adjustable frame timing, PNG compression, output-size estimates, and size comparisons.
+- Voice replies to iMessage: record, preview, discard, and send voice messages from the Notch.
+- Configurable Notch notifications: individual notification toggles and previews.
+- System HUD for Direct builds: volume, display brightness, and keyboard backlight indicators in the Notch.
+- Interactive timer and Pomodoro: circular progress, pause, resume, timer cancellation, and skipping Pomodoro stages.
+- App uninstall notifications: display the removed app’s icon and freed disk space in the Notch.
+- Drag files onto Dock Trash: move files to Trash.
+- 17 new glowing wallpaper styles in Dock Wallpaper Widget - Abstract.
+- Focus change notifications: temporary banners using each mode’s macOS name, symbol, and color.
+- Shared calendar selection: synchronized calendar filters for widgets and Notch notifications, configurable from Dock or Notch settings.
+- Interactive calendar notifications: open the associated event or day, dismiss manually, or close automatically after five seconds. Clickable compact calendar widgets open the Calendar app directly.
+- Notch clock options: AM/PM and weekday display.
+- Persistent notification support: notifications can remain visible until their content dismisses them.
+- Low Battery and Charging notifications in Notch and Dynamic Island.
+- AirPods connection notification in Notch and Dynamic Island with animation and battery level.
+- Song lyrics in the Notch and Dynamic Island.
+
+## Bug Fixes
+- Fixed Dynamic Island collapsing when the cursor moves toward the top screen edge.
+- Fixed transparent Notch areas intercepting clicks intended for underlying windows.
+- Fixed SwiftUI sizing loops and related window and panel crashes.
+- Fixed Pocket click targets so Shift/Command selection no longer accidentally removes files.
+- Fixed file dragging from Dock folders into the Notch, including automatic expansion and drop handling.
+- Fixed Dock mouse passthrough and click handling, including Spaces buttons.
+- Fixed Dock geometry after the system Dock restarts.
+- Improved detection of full-height windows occupying one-third or two-thirds of the screen width.
+- Stopped repeatedly resizing windows when apps restore their original size; the Dock hides instead.
+- Fixed repeated app-quit error notifications from the Dock.
+- Improved Focus state detection and system symbol rendering.
+- Hid the unreliable Do Not Disturb button in the Dock toolbar.
+
+## Small Changes and Polish
+- Refined spacing for playback controls, titles, lyrics, and volume sliders.
+- Improved Pocket expansion animations, glass rendering, and file-action panels.
+- Added Finder-style multi-file drag previews and an “Open” context-menu action.
+- New file drags now clear completed action results or errors.
+- Added hover and press feedback to Notch buttons.
+- Simplified inline calculator results and added copy confirmation.
+- Kept Dock tooltip and popover glass visually active without taking keyboard focus.
+- Added a dedicated calendar notification card with the Calendar app icon.
+- Updated notification toggle colors.
+- Improved compact clock alignment and spacing for different date and time formats.
+- Added a 6-point gap between Dock-constrained windows and the Dock.
+- Improved batch conversion results with stacked previews and format-specific descriptions.
+
 # 3.02.0 | 2026-11-20
 
 ## New Features
