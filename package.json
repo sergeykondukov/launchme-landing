@@ -2,7 +2,7 @@
   "name": "launchme-landing",
   "private": true,
   "scripts": {
-    "build": "pnpm run build:dock && pnpm run build:changelog && pnpm run build:download-badges && pnpm run build:headers && pnpm run build:footers && pnpm run build:spaces && pnpm run build:account && pnpm run build:paddle && pnpm run build:cookie-consent",
+    "build": "pnpm run build:dock && pnpm run build:changelog && pnpm run build:download-badges && pnpm run build:headers && pnpm run build:footers && pnpm run build:spaces && pnpm run build:account && pnpm run build:paddle && pnpm run build:cookie-consent && pnpm run build:faq && pnpm run build:help",
     "build:cookie-consent": "node scripts/build-cookie-consent.mjs",
     "build:dock": "node scripts/build-dock.mjs",
     "build:download-badges": "node scripts/build-download-badges.mjs",
@@ -15,7 +15,9 @@
     "start:ipv4": "serve . -l tcp://127.0.0.1:3000",
     "test:spaces": "node scripts/test-spaces.mjs",
     "build:changelog": "node scripts/build-changelog.mjs",
-    "optimize:dock-images": "python3 scripts/optimize-dock-images.py && node scripts/build-dock.mjs"
+    "optimize:dock-images": "python3 scripts/optimize-dock-images.py && node scripts/build-dock.mjs",
+    "build:faq": "python3 scripts/build-faq.py",
+    "build:help": "python3 help/direct/build.py"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1"

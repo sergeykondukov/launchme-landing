@@ -6,18 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- SEO: help for the direct-download (website) build, separate from App Store /help -->
-    <meta name="description" content="Manage your LaunchMe account, paid access, active Macs, and app maintenance. This guide also explains subscription cancellation, account deletion, updates, cache cleanup, and language preferences.">
+    <meta name="description" content="#### Sign in and license">
     <meta name="author" content="LaunchMe">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://launchmeapp.com/help/direct/launcher/account-and-maintenance/">
     <meta property="og:title" content="Account and maintenance — Full Screen Launcher | LaunchMe Help">
-    <meta property="og:description" content="Manage your LaunchMe account, paid access, active Macs, and app maintenance. This guide also explains subscription cancellation, account deletion, updates, cache cleanup, and language preferences.">
+    <meta property="og:description" content="#### Sign in and license">
 
     <meta property="twitter:card" content="summary">
     <meta property="twitter:url" content="https://launchmeapp.com/help/direct/launcher/account-and-maintenance/">
     <meta property="twitter:title" content="Account and maintenance — Full Screen Launcher | LaunchMe Help">
-    <meta property="twitter:description" content="Manage your LaunchMe account, paid access, active Macs, and app maintenance. This guide also explains subscription cancellation, account deletion, updates, cache cleanup, and language preferences.">
+    <meta property="twitter:description" content="#### Sign in and license">
 
     <link rel="canonical" href="https://launchmeapp.com/help/direct/launcher/account-and-maintenance/">
 
@@ -43,6 +43,7 @@
             </button>
             <nav class="lp-nav" id="lp-nav-menu" aria-label="Main">
                 <a class="lp-nav__link" href="/dock/" data-ga="nav-dock" data-ga-area="header">Dock</a>
+                <a class="lp-nav__link" href="/notch/" data-ga="nav-notch" data-ga-area="header">Notch</a>
                 <a class="lp-nav__link" href="/music/" data-ga="nav-music" data-ga-area="header">Music</a>
                 <a class="lp-nav__link" href="/spaces-themes/" data-ga="nav-spaces" data-ga-area="header">Spaces</a>
                 <a class="lp-nav__link" href="/pricing/" data-ga="nav-pricing" data-ga-area="header">Pricing</a>
@@ -59,10 +60,9 @@
             <article class="help-content help-topic direct-article" id="full-screen-launcher--account-and-maintenance" aria-labelledby="article-title">
                 <p class="direct-eyebrow">Full Screen Launcher</p>
                 <h1 id="article-title">Account and maintenance</h1>
-                <p class="direct-meta">Documentation updated <time datetime="2026-11-04">November 4, 2026</time><span aria-hidden="true"> · </span> Website version<span aria-hidden="true"> · </span> macOS 26 &amp; 27</p>
-                <p class="direct-lead">Manage your LaunchMe account, paid access, active Macs, and app maintenance. This guide also explains subscription cancellation, account deletion, updates, cache cleanup, and language preferences.</p>
-                <h2 id="full-screen-launcher--sign-in-and-license">Sign in and license</h2>
-<p>Open <strong>Settings → General → Account</strong>. Use <strong>Sign In</strong> with your email and password, or <strong>Sign Up</strong> to create an account. Complete any email confirmation requested. <strong>Forgot password</strong> sends a recovery request for the entered email.</p>
+                <p class="direct-meta">Documentation updated <time datetime="2026-12-01">December 1, 2026</time><span aria-hidden="true"> · </span> Website version<span aria-hidden="true"> · </span> macOS 26 &amp; 27</p>
+                <p class="direct-lead">#### Sign in and license</p>
+                <p>Open <strong>Settings → General → Account</strong>. Use <strong>Sign In</strong> with your email and password, or <strong>Sign Up</strong> to create an account. Complete any email confirmation requested. <strong>Forgot password</strong> sends a recovery request for the entered email.</p>
 <p>After a purchase, sign in with the account associated with it. Use <strong>Refresh License</strong> if your plan has not appeared.</p>
 <h2 id="full-screen-launcher--plans">Plans</h2>
 <p><strong>Lite</strong> includes hiding apps, hiding titles, and Glass Settings. <strong>Pro</strong> includes those features plus custom backgrounds, advanced customization, widgets, Spaces, Workflows, and the full notch experience.</p>
@@ -79,7 +79,12 @@
 <p>Use <strong>Sign Out</strong> if you only want to disconnect this app from your account.</p>
 <h2 id="full-screen-launcher--updates">Updates</h2>
 <p>Open <strong>Settings → General → Updates</strong>. <strong>Automatically check for updates</strong> enables automatic checks; <strong>Check for updates now</strong> starts a manual check. Follow the updater when a release is available.</p>
+<p>You can also choose <strong>LaunchMe → Check for Updates…</strong> from the macOS app menu, or use the update controls in Dock and Notch settings. These use the same updater and update-check preferences.</p>
 <p>The panel shows the last check time. Updating may be necessary before importing a theme made by a newer version.</p>
+<h2 id="full-screen-launcher--diagnostics-for-support">Diagnostics for support</h2>
+<p>Open <strong>Settings → General → Diagnostics</strong>. Choose <strong>Create diagnostics</strong>, wait for the report, then click <strong>Download</strong> to save it. The report includes technical information such as app and macOS versions, displays, permissions, settings, and memory use. It excludes personal file paths, account details, and raw logs.</p>
+<p>For an issue that is hard to reproduce, enable <strong>detailed diagnostics</strong> first. Repeat the actions that cause the problem, create the report, and download it. Detailed mode keeps up to 15 minutes of recent technical events in memory. Disabling it clears that history; downloading a report also turns it off and clears the history.</p>
+<p>Saving a report does not send it automatically. Attach the saved file when you contact <strong>team@launchmeapp.com</strong>. Diagnostics is also available from the About pages in Dock and Notch settings.</p>
 <h2 id="full-screen-launcher--cache-and-language">Cache and language</h2>
 <p><strong>Clean Cache</strong> removes unused folder icon cache files and unused widget images or animations. It preserves assets used by current items and reports the space freed after cleanup.</p>
 <p>Under <strong>Language</strong>, choose an app language or <strong>System language</strong>. This saves your preferred language for LaunchMe.</p>
@@ -109,9 +114,12 @@
 <details class="direct-group" data-group="notch">
 <summary>Notch<span class="direct-chevron" aria-hidden="true"></span></summary><ul class="direct-subtopics">
 <li><a class="direct-subtopic" href="/help/direct/notch/getting-started/">Getting started</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/notch-and-dynamic-island/">Notch and Dynamic Island</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/home-and-navigation/">Home and navigation</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/widgets-and-shortcuts/">Widgets and shortcuts</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/pocket/">Pocket</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/quick-file-actions/">Quick file actions</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/search/">Search</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/clipboard/">Clipboard</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/timer/">Timer</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/pomodoro/">Pomodoro</a></li>
@@ -123,7 +131,10 @@
 <li><a class="direct-subtopic" href="/help/direct/notch/connectivity/">Connectivity</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/focus/">Focus</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/calendar-events/">Calendar events</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/messages/">Messages</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/notifications-and-system-indicators/">Notifications and system indicators</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/permissions/">Permissions</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/shared-settings-and-updates/">Shared settings and updates</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/troubleshooting/">Troubleshooting</a></li>
 </ul></details>
 <details class="direct-group" data-group="dock">
@@ -138,6 +149,7 @@
 <li><a class="direct-subtopic" href="/help/direct/dock/appearance/">Appearance</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/widgets/">Widgets</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/glowing-wallpaper/">Glowing wallpaper</a></li>
+<li><a class="direct-subtopic" href="/help/direct/dock/shared-settings/">Shared settings</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/permissions/">Permissions</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/context-menus/">Context menus</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/troubleshooting/">Troubleshooting</a></li>
@@ -148,6 +160,8 @@
 <li><a class="direct-subtopic" href="/help/direct/music/playback-controls/">Playback controls</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/launcher-and-notch-widgets/">Launcher and notch widgets</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/dock-players/">Dock players</a></li>
+<li><a class="direct-subtopic" href="/help/direct/music/floating-desktop-player/">Floating desktop player</a></li>
+<li><a class="direct-subtopic" href="/help/direct/music/lyrics/">Lyrics</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/full-screen-player/">Full-screen player</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/music-wallpaper/">Music Wallpaper</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/background-sounds/">Background Sounds</a></li>

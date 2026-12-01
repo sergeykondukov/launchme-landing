@@ -5,3 +5,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://launchmeapp.com/sitemap.xml
+Sitemap: https://launchmeapp.com/help/direct/sitemap.xml
