@@ -6,18 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- SEO: help for the direct-download (website) build, separate from App Store /help -->
-    <meta name="description" content="Check Notch visibility, music control permissions, clipboard file access, and layout changes between Spaces. Each section explains the settings to review for that symptom.">
+    <meta name="description" content="#### The notch does not appear">
     <meta name="author" content="LaunchMe">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://launchmeapp.com/help/direct/notch/troubleshooting/">
     <meta property="og:title" content="Troubleshooting — Notch | LaunchMe Help">
-    <meta property="og:description" content="Check Notch visibility, music control permissions, clipboard file access, and layout changes between Spaces. Each section explains the settings to review for that symptom.">
+    <meta property="og:description" content="#### The notch does not appear">
 
     <meta property="twitter:card" content="summary">
     <meta property="twitter:url" content="https://launchmeapp.com/help/direct/notch/troubleshooting/">
     <meta property="twitter:title" content="Troubleshooting — Notch | LaunchMe Help">
-    <meta property="twitter:description" content="Check Notch visibility, music control permissions, clipboard file access, and layout changes between Spaces. Each section explains the settings to review for that symptom.">
+    <meta property="twitter:description" content="#### The notch does not appear">
 
     <link rel="canonical" href="https://launchmeapp.com/help/direct/notch/troubleshooting/">
 
@@ -43,6 +43,7 @@
             </button>
             <nav class="lp-nav" id="lp-nav-menu" aria-label="Main">
                 <a class="lp-nav__link" href="/dock/" data-ga="nav-dock" data-ga-area="header">Dock</a>
+                <a class="lp-nav__link" href="/notch/" data-ga="nav-notch" data-ga-area="header">Notch</a>
                 <a class="lp-nav__link" href="/music/" data-ga="nav-music" data-ga-area="header">Music</a>
                 <a class="lp-nav__link" href="/spaces-themes/" data-ga="nav-spaces" data-ga-area="header">Spaces</a>
                 <a class="lp-nav__link" href="/pricing/" data-ga="nav-pricing" data-ga-area="header">Pricing</a>
@@ -59,16 +60,23 @@
             <article class="help-content help-topic direct-article" id="notch--troubleshooting" aria-labelledby="article-title">
                 <p class="direct-eyebrow">Notch</p>
                 <h1 id="article-title">Troubleshooting</h1>
-                <p class="direct-meta">Documentation updated <time datetime="2026-11-04">November 4, 2026</time><span aria-hidden="true"> · </span> Website version<span aria-hidden="true"> · </span> macOS 26 &amp; 27</p>
-                <p class="direct-lead">Check Notch visibility, music control permissions, clipboard file access, and layout changes between Spaces. Each section explains the settings to review for that symptom.</p>
-                <h2 id="notch--the-notch-does-not-appear">The notch does not appear</h2>
-<p>Check <strong>Settings → General → LaunchMe Notch</strong>, then the display selection. If <strong>Always show compact notch</strong> is off, hover over the notch area. Also check whether <strong>Hide while gaming</strong> is active.</p>
+                <p class="direct-meta">Documentation updated <time datetime="2026-12-01">December 1, 2026</time><span aria-hidden="true"> · </span> Website version<span aria-hidden="true"> · </span> macOS 26 &amp; 27</p>
+                <p class="direct-lead">#### The notch does not appear</p>
+                <p>Check <strong>Settings → General → LaunchMe Notch</strong>, then the display selection. If <strong>Always show compact notch</strong> is off, hover over the notch area. Also check whether <strong>Hide while gaming</strong> is active.</p>
 <h2 id="notch--music-is-visible-but-controls-do-not-work">Music is visible but controls do not work</h2>
 <p>Start playback in Spotify or Apple Music and allow Automation for that app. Metadata and playback control are not the same permission-dependent action.</p>
 <h2 id="notch--clipboard-shows-need-to-grant-access">Clipboard shows “Need to Grant Access”</h2>
 <p>Allow the folder containing that file. If the file was moved or deleted, grant access to its new location or copy it again from Finder.</p>
 <h2 id="notch--a-layout-changes-when-switching-spaces">A layout changes when switching Spaces</h2>
 <p>Open <strong>Notch settings → Spaces</strong>. Enable the shared layout if you want the same home page everywhere. Imported themes may have enabled per-Space layouts to show their notch design.</p>
+<h2 id="notch--search-takes-over-another-apps-find-shortcut">Search takes over another app's Find shortcut</h2>
+<p>Change or disable <strong>Show Notch Search</strong> in <strong>Notch settings → Shortcuts</strong>. Its default ⌘F assignment is global. The Search page's shortcut control edits that same assignment.</p>
+<h2 id="notch--messages-do-not-arrive-or-replies-fail">Messages do not arrive or replies fail</h2>
+<p>Check Show incoming iMessages and the Messages notification switch. Confirm Full Disk Access and restart LaunchMe if the database is unavailable. For replies, allow Automation for Messages and verify the conversation in the Messages app. Missing Camera, Microphone, or Contacts access affects its corresponding feature, rather than text search or music.</p>
+<h2 id="notch--brightness-keys-show-no-notch-indicator">Brightness keys show no notch indicator</h2>
+<p>Check the Display Brightness notification switch, Accessibility, and Input Monitoring. If an old enabled Input Monitoring entry is not working, remove and re-add LaunchMe using the guidance in Notifications.</p>
+<h2 id="notch--a-file-conversion-does-not-offer-the-format-i-expected">A file conversion does not offer the format I expected</h2>
+<p>The available encoders come from the Mac. Select an offered format. For mixed selections, image operations process usable images only; archiving accepts files and folders. Review the destination and the final size in the result panel.</p>
             </article>
             <aside class="help-sidebar" aria-label="Help topics navigation">
 <a class="lp-btn lp-btn--gray help-sidebar-btn" href="/help/">Mac App Store Help</a>
@@ -95,9 +103,12 @@
 <details class="direct-group" data-group="notch" open>
 <summary>Notch<span class="direct-chevron" aria-hidden="true"></span></summary><ul class="direct-subtopics">
 <li><a class="direct-subtopic" href="/help/direct/notch/getting-started/">Getting started</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/notch-and-dynamic-island/">Notch and Dynamic Island</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/home-and-navigation/">Home and navigation</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/widgets-and-shortcuts/">Widgets and shortcuts</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/pocket/">Pocket</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/quick-file-actions/">Quick file actions</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/search/">Search</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/clipboard/">Clipboard</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/timer/">Timer</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/pomodoro/">Pomodoro</a></li>
@@ -109,7 +120,10 @@
 <li><a class="direct-subtopic" href="/help/direct/notch/connectivity/">Connectivity</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/focus/">Focus</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/calendar-events/">Calendar events</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/messages/">Messages</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/notifications-and-system-indicators/">Notifications and system indicators</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/permissions/">Permissions</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/shared-settings-and-updates/">Shared settings and updates</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/troubleshooting/" aria-current="page">Troubleshooting</a></li>
 </ul></details>
 <details class="direct-group" data-group="dock">
@@ -124,6 +138,7 @@
 <li><a class="direct-subtopic" href="/help/direct/dock/appearance/">Appearance</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/widgets/">Widgets</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/glowing-wallpaper/">Glowing wallpaper</a></li>
+<li><a class="direct-subtopic" href="/help/direct/dock/shared-settings/">Shared settings</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/permissions/">Permissions</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/context-menus/">Context menus</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/troubleshooting/">Troubleshooting</a></li>
@@ -134,6 +149,8 @@
 <li><a class="direct-subtopic" href="/help/direct/music/playback-controls/">Playback controls</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/launcher-and-notch-widgets/">Launcher and notch widgets</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/dock-players/">Dock players</a></li>
+<li><a class="direct-subtopic" href="/help/direct/music/floating-desktop-player/">Floating desktop player</a></li>
+<li><a class="direct-subtopic" href="/help/direct/music/lyrics/">Lyrics</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/full-screen-player/">Full-screen player</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/music-wallpaper/">Music Wallpaper</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/background-sounds/">Background Sounds</a></li>

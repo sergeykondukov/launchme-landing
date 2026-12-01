@@ -6,18 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- SEO: help for the direct-download (website) build, separate from App Store /help -->
-    <meta name="description" content="Show your active macOS Focus state in Notch and choose which supported alerts remain allowed. Reading the Focus state requires Full Disk Access.">
+    <meta name="description" content="Enable Focus in **Notch settings → Focus** to show changes to your active macOS Focus mode. The temporary banner uses the mode&#x27;s name, symbol, and color. Set **Duration** for its appearance.">
     <meta name="author" content="LaunchMe">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://launchmeapp.com/help/direct/notch/focus/">
     <meta property="og:title" content="Focus — Notch | LaunchMe Help">
-    <meta property="og:description" content="Show your active macOS Focus state in Notch and choose which supported alerts remain allowed. Reading the Focus state requires Full Disk Access.">
+    <meta property="og:description" content="Enable Focus in **Notch settings → Focus** to show changes to your active macOS Focus mode. The temporary banner uses the mode&#x27;s name, symbol, and color. Set **Duration** for its appearance.">
 
     <meta property="twitter:card" content="summary">
     <meta property="twitter:url" content="https://launchmeapp.com/help/direct/notch/focus/">
     <meta property="twitter:title" content="Focus — Notch | LaunchMe Help">
-    <meta property="twitter:description" content="Show your active macOS Focus state in Notch and choose which supported alerts remain allowed. Reading the Focus state requires Full Disk Access.">
+    <meta property="twitter:description" content="Enable Focus in **Notch settings → Focus** to show changes to your active macOS Focus mode. The temporary banner uses the mode&#x27;s name, symbol, and color. Set **Duration** for its appearance.">
 
     <link rel="canonical" href="https://launchmeapp.com/help/direct/notch/focus/">
 
@@ -43,6 +43,7 @@
             </button>
             <nav class="lp-nav" id="lp-nav-menu" aria-label="Main">
                 <a class="lp-nav__link" href="/dock/" data-ga="nav-dock" data-ga-area="header">Dock</a>
+                <a class="lp-nav__link" href="/notch/" data-ga="nav-notch" data-ga-area="header">Notch</a>
                 <a class="lp-nav__link" href="/music/" data-ga="nav-music" data-ga-area="header">Music</a>
                 <a class="lp-nav__link" href="/spaces-themes/" data-ga="nav-spaces" data-ga-area="header">Spaces</a>
                 <a class="lp-nav__link" href="/pricing/" data-ga="nav-pricing" data-ga-area="header">Pricing</a>
@@ -59,11 +60,10 @@
             <article class="help-content help-topic direct-article" id="notch--focus" aria-labelledby="article-title">
                 <p class="direct-eyebrow">Notch</p>
                 <h1 id="article-title">Focus</h1>
-                <p class="direct-meta">Documentation updated <time datetime="2026-11-04">November 4, 2026</time><span aria-hidden="true"> · </span> Website version<span aria-hidden="true"> · </span> macOS 26 &amp; 27</p>
-                <p class="direct-lead">Show your active macOS Focus state in Notch and choose which supported alerts remain allowed. Reading the Focus state requires Full Disk Access.</p>
-                <p>Enable Focus alerts in <strong>Notch settings → Focus</strong> to show your active macOS Focus state. <strong>Replace waveform during focus</strong> uses the Focus symbol in place of the compact music waveform.</p>
-<p>Choose whether to hide the label and which supported alerts remain allowed during Focus: <strong>Battery</strong>, <strong>Connectivity</strong>, <strong>Display</strong>, and <strong>Sound</strong>.</p>
-<p>Focus detection needs <strong>Full Disk Access</strong> because its state is stored in a protected macOS folder. If no Focus state is shown, review that permission first.</p>
+                <p class="direct-meta">Documentation updated <time datetime="2026-12-01">December 1, 2026</time><span aria-hidden="true"> · </span> Website version<span aria-hidden="true"> · </span> macOS 26 &amp; 27</p>
+                <p class="direct-lead">Enable Focus in <strong>Notch settings → Focus</strong> to show changes to your active macOS Focus mode. The temporary banner uses the mode's name, symbol, and color. Set <strong>Duration</strong> for its appearance.</p>
+                <p>Under <strong>Allowed Notifications</strong>, choose which supported alerts may appear while Focus is active: <strong>Battery</strong>, <strong>Connectivity</strong>, <strong>Display</strong>, and <strong>Sound</strong>. The separate Notifications page also has a switch for the Focus change alert itself.</p>
+<p>Focus detection needs <strong>Full Disk Access</strong>. Check both the Focus master switch and its Notifications switch if changes are not shown.</p>
             </article>
             <aside class="help-sidebar" aria-label="Help topics navigation">
 <a class="lp-btn lp-btn--gray help-sidebar-btn" href="/help/">Mac App Store Help</a>
@@ -90,9 +90,12 @@
 <details class="direct-group" data-group="notch" open>
 <summary>Notch<span class="direct-chevron" aria-hidden="true"></span></summary><ul class="direct-subtopics">
 <li><a class="direct-subtopic" href="/help/direct/notch/getting-started/">Getting started</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/notch-and-dynamic-island/">Notch and Dynamic Island</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/home-and-navigation/">Home and navigation</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/widgets-and-shortcuts/">Widgets and shortcuts</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/pocket/">Pocket</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/quick-file-actions/">Quick file actions</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/search/">Search</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/clipboard/">Clipboard</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/timer/">Timer</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/pomodoro/">Pomodoro</a></li>
@@ -104,7 +107,10 @@
 <li><a class="direct-subtopic" href="/help/direct/notch/connectivity/">Connectivity</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/focus/" aria-current="page">Focus</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/calendar-events/">Calendar events</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/messages/">Messages</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/notifications-and-system-indicators/">Notifications and system indicators</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/permissions/">Permissions</a></li>
+<li><a class="direct-subtopic" href="/help/direct/notch/shared-settings-and-updates/">Shared settings and updates</a></li>
 <li><a class="direct-subtopic" href="/help/direct/notch/troubleshooting/">Troubleshooting</a></li>
 </ul></details>
 <details class="direct-group" data-group="dock">
@@ -119,6 +125,7 @@
 <li><a class="direct-subtopic" href="/help/direct/dock/appearance/">Appearance</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/widgets/">Widgets</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/glowing-wallpaper/">Glowing wallpaper</a></li>
+<li><a class="direct-subtopic" href="/help/direct/dock/shared-settings/">Shared settings</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/permissions/">Permissions</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/context-menus/">Context menus</a></li>
 <li><a class="direct-subtopic" href="/help/direct/dock/troubleshooting/">Troubleshooting</a></li>
@@ -129,6 +136,8 @@
 <li><a class="direct-subtopic" href="/help/direct/music/playback-controls/">Playback controls</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/launcher-and-notch-widgets/">Launcher and notch widgets</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/dock-players/">Dock players</a></li>
+<li><a class="direct-subtopic" href="/help/direct/music/floating-desktop-player/">Floating desktop player</a></li>
+<li><a class="direct-subtopic" href="/help/direct/music/lyrics/">Lyrics</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/full-screen-player/">Full-screen player</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/music-wallpaper/">Music Wallpaper</a></li>
 <li><a class="direct-subtopic" href="/help/direct/music/background-sounds/">Background Sounds</a></li>

@@ -197,7 +197,10 @@ main = f'''    <main class="help-main container">
     </main>'''
 (ROOT / 'index.html').write_text(document(main, 'LaunchMe Help Center | Launcher, Notch, Dock & Music Guides',
     'Set up and customize LaunchMe on macOS 26 and 27. Read guides for the full-screen launcher, Notch, Dock, Music, widgets, Spaces, and permissions.', BASE))
-(ROOT / 'legacy-links.json').write_text(json.dumps(anchors, indent=2) + '\n')
+# Preserve old overview hashes after article sections are renamed or removed.
+legacy = json.loads((ROOT / 'legacy-aliases.json').read_text())
+legacy.update(anchors)
+(ROOT / 'legacy-links.json').write_text(json.dumps(legacy, indent=2) + '\n')
 namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 ET.register_namespace('', namespace)
 sitemap = ET.Element('{' + namespace + '}urlset')
