@@ -13,3 +13,8 @@ automatic hyphen in localized layouts. Move the whole word onto the next line.
 
 Verified example: Russian Pricing heading at desktop and 390px viewport. Each word has
 one DOM Range client rectangle (no split); mobile page has no horizontal overflow.
+
+Desktop footer: at widths above 760px, keep Menu, Navigation and Social in one row.
+Use tighter gaps and a wider Navigation column rather than moving Social below the other
+columns. Japanese at desktop and German at 1024px were checked: all three top coordinates
+match and the page has no horizontal overflow. Keep the mobile layout responsive.
