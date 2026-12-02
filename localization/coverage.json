@@ -1,13 +1,13 @@
 {
   "de": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -15,23 +15,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -75,7 +75,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -219,15 +219,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -338,12 +338,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -355,7 +351,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -365,14 +361,14 @@
     }
   },
   "es": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -380,23 +376,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -440,7 +436,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -584,15 +580,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -703,12 +699,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -720,7 +712,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -730,14 +722,14 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -745,23 +737,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -805,7 +797,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -949,15 +941,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -1068,12 +1060,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -1085,7 +1073,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -1095,14 +1083,14 @@
     }
   },
   "tr": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -1110,23 +1098,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -1170,7 +1158,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -1314,15 +1302,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -1433,12 +1421,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -1450,7 +1434,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -1460,14 +1444,14 @@
     }
   },
   "fr": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -1475,23 +1459,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -1535,7 +1519,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -1679,15 +1663,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -1798,12 +1782,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -1815,7 +1795,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -1825,14 +1805,14 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -1840,23 +1820,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -1900,7 +1880,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -2044,15 +2024,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -2163,12 +2143,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -2180,7 +2156,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -2190,14 +2166,14 @@
     }
   },
   "ko": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -2205,23 +2181,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -2265,7 +2241,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -2409,15 +2385,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -2528,12 +2504,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -2545,7 +2517,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -2555,14 +2527,14 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -2570,23 +2542,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -2630,7 +2602,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -2774,15 +2746,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -2893,12 +2865,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -2910,7 +2878,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -2920,14 +2888,14 @@
     }
   },
   "ja": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -2935,23 +2903,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -2995,7 +2963,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -3139,15 +3107,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -3258,12 +3226,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -3275,7 +3239,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -3285,14 +3249,14 @@
     }
   },
   "hi": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -3300,23 +3264,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -3360,7 +3324,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -3504,15 +3468,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -3623,12 +3587,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -3640,7 +3600,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -3650,14 +3610,14 @@
     }
   },
   "ru": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -3665,23 +3625,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -3725,7 +3685,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -3869,15 +3829,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -3988,12 +3948,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -4005,7 +3961,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -4015,14 +3971,14 @@
     }
   },
   "it": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -4030,23 +3986,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -4090,7 +4046,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -4234,15 +4190,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -4353,12 +4309,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -4370,7 +4322,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -4380,14 +4332,14 @@
     }
   },
   "vi": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -4395,23 +4347,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -4455,7 +4407,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -4599,15 +4551,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -4718,12 +4670,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -4735,7 +4683,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -4745,14 +4693,14 @@
     }
   },
   "id": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -4760,23 +4708,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -4820,7 +4768,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -4964,15 +4912,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -5083,12 +5031,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -5100,7 +5044,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -5110,14 +5054,14 @@
     }
   },
   "uk": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -5125,23 +5069,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -5185,7 +5129,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -5329,15 +5273,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -5448,12 +5392,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -5465,7 +5405,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -5475,14 +5415,14 @@
     }
   },
   "fil": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -5490,23 +5430,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -5550,7 +5490,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -5694,15 +5634,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -5813,12 +5753,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -5830,7 +5766,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -5840,14 +5776,14 @@
     }
   },
   "pl": {
-    "completeDraftPages": 3,
+    "completeDraftPages": 4,
     "missingPages": {
       "index.html": {
-        "missingUnits": 353,
+        "missingUnits": 346,
         "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
+        "missingUnits": 80,
         "totalUnits": 137
       },
       "blog/index.html": {
@@ -5855,23 +5791,23 @@
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 115,
+        "missingUnits": 112,
         "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
+        "missingUnits": 140,
         "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 93,
+        "missingUnits": 89,
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 150,
+        "missingUnits": 149,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 162,
+        "missingUnits": 161,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -5915,7 +5851,7 @@
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 264,
+        "missingUnits": 260,
         "totalUnits": 343
       },
       "help/index.html": {
@@ -6059,15 +5995,15 @@
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 129,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 146,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 104,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
@@ -6178,12 +6114,8 @@
         "missingUnits": 99,
         "totalUnits": 157
       },
-      "music/index.html": {
-        "missingUnits": 89,
-        "totalUnits": 141
-      },
       "notch/index.html": {
-        "missingUnits": 270,
+        "missingUnits": 269,
         "totalUnits": 349
       },
       "privacy/index.html": {
@@ -6195,7 +6127,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 181
       },
       "terms/index.html": {

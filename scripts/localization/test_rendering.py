@@ -69,6 +69,21 @@ class RenderingTests(unittest.TestCase):
             result=subprocess.run(['node',str(ROOT/'scripts/localization/test-runtime.mjs'),*files],capture_output=True,text=True)
             self.assertEqual(result.returncode,0,result.stdout+result.stderr)
 
+    def test_generated_music_and_slider_scripts_parse_for_all_locales(self):
+        with tempfile.TemporaryDirectory() as directory:
+            for file in sorted((ROOT/'localization/messages').glob('*.json')):
+                data=json.loads(file.read_text())
+                generated=runtime_assets(data['locale'],data['messages'],paths={'js/music.js','js/sections.js'})
+                music=generated[f'localized-assets/{data["locale"]}/js/music.js']
+                self.assertIn(json.dumps(data['messages']['Pause slideshow'],ensure_ascii=False),music)
+                self.assertNotIn('`Go to widget style ${index + 1}`',music)
+                self.assertIn('.replace("{number}", String(index + 1))',music)
+                for path,source in generated.items():
+                    target=Path(directory)/Path(path).name
+                    target.write_text(source)
+                    result=subprocess.run(['node','--check',str(target)],capture_output=True,text=True)
+                    self.assertEqual(result.returncode,0,result.stderr)
+
     def test_no_fake_reviews_or_partial_page_resources(self):
         sources=catalog()['pages']
         for file in (ROOT/'localization').glob('*.json'):

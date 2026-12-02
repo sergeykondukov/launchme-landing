@@ -5,14 +5,14 @@ from collections import Counter
 from catalog import ROOT, catalog
 
 class TranslationFactsTests(unittest.TestCase):
-    def test_all_locales_have_complete_pricing_and_support(self):
+    def test_all_locales_have_complete_initial_pages(self):
         sources=catalog()['pages']
         locales=json.loads((ROOT/'localization/locales.json').read_text())['locales']
         for locale in locales:
             code=locale['locale']
             if code=='en':continue
             data=json.loads((ROOT/f'localization/{code}.json').read_text())
-            for page in ('support/index.html','pricing/index.html'):
+            for page in ('support/index.html','pricing/index.html','press-assets/index.html','music/index.html'):
                 with self.subTest(locale=code,page=page):
                     self.assertEqual(set(data['pages'][page]['units']),set(sources[page]['units']))
                     self.assertEqual(data['pages'][page]['sourceHash'],sources[page]['sourceHash'])
