@@ -12,7 +12,9 @@ class TranslationFactsTests(unittest.TestCase):
             code=locale['locale']
             if code=='en':continue
             data=json.loads((ROOT/f'localization/{code}.json').read_text())
-            for page in ('support/index.html','pricing/index.html','press-assets/index.html','music/index.html','spaces-themes/index.html'):
+            expected=['support/index.html','pricing/index.html','press-assets/index.html','music/index.html','spaces-themes/index.html']
+            if code in ('ru','de','fr'):expected += ['index.html','dock/index.html','notch/index.html']
+            for page in expected:
                 with self.subTest(locale=code,page=page):
                     self.assertEqual(set(data['pages'][page]['units']),set(sources[page]['units']))
                     self.assertEqual(data['pages'][page]['sourceHash'],sources[page]['sourceHash'])

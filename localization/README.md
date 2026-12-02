@@ -1,7 +1,7 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. Ninety complete page translations are available for local review
-(Support, Pricing, Press Assets, Music and Spaces Themes in all 17 target locales, plus the Russian, German and French home pages and Russian Dock/Notch pages); no translations are published.
+This is an **incomplete Phase 1**, isolated from production. Ninety-four complete page translations are available for local review
+(Support, Pricing, Press Assets, Music and Spaces Themes in all 17 target locales, plus the Russian, German and French home pages and Russian, German and French Dock/Notch pages); no translations are published.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -64,7 +64,7 @@ Published pages require all checks explicitly true:
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
 replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **90 / 1,581 complete draft target
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **94 / 1,581 complete draft target
 page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
@@ -259,3 +259,13 @@ source integrity, missing shared translations and automatic page discovery.
 Commands: `node scripts/build-footers.mjs --check` checks all consumers; normal
 `pnpm run build:footers` updates them from the one template. No manual page-level footer
 editing is needed. Current preview: 183 HTML pages, 90 translated drafts.
+
+## German/French Dock and Notch completion
+
+Complete Dock and Notch drafts now exist in Russian, German and French. They include
+metadata, feature text, accessible control labels, supported-language names and complete
+FAQ answers with corresponding JSON-LD. The shared footer is reused unchanged.
+Browser QA verified the German Dock slideshow state label and French Notch display picker.
+Both tested pages have no horizontal page/heading overflow at 390px. Automated coverage
+checks now require all eight initial public pages for these three priority locales.
+Current preview: 187 HTML pages (93 English + 94 translated drafts).
