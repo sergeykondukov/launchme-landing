@@ -345,10 +345,10 @@
     }
   },
   "es": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 153,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -364,7 +364,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -372,7 +372,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -419,272 +419,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 171,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -702,10 +698,10 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -721,7 +717,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -729,7 +725,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -776,272 +772,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -1059,10 +1051,10 @@
     }
   },
   "tr": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -1078,7 +1070,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -1086,7 +1078,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -1133,272 +1125,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -1761,10 +1749,10 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -1780,7 +1768,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -1788,7 +1776,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -1835,272 +1823,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -2118,10 +2102,10 @@
     }
   },
   "ko": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -2137,7 +2121,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -2145,7 +2129,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -2192,272 +2176,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -2475,10 +2455,10 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -2494,7 +2474,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -2502,7 +2482,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -2549,272 +2529,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -2832,10 +2808,10 @@
     }
   },
   "ja": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -2851,7 +2827,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -2859,7 +2835,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -2906,272 +2882,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -3189,10 +3161,10 @@
     }
   },
   "hi": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -3208,7 +3180,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -3216,7 +3188,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -3263,272 +3235,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -3891,10 +3859,10 @@
     }
   },
   "it": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -3910,7 +3878,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -3918,7 +3886,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -3965,272 +3933,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -4248,10 +4212,10 @@
     }
   },
   "vi": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -4267,7 +4231,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -4275,7 +4239,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -4322,272 +4286,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -4605,10 +4565,10 @@
     }
   },
   "id": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -4624,7 +4584,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -4632,7 +4592,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -4679,272 +4639,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -4962,10 +4918,10 @@
     }
   },
   "uk": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -4981,7 +4937,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -4989,7 +4945,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -5036,272 +4992,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -5319,10 +5271,10 @@
     }
   },
   "fil": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -5338,7 +5290,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -5346,7 +5298,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -5393,272 +5345,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {
@@ -5676,10 +5624,10 @@
     }
   },
   "pl": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "index.html": {
-        "missingUnits": 346,
+        "missingUnits": 242,
         "totalUnits": 483
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
@@ -5695,7 +5643,7 @@
         "totalUnits": 138
       },
       "blog/launchme-update-1-118.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 162
       },
       "blog/launchme-update-2-0-notch.html": {
@@ -5703,7 +5651,7 @@
         "totalUnits": 104
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 145,
         "totalUnits": 168
       },
       "blog/launchme-update-3-03.html": {
@@ -5750,272 +5698,268 @@
         "missingUnits": 377,
         "totalUnits": 387
       },
-      "dock/index.html": {
-        "missingUnits": 260,
-        "totalUnits": 308
-      },
       "help/index.html": {
-        "missingUnits": 171,
+        "missingUnits": 170,
         "totalUnits": 189
       },
       "help/direct/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 162
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 158,
+        "missingUnits": 155,
         "totalUnits": 182
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 150,
+        "missingUnits": 147,
         "totalUnits": 173
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 93,
         "totalUnits": 119
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 133,
         "totalUnits": 158
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 134,
         "totalUnits": 159
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 81,
         "totalUnits": 106
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 105,
         "totalUnits": 131
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 91,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 259,
+        "missingUnits": 250,
         "totalUnits": 284
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 149,
+        "missingUnits": 144,
         "totalUnits": 172
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 176,
+        "missingUnits": 171,
         "totalUnits": 199
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 129,
         "totalUnits": 154
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 119,
         "totalUnits": 147
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 108,
         "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 122,
+        "missingUnits": 117,
         "totalUnits": 144
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 138,
+        "missingUnits": 132,
         "totalUnits": 158
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 100,
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 125,
+        "missingUnits": 120,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 137,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 113
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 108
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 107,
         "totalUnits": 132
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 126,
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 146,
+        "missingUnits": 142,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 101,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 124
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 88,
+        "missingUnits": 85,
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 95,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 111,
+        "missingUnits": 108,
         "totalUnits": 133
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 84,
         "totalUnits": 109
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 81,
+        "missingUnits": 78,
         "totalUnits": 103
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 99,
         "totalUnits": 126
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 78,
+        "missingUnits": 75,
         "totalUnits": 100
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 111
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 90,
+        "missingUnits": 87,
         "totalUnits": 112
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 82,
+        "missingUnits": 79,
         "totalUnits": 104
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 113,
+        "missingUnits": 110,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 132,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 86,
         "totalUnits": 112
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 91,
         "totalUnits": 117
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 138
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 105,
+        "missingUnits": 102,
         "totalUnits": 127
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 94,
         "totalUnits": 119
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 119,
+        "missingUnits": 113,
         "totalUnits": 141
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 137,
+        "missingUnits": 132,
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 104,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 79,
+        "missingUnits": 76,
         "totalUnits": 102
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 88,
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 101,
+        "missingUnits": 98,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 96,
         "totalUnits": 122
       },
       "notch/index.html": {
-        "missingUnits": 269,
+        "missingUnits": 173,
         "totalUnits": 314
       },
       "privacy/index.html": {

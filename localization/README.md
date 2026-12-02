@@ -269,3 +269,22 @@ Browser QA verified the German Dock slideshow state label and French Notch displ
 Both tested pages have no horizontal page/heading overflow at 390px. Automated coverage
 checks now require all eight initial public pages for these three priority locales.
 Current preview: 187 HTML pages (93 English + 94 translated drafts).
+
+## Page-by-page rollout: Dock in every locale
+
+From this stage, finish each page across all 17 target locales before starting the next
+page. Dock now has complete drafts in every supported locale, including all feature
+sections, FAQ answers and matching JSON-LD, metadata, image descriptions, language names,
+and runtime slideshow/expansion controls. Brazilian and European Portuguese have separate
+copy. The shared footer is reused; all 18 Dock language choices are available in its Menu.
+
+Coverage checks require a complete Dock resource and translated runtime controls in every
+locale. Browser checks verified the Japanese slideshow pause/play state, the Japanese
+desktop footer columns sharing one row, and the Hindi-to-Polish footer language transition.
+Japanese, Hindi and Polish have no page or heading overflow at 390px. Forty localization
+tests pass, including protected English source, Paddle, sale redirects and download data.
+
+Current preview: 201 HTML pages (93 English + 108 translated drafts), available through
+the running local review server at http://127.0.0.1:3001/. Preview remains noindex; no
+production publication or native-speaker approval is implied. The next page package is
+Notch across the remaining 14 target locales (Russian, German and French already exist).
