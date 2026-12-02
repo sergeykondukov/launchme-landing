@@ -1,7 +1,7 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. Twenty complete page translations are available for local review
-(Support in 17 locales, Pricing in German, French and Russian); no translations are published.
+This is an **incomplete Phase 1**, isolated from production. Thirty-four complete page translations are available for local review
+(Support and Pricing in all 17 target locales); no translations are published.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -64,7 +64,7 @@ Published pages require all checks explicitly true:
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
 replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **20 / 1,581 complete draft target
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **34 / 1,581 complete draft target
 page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
@@ -179,3 +179,12 @@ and outside click. All 93 canonical English pages receive the picker in generate
 the approved source HTML remains byte-for-byte unchanged. Local review includes 113 pages
 (93 English + 20 translated drafts). Placement, loaded flags and Escape were browser-verified.
 Four additional tests cover placement, unavailable routes, assets and footerless fallback.
+
+## Pricing locale completion
+
+Support and Pricing now both have complete drafts for all 17 target locales (34 total).
+The local overlay has 127 pages including 93 English originals with the footer picker.
+All Pricing variants retain the existing currency, price amounts, 3-Mac limit,
+14-day refund promise and 7-day trial wording where present in the original plan.
+Automated factual checks cover those numbers and the declared interface counts.
+Native review is still pending; no translations were marked published.
