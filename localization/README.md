@@ -288,3 +288,11 @@ Current preview: 201 HTML pages (93 English + 108 translated drafts), available 
 the running local review server at http://127.0.0.1:3001/. Preview remains noindex; no
 production publication or native-speaker approval is implied. The next page package is
 Notch across the remaining 14 target locales (Russian, German and French already exist).
+
+## Notch in every locale
+
+Notch now has complete drafts in all 17 target locales (the remaining 14 added to the
+existing Russian, German and French), including metadata, feature copy, FAQ answers with
+matching JSON-LD and runtime controls. Coverage tests require Dock and Notch for every
+locale. Validation: 122 complete translated drafts; 40 tests pass. Still noindex preview
+only; native review pending.
