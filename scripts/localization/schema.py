@@ -56,7 +56,7 @@ def localize_page_metadata(value, locale, route_map):
     result={key:localize_page_metadata(item,locale,route_map) for key,item in value.items()}
     types=result.get('@type',[])
     if isinstance(types,str):types=[types]
-    page_types={'WebPage','Article','BlogPosting','FAQPage','HowTo'}
+    page_types={'WebPage','CollectionPage','AboutPage','ContactPage','Article','BlogPosting','FAQPage','HowTo'}
     if any(t in page_types for t in types):
         result['inLanguage']=locale
         for key in ('url','@id'):

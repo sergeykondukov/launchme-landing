@@ -1,7 +1,7 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. Thirty-four complete page translations are available for local review
-(Support and Pricing in all 17 target locales); no translations are published.
+This is an **incomplete Phase 1**, isolated from production. Fifty-one complete page translations are available for local review
+(Support, Pricing and Press Assets in all 17 target locales); no translations are published.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -64,7 +64,7 @@ Published pages require all checks explicitly true:
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
 replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **34 / 1,581 complete draft target
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **51 / 1,581 complete draft target
 page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
@@ -188,3 +188,12 @@ All Pricing variants retain the existing currency, price amounts, 3-Mac limit,
 14-day refund promise and 7-day trial wording where present in the original plan.
 Automated factual checks cover those numbers and the declared interface counts.
 Native review is still pending; no translations were marked published.
+
+## Press assets and slider accessibility
+
+Press Assets now has complete metadata, JSON-LD descriptions, captions, alt text and download
+labels in all 17 target locales, with original PNG download assets retained. CollectionPage
+schema receives its translated page URL and inLanguage while publisher identity is unchanged.
+Source-derived shared slider scripts can now localize their generated slide labels without
+changing the approved original JavaScript. Source phrase drift fails the adapter.
+The review overlay currently has 144 HTML pages (93 English + 51 translated drafts).

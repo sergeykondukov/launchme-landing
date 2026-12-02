@@ -104,7 +104,7 @@ def build(out, include_translated=False):
                 message_file = ROOT / f'localization/messages/{code}.json'
                 if message_file.exists():
                     messages = json.loads(message_file.read_text())['messages']
-                    generated_runtime = runtime_assets(code, messages)
+                    generated_runtime = runtime_assets(code, messages, paths={p.lstrip('/') for p in parser.scripts})
                     for asset_path, content in generated_runtime.items():
                         output[asset_path] = content
                         original = '/' + asset_path.split('/', 2)[2]

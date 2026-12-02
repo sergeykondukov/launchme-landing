@@ -85,7 +85,7 @@ class URLRenderer(HTMLParser):
         return result
 
 
-def runtime_assets(code, messages, root=None):
+def runtime_assets(code, messages, root=None, paths=None):
     root = ROOT if root is None else root
     output = {}
     scripts = {
@@ -96,12 +96,21 @@ def runtime_assets(code, messages, root=None):
             ('html', 'We use optional analytics to understand how our website is used. You can accept or reject analytics cookies.'),
             ('html', 'Privacy Policy'), ('html', 'Reject analytics'), ('html', 'Accept analytics')],
     }
+    if paths and 'js/sections.js' in paths:
+        scripts['js/sections.js'] = [('literal', 'Go to slide ')]
+    if paths and 'js/music.js' in paths:
+        scripts['js/music.js'] = [('literal', 'Play slideshow'), ('literal', 'Pause slideshow'), ('music-template', 'Go to widget style {number}')]
     for path, phrases in scripts.items():
         source = (root / path).read_text()
         for kind, english in phrases:
             if english not in messages:
                 raise ValueError(f'Missing runtime translation: {code}: {english}')
-            if kind == 'literal':
+            if kind == 'music-template':
+                old = '`Go to widget style ${index + 1}`'
+                if messages[english].count('{number}') != 1:
+                    raise ValueError(f'Invalid runtime number placeholder: {code}: {english}')
+                translated = '(' + json.dumps(messages[english], ensure_ascii=False) + ').replace("{number}", String(index + 1))'
+            elif kind == 'literal':
                 old = "'" + english + "'"
                 translated = json.dumps(messages[english], ensure_ascii=False)
             else:
