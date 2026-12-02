@@ -18,3 +18,5 @@ Desktop footer: at widths above 760px, keep Menu, Navigation and Social in one r
 Use tighter gaps and a wider Navigation column rather than moving Social below the other
 columns. Japanese at desktop and German at 1024px were checked: all three top coordinates
 match and the page has no horizontal overflow. Keep the mobile layout responsive.
+
+Russian terminology (owner-approved): Icon = «иконка», Icons = «иконки». Use the appropriate declension; do not use «значок/значки» in Russian translations.
