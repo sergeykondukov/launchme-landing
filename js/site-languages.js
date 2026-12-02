@@ -17,6 +17,17 @@
       }
     });
   }
+  const pickers = [...document.querySelectorAll('[data-language-picker]')];
+  document.addEventListener('click', event => {
+    for (const picker of pickers) if (!picker.contains(event.target)) picker.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    for (const picker of pickers) if (picker.open) {
+      picker.open = false;
+      picker.querySelector('summary')?.focus();
+    }
+  });
   // An explicit language URL always wins. Suggest a published alternative on English only.
   if (current !== 'en') return;
   const preferences = saved ? [saved] : (navigator.languages || [navigator.language]);

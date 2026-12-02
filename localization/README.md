@@ -169,3 +169,13 @@ Next development batches: remaining Pricing locales; home/product pages; help ar
 blog/changelog; legal documents; account and checkout status adapters; release packaging,
 full browser QA and performance measurement. The `coverage.json` report lists missing page
 units per language. Neither commit nor local review constitutes production publication.
+
+## Footer language picker
+
+The language picker is now the last item of the footer Menu column, using native details/summary
+and the existing flag assets. The full 18-language list uses native names, real links for
+available equivalents, and disabled labels for missing translations. It closes on Escape
+and outside click. All 93 canonical English pages receive the picker in generated output;
+the approved source HTML remains byte-for-byte unchanged. Local review includes 113 pages
+(93 English + 20 translated drafts). Placement, loaded flags and Escape were browser-verified.
+Four additional tests cover placement, unavailable routes, assets and footerless fallback.

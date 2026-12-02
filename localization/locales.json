@@ -11,7 +11,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "published",
-      "ogLocale": "en_US"
+      "ogLocale": "en_US",
+      "flag": "/images/flags/united states.png",
+      "languageLabel": "Language",
+      "unavailableLabel": "Not translated yet"
     },
     {
       "locale": "de",
@@ -23,7 +26,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "de_DE"
+      "ogLocale": "de_DE",
+      "flag": "/images/flags/germany.png",
+      "languageLabel": "Sprache",
+      "unavailableLabel": "Noch nicht übersetzt"
     },
     {
       "locale": "es",
@@ -35,7 +41,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "es_ES"
+      "ogLocale": "es_ES",
+      "flag": "/images/flags/spain.png",
+      "languageLabel": "Idioma",
+      "unavailableLabel": "Aún sin traducir"
     },
     {
       "locale": "pt-BR",
@@ -47,7 +56,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "pt_BR"
+      "ogLocale": "pt_BR",
+      "flag": "/images/flags/brazil.png",
+      "languageLabel": "Idioma",
+      "unavailableLabel": "Ainda sem tradução"
     },
     {
       "locale": "tr",
@@ -59,7 +71,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "tr_TR"
+      "ogLocale": "tr_TR",
+      "flag": "/images/flags/turkey.png",
+      "languageLabel": "Dil",
+      "unavailableLabel": "Henüz çevrilmedi"
     },
     {
       "locale": "fr",
@@ -71,7 +86,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "fr_FR"
+      "ogLocale": "fr_FR",
+      "flag": "/images/flags/france.png",
+      "languageLabel": "Langue",
+      "unavailableLabel": "Pas encore traduit"
     },
     {
       "locale": "pt-PT",
@@ -83,7 +101,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "pt_PT"
+      "ogLocale": "pt_PT",
+      "flag": "/images/flags/portugal.png",
+      "languageLabel": "Idioma",
+      "unavailableLabel": "Ainda sem tradução"
     },
     {
       "locale": "ko",
@@ -95,7 +116,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "ko_KR"
+      "ogLocale": "ko_KR",
+      "flag": "/images/flags/south korea.png",
+      "languageLabel": "언어",
+      "unavailableLabel": "아직 번역되지 않음"
     },
     {
       "locale": "zh-Hans",
@@ -107,7 +131,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "zh_CN"
+      "ogLocale": "zh_CN",
+      "flag": "/images/flags/china.png",
+      "languageLabel": "语言",
+      "unavailableLabel": "尚未翻译"
     },
     {
       "locale": "ja",
@@ -119,7 +146,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "ja_JP"
+      "ogLocale": "ja_JP",
+      "flag": "/images/flags/japan.png",
+      "languageLabel": "言語",
+      "unavailableLabel": "未翻訳"
     },
     {
       "locale": "hi",
@@ -131,7 +161,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "hi_IN"
+      "ogLocale": "hi_IN",
+      "flag": "/images/flags/india.png",
+      "languageLabel": "भाषा",
+      "unavailableLabel": "अभी अनुवाद उपलब्ध नहीं है"
     },
     {
       "locale": "ru",
@@ -143,7 +176,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "ru_RU"
+      "ogLocale": "ru_RU",
+      "flag": "/images/flags/russia.png",
+      "languageLabel": "Язык",
+      "unavailableLabel": "Перевод пока недоступен"
     },
     {
       "locale": "it",
@@ -155,7 +191,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "it_IT"
+      "ogLocale": "it_IT",
+      "flag": "/images/flags/italy.png",
+      "languageLabel": "Lingua",
+      "unavailableLabel": "Non ancora tradotto"
     },
     {
       "locale": "vi",
@@ -167,7 +206,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "vi_VN"
+      "ogLocale": "vi_VN",
+      "flag": "/images/flags/vietnam.png",
+      "languageLabel": "Ngôn ngữ",
+      "unavailableLabel": "Chưa có bản dịch"
     },
     {
       "locale": "id",
@@ -179,7 +221,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "id_ID"
+      "ogLocale": "id_ID",
+      "flag": "/images/flags/indonesia.png",
+      "languageLabel": "Bahasa",
+      "unavailableLabel": "Belum diterjemahkan"
     },
     {
       "locale": "uk",
@@ -191,7 +236,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "uk_UA"
+      "ogLocale": "uk_UA",
+      "flag": "/images/flags/ukraine.png",
+      "languageLabel": "Мова",
+      "unavailableLabel": "Переклад поки недоступний"
     },
     {
       "locale": "fil",
@@ -203,7 +251,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "fil_PH"
+      "ogLocale": "fil_PH",
+      "flag": "/images/flags/philippines.png",
+      "languageLabel": "Wika",
+      "unavailableLabel": "Wala pang salin"
     },
     {
       "locale": "pl",
@@ -215,7 +266,10 @@
       "dir": "ltr",
       "fallback": "en",
       "status": "missing",
-      "ogLocale": "pl_PL"
+      "ogLocale": "pl_PL",
+      "flag": "/images/flags/poland.png",
+      "languageLabel": "Język",
+      "unavailableLabel": "Jeszcze nie przetłumaczono"
     }
   ]
 }

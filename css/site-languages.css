@@ -1,8 +1,19 @@
-.site-languages { display: flex; flex-wrap: wrap; gap: .75rem 1rem; padding: 1rem; position: relative; z-index: 1; }
-.site-languages a { color: inherit; text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
-.site-languages a[aria-current="page"] { font-weight: 700; }
-.site-languages a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-.site-languages .site-language-preferred { outline: 1px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+/* Last item in the footer Menu column; native details also works without JavaScript. */
+.site-languages { position: relative; margin-top: 8px; max-width: 100%; pointer-events: auto; z-index: 5; font-size: 14px; }
+.site-languages summary { display: flex; align-items: center; gap: 8px; padding: 8px 0; list-style: none; cursor: pointer; color: inherit; width: fit-content; max-width: 100%; }
+.site-languages summary::-webkit-details-marker { display: none; }
+.site-languages summary > span { overflow-wrap: anywhere; }
+.site-language-flag { display: block; width: 20px; height: 20px; object-fit: contain; flex: 0 0 20px; }
+.site-language-chevron { flex: 0 0 auto; transition: transform .15s ease; }
+.site-languages[open] .site-language-chevron { transform: rotate(180deg); }
+.site-language-list { position: absolute; inset-inline-start: 0; bottom: calc(100% + 8px); width: min(280px, calc(100vw - 40px)); max-height: 280px; overflow-y: auto; overscroll-behavior: contain; padding: 6px; border: 1px solid #dedee4; border-radius: 14px; background: #fff; color: #1d1d1f; box-shadow: 0 8px 32px #0002; }
+.footer-col .site-language-list a, .site-language-unavailable { display: grid; grid-template-columns: 20px minmax(0, 1fr); align-items: center; gap: 2px 10px; padding: 8px 10px; border-radius: 8px; white-space: normal; text-decoration: none; overflow-wrap: anywhere; }
+.footer-col .site-language-list a:hover, .site-language-list a[aria-current="page"] { background: #f1f1f5; color: #111; }
+.site-language-list a[aria-current="page"] { font-weight: 600; }
+.site-language-unavailable { color: #73737c; }
+.site-language-unavailable small { grid-column: 2; font-size: 11px; }
+.site-languages :is(summary, a):focus-visible { outline: 2px solid #3579f6; outline-offset: 2px; }
+.site-languages .site-language-preferred { text-decoration: underline; text-underline-offset: 3px; }
 /* Localized copy can be longer; allow content to size its cards without shrinking type. */
 html:not(:lang(en)) .lm-feature-tile { min-width: 0; }
 html:not(:lang(en)) .lm-feature-title { overflow-wrap: anywhere; hyphens: auto; }

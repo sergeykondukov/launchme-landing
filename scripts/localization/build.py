@@ -9,6 +9,7 @@ from catalog import ROOT, ORIGIN, pages, digest
 from rendering import URLRenderer, runtime_assets
 from schema import encode_text
 from business import assert_business_unchanged
+from switcher import markup as switcher_markup, insert as insert_switcher
 
 STATUSES = {'missing', 'draft', 'translated', 'reviewed', 'published', 'outdated'}
 
@@ -85,8 +86,6 @@ def build(out, include_translated=False):
     output = {}
     for rel, (route, source, parser) in sources.items():
         available = [l for l in locales if l['locale'] == 'en' or (l['locale'], rel) in translations]
-        if len(available) == 1:
-            continue  # Leave approved English bytes untouched until a real translation exists.
         alternates = '\n'.join(f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{ORIGIN}{language_path(l, route)}">' for l in available)
         alternates += f'\n<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route}">'
         for locale in available:
@@ -118,13 +117,8 @@ def build(out, include_translated=False):
                 result = result.replace('</head>', social_meta + '\n</head>', 1)
             if include_translated:
                 result = result.replace('</head>', '<meta name="robots" content="noindex, nofollow">\n</head>', 1)
-            links = ' '.join(f'<a href="{language_path(l, route)}" lang="{l["htmlLang"]}" data-site-language="{l["locale"]}"' + (' aria-current="page"' if l == locale else '') + f'>{l["nativeName"]}</a>' for l in available)
-            # Native names provide a language-neutral label without modifying approved English copy.
-            switcher = f'<nav class="site-languages" aria-label="{locale["nativeName"]}">{links}</nav>'
-            if '</footer>' in result:
-                result = result.replace('</footer>', switcher + '\n</footer>', 1)
-            else:
-                result = result.replace('</body>', switcher + '\n</body>', 1)
+            switcher = switcher_markup(locales, locale, {l['locale'] for l in available}, route)
+            result = insert_switcher(result, switcher)
             result = result.replace('</head>', ('' if include_translated else alternates) + '\n<link rel="stylesheet" href="/css/site-languages.css">\n<script src="/js/site-languages.js" defer></script>\n</head>', 1)
             assert_business_unchanged(source, result, route)
             path = (locale['prefix'] + '/' if locale['prefix'] else '') + rel
