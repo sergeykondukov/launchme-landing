@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Read-only source inventory. Never normalizes or serializes approved English HTML."""
 import hashlib
+import html
+import os
 import json
 import re
 from html.parser import HTMLParser
@@ -9,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 ORIGIN = 'https://launchmeapp.com'
 EXCLUDED = {'node_modules', '.git', 'exports', 'partials', 'landing'}
-PROTECTED = {'account', 'paddle', 'spaces', 'de', 'es', 'pt-br', 'tr', 'fr', 'pt-pt', 'ko', 'zh-hans', 'ja', 'hi', 'ru', 'it', 'vi', 'id', 'uk', 'fil', 'pl'}
+PROTECTED = {'account', 'paddle', 'spaces'}
 
 def digest(value):
     return hashlib.sha256(value.encode()).hexdigest()
@@ -22,6 +24,7 @@ class Inventory(HTMLParser):
         for line in source.splitlines(keepends=True):
             self.offsets.append(self.offsets[-1] + len(line))
         self.hidden = []
+        self.pending = None
         self.units = {}
         self.spans = {}
         self.canonical = None
@@ -36,10 +39,27 @@ class Inventory(HTMLParser):
         if not value.strip() or not any(c.isalpha() for c in value):
             return
         key = f'{kind}:{len(self.units):05d}'
-        self.units[key] = value
+        self.units[key] = html.unescape(value)
         self.spans[key] = (start, start + len(value), kind)
 
+    def flush_text(self):
+        if self.pending is not None:
+            start, end = self.pending
+            self.unit(self.source[start:end], start, 'text')
+            self.pending = None
+
+    def handle_comment(self, value):
+        self.flush_text()
+
+    def handle_decl(self, value):
+        self.flush_text()
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        self.handle_endtag(tag)
+
     def handle_starttag(self, tag, attrs):
+        self.flush_text()
         a = dict(attrs)
         if tag in ('script', 'style'):
             self.hidden.append(tag)
@@ -59,39 +79,63 @@ class Inventory(HTMLParser):
                 self.unit(value, self.position_offset() + m.start(3), 'attribute')
 
     def handle_endtag(self, tag):
+        self.flush_text()
         if self.hidden and self.hidden[-1] == tag:
             self.hidden.pop()
 
+    def text_part(self, raw):
+        if self.hidden:
+            return
+        start = self.position_offset()
+        if self.pending is not None and self.pending[1] == start:
+            self.pending = (self.pending[0], start + len(raw))
+        else:
+            self.flush_text()
+            self.pending = (start, start + len(raw))
+
     def handle_data(self, data):
-        if not self.hidden:
-            self.unit(data, self.position_offset(), 'text')
+        self.text_part(data)
 
     def handle_entityref(self, name):
-        if not self.hidden:
-            self.unit('&' + name + ';', self.position_offset(), 'text')
+        self.text_part('&' + name + ';')
 
     def handle_charref(self, name):
-        if not self.hidden:
-            self.unit('&#' + name + ';', self.position_offset(), 'text')
+        self.text_part('&#' + name + ';')
 
-def pages(root=ROOT):
-    for file in sorted(root.rglob('*.html')):
-        rel = file.relative_to(root)
-        if any(part.startswith('.') or part in EXCLUDED for part in rel.parts):
-            continue
-        if rel.parts[0] in PROTECTED:
-            continue
-        source = file.read_text()
-        parser = Inventory(source)
-        parser.feed(source)
-        # Canonical is the existing routing authority: excludes legacy aliases and utilities.
-        if parser.noindex or not parser.canonical or not parser.canonical.startswith(ORIGIN + '/'):
-            continue
-        route = parser.canonical[len(ORIGIN):]
-        expected = '/' + (str(rel.parent) + '/' if rel.name == 'index.html' and str(rel.parent) != '.' else '' if rel.name == 'index.html' else str(rel))
-        if route != expected:
-            continue
-        yield str(rel), route, source, parser
+    def close(self):
+        super().close()
+        self.flush_text()
+
+
+def locale_prefixes(root):
+    config = root / 'localization/locales.json'
+    if not config.exists():
+        return set()
+    return {l['prefix'] for l in json.loads(config.read_text())['locales'] if l['prefix']}
+
+
+def pages(root=None):
+    root = ROOT if root is None else root
+    excluded = EXCLUDED | locale_prefixes(root)
+    # Prune directories before traversal; never walk dependencies or generated previews.
+    for directory, dirs, files in os.walk(root):
+        dirs[:] = sorted(d for d in dirs if not d.startswith('.') and d not in excluded and not (Path(directory) == root and d in PROTECTED))
+        for name in sorted(files):
+            if not name.endswith('.html'):
+                continue
+            file = Path(directory) / name
+            rel = file.relative_to(root)
+            source = file.read_text()
+            parser = Inventory(source)
+            parser.feed(source)
+            parser.close()
+            if parser.noindex or not parser.canonical or not parser.canonical.startswith(ORIGIN + '/'):
+                continue
+            route = parser.canonical[len(ORIGIN):]
+            expected = '/' + (str(rel.parent) + '/' if rel.name == 'index.html' and str(rel.parent) != '.' else '' if rel.name == 'index.html' else str(rel))
+            if route != expected:
+                continue
+            yield str(rel), route, source, parser
 
 def catalog():
     return {'sourceLocale': 'en', 'pages': {

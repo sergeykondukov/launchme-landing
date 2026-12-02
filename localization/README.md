@@ -1,6 +1,7 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. No translations are published.
+This is an **incomplete Phase 1**, isolated from production. Seventeen complete Support
+translations are available for local review; no translations are published.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -28,22 +29,25 @@ Run existing generators first in a configured development environment, then:
 
 ```sh
 pnpm run localization:extract
+pnpm run localization:prepare
 pnpm run localization:validate
 pnpm run test:localization
 pnpm run localization:preview
+python3 scripts/localization/validate_output.py
+pnpm run localization:review
 ```
 
 Extraction is read-only for English pages. `source.en.json` contains per-page source hashes,
 text/attribute units and a list of scripts needing runtime review. Translation units are
-plain text (entities should be decoded), never HTML. Markup, scripts, IDs and data attributes
+plain text (entities are decoded by extraction), never HTML. Markup, scripts, IDs and data attributes
 are not translated. Do not edit extracted English strings to change the approved copy.
 
 Preview output is `.localization-build/`, excluded from Git. It is **not wired to the production
 build or deployment**. It contains translated pages, English pages with equivalent alternate
 links, and a candidate sitemap. Overlay it onto a disposable copy of the static site and
 copy the new CSS/JS resources there to preview. Production integration remains pending.
-Relative assets retain the original page base; local navigation is rewritten only for
-published equivalents. Original assets are shared rather than duplicated.
+Relative assets are resolved to root-relative paths, without a production-origin base.
+Local navigation is rewritten only for available equivalent pages. Original assets are shared rather than duplicated.
 
 ## Translation lifecycle
 
@@ -59,15 +63,14 @@ Published pages require all checks explicitly true:
 - `layoutReview`
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
-replacement characters and changed `{{placeholder}}` tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **0 / 1,581 target
-page translations** (93 pages × 17 additional locales). No native linguistic review performed.
+replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **17 / 1,581 complete draft target
+page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
 Add a page: create it through the existing English generators with its real canonical, run
 extraction, then translate its units. Add a locale: extend locale configuration and add its
-empty JSON. Current inventory excludes configured locale prefixes explicitly; extend the
-exclusion when adding one. An engineer should review config additions before previewing.
+empty JSON. The inventory automatically excludes all configured locale prefixes. An engineer should review config additions before previewing.
 
 ## Implemented preview behavior
 
@@ -120,3 +123,21 @@ stale source, review gates, draft exclusion, source offset accuracy and script e
 Separate language URLs and reciprocal equivalents follow Google's guidance. No mandatory
 language redirect is implemented. AI discovery uses ordinary accessible static content;
 no special AI text, fake schema, llms.txt ranking claims or training policy changes.
+
+## Stage 2 — shared translations and safe review
+
+- Reusable dictionaries in `messages/<locale>.json`; `prepare.py` resolves complete pages,
+  preserves surrounding whitespace and refuses to overwrite reviewed/published entries.
+- Coherent entity extraction: `Apps &amp; files` is one decoded unit, not three fragments.
+- Generated locale-specific cookie/menu scripts translate only known text surfaces.
+  Source adapters fail if expected source text disappears. Approved original scripts stay intact.
+- Original and 17 generated cookie scripts pass behavioral checks: no analytics before
+  consent or after rejection, acceptance loads analytics, withdrawal disables it and reloads.
+- Preview includes translated/reviewed drafts only with noindex; its sitemap is empty and
+  no hreflang advertises drafts. Production selection still requires publication review gates.
+- `localization:review` serves a local overlay at `127.0.0.1:3001`, sends X-Robots-Tag noindex,
+  and blocks directory listings and private/source directories. No production files change.
+- Browser check: German mobile menu open/close labels, German rejection of analytics,
+  French switch preserving query/hash, self-canonical, HTML lang, no horizontal overflow
+  at the browser's default viewport; zero analytics scripts after rejection.
+- Still pending: all other pages, native review, page-language analytics and structured data.
