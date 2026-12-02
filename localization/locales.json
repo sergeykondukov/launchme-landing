@@ -1,0 +1,203 @@
+{
+  "source": "User-confirmed website list, 2026-12-02; Chinese: simplified",
+  "locales": [
+    {
+      "locale": "en",
+      "htmlLang": "en",
+      "hreflang": "en",
+      "nativeName": "English",
+      "englishName": "English",
+      "prefix": "",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "published"
+    },
+    {
+      "locale": "de",
+      "htmlLang": "de",
+      "hreflang": "de",
+      "nativeName": "Deutsch",
+      "englishName": "German",
+      "prefix": "de",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "es",
+      "htmlLang": "es",
+      "hreflang": "es",
+      "nativeName": "Español",
+      "englishName": "Spanish",
+      "prefix": "es",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "pt-BR",
+      "htmlLang": "pt-BR",
+      "hreflang": "pt-BR",
+      "nativeName": "Português (Brasil)",
+      "englishName": "Portuguese (Brazil)",
+      "prefix": "pt-br",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "tr",
+      "htmlLang": "tr",
+      "hreflang": "tr",
+      "nativeName": "Türkçe",
+      "englishName": "Turkish",
+      "prefix": "tr",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "fr",
+      "htmlLang": "fr",
+      "hreflang": "fr",
+      "nativeName": "Français",
+      "englishName": "French",
+      "prefix": "fr",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "pt-PT",
+      "htmlLang": "pt-PT",
+      "hreflang": "pt-PT",
+      "nativeName": "Português (Portugal)",
+      "englishName": "Portuguese (Portugal)",
+      "prefix": "pt-pt",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "ko",
+      "htmlLang": "ko",
+      "hreflang": "ko",
+      "nativeName": "한국어",
+      "englishName": "Korean",
+      "prefix": "ko",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "zh-Hans",
+      "htmlLang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "nativeName": "简体中文",
+      "englishName": "Simplified Chinese",
+      "prefix": "zh-hans",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "ja",
+      "htmlLang": "ja",
+      "hreflang": "ja",
+      "nativeName": "日本語",
+      "englishName": "Japanese",
+      "prefix": "ja",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "hi",
+      "htmlLang": "hi",
+      "hreflang": "hi",
+      "nativeName": "हिन्दी",
+      "englishName": "Hindi",
+      "prefix": "hi",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "ru",
+      "htmlLang": "ru",
+      "hreflang": "ru",
+      "nativeName": "Русский",
+      "englishName": "Russian",
+      "prefix": "ru",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "it",
+      "htmlLang": "it",
+      "hreflang": "it",
+      "nativeName": "Italiano",
+      "englishName": "Italian",
+      "prefix": "it",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "vi",
+      "htmlLang": "vi",
+      "hreflang": "vi",
+      "nativeName": "Tiếng Việt",
+      "englishName": "Vietnamese",
+      "prefix": "vi",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "id",
+      "htmlLang": "id",
+      "hreflang": "id",
+      "nativeName": "Bahasa Indonesia",
+      "englishName": "Indonesian",
+      "prefix": "id",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "uk",
+      "htmlLang": "uk",
+      "hreflang": "uk",
+      "nativeName": "Українська",
+      "englishName": "Ukrainian",
+      "prefix": "uk",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "fil",
+      "htmlLang": "fil",
+      "hreflang": "fil",
+      "nativeName": "Filipino",
+      "englishName": "Filipino",
+      "prefix": "fil",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    },
+    {
+      "locale": "pl",
+      "htmlLang": "pl",
+      "hreflang": "pl",
+      "nativeName": "Polski",
+      "englishName": "Polish",
+      "prefix": "pl",
+      "dir": "ltr",
+      "fallback": "en",
+      "status": "missing"
+    }
+  ]
+}

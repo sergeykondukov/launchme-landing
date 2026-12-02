@@ -17,7 +17,11 @@
     "build:changelog": "node scripts/build-changelog.mjs",
     "optimize:dock-images": "python3 scripts/optimize-dock-images.py && node scripts/build-dock.mjs",
     "build:faq": "python3 scripts/build-faq.py",
-    "build:help": "python3 help/direct/build.py"
+    "build:help": "python3 help/direct/build.py",
+    "localization:extract": "python3 scripts/localization/catalog.py",
+    "localization:validate": "python3 scripts/localization/build.py --validate",
+    "localization:preview": "python3 scripts/localization/build.py",
+    "test:localization": "python3 -m unittest discover -s scripts/localization -p \"test_*.py\""
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1"

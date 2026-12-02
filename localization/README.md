@@ -1,0 +1,122 @@
+# Localization infrastructure — implementation status
+
+This is an **incomplete Phase 1**, isolated from production. No translations are published.
+Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
+pricing, downloads, redirects, robots and production sitemap are unchanged.
+Do not enable production output until the remaining work below is complete.
+
+## Audit and decisions
+
+- Static HTML/CSS/JavaScript, no application framework. Node build scripts, Python help/FAQ generators.
+- GitHub Actions builds and deploys the repository to GitHub Pages on main.
+- 111 HTML files; 93 canonical indexable public pages selected by existing canonical URLs.
+- English routes remain at their current addresses; no `/en/` copies.
+- Eighteen locales confirmed by owner on 2026-12-02; Chinese simplified (`zh-Hans`).
+- Locale identifiers, native names, direction, fallback and prefixes: `locales.json`.
+- Account, Paddle and Spaces catalog/application infrastructure are deliberately excluded
+  from the content renderer. They need a dedicated runtime localization adapter later.
+- Prices, checkout identifiers, DMG/App Store destinations and license business rules
+  stay in original sources. No duplication into locale-specific business configuration.
+- Existing Analytics code is untouched. Language switch event only runs when gtag exists;
+  initialization, consent and cookie rules are not changed.
+- No Search Console, field CWV, CDN/firewall or keyword research access was used.
+- Current robots allows crawlers. No AI training policy changes.
+
+## Commands
+
+Run existing generators first in a configured development environment, then:
+
+```sh
+pnpm run localization:extract
+pnpm run localization:validate
+pnpm run test:localization
+pnpm run localization:preview
+```
+
+Extraction is read-only for English pages. `source.en.json` contains per-page source hashes,
+text/attribute units and a list of scripts needing runtime review. Translation units are
+plain text (entities should be decoded), never HTML. Markup, scripts, IDs and data attributes
+are not translated. Do not edit extracted English strings to change the approved copy.
+
+Preview output is `.localization-build/`, excluded from Git. It is **not wired to the production
+build or deployment**. It contains translated pages, English pages with equivalent alternate
+links, and a candidate sitemap. Overlay it onto a disposable copy of the static site and
+copy the new CSS/JS resources there to preview. Production integration remains pending.
+Relative assets retain the original page base; local navigation is rewritten only for
+published equivalents. Original assets are shared rather than duplicated.
+
+## Translation lifecycle
+
+Each target locale JSON has `locale` and `pages`. Each page key is the English source filename.
+A page entry has `status`, `sourceHash`, and `units` matching its source catalog entry.
+Statuses: missing, draft, translated, reviewed, published, outdated. Missing pages are implicit.
+Published pages require all checks explicitly true:
+
+- `linguisticReview`
+- `runtimeReview`
+- `structuredDataReview`
+- `businessDataReview`
+- `layoutReview`
+
+Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
+replacement characters and changed `{{placeholder}}` tokens fail publication. Drafts do not
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **0 / 1,581 target
+page translations** (93 pages × 17 additional locales). No native linguistic review performed.
+English remains the fallback through existing URLs, never through fake translated pages.
+
+Add a page: create it through the existing English generators with its real canonical, run
+extraction, then translate its units. Add a locale: extend locale configuration and add its
+empty JSON. Current inventory excludes configured locale prefixes explicitly; extend the
+exclusion when adding one. An engineer should review config additions before previewing.
+
+## Implemented preview behavior
+
+- Static HTML translation via source spans; approved source files are never serialized.
+- Localized HTML lang/dir, self-canonical, social page URL, reciprocal equivalent-page
+  hreflang, self-reference and x-default. Candidate sitemap has no invented lastmod.
+- Crawlable keyboard-accessible language links in the footer, current-language indication.
+- Query/hash preservation on manual switch, optional saved preference, preferred alternative
+  highlighted on English pages. No mandatory redirect, no IP detection, no language crawling
+  special cases. Explicit localized URL wins.
+- Only available equivalents are offered; English-only links remain functional.
+- Shared sales/download/custom-protocol URLs remain unchanged.
+
+## Safety and validation
+
+`approved-source.sha256.json` freezes existing HTML, browser scripts, account source,
+Paddle/account builders, redirects and public configuration. Tests compare exact bytes;
+update this baseline only after reviewing an intentional approved change. CI runs checks
+before the original build. This protects source integrity, **not a live Paddle transaction**.
+No real purchase was attempted; no Paddle environment or token changed.
+
+Tests cover source preservation, protected link/script integrity in translated output,
+canonical/hreflang generation, navigation query/hash, missing/extra/empty translations,
+stale source, review gates, draft exclusion, source offset accuracy and script exclusion.
+
+## Remaining work required by the supplied specification
+
+1. Translate all source pages and establish the multilingual terminology glossary using
+   actual application terminology. No access to application strings was provided.
+2. Extract/localize runtime messages (cookie consent, help search, generated content,
+   account, checkout status UI) through dedicated adapters without altering checkout logic.
+3. Translate/validate JSON-LD strings and page-specific URLs, social locale metadata,
+   media text/captions and locale keyword hypotheses. Current renderer preserves scripts;
+   review flags do not automatically translate their contents.
+4. Add automated runtime-message completeness, structured-data validation, plural rules,
+   placeholder types beyond `{{...}}`, internal-link graph and HTTP status checks.
+5. Complete native and legal review, screenshot/mobile QA, runtime browser switching and
+   consent/analytics QA, and before/after performance measurement. No performance gain claimed.
+6. Validate candidate sitemap against actual deployed routes, integrate generated output
+   after existing generators, stage without indexing, review and approve production release.
+7. Extend sales regression testing to sandbox checkout and app callbacks in an authorized
+   configured environment. Do not change checkout locale/currency or region from site language.
+
+## Official references consulted
+
+- https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
+- https://developers.google.com/search/docs/specialty/international/localized-versions
+- https://developers.google.com/search/docs/appearance/ai-features
+
+Separate language URLs and reciprocal equivalents follow Google's guidance. No mandatory
+language redirect is implemented. AI discovery uses ordinary accessible static content;
+no special AI text, fake schema, llms.txt ranking claims or training policy changes.

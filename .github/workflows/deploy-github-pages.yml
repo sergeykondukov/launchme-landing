@@ -54,6 +54,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Verify localization safety and approved sales routes
+        run: |
+          pnpm run test:localization
+          pnpm run localization:validate
+
       - name: Verify Spaces catalog generator
         run: pnpm run test:spaces
 
