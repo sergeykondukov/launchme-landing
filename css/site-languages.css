@@ -2,27 +2,30 @@
 .site-languages { position: relative; margin-top: 8px; max-width: 100%; pointer-events: auto; z-index: 5; font-size: 14px; }
 .site-languages summary { display: flex; align-items: center; gap: 8px; padding: 8px 0; list-style: none; cursor: pointer; color: inherit; width: fit-content; max-width: 100%; }
 .site-languages summary::-webkit-details-marker { display: none; }
-.site-languages summary > span { overflow-wrap: anywhere; }
+.site-languages summary > span { overflow-wrap: normal; }
 .site-language-flag { display: block; width: 20px; height: 20px; object-fit: contain; flex: 0 0 20px; }
 .site-language-chevron { flex: 0 0 auto; transition: transform .15s ease; }
 .site-languages[open] .site-language-chevron { transform: rotate(180deg); }
 .site-language-list { position: absolute; inset-inline-start: 0; bottom: calc(100% + 8px); width: min(280px, calc(100vw - 40px)); max-height: 280px; overflow-y: auto; overscroll-behavior: contain; padding: 6px; border: 1px solid #dedee4; border-radius: 14px; background: #fff; color: #1d1d1f; box-shadow: 0 8px 32px #0002; }
-.footer-col .site-language-list a, .site-language-unavailable { display: grid; grid-template-columns: 20px minmax(0, 1fr); align-items: center; gap: 2px 10px; padding: 8px 10px; border-radius: 8px; white-space: normal; text-decoration: none; overflow-wrap: anywhere; }
+.footer-col .site-language-list a, .site-language-unavailable { display: grid; grid-template-columns: 20px minmax(0, 1fr); align-items: center; gap: 2px 10px; padding: 8px 10px; border-radius: 8px; white-space: normal; text-decoration: none; overflow-wrap: normal; }
 .footer-col .site-language-list a:hover, .site-language-list a[aria-current="page"] { background: #f1f1f5; color: #111; }
 .site-language-list a[aria-current="page"] { font-weight: 600; }
 .site-language-unavailable { color: #73737c; }
 .site-language-unavailable small { grid-column: 2; font-size: 11px; }
 .site-languages :is(summary, a):focus-visible { outline: 2px solid #3579f6; outline-offset: 2px; }
 .site-languages .site-language-preferred { text-decoration: underline; text-underline-offset: 3px; }
-/* Localized copy can be longer; allow content to size its cards without shrinking type. */
-html:not(:lang(en)) .lm-feature-tile { min-width: 0; }
-html:not(:lang(en)) .lm-feature-title { overflow-wrap: anywhere; hyphens: auto; }
-@media (max-width: 640px) {
-  html:not(:lang(en)) .lm-features-grid.grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  html:not(:lang(en)) .support-hero ~ .features { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+/* Wrap at word boundaries. Never synthesize hyphens or split words to fit a box. */
+html:not(:lang(en)) { hyphens: none; -webkit-hyphens: none; word-break: normal; overflow-wrap: normal; }
+html:not(:lang(en)) :is(h1, h2, h3, h4, p, a, button, summary, .lm-card__subtitle) {
+  hyphens: none;
+  -webkit-hyphens: none;
+  overflow-wrap: normal;
+  word-break: normal;
 }
-html:not(:lang(en)) :is(.section-title, .pricing-hero__title) { overflow-wrap: anywhere; hyphens: auto; }
-html:not(:lang(en)) .footer-col :is(a, button, .footer-col__title) { overflow-wrap: anywhere; hyphens: auto; }
+html:not(:lang(en)) .lm-feature-tile { min-width: 0; }
+html:not(:lang(en)) .lm-features-grid.grid-4 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+html:not(:lang(en)) .footer-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
 @media (max-width: 640px) {
-  html:not(:lang(en)) .footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html:not(:lang(en)) :is(.section-title, .pricing-hero__title, .press-assets-hero h1, .support-hero h1) { font-size: clamp(30px, 8vw, 48px); }
+  html:not(:lang(en)) .support-hero ~ .features { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 }
