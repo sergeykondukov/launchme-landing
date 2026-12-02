@@ -1,358 +1,354 @@
 {
   "de": {
-    "completeDraftPages": 1,
+    "completeDraftPages": 2,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 353,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
         "missingUnits": 83,
-        "totalUnits": 133
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
+        "missingUnits": 115,
+        "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
         "missingUnits": 144,
-        "totalUnits": 193
+        "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
+        "missingUnits": 93,
+        "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
+        "missingUnits": 150,
+        "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
+        "missingUnits": 162,
+        "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
+        "missingUnits": 77,
+        "totalUnits": 128
       },
       "blog/launchme-vs-apphub.html": {
         "missingUnits": 76,
-        "totalUnits": 124
+        "totalUnits": 128
       },
       "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
+        "missingUnits": 72,
+        "totalUnits": 122
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
+        "missingUnits": 76,
+        "totalUnits": 126
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
+        "missingUnits": 76,
+        "totalUnits": 126
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
-        "totalUnits": 173
+        "missingUnits": 114,
+        "totalUnits": 177
       },
       "blog/launchme-vs-launchos.html": {
         "missingUnits": 82,
-        "totalUnits": 130
+        "totalUnits": 134
       },
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 74,
-        "totalUnits": 122
+        "totalUnits": 126
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 113,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 264,
+        "totalUnits": 343
       },
       "help/index.html": {
-        "missingUnits": 175,
+        "missingUnits": 171,
         "totalUnits": 224
       },
       "help/direct/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 132,
         "totalUnits": 197
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 165,
+        "missingUnits": 158,
         "totalUnits": 217
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 156,
+        "missingUnits": 150,
         "totalUnits": 208
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 96,
         "totalUnits": 154
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 91,
         "totalUnits": 148
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 127,
+        "missingUnits": 122,
         "totalUnits": 179
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 144
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 141,
+        "missingUnits": 136,
         "totalUnits": 193
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 137,
         "totalUnits": 194
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 141
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 139
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 114,
+        "missingUnits": 109,
         "totalUnits": 166
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 91,
         "totalUnits": 148
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 103,
+        "missingUnits": 98,
         "totalUnits": 155
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 266,
+        "missingUnits": 259,
         "totalUnits": 319
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 155,
+        "missingUnits": 149,
         "totalUnits": 207
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 184,
+        "missingUnits": 176,
         "totalUnits": 234
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 139,
+        "missingUnits": 134,
         "totalUnits": 189
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 144
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 182
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 118,
+        "missingUnits": 113,
         "totalUnits": 169
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 104,
         "totalUnits": 159
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 118,
+        "missingUnits": 113,
         "totalUnits": 169
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 122,
         "totalUnits": 179
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 143,
+        "missingUnits": 138,
         "totalUnits": 193
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 160
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 125,
         "totalUnits": 180
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 142
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 152,
+        "missingUnits": 146,
         "totalUnits": 204
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 93,
         "totalUnits": 148
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 87,
         "totalUnits": 143
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 115,
+        "missingUnits": 110,
         "totalUnits": 167
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 146
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 106,
+        "missingUnits": 101,
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 130,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 154,
+        "missingUnits": 149,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 102,
         "totalUnits": 159
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 86,
+        "missingUnits": 81,
         "totalUnits": 138
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 145
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 103,
+        "missingUnits": 98,
         "totalUnits": 155
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 168
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 144
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 86,
+        "missingUnits": 81,
         "totalUnits": 138
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 102,
         "totalUnits": 161
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 83,
+        "missingUnits": 78,
         "totalUnits": 135
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 146
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 95,
+        "missingUnits": 90,
         "totalUnits": 147
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 139
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 120,
+        "missingUnits": 113,
         "totalUnits": 174
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 192
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 147
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 94,
         "totalUnits": 152
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 121,
+        "missingUnits": 116,
         "totalUnits": 173
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 162
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 97,
         "totalUnits": 154
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 124,
+        "missingUnits": 119,
         "totalUnits": 176
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 137,
         "totalUnits": 194
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 112,
+        "missingUnits": 107,
         "totalUnits": 164
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 79,
         "totalUnits": 137
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 79,
         "totalUnits": 137
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 92,
         "totalUnits": 149
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 106,
+        "missingUnits": 101,
         "totalUnits": 158
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 270,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
-      },
-      "pricing/index.html": {
-        "missingUnits": 135,
-        "totalUnits": 181
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "privacy/index.html": {
         "missingUnits": 139,
@@ -363,7 +359,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 115,
+        "missingUnits": 104,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -376,80 +372,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -712,16 +708,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -749,80 +745,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -1085,16 +1081,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -1122,80 +1118,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -1458,16 +1454,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -1492,359 +1488,355 @@
     }
   },
   "fr": {
-    "completeDraftPages": 1,
+    "completeDraftPages": 2,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 353,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
         "missingUnits": 83,
-        "totalUnits": 133
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
+        "missingUnits": 115,
+        "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
         "missingUnits": 144,
-        "totalUnits": 193
+        "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
+        "missingUnits": 93,
+        "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
+        "missingUnits": 150,
+        "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
+        "missingUnits": 162,
+        "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
+        "missingUnits": 77,
+        "totalUnits": 128
       },
       "blog/launchme-vs-apphub.html": {
         "missingUnits": 76,
-        "totalUnits": 124
+        "totalUnits": 128
       },
       "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
+        "missingUnits": 72,
+        "totalUnits": 122
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
+        "missingUnits": 76,
+        "totalUnits": 126
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
+        "missingUnits": 76,
+        "totalUnits": 126
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
-        "totalUnits": 173
+        "missingUnits": 114,
+        "totalUnits": 177
       },
       "blog/launchme-vs-launchos.html": {
         "missingUnits": 82,
-        "totalUnits": 130
+        "totalUnits": 134
       },
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 74,
-        "totalUnits": 122
+        "totalUnits": 126
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 113,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 264,
+        "totalUnits": 343
       },
       "help/index.html": {
-        "missingUnits": 175,
+        "missingUnits": 171,
         "totalUnits": 224
       },
       "help/direct/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 132,
         "totalUnits": 197
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 165,
+        "missingUnits": 158,
         "totalUnits": 217
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 156,
+        "missingUnits": 150,
         "totalUnits": 208
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 96,
         "totalUnits": 154
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 91,
         "totalUnits": 148
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 127,
+        "missingUnits": 122,
         "totalUnits": 179
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 144
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 141,
+        "missingUnits": 136,
         "totalUnits": 193
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 137,
         "totalUnits": 194
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 141
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 139
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 114,
+        "missingUnits": 109,
         "totalUnits": 166
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 91,
         "totalUnits": 148
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 103,
+        "missingUnits": 98,
         "totalUnits": 155
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 266,
+        "missingUnits": 259,
         "totalUnits": 319
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 155,
+        "missingUnits": 149,
         "totalUnits": 207
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 184,
+        "missingUnits": 176,
         "totalUnits": 234
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 139,
+        "missingUnits": 134,
         "totalUnits": 189
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 144
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 182
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 118,
+        "missingUnits": 113,
         "totalUnits": 169
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 104,
         "totalUnits": 159
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 118,
+        "missingUnits": 113,
         "totalUnits": 169
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 122,
         "totalUnits": 179
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 143,
+        "missingUnits": 138,
         "totalUnits": 193
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 160
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 125,
         "totalUnits": 180
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 142
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 152,
+        "missingUnits": 146,
         "totalUnits": 204
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 93,
         "totalUnits": 148
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 87,
         "totalUnits": 143
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 115,
+        "missingUnits": 110,
         "totalUnits": 167
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 146
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 106,
+        "missingUnits": 101,
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 130,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 154,
+        "missingUnits": 149,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 102,
         "totalUnits": 159
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 86,
+        "missingUnits": 81,
         "totalUnits": 138
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 145
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 103,
+        "missingUnits": 98,
         "totalUnits": 155
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 168
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 144
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 86,
+        "missingUnits": 81,
         "totalUnits": 138
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 102,
         "totalUnits": 161
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 83,
+        "missingUnits": 78,
         "totalUnits": 135
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 146
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 95,
+        "missingUnits": 90,
         "totalUnits": 147
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 139
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 120,
+        "missingUnits": 113,
         "totalUnits": 174
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 192
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 147
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 94,
         "totalUnits": 152
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 121,
+        "missingUnits": 116,
         "totalUnits": 173
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 162
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 97,
         "totalUnits": 154
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 124,
+        "missingUnits": 119,
         "totalUnits": 176
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 137,
         "totalUnits": 194
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 112,
+        "missingUnits": 107,
         "totalUnits": 164
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 79,
         "totalUnits": 137
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 79,
         "totalUnits": 137
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 92,
         "totalUnits": 149
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 106,
+        "missingUnits": 101,
         "totalUnits": 158
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 270,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
-      },
-      "pricing/index.html": {
-        "missingUnits": 135,
-        "totalUnits": 181
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "privacy/index.html": {
         "missingUnits": 139,
@@ -1855,7 +1847,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 115,
+        "missingUnits": 104,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -1868,80 +1860,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -2204,16 +2196,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -2241,80 +2233,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -2577,16 +2569,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -2614,80 +2606,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -2950,16 +2942,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -2987,80 +2979,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -3323,16 +3315,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -3360,80 +3352,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -3696,16 +3688,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -3730,359 +3722,355 @@
     }
   },
   "ru": {
-    "completeDraftPages": 1,
+    "completeDraftPages": 2,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 353,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
         "missingUnits": 83,
-        "totalUnits": 133
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
+        "missingUnits": 115,
+        "totalUnits": 173
       },
       "blog/launchme-update-1-118.html": {
         "missingUnits": 144,
-        "totalUnits": 193
+        "totalUnits": 197
       },
       "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
+        "missingUnits": 93,
+        "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
+        "missingUnits": 150,
+        "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
+        "missingUnits": 162,
+        "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
+        "missingUnits": 77,
+        "totalUnits": 128
       },
       "blog/launchme-vs-apphub.html": {
         "missingUnits": 76,
-        "totalUnits": 124
+        "totalUnits": 128
       },
       "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
+        "missingUnits": 72,
+        "totalUnits": 122
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
+        "missingUnits": 76,
+        "totalUnits": 126
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
+        "missingUnits": 76,
+        "totalUnits": 126
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
-        "totalUnits": 173
+        "missingUnits": 114,
+        "totalUnits": 177
       },
       "blog/launchme-vs-launchos.html": {
         "missingUnits": 82,
-        "totalUnits": 130
+        "totalUnits": 134
       },
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 74,
-        "totalUnits": 122
+        "totalUnits": 126
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 113,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 264,
+        "totalUnits": 343
       },
       "help/index.html": {
-        "missingUnits": 175,
+        "missingUnits": 171,
         "totalUnits": 224
       },
       "help/direct/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 132,
         "totalUnits": 197
       },
       "help/direct/dock/appearance/index.html": {
-        "missingUnits": 165,
+        "missingUnits": 158,
         "totalUnits": 217
       },
       "help/direct/dock/apps-and-folders/index.html": {
-        "missingUnits": 156,
+        "missingUnits": 150,
         "totalUnits": 208
       },
       "help/direct/dock/context-menus/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 96,
         "totalUnits": 154
       },
       "help/direct/dock/displays/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 91,
         "totalUnits": 148
       },
       "help/direct/dock/finder-downloads-and-trash/index.html": {
-        "missingUnits": 127,
+        "missingUnits": 122,
         "totalUnits": 179
       },
       "help/direct/dock/getting-started/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 144
       },
       "help/direct/dock/glowing-wallpaper/index.html": {
-        "missingUnits": 141,
+        "missingUnits": 136,
         "totalUnits": 193
       },
       "help/direct/dock/layout/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 137,
         "totalUnits": 194
       },
       "help/direct/dock/permissions/index.html": {
-        "missingUnits": 89,
+        "missingUnits": 84,
         "totalUnits": 141
       },
       "help/direct/dock/shared-settings/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 139
       },
       "help/direct/dock/spaces/index.html": {
-        "missingUnits": 114,
+        "missingUnits": 109,
         "totalUnits": 166
       },
       "help/direct/dock/the-macos-dock/index.html": {
-        "missingUnits": 96,
+        "missingUnits": 91,
         "totalUnits": 148
       },
       "help/direct/dock/troubleshooting/index.html": {
-        "missingUnits": 103,
+        "missingUnits": 98,
         "totalUnits": 155
       },
       "help/direct/dock/widgets/index.html": {
-        "missingUnits": 266,
+        "missingUnits": 259,
         "totalUnits": 319
       },
       "help/direct/launcher/account-and-maintenance/index.html": {
-        "missingUnits": 155,
+        "missingUnits": 149,
         "totalUnits": 207
       },
       "help/direct/launcher/appearance/index.html": {
-        "missingUnits": 184,
+        "missingUnits": 176,
         "totalUnits": 234
       },
       "help/direct/launcher/apps-and-layout/index.html": {
-        "missingUnits": 139,
+        "missingUnits": 134,
         "totalUnits": 189
       },
       "help/direct/launcher/categories/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 144
       },
       "help/direct/launcher/clipboard/index.html": {
-        "missingUnits": 132,
+        "missingUnits": 125,
         "totalUnits": 182
       },
       "help/direct/launcher/folders/index.html": {
-        "missingUnits": 118,
+        "missingUnits": 113,
         "totalUnits": 169
       },
       "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 104,
         "totalUnits": 159
       },
       "help/direct/launcher/menus/index.html": {
-        "missingUnits": 118,
+        "missingUnits": 113,
         "totalUnits": 169
       },
       "help/direct/launcher/search/index.html": {
-        "missingUnits": 129,
+        "missingUnits": 122,
         "totalUnits": 179
       },
       "help/direct/launcher/shortcuts-and-gestures/index.html": {
-        "missingUnits": 143,
+        "missingUnits": 138,
         "totalUnits": 193
       },
       "help/direct/launcher/sorting-and-saved-layouts/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 160
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 130,
+        "missingUnits": 125,
         "totalUnits": 180
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 142
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 152,
+        "missingUnits": 146,
         "totalUnits": 204
       },
       "help/direct/launcher/window-behavior/index.html": {
-        "missingUnits": 98,
+        "missingUnits": 93,
         "totalUnits": 148
       },
       "help/direct/launcher/workflows/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 87,
         "totalUnits": 143
       },
       "help/direct/music/background-sounds/index.html": {
-        "missingUnits": 115,
+        "missingUnits": 110,
         "totalUnits": 167
       },
       "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 146
       },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 106,
+        "missingUnits": 101,
         "totalUnits": 158
       },
       "help/direct/music/floating-desktop-player/index.html": {
-        "missingUnits": 135,
+        "missingUnits": 130,
         "totalUnits": 187
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 154,
+        "missingUnits": 149,
         "totalUnits": 206
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 163
       },
       "help/direct/music/lyrics/index.html": {
-        "missingUnits": 107,
+        "missingUnits": 102,
         "totalUnits": 159
       },
       "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 86,
+        "missingUnits": 81,
         "totalUnits": 138
       },
       "help/direct/music/playback-controls/index.html": {
-        "missingUnits": 93,
+        "missingUnits": 88,
         "totalUnits": 145
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 103,
+        "missingUnits": 98,
         "totalUnits": 155
       },
       "help/direct/notch/appearance/index.html": {
-        "missingUnits": 116,
+        "missingUnits": 111,
         "totalUnits": 168
       },
       "help/direct/notch/battery/index.html": {
-        "missingUnits": 92,
+        "missingUnits": 87,
         "totalUnits": 144
       },
       "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 86,
+        "missingUnits": 81,
         "totalUnits": 138
       },
       "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 109,
+        "missingUnits": 102,
         "totalUnits": 161
       },
       "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 83,
+        "missingUnits": 78,
         "totalUnits": 135
       },
       "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 146
       },
       "help/direct/notch/focus/index.html": {
-        "missingUnits": 95,
+        "missingUnits": 90,
         "totalUnits": 147
       },
       "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 87,
+        "missingUnits": 82,
         "totalUnits": 139
       },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 120,
+        "missingUnits": 113,
         "totalUnits": 174
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 140,
+        "missingUnits": 135,
         "totalUnits": 192
       },
       "help/direct/notch/music/index.html": {
-        "missingUnits": 94,
+        "missingUnits": 89,
         "totalUnits": 147
       },
       "help/direct/notch/notch-and-dynamic-island/index.html": {
-        "missingUnits": 99,
+        "missingUnits": 94,
         "totalUnits": 152
       },
       "help/direct/notch/notifications-and-system-indicators/index.html": {
-        "missingUnits": 121,
+        "missingUnits": 116,
         "totalUnits": 173
       },
       "help/direct/notch/permissions/index.html": {
-        "missingUnits": 110,
+        "missingUnits": 105,
         "totalUnits": 162
       },
       "help/direct/notch/pocket/index.html": {
-        "missingUnits": 102,
+        "missingUnits": 97,
         "totalUnits": 154
       },
       "help/direct/notch/pomodoro/index.html": {
-        "missingUnits": 124,
+        "missingUnits": 119,
         "totalUnits": 176
       },
       "help/direct/notch/quick-file-actions/index.html": {
-        "missingUnits": 142,
+        "missingUnits": 137,
         "totalUnits": 194
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 112,
+        "missingUnits": 107,
         "totalUnits": 164
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 79,
         "totalUnits": 137
       },
       "help/direct/notch/spaces/index.html": {
-        "missingUnits": 84,
+        "missingUnits": 79,
         "totalUnits": 137
       },
       "help/direct/notch/timer/index.html": {
-        "missingUnits": 97,
+        "missingUnits": 92,
         "totalUnits": 149
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 106,
+        "missingUnits": 101,
         "totalUnits": 158
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 104,
+        "missingUnits": 99,
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 270,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
-      },
-      "pricing/index.html": {
-        "missingUnits": 135,
-        "totalUnits": 181
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "privacy/index.html": {
         "missingUnits": 139,
@@ -4093,7 +4081,7 @@
         "totalUnits": 84
       },
       "spaces-themes/index.html": {
-        "missingUnits": 115,
+        "missingUnits": 104,
         "totalUnits": 181
       },
       "terms/index.html": {
@@ -4106,80 +4094,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -4442,16 +4430,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -4479,80 +4467,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -4815,16 +4803,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -4852,80 +4840,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -5188,16 +5176,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -5225,80 +5213,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -5561,16 +5549,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -5598,80 +5586,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -5934,16 +5922,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,
@@ -5971,80 +5959,80 @@
     "completeDraftPages": 1,
     "missingPages": {
       "index.html": {
-        "missingUnits": 430,
-        "totalUnits": 483
+        "missingUnits": 463,
+        "totalUnits": 518
       },
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
-        "missingUnits": 83,
-        "totalUnits": 133
+        "missingUnits": 85,
+        "totalUnits": 137
       },
       "blog/index.html": {
         "missingUnits": 101,
         "totalUnits": 146
       },
       "blog/launchme-update-1-111.html": {
-        "missingUnits": 118,
-        "totalUnits": 169
-      },
-      "blog/launchme-update-1-118.html": {
-        "missingUnits": 144,
-        "totalUnits": 193
-      },
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 92,
-        "totalUnits": 135
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 142,
-        "totalUnits": 189
-      },
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 149,
-        "totalUnits": 199
-      },
-      "blog/launchme-vs-appgrid.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 76,
-        "totalUnits": 124
-      },
-      "blog/launchme-vs-buho-launchpad.html": {
-        "missingUnits": 70,
-        "totalUnits": 118
-      },
-      "blog/launchme-vs-folderx.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 74,
-        "totalUnits": 122
-      },
-      "blog/launchme-vs-launchie.html": {
-        "missingUnits": 123,
+        "missingUnits": 120,
         "totalUnits": 173
       },
-      "blog/launchme-vs-launchos.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+      "blog/launchme-update-1-118.html": {
+        "missingUnits": 146,
+        "totalUnits": 197
       },
-      "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 74,
+      "blog/launchme-update-2-0-notch.html": {
+        "missingUnits": 94,
+        "totalUnits": 139
+      },
+      "blog/launchme-update-3-0-dock.html": {
+        "missingUnits": 151,
+        "totalUnits": 203
+      },
+      "blog/launchme-update-3-03.html": {
+        "missingUnits": 162,
+        "totalUnits": 217
+      },
+      "blog/launchme-vs-appgrid.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-apphub.html": {
+        "missingUnits": 78,
+        "totalUnits": 128
+      },
+      "blog/launchme-vs-buho-launchpad.html": {
+        "missingUnits": 72,
         "totalUnits": 122
       },
+      "blog/launchme-vs-folderx.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-hotlaunch.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
+      "blog/launchme-vs-launchie.html": {
+        "missingUnits": 125,
+        "totalUnits": 177
+      },
+      "blog/launchme-vs-launchos.html": {
+        "missingUnits": 84,
+        "totalUnits": 134
+      },
+      "blog/launchme-vs-qal-pro.html": {
+        "missingUnits": 76,
+        "totalUnits": 126
+      },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 115,
-        "totalUnits": 168
+        "missingUnits": 117,
+        "totalUnits": 172
       },
       "changelog/index.html": {
         "missingUnits": 377,
         "totalUnits": 422
       },
       "dock/index.html": {
-        "missingUnits": 275,
-        "totalUnits": 325
+        "missingUnits": 293,
+        "totalUnits": 343
       },
       "help/index.html": {
         "missingUnits": 175,
@@ -6307,16 +6295,16 @@
         "totalUnits": 157
       },
       "music/index.html": {
-        "missingUnits": 82,
-        "totalUnits": 130
+        "missingUnits": 89,
+        "totalUnits": 141
       },
       "notch/index.html": {
-        "missingUnits": 276,
-        "totalUnits": 325
+        "missingUnits": 297,
+        "totalUnits": 349
       },
       "press-assets/index.html": {
-        "missingUnits": 42,
-        "totalUnits": 87
+        "missingUnits": 44,
+        "totalUnits": 90
       },
       "pricing/index.html": {
         "missingUnits": 135,

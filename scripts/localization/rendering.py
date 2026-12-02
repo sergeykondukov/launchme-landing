@@ -6,15 +6,18 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
 
 from catalog import ROOT, ORIGIN
+from schema import localize_page_metadata, encode_text
 
 ATTR = re.compile(r'''([\w:-]+)\s*=\s*(["'])(.*?)\2''', re.S)
 
 class URLRenderer(HTMLParser):
-    def __init__(self, source, route, localized_route, translated_routes):
+    def __init__(self, source, route, localized_route, translated_routes, locale=None):
         super().__init__(convert_charrefs=False)
         self.source, self.route, self.localized_route = source, route, localized_route
         self.translated_routes = translated_routes
         self.changes = []
+        self.locale = locale
+        self.jsonld = False
         self.lines = [0]
         for line in source.splitlines(keepends=True):
             self.lines.append(self.lines[-1] + len(line))
@@ -28,6 +31,8 @@ class URLRenderer(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
+        if tag == "script":
+            self.jsonld = values.get("type") == "application/ld+json"
         raw = self.get_starttag_text()
         for m in ATTR.finditer(raw):
             name, quote, value = m.groups()
@@ -58,6 +63,18 @@ class URLRenderer(HTMLParser):
             if target is not None and target != decoded:
                 start = self.position_offset() + m.start(3)
                 self.changes.append((start, self.position_offset() + m.end(3), html.escape(target, quote=True)))
+
+    def handle_endtag(self, tag):
+        if tag == 'script':self.jsonld = False
+
+    def handle_data(self, data):
+        if self.jsonld and self.locale:
+            schema = json.loads(data)
+            routes = {ORIGIN + route: ORIGIN + target for route, target in self.translated_routes.items()}
+            schema = localize_page_metadata(schema, self.locale, routes)
+            text = json.dumps(schema, ensure_ascii=False, indent=2).replace('<', '\\u003c').replace('>', '\\u003e')
+            start = self.position_offset()
+            self.changes.append((start, start + len(data), text))
 
     def render(self):
         self.feed(self.source)

@@ -7,6 +7,8 @@ import re
 from pathlib import Path
 from catalog import ROOT, ORIGIN, pages, digest
 from rendering import URLRenderer, runtime_assets
+from schema import encode_text
+from business import assert_business_unchanged
 
 STATUSES = {'missing', 'draft', 'translated', 'reviewed', 'published', 'outdated'}
 
@@ -93,12 +95,13 @@ def build(out, include_translated=False):
             if code != 'en':
                 entry = translations[(code, rel)]
                 for key, (start, end, kind) in sorted(parser.spans.items(), key=lambda x: x[1][0], reverse=True):
-                    result = result[:start] + html.escape(entry['units'][key], quote=kind == 'attribute') + result[end:]
+                    text = encode_text(entry['units'][key]) if kind == 'json' else html.escape(entry['units'][key], quote=kind == 'attribute')
+                    result = result[:start] + text + result[end:]
                 result = re.sub(r'<html\b[^>]*>', f'<html lang="{locale["htmlLang"]}" dir="{locale["dir"]}">', result, count=1)
                 localized_routes = {other_route: language_path(locale, other_route)
                                     for other_rel, (other_route, _, _) in sources.items()
                                     if (code, other_rel) in translations}
-                result = URLRenderer(result, route, language_path(locale, route), localized_routes).render()
+                result = URLRenderer(result, route, language_path(locale, route), localized_routes, code).render()
                 message_file = ROOT / f'localization/messages/{code}.json'
                 if message_file.exists():
                     messages = json.loads(message_file.read_text())['messages']
@@ -107,6 +110,12 @@ def build(out, include_translated=False):
                         output[asset_path] = content
                         original = '/' + asset_path.split('/', 2)[2]
                         result = result.replace('src="' + original + '"', 'src="/' + asset_path + '"')
+            if code != 'en':
+                result = re.sub(r'<meta\b[^>]*property=[\'"]og:locale(?::alternate)?[\'"][^>]*>\s*', '', result)
+                social_locale = locale.get('ogLocale', code.replace('-', '_'))
+                social_meta = f'<meta property="og:locale" content="{social_locale}">'
+                social_meta += ''.join(f'\n<meta property="og:locale:alternate" content="{l.get("ogLocale", l["locale"].replace("-", "_"))}">' for l in available if l != locale)
+                result = result.replace('</head>', social_meta + '\n</head>', 1)
             if include_translated:
                 result = result.replace('</head>', '<meta name="robots" content="noindex, nofollow">\n</head>', 1)
             links = ' '.join(f'<a href="{language_path(l, route)}" lang="{l["htmlLang"]}" data-site-language="{l["locale"]}"' + (' aria-current="page"' if l == locale else '') + f'>{l["nativeName"]}</a>' for l in available)
@@ -117,6 +126,7 @@ def build(out, include_translated=False):
             else:
                 result = result.replace('</body>', switcher + '\n</body>', 1)
             result = result.replace('</head>', ('' if include_translated else alternates) + '\n<link rel="stylesheet" href="/css/site-languages.css">\n<script src="/js/site-languages.js" defer></script>\n</head>', 1)
+            assert_business_unchanged(source, result, route)
             path = (locale['prefix'] + '/' if locale['prefix'] else '') + rel
             output[path] = result
     out.mkdir(parents=True, exist_ok=True)

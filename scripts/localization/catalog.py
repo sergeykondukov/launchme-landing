@@ -7,6 +7,7 @@ import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
+from schema import text_spans
 
 ROOT = Path(__file__).resolve().parents[2]
 ORIGIN = 'https://launchmeapp.com'
@@ -23,6 +24,7 @@ class Inventory(HTMLParser):
         self.offsets = [0]
         for line in source.splitlines(keepends=True):
             self.offsets.append(self.offsets[-1] + len(line))
+        self.jsonld = False
         self.hidden = []
         self.pending = None
         self.units = {}
@@ -64,6 +66,7 @@ class Inventory(HTMLParser):
         if tag in ('script', 'style'):
             self.hidden.append(tag)
             if tag == 'script':
+                self.jsonld = a.get('type') == 'application/ld+json'
                 self.scripts.append(a.get('src', 'inline:' + a.get('type', 'javascript')))
         if tag == 'link' and a.get('rel') == 'canonical':
             self.canonical = a.get('href')
@@ -94,7 +97,13 @@ class Inventory(HTMLParser):
             self.pending = (start, start + len(raw))
 
     def handle_data(self, data):
-        self.text_part(data)
+        if self.hidden and self.hidden[-1] == 'script' and self.jsonld:
+            for start, end, value in text_spans(data):
+                key = f'json:{len(self.units):05d}'
+                self.units[key] = value
+                self.spans[key] = (self.position_offset() + start, self.position_offset() + end, 'json')
+        else:
+            self.text_part(data)
 
     def handle_entityref(self, name):
         self.text_part('&' + name + ';')

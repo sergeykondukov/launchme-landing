@@ -10,7 +10,8 @@
       "prefix": "",
       "dir": "ltr",
       "fallback": "en",
-      "status": "published"
+      "status": "published",
+      "ogLocale": "en_US"
     },
     {
       "locale": "de",
@@ -21,7 +22,8 @@
       "prefix": "de",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "de_DE"
     },
     {
       "locale": "es",
@@ -32,7 +34,8 @@
       "prefix": "es",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "es_ES"
     },
     {
       "locale": "pt-BR",
@@ -43,7 +46,8 @@
       "prefix": "pt-br",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "pt_BR"
     },
     {
       "locale": "tr",
@@ -54,7 +58,8 @@
       "prefix": "tr",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "tr_TR"
     },
     {
       "locale": "fr",
@@ -65,7 +70,8 @@
       "prefix": "fr",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "fr_FR"
     },
     {
       "locale": "pt-PT",
@@ -76,7 +82,8 @@
       "prefix": "pt-pt",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "pt_PT"
     },
     {
       "locale": "ko",
@@ -87,7 +94,8 @@
       "prefix": "ko",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "ko_KR"
     },
     {
       "locale": "zh-Hans",
@@ -98,7 +106,8 @@
       "prefix": "zh-hans",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "zh_CN"
     },
     {
       "locale": "ja",
@@ -109,7 +118,8 @@
       "prefix": "ja",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "ja_JP"
     },
     {
       "locale": "hi",
@@ -120,7 +130,8 @@
       "prefix": "hi",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "hi_IN"
     },
     {
       "locale": "ru",
@@ -131,7 +142,8 @@
       "prefix": "ru",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "ru_RU"
     },
     {
       "locale": "it",
@@ -142,7 +154,8 @@
       "prefix": "it",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "it_IT"
     },
     {
       "locale": "vi",
@@ -153,7 +166,8 @@
       "prefix": "vi",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "vi_VN"
     },
     {
       "locale": "id",
@@ -164,7 +178,8 @@
       "prefix": "id",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "id_ID"
     },
     {
       "locale": "uk",
@@ -175,7 +190,8 @@
       "prefix": "uk",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "uk_UA"
     },
     {
       "locale": "fil",
@@ -186,7 +202,8 @@
       "prefix": "fil",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "fil_PH"
     },
     {
       "locale": "pl",
@@ -197,7 +214,8 @@
       "prefix": "pl",
       "dir": "ltr",
       "fallback": "en",
-      "status": "missing"
+      "status": "missing",
+      "ogLocale": "pl_PL"
     }
   ]
 }

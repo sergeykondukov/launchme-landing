@@ -15,21 +15,27 @@ def prepare():
         file = ROOT / f'localization/{code}.json'
         data = json.loads(file.read_text())
         dictionary = ROOT / f'localization/messages/{code}.json'
-        messages = json.loads(dictionary.read_text())['messages'] if dictionary.exists() else {}
+        dictionary_data = json.loads(dictionary.read_text()) if dictionary.exists() else {}
+        messages = dictionary_data.get('messages', {})
         complete = 0
         missing_pages = {}
         for rel, page in source.items():
             resolved = {}
             missing = []
+            overrides = dictionary_data.get('pageOverrides', {}).get(rel, {})
             for key, value in page['units'].items():
                 text = value.strip()
-                if text not in messages:
+                override = overrides.get(key)
+                if override and override['source'] != text:
+                    raise ValueError(f'Outdated contextual translation: {code}/{rel}/{key}')
+                if text not in messages and override is None:
                     missing.append(text)
                     continue
                 # Preserve spacing around inline elements and layout-sensitive text.
                 prefix = value[:len(value) - len(value.lstrip())]
                 suffix = value[len(value.rstrip()):]
-                resolved[key] = prefix + messages[text] + suffix
+                translated = override['translation'] if override else messages[text]
+                resolved[key] = prefix + translated + suffix
             previous = data['pages'].get(rel)
             if previous and previous.get('status') in ('reviewed', 'published'):
                 continue  # Never overwrite editorial approval.

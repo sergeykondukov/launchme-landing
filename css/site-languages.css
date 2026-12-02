@@ -3,3 +3,15 @@
 .site-languages a[aria-current="page"] { font-weight: 700; }
 .site-languages a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .site-languages .site-language-preferred { outline: 1px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+/* Localized copy can be longer; allow content to size its cards without shrinking type. */
+html:not(:lang(en)) .lm-feature-tile { min-width: 0; }
+html:not(:lang(en)) .lm-feature-title { overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 640px) {
+  html:not(:lang(en)) .lm-features-grid.grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html:not(:lang(en)) .support-hero ~ .features { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+}
+html:not(:lang(en)) :is(.section-title, .pricing-hero__title) { overflow-wrap: anywhere; hyphens: auto; }
+html:not(:lang(en)) .footer-col :is(a, button, .footer-col__title) { overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 640px) {
+  html:not(:lang(en)) .footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

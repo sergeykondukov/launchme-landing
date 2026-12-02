@@ -1,7 +1,7 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. Seventeen complete Support
-translations are available for local review; no translations are published.
+This is an **incomplete Phase 1**, isolated from production. Twenty complete page translations are available for local review
+(Support in 17 locales, Pricing in German, French and Russian); no translations are published.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -64,7 +64,7 @@ Published pages require all checks explicitly true:
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
 replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **17 / 1,581 complete draft target
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **20 / 1,581 complete draft target
 page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
@@ -103,8 +103,8 @@ stale source, review gates, draft exclusion, source offset accuracy and script e
 2. Extract/localize runtime messages (cookie consent, help search, generated content,
    account, checkout status UI) through dedicated adapters without altering checkout logic.
 3. Translate/validate JSON-LD strings and page-specific URLs, social locale metadata,
-   media text/captions and locale keyword hypotheses. Current renderer preserves scripts;
-   review flags do not automatically translate their contents.
+   media text/captions and locale keyword hypotheses. JSON-LD text is now extracted and localized separately from executable scripts;
+   content and schema still need editorial review before publication.
 4. Add automated runtime-message completeness, structured-data validation, plural rules,
    placeholder types beyond `{{...}}`, internal-link graph and HTTP status checks.
 5. Complete native and legal review, screenshot/mobile QA, runtime browser switching and
@@ -140,4 +140,32 @@ no special AI text, fake schema, llms.txt ranking claims or training policy chan
 - Browser check: German mobile menu open/close labels, German rejection of analytics,
   French switch preserving query/hash, self-canonical, HTML lang, no horizontal overflow
   at the browser's default viewport; zero analytics scripts after rejection.
-- Still pending: all other pages, native review, page-language analytics and structured data.
+- Still pending: remaining pages, native review, page-language analytics and production export.
+
+## Stage 3 — Pricing pilot, structured data and commerce regression checks
+
+- Complete Pricing drafts in German, French and Russian, retaining original amounts,
+  currency, trial/refund terms, download destinations and all commerce code.
+- Contextual message overrides distinguish the navigation label “Support” from the feature
+  statement “Support 18 languages”; source matching invalidates stale overrides.
+- JSON-LD text extraction supports nested objects/arrays and feature lists. JSON strings
+  are encoded separately from HTML, including safe handling of script-closing text.
+- Page/Article identities and language metadata localize without changing software,
+  publisher or offer identities. Shared offer data is protected by regression signatures.
+- Locale-specific Open Graph locale metadata; actual page title/description are translated.
+- Every generated copy is compared against its English source for prices, protected
+  destinations, inline executable scripts and structured offers. Mismatches fail the build.
+- Candidate glossary: `glossary.json`, 23 terms. Application terminology remains unverified;
+  missing translations are explicit null values, not invented terminology.
+- 22 tests pass. HTTP verification checks all 22 current review pages and dependencies
+  (66 URLs), noindex headers, and private/missing path 404 responses.
+- Browser Pricing QA: Russian amounts and download links match source. Horizontal overflow
+  at 390px was found and corrected using wrapping/flexible grids only on non-English pages.
+  English appearance and approved source CSS are unchanged. German mobile Pricing also checked.
+- Field performance, native/legal review, sandbox purchase and full application localization
+  remain unverified. No published language URL or production deployment is claimed.
+
+Next development batches: remaining Pricing locales; home/product pages; help articles;
+blog/changelog; legal documents; account and checkout status adapters; release packaging,
+full browser QA and performance measurement. The `coverage.json` report lists missing page
+units per language. Neither commit nor local review constitutes production publication.
