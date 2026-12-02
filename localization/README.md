@@ -1,7 +1,7 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. Sixty-eight complete page translations are available for local review
-(Support, Pricing, Press Assets and Music in all 17 target locales); no translations are published.
+This is an **incomplete Phase 1**, isolated from production. Sixty-nine complete page translations are available for local review
+(Support, Pricing, Press Assets and Music in all 17 target locales, plus the Russian home page); no translations are published.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -64,7 +64,7 @@ Published pages require all checks explicitly true:
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
 replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **68 / 1,581 complete draft target
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **69 / 1,581 complete draft target
 page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
@@ -208,3 +208,16 @@ and assets remain unchanged. Browser QA verified Russian Play/Pause labels and a
 localized widget navigation buttons. Twenty-nine tests include syntax checks of generated
 cookie/menu/slider/music scripts for all locales. Native and legal review remain pending.
 Current overlay: 161 HTML pages (93 English + 68 target drafts), noindex only.
+
+## Russian home page and FAQ consistency
+
+Russian home page copy, all feature descriptions, language names/flags, metadata and the
+sixteen existing FAQ answers are translated. Structured FAQ answers are derived from the
+corresponding complete visible translations; incomplete answer text cannot silently create
+a translated schema answer. This avoids maintaining an independent duplicate of long FAQ
+translations. Other JSON-LD descriptions remain explicit translation units.
+
+Generated Dock scripts localize See more/less and slideshow states while leaving original
+source scripts intact. Browser checks verified Russian home navigation, FAQ expansion,
+self-canonical, HTML lang, and no page/heading overflow at 390px with whole-word wrapping.
+Current preview: 162 HTML pages; 69 complete translated drafts. No publication/native review.

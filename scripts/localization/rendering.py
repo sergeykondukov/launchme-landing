@@ -96,6 +96,8 @@ def runtime_assets(code, messages, root=None, paths=None):
             ('html', 'We use optional analytics to understand how our website is used. You can accept or reject analytics cookies.'),
             ('html', 'Privacy Policy'), ('html', 'Reject analytics'), ('html', 'Accept analytics')],
     }
+    if paths and 'js/dock.js' in paths:
+        scripts['js/dock.js'] = [('literal', 'See less'), ('literal', 'See more'), ('literal', 'Pause Dock slideshow'), ('literal', 'Play Dock slideshow')]
     if paths and 'js/sections.js' in paths:
         scripts['js/sections.js'] = [('literal', 'Go to slide ')]
     if paths and 'js/music.js' in paths:

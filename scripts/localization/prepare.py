@@ -2,6 +2,7 @@
 """Resolve reusable message translations into complete per-page draft resources."""
 import json
 from catalog import ROOT, catalog
+from faq import derived_messages
 
 
 def prepare():
@@ -23,18 +24,19 @@ def prepare():
             resolved = {}
             missing = []
             overrides = dictionary_data.get('pageOverrides', {}).get(rel, {})
+            page_messages = {**messages, **derived_messages((ROOT / rel).read_text(), messages, overrides)}
             for key, value in page['units'].items():
                 text = value.strip()
                 override = overrides.get(key)
                 if override and override['source'] != text:
                     raise ValueError(f'Outdated contextual translation: {code}/{rel}/{key}')
-                if text not in messages and override is None:
+                if text not in page_messages and override is None:
                     missing.append(text)
                     continue
                 # Preserve spacing around inline elements and layout-sensitive text.
                 prefix = value[:len(value) - len(value.lstrip())]
                 suffix = value[len(value.rstrip()):]
-                translated = override['translation'] if override else messages[text]
+                translated = override['translation'] if override else page_messages[text]
                 resolved[key] = prefix + translated + suffix
             previous = data['pages'].get(rel)
             if previous and previous.get('status') in ('reviewed', 'published'):
