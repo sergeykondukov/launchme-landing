@@ -8,6 +8,9 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 from schema import text_spans
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from shared_footer import page_digest
 
 ROOT = Path(__file__).resolve().parents[2]
 ORIGIN = 'https://launchmeapp.com'
@@ -18,8 +21,10 @@ def digest(value):
     return hashlib.sha256(value.encode()).hexdigest()
 
 class Inventory(HTMLParser):
-    def __init__(self, source):
+    def __init__(self, source, skip_footer=False):
         super().__init__(convert_charrefs=False)
+        self.skip_footer = skip_footer
+        self.in_footer = False
         self.source = source
         self.offsets = [0]
         for line in source.splitlines(keepends=True):
@@ -38,6 +43,7 @@ class Inventory(HTMLParser):
         return self.offsets[line - 1] + col
 
     def unit(self, value, start, kind):
+        if self.skip_footer and self.in_footer:return
         if not value.strip() or not any(c.isalpha() for c in value):
             return
         key = f'{kind}:{len(self.units):05d}'
@@ -63,6 +69,7 @@ class Inventory(HTMLParser):
     def handle_starttag(self, tag, attrs):
         self.flush_text()
         a = dict(attrs)
+        if tag == 'footer' and 'site-footer' in a.get('class', '').split():self.in_footer = True
         if tag in ('script', 'style'):
             self.hidden.append(tag)
             if tag == 'script':
@@ -83,6 +90,7 @@ class Inventory(HTMLParser):
 
     def handle_endtag(self, tag):
         self.flush_text()
+        if tag == 'footer':self.in_footer = False
         if self.hidden and self.hidden[-1] == tag:
             self.hidden.pop()
 
@@ -135,7 +143,7 @@ def pages(root=None):
             file = Path(directory) / name
             rel = file.relative_to(root)
             source = file.read_text()
-            parser = Inventory(source)
+            parser = Inventory(source, skip_footer=True)
             parser.feed(source)
             parser.close()
             if parser.noindex or not parser.canonical or not parser.canonical.startswith(ORIGIN + '/'):
@@ -147,8 +155,9 @@ def pages(root=None):
             yield str(rel), route, source, parser
 
 def catalog():
-    return {'sourceLocale': 'en', 'pages': {
-        rel: {'route': route, 'sourceHash': digest(source), 'units': parser.units,
+    from footer import source_component
+    return {'sourceLocale': 'en', 'components': {'footer': source_component()}, 'pages': {
+        rel: {'route': route, 'sourceHash': page_digest(source), 'units': parser.units,
               'scriptsRequiringReview': parser.scripts}
         for rel, route, source, parser in pages()}}
 

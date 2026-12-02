@@ -10,12 +10,15 @@ import html
 import json
 import re
 import xml.etree.ElementTree as ET
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from shared_footer import footer_markup, replace_footer
 
 ROOT = Path(__file__).resolve().parent
 BASE = '/help/direct/'
 ORIGIN = 'https://launchmeapp.com'
 SOURCE = (ROOT / 'help-center.en.md').read_text()
-SHELL = (ROOT / 'index.html').read_text()
+SHELL = replace_footer((ROOT / 'index.html').read_text(), footer_markup())
 UPDATED = date.fromisoformat(re.search(r'Documentation updated: (\d{4}-\d{2}-\d{2})', SOURCE)[1])
 DISPLAY_DATE = f'{UPDATED:%B} {UPDATED.day}, {UPDATED.year}'
 

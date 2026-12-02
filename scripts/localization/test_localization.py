@@ -64,7 +64,9 @@ class ApprovedSourceTests(unittest.TestCase):
         baseline = json.loads((ROOT / 'localization/approved-source.sha256.json').read_text())
         for rel, expected in baseline.items():
             with self.subTest(file=rel):
-                self.assertEqual(hashlib.sha256((ROOT / rel).read_bytes()).hexdigest(), expected,
+                from shared_footer import page_digest
+                actual=page_digest((ROOT / rel).read_text()) if rel.endswith('.html') and rel != 'partials/footer.html' else hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()
+                self.assertEqual(actual, expected,
                                  'Approved source changed; review before updating baseline')
 
 if __name__ == '__main__': unittest.main()

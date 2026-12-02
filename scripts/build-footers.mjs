@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Replaces the first <footer class="site-footer">…</footer> block in each mapped HTML file
+ * Replaces the first <footer class="site-footer">…</footer> block in every public HTML file
  * with content from partials/footer.html (one source of truth for the whole site).
  *
  * Mirrors build-headers.mjs. Excludes account/* and paddle/* (they intentionally have no
@@ -10,50 +10,24 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { DMG_PATH } from './site-config.mjs';
+import { getFooterMarkup, FOOTER_RE } from './shared-footer.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
 
-/** Leading horizontal whitespace is captured so repeated builds do not stack indent. */
-const FOOTER_RE = /[^\S\r\n]*<footer\s+class="site-footer"[^>]*>[\s\S]*?<\/footer>/;
-
-/** Pages that get the marketing footer (everything with a site-footer except account/paddle). */
-const FOOTER_PAGES = [
-  'index.html',
-  'changelog/index.html',
-  'music/index.html',
-  'notch/index.html',
-  'dock/index.html',
-  'pricing/index.html',
-  'support/index.html',
-  'spaces-themes/index.html',
-  'press-assets/index.html',
-  'privacy/index.html',
-  'terms/index.html',
-  'refunds/index.html',
-  'help/index.html',
-  'help/direct/index.html',
-  'blog/launchme-update-3-03.html',
-  'blog/launchme-update-3-0-dock.html',
-  'blog/index.html',
-  'blog/how-to-get-launchpad-back-on-macos-26-tahoe.html',
-  'blog/launchme-update-1-111.html',
-  'blog/launchme-update-1-118.html',
-  'blog/launchme-update-2-0-notch.html',
-  'blog/launchme-vs-appgrid.html',
-  'blog/launchme-vs-apphub.html',
-  'blog/launchme-vs-buho-launchpad.html',
-  'blog/launchme-vs-folderx.html',
-  'blog/launchme-vs-hotlaunch.html',
-  'blog/launchme-vs-launchie.html',
-  'blog/launchme-vs-launchos.html',
-  'blog/launchme-vs-qal-pro.html',
-  'blog/launchme-vs-raycast.html',
-];
-
-function loadPartial(name) {
-  return fs.readFileSync(path.join(ROOT, 'partials', name), 'utf8');
+/** Discover pages recursively: new public pages inherit the footer automatically. */
+function footerPages(dir = ROOT) {
+  const localePrefixes = JSON.parse(fs.readFileSync(path.join(ROOT, 'localization/locales.json'), 'utf8')).locales.map(l => l.prefix).filter(Boolean);
+  const excluded = new Set(['node_modules', 'exports', 'partials', 'landing', ...localePrefixes]);
+  const result = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name.startsWith('.') || excluded.has(entry.name)) continue;
+    if (dir === ROOT && ['account', 'paddle', 'spaces'].includes(entry.name)) continue;
+    const file = path.join(dir, entry.name);
+    if (entry.isDirectory()) result.push(...footerPages(file));
+    else if (entry.name.endsWith('.html') && FOOTER_RE.test(fs.readFileSync(file, 'utf8'))) result.push(file);
+  }
+  return result;
 }
 
 function indentPartial(raw, base = '    ') {
@@ -68,11 +42,11 @@ function indentPartial(raw, base = '    ') {
 }
 
 function main() {
-  const tpl = indentPartial(loadPartial('footer.html').replaceAll('__DMG_URL__', DMG_PATH));
+  const tpl = indentPartial(getFooterMarkup());
 
   let updated = 0;
-  for (const rel of FOOTER_PAGES) {
-    const filePath = path.join(ROOT, rel);
+  for (const filePath of footerPages()) {
+    const rel = path.relative(ROOT, filePath);
     if (!fs.existsSync(filePath)) {
       console.warn(`skip (missing): ${rel}`);
       continue;
@@ -83,12 +57,16 @@ function main() {
       continue;
     }
     html = html.replace(FOOTER_RE, tpl);
-    fs.writeFileSync(filePath, html, 'utf8');
+    if (process.argv.includes('--check')) {
+      if (html !== fs.readFileSync(filePath, 'utf8')) throw new Error(`Footer is stale: ${rel}`);
+    } else {
+      fs.writeFileSync(filePath, html, 'utf8');
+    }
     updated++;
     console.log(`ok: ${rel}`);
   }
 
-  console.log(`\nbuild-footers: updated ${updated} file(s). DMG_PATH=${DMG_PATH}`);
+  console.log(`\nbuild-footers: ${process.argv.includes('--check') ? 'checked' : 'updated'} ${updated} file(s).`);
 }
 
 main();

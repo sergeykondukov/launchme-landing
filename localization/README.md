@@ -1,7 +1,7 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. Eighty-eight complete page translations are available for local review
-(Support, Pricing, Press Assets, Music and Spaces Themes in all 17 target locales, plus the Russian, German and French home pages); no translations are published.
+This is an **incomplete Phase 1**, isolated from production. Ninety complete page translations are available for local review
+(Support, Pricing, Press Assets, Music and Spaces Themes in all 17 target locales, plus the Russian, German and French home pages and Russian Dock/Notch pages); no translations are published.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -64,7 +64,7 @@ Published pages require all checks explicitly true:
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
 replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **88 / 1,581 complete draft target
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **90 / 1,581 complete draft target
 page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
@@ -236,3 +236,26 @@ image descriptions and catalog labels. Original theme names, author names, file 
 Download attributes and actual download destinations remain unchanged. The commerce
 regression signature now also rejects changed downloadable assets or filenames.
 Preview has 181 pages (93 English + 88 translated drafts).
+
+## One reusable footer across every generator
+
+`partials/footer.html` is the only footer markup source. `scripts/shared-footer.mjs` reads
+it and resolves the download URL from the existing site configuration. Both the marketing
+footer generator and Python help generator now consume that same source. The marketing
+generator discovers pages automatically instead of maintaining a 30-page allowlist.
+
+Localization compiles the shared footer once per locale from the common message dictionary.
+Per-page translation resources no longer contain copied footer strings. Internal links and
+the current-page picker are supplied by the common renderer. Footer edits therefore do not
+invalidate independently translated page copy; the page source hash excludes this component.
+The original approved footer template has its own integrity hash.
+
+Before migrating hashes, every original full-file safety hash was verified. All English
+source pages, Paddle flows and redirects remain unchanged. Integration tests rebuild the
+entire Direct Help Center in a temporary directory and compare every generated HTML file
+byte-for-byte to the existing English output. Thirty-nine tests pass, including reuse,
+source integrity, missing shared translations and automatic page discovery.
+
+Commands: `node scripts/build-footers.mjs --check` checks all consumers; normal
+`pnpm run build:footers` updates them from the one template. No manual page-level footer
+editing is needed. Current preview: 183 HTML pages, 90 translated drafts.

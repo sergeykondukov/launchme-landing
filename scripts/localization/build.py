@@ -5,11 +5,12 @@ import html
 import json
 import re
 from pathlib import Path
-from catalog import ROOT, ORIGIN, pages, digest
+from catalog import ROOT, ORIGIN, pages, page_digest
 from rendering import URLRenderer, runtime_assets
 from schema import encode_text
 from business import assert_business_unchanged
 from switcher import markup as switcher_markup, insert as insert_switcher
+from footer import translated_footer, footer_markup, replace_footer, FOOTER_RE
 
 STATUSES = {'missing', 'draft', 'translated', 'reviewed', 'published', 'outdated'}
 
@@ -56,7 +57,7 @@ def load_inputs(include_translated=False):
             if entry['status'] != 'published' and not (include_translated and entry['status'] in ('translated', 'reviewed')):
                 continue
             route, source, parser = sources[rel]
-            if entry.get('sourceHash') != digest(source):
+            if entry.get('sourceHash') != page_digest(source):
                 raise ValueError(f'Outdated source: {code}/{rel}')
             units = entry.get('units', {})
             if units.keys() != parser.units.keys():
@@ -84,6 +85,7 @@ def build(out, include_translated=False):
     locales, sources, translations = load_inputs(include_translated)
     locale_map = {l['locale']: l for l in locales}
     output = {}
+    footer_cache = {}
     for rel, (route, source, parser) in sources.items():
         available = [l for l in locales if l['locale'] == 'en' or (l['locale'], rel) in translations]
         alternates = '\n'.join(f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{ORIGIN}{language_path(l, route)}">' for l in available)
@@ -100,6 +102,11 @@ def build(out, include_translated=False):
                 localized_routes = {other_route: language_path(locale, other_route)
                                     for other_rel, (other_route, _, _) in sources.items()
                                     if (code, other_rel) in translations}
+                if FOOTER_RE.search(source):
+                    if code not in footer_cache:
+                        shared_messages=json.loads((ROOT / f'localization/messages/{code}.json').read_text())['messages']
+                        footer_cache[code]=translated_footer(footer_markup(),code,shared_messages)
+                    result=replace_footer(result,footer_cache[code])
                 result = URLRenderer(result, route, language_path(locale, route), localized_routes, code).render()
                 message_file = ROOT / f'localization/messages/{code}.json'
                 if message_file.exists():
@@ -109,6 +116,8 @@ def build(out, include_translated=False):
                         output[asset_path] = content
                         original = '/' + asset_path.split('/', 2)[2]
                         result = result.replace('src="' + original + '"', 'src="/' + asset_path + '"')
+            if code == 'en' and FOOTER_RE.search(source):
+                result=replace_footer(result,footer_markup())
             if code != 'en':
                 result = re.sub(r'<meta\b[^>]*property=[\'"]og:locale(?::alternate)?[\'"][^>]*>\s*', '', result)
                 social_locale = locale.get('ogLocale', code.replace('-', '_'))
