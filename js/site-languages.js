@@ -13,7 +13,7 @@
     link.addEventListener('click', () => {
       try { localStorage.setItem('launchme-site-language', link.dataset.siteLanguage); } catch (_) { /* storage optional */ }
       if (typeof window.gtag === 'function') {
-        window.gtag('event', 'language_change', { source_locale: current, target_locale: link.dataset.siteLanguage });
+        window.gtag('event', 'language_switch', { previous_language: current, target_language: link.dataset.siteLanguage });
       }
     });
   }

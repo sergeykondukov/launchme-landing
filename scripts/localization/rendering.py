@@ -123,5 +123,12 @@ def runtime_assets(code, messages, root=None, paths=None):
             if old not in source:
                 raise ValueError(f'Runtime source changed; review adapter: {path}: {english}')
             source = source.replace(old, translated)
+        if path == 'js/cookie-consent.js':
+            # Page-language dimension for GA4, sent only after consent with the existing config.
+            # Language stays separate from country/currency, which GA derives independently.
+            old = "window.gtag('config', GA_ID);"
+            if source.count(old) != 1:
+                raise ValueError('Runtime source changed; review analytics adapter: js/cookie-consent.js')
+            source = source.replace(old, "window.gtag('config', GA_ID, { content_language: " + json.dumps(code) + " });")
         output[f'localized-assets/{code}/{path}'] = source
     return output
