@@ -1,7 +1,7 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. Seventy-one complete page translations are available for local review
-(Support, Pricing, Press Assets and Music in all 17 target locales, plus the Russian, German and French home pages); no translations are published.
+This is an **incomplete Phase 1**, isolated from production. Eighty-eight complete page translations are available for local review
+(Support, Pricing, Press Assets, Music and Spaces Themes in all 17 target locales, plus the Russian, German and French home pages); no translations are published.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -64,7 +64,7 @@ Published pages require all checks explicitly true:
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
 replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **71 / 1,581 complete draft target
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **88 / 1,581 complete draft target
 page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
@@ -228,3 +228,11 @@ Complete German and French home drafts include feature copy, all sixteen visible
 answers, derived equivalent FAQ schema, metadata, alt text and supported-language names.
 Generated Dock controls have localized state labels. Preview: 164 pages (93 English + 71
 translated drafts). All tests pass; professional linguistic review is still pending.
+
+## Spaces theme localization
+
+Spaces Themes is translated for all 17 locales, including installation steps, metadata,
+image descriptions and catalog labels. Original theme names, author names, file extensions,
+Download attributes and actual download destinations remain unchanged. The commerce
+regression signature now also rejects changed downloadable assets or filenames.
+Preview has 181 pages (93 English + 88 translated drafts).

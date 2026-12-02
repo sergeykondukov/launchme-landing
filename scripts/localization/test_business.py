@@ -15,6 +15,11 @@ class BusinessTests(unittest.TestCase):
     def test_allows_translated_labels_with_same_sales(self):
         source='<a href="/paddle/?_ptxn=abc">Buy</a><p class="dock-plan__price">$2.99</p>'
         assert_business_unchanged(source,source.replace('Buy','Acheter'),'/pricing/')
+    def test_rejects_changed_theme_download_and_filename(self):
+        source='<a href="/spaces/theme/a.launchmetheme" download="a.launchmetheme">Download</a>'
+        for changed in (source.replace('/spaces/theme/a.launchmetheme','/spaces/theme/b.launchmetheme'), source.replace('download="a.launchmetheme"','download="b.launchmetheme"')):
+            with self.assertRaisesRegex(ValueError,'downloads'):assert_business_unchanged(source,changed,'/spaces-themes/')
+
     def test_rejects_changed_offer_currency(self):
         source='<script type="application/ld+json">{"offers":{"price":"2.99","priceCurrency":"USD"}}</script>'
         with self.assertRaisesRegex(ValueError,'offers'):assert_business_unchanged(source,source.replace('USD','EUR'),'/pricing/')

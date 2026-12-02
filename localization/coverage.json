@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
         "missingUnits": 80,
@@ -23,11 +23,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 147,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -345,10 +345,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -357,7 +353,7 @@
     }
   },
   "es": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -384,11 +380,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -706,10 +702,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -718,7 +710,7 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -745,11 +737,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -1067,10 +1059,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -1079,7 +1067,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -1106,11 +1094,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -1428,10 +1416,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -1440,7 +1424,7 @@
     }
   },
   "fr": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
         "missingUnits": 80,
@@ -1463,11 +1447,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 147,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -1785,10 +1769,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -1797,7 +1777,7 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -1824,11 +1804,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -2146,10 +2126,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -2158,7 +2134,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -2185,11 +2161,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -2507,10 +2483,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -2519,7 +2491,7 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -2546,11 +2518,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -2868,10 +2840,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -2880,7 +2848,7 @@
     }
   },
   "ja": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -2907,11 +2875,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -3229,10 +3197,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -3241,7 +3205,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -3268,11 +3232,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -3591,10 +3555,6 @@
         "missingUnits": 38,
         "totalUnits": 84
       },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
-      },
       "terms/index.html": {
         "missingUnits": 85,
         "totalUnits": 131
@@ -3602,7 +3562,7 @@
     }
   },
   "ru": {
-    "completeDraftPages": 5,
+    "completeDraftPages": 6,
     "missingPages": {
       "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
         "missingUnits": 80,
@@ -3625,11 +3585,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 148,
+        "missingUnits": 147,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -3948,10 +3908,6 @@
         "missingUnits": 38,
         "totalUnits": 84
       },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
-      },
       "terms/index.html": {
         "missingUnits": 85,
         "totalUnits": 131
@@ -3959,7 +3915,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -3986,11 +3942,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -4308,10 +4264,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -4320,7 +4272,7 @@
     }
   },
   "vi": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -4347,11 +4299,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -4669,10 +4621,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -4681,7 +4629,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -4708,11 +4656,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -5030,10 +4978,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -5042,7 +4986,7 @@
     }
   },
   "uk": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -5069,11 +5013,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -5391,10 +5335,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -5403,7 +5343,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -5430,11 +5370,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -5752,10 +5692,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
@@ -5764,7 +5700,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 4,
+    "completeDraftPages": 5,
     "missingPages": {
       "index.html": {
         "missingUnits": 346,
@@ -5791,11 +5727,11 @@
         "totalUnits": 139
       },
       "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 149,
+        "missingUnits": 148,
         "totalUnits": 203
       },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 161,
+        "missingUnits": 160,
         "totalUnits": 217
       },
       "blog/launchme-vs-appgrid.html": {
@@ -6113,10 +6049,6 @@
       "refunds/index.html": {
         "missingUnits": 38,
         "totalUnits": 84
-      },
-      "spaces-themes/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 181
       },
       "terms/index.html": {
         "missingUnits": 85,
