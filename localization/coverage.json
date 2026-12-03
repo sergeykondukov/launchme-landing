@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
@@ -30,10 +30,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -49,15 +45,11 @@
     }
   },
   "es": {
-    "completeDraftPages": 88,
+    "completeDraftPages": 89,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 68,
         "totalUnits": 137
-      },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
       },
       "privacy/index.html": {
         "missingUnits": 136,
@@ -74,7 +66,7 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 85,
+    "completeDraftPages": 86,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 58,
@@ -92,10 +84,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -111,7 +99,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
@@ -141,10 +129,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -160,12 +144,8 @@
     }
   },
   "fr": {
-    "completeDraftPages": 89,
+    "completeDraftPages": 90,
     "missingPages": {
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 150
@@ -181,7 +161,7 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 14,
@@ -211,10 +191,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -230,7 +206,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 28,
@@ -260,10 +236,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -279,7 +251,7 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
@@ -309,10 +281,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -328,7 +296,7 @@
     }
   },
   "ja": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 9,
@@ -358,10 +326,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -377,7 +341,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
@@ -406,10 +370,6 @@
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 82,
         "totalUnits": 137
-      },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
       },
       "privacy/index.html": {
         "missingUnits": 136,
@@ -426,7 +386,7 @@
     }
   },
   "ru": {
-    "completeDraftPages": 87,
+    "completeDraftPages": 88,
     "missingPages": {
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 18,
@@ -435,10 +395,6 @@
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 82,
         "totalUnits": 137
-      },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
       },
       "privacy/index.html": {
         "missingUnits": 136,
@@ -455,15 +411,11 @@
     }
   },
   "it": {
-    "completeDraftPages": 88,
+    "completeDraftPages": 89,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
         "totalUnits": 137
-      },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
       },
       "privacy/index.html": {
         "missingUnits": 136,
@@ -480,7 +432,7 @@
     }
   },
   "vi": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
@@ -510,10 +462,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -529,7 +477,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 85,
+    "completeDraftPages": 86,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 15,
@@ -547,10 +495,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -566,7 +510,7 @@
     }
   },
   "uk": {
-    "completeDraftPages": 85,
+    "completeDraftPages": 86,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 64,
@@ -584,10 +528,6 @@
         "missingUnits": 82,
         "totalUnits": 137
       },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
-      },
       "privacy/index.html": {
         "missingUnits": 136,
         "totalUnits": 150
@@ -603,7 +543,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
@@ -632,10 +572,6 @@
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 82,
         "totalUnits": 137
-      },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
       },
       "privacy/index.html": {
         "missingUnits": 136,
@@ -652,7 +588,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 82,
+    "completeDraftPages": 83,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
@@ -681,10 +617,6 @@
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 82,
         "totalUnits": 137
-      },
-      "changelog/index.html": {
-        "missingUnits": 123,
-        "totalUnits": 387
       },
       "privacy/index.html": {
         "missingUnits": 136,
