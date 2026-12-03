@@ -2541,7 +2541,12 @@
     "13 of 14": "13 von 14",
     "Go to image 13": "Gehe zu Bild 13",
     "14 of 14": "14 von 14",
-    "Go to image 14": "Gehe zu Bild 14"
+    "Go to image 14": "Gehe zu Bild 14",
+    "Right-click the Dock and choose **Widgets**. Search the gallery or select a category. Click **Add** for a widget, or **Apply** when changing an existing single-instance widget's style.": "Klicke mit der rechten Maustaste auf das Dock und wähle **Widgets**. Durchsuche die Galerie oder wähle eine Kategorie. Klicke bei einem Widget auf **Hinzufügen** oder auf **Anwenden**, wenn du den Stil eines vorhandenen Einzel-Widgets änderst.",
+    ". The confirmation shows the app and related items LaunchMe found, including their combined size. Confirm to move those items to the Trash.": ". Die Bestätigung zeigt die App und die zugehörigen Objekte, die LaunchMe gefunden hat, samt ihrer Gesamtgröße. Bestätige, um diese Objekte in den Papierkorb zu legen.",
+    "The action can include caches, preferences, and other related files. Review the confirmation before proceeding. Items can be recovered from the Trash until it is emptied.": "Die Aktion kann Caches, Einstellungen und andere zugehörige Dateien umfassen. Prüfe die Bestätigung, bevor du fortfährst. Objekte lassen sich aus dem Papierkorb wiederherstellen, bis er geleert wird.",
+    "Protected system apps and LaunchMe itself do not offer this action. Use": "Geschützte Systemapps und LaunchMe selbst bieten diese Aktion nicht an. Verwende",
+    "if you only want to remove an icon from your launcher.": "wenn du nur ein Symbol aus deinem Launcher entfernen möchtest."
   },
   "pageOverrides": {
     "pricing/index.html": {

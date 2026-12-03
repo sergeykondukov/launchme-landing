@@ -2757,7 +2757,16 @@
     "13 of 14": "13 / 14",
     "Go to image 13": "13번 이미지로 이동",
     "14 of 14": "14 / 14",
-    "Go to image 14": "14번 이미지로 이동"
+    "Go to image 14": "14번 이미지로 이동",
+    ". The confirmation shows the app and related items LaunchMe found, including their combined size. Confirm to move those items to the Trash.": ". 확인 창에는 LaunchMe가 찾은 앱과 관련 항목, 그리고 이들의 전체 크기가 표시됩니다. 확인하면 해당 항목이 휴지통으로 이동합니다.",
+    "The action can include caches, preferences, and other related files. Review the confirmation before proceeding. Items can be recovered from the Trash until it is emptied.": "이 작업에는 캐시, 환경설정 및 기타 관련 파일이 포함될 수 있습니다. 진행하기 전에 확인 내용을 검토하세요. 휴지통을 비우기 전까지는 항목을 복구할 수 있습니다.",
+    "Protected system apps and LaunchMe itself do not offer this action. Use": "보호된 시스템 앱과 LaunchMe 자체에는 이 작업이 제공되지 않습니다. 런처에서 아이콘만 제거하려면",
+    "if you only want to remove an icon from your launcher.": "을(를) 사용하세요.",
+    "Settings → Apps → Additional app sources": "Settings → Apps → Additional app sources",
+    "and add a folder containing applications. LaunchMe includes apps from that folder in its app catalog.": "을(를) 열고 응용 프로그램이 들어 있는 폴더를 추가하세요. LaunchMe는 해당 폴더의 앱을 앱 목록에 포함합니다.",
+    "Remove a folder from the list to stop using it as an additional source. This does not delete the folder or its apps. If an app is missing, check its installation location and whether it was hidden in the current Space.": "목록에서 폴더를 제거하면 더 이상 추가 소스로 사용되지 않습니다. 폴더나 그 안의 앱은 삭제되지 않습니다. 앱이 보이지 않으면 설치 위치와 현재 Space에서 숨겨졌는지 확인하세요.",
+    "Delete from Mac": "Mac에서 삭제",
+    "Right-click an eligible app and choose": "대상 앱을 마우스 오른쪽 버튼으로 클릭하고 다음을 선택하세요:"
   },
   "pageOverrides": {
     "pricing/index.html": {
