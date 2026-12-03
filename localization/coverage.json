@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 37,
+    "completeDraftPages": 39,
     "missingPages": {
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 20,
@@ -42,14 +42,6 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 29,
-        "totalUnits": 124
-      },
-      "help/direct/launcher/menus/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 134
-      },
       "help/direct/launcher/search/index.html": {
         "missingUnits": 42,
         "totalUnits": 144
@@ -63,15 +55,15 @@
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 49,
+        "missingUnits": 47,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 17,
+        "missingUnits": 16,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 45,
+        "missingUnits": 44,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
@@ -99,7 +91,7 @@
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 72,
+        "missingUnits": 71,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
@@ -587,7 +579,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 36,
+    "completeDraftPages": 38,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -633,14 +625,6 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 29,
-        "totalUnits": 124
-      },
-      "help/direct/launcher/menus/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 134
-      },
       "help/direct/launcher/search/index.html": {
         "missingUnits": 42,
         "totalUnits": 144
@@ -654,15 +638,15 @@
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 49,
+        "missingUnits": 47,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 17,
+        "missingUnits": 16,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 45,
+        "missingUnits": 44,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
@@ -690,7 +674,7 @@
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 72,
+        "missingUnits": 71,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
@@ -820,19 +804,11 @@
     }
   },
   "fr": {
-    "completeDraftPages": 46,
+    "completeDraftPages": 48,
     "missingPages": {
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 29,
-        "totalUnits": 124
-      },
-      "help/direct/launcher/menus/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
         "missingUnits": 42,
@@ -847,15 +823,15 @@
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 49,
+        "missingUnits": 47,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 17,
+        "missingUnits": 16,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 45,
+        "missingUnits": 44,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
@@ -883,7 +859,7 @@
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 72,
+        "missingUnits": 71,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
@@ -1226,7 +1202,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 42,
+    "completeDraftPages": 45,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 28,
@@ -1260,24 +1236,12 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 29,
-        "totalUnits": 124
-      },
-      "help/direct/launcher/menus/index.html": {
-        "missingUnits": 28,
-        "totalUnits": 134
-      },
-      "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 145
-      },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 10,
+        "missingUnits": 9,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 45,
+        "missingUnits": 44,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
@@ -1305,7 +1269,7 @@
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 72,
+        "missingUnits": 71,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
@@ -1805,7 +1769,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 36,
+    "completeDraftPages": 38,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 56,
@@ -1851,14 +1815,6 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 29,
-        "totalUnits": 124
-      },
-      "help/direct/launcher/menus/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 134
-      },
       "help/direct/launcher/search/index.html": {
         "missingUnits": 42,
         "totalUnits": 144
@@ -1872,15 +1828,15 @@
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 49,
+        "missingUnits": 47,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 17,
+        "missingUnits": 16,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 45,
+        "missingUnits": 44,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
@@ -1908,7 +1864,7 @@
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 72,
+        "missingUnits": 71,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
@@ -2179,7 +2135,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 45,
+    "completeDraftPages": 47,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
@@ -2188,14 +2144,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 29,
-        "totalUnits": 124
-      },
-      "help/direct/launcher/menus/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 134
       },
       "help/direct/launcher/search/index.html": {
         "missingUnits": 42,
@@ -2210,15 +2158,15 @@
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 49,
+        "missingUnits": 47,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 17,
+        "missingUnits": 16,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 45,
+        "missingUnits": 44,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
@@ -2246,7 +2194,7 @@
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 72,
+        "missingUnits": 71,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
@@ -2947,7 +2895,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 36,
+    "completeDraftPages": 38,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 59,
@@ -2993,14 +2941,6 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/launcher/getting-started/index.html": {
-        "missingUnits": 29,
-        "totalUnits": 124
-      },
-      "help/direct/launcher/menus/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 134
-      },
       "help/direct/launcher/search/index.html": {
         "missingUnits": 42,
         "totalUnits": 144
@@ -3014,15 +2954,15 @@
         "totalUnits": 125
       },
       "help/direct/launcher/spaces-and-themes/index.html": {
-        "missingUnits": 49,
+        "missingUnits": 47,
         "totalUnits": 145
       },
       "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 17,
+        "missingUnits": 16,
         "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
-        "missingUnits": 45,
+        "missingUnits": 44,
         "totalUnits": 169
       },
       "help/direct/launcher/window-behavior/index.html": {
@@ -3050,7 +2990,7 @@
         "totalUnits": 152
       },
       "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 72,
+        "missingUnits": 71,
         "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
