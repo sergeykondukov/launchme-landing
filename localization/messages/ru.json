@@ -3408,6 +3408,14 @@
     "Artwork → Vinyl": "Обложка → Vinyl",
     ", then enable": "затем включите",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "на панели управления. Обложка конверта становится поверхностью для текста, а презентация пластинки сохраняется.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Используйте элементы управления размером текста для удобства чтения. Этот переключатель относится к презентации Vinyl; выбор другого полноэкранного режима обложки использует собственный вид этого режима."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Используйте элементы управления размером текста для удобства чтения. Этот переключатель относится к презентации Vinyl; выбор другого полноэкранного режима обложки использует собственный вид этого режима.",
+    "Music Wallpaper — Music | LaunchMe Help": "Музыкальные обои — Музыка | Справка LaunchMe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Откройте **Настройки → Внешний вид → Музыкальные обои** в полноэкранном лаунчере. Когда играет музыка, LaunchMe автоматически показывает обложку альбома за лаунчером. Когда воспроизведение приостанавливается или останавливается, возвращаются выбранные вами обои.",
+    "Settings → Appearance → Music Wallpaper": "Настройки → Внешний вид → Музыкальные обои",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "в полноэкранном лаунчере. Когда играет музыка, LaunchMe автоматически показывает обложку альбома за лаунчером. Когда воспроизведение приостанавливается или останавливается, возвращаются выбранные вами обои.",
+    "Music Wallpaper requires": "Для музыкальных обоев требуется",
+    ". It affects the launcher background. The Dock's": ". Они влияют на фон лаунчера. Виджет",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "в Dock отдельно меняет обои рабочего стола macOS."
   }
 }

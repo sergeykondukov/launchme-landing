@@ -3194,7 +3194,15 @@
     "Artwork → Vinyl": "아트워크 → 바이닐",
     ", then enable": ", 그런 다음 컨트롤 막대에서 다음을 켜세요:",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "슬리브 아트워크가 가사 화면이 되고 레코드 연출은 그대로 유지됩니다.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "가독성을 위해 가사 텍스트 크기 컨트롤을 사용하세요. 이 토글은 바이닐 연출에 속하며, 다른 전체 화면 아트워크 모드를 선택하면 그 모드 고유의 보기가 사용됩니다."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "가독성을 위해 가사 텍스트 크기 컨트롤을 사용하세요. 이 토글은 바이닐 연출에 속하며, 다른 전체 화면 아트워크 모드를 선택하면 그 모드 고유의 보기가 사용됩니다.",
+    "Music Wallpaper — Music | LaunchMe Help": "음악 배경화면 — 음악 | LaunchMe 도움말",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "전체 화면 런처에서 **설정 → 모양 → 음악 배경화면**을 여세요. 음악이 재생되면 LaunchMe가 런처 뒤에 앨범 아트워크를 자동으로 표시합니다. 재생이 일시 정지되거나 멈추면 선택한 배경화면으로 돌아옵니다.",
+    "Settings → Appearance → Music Wallpaper": "설정 → 모양 → 음악 배경화면",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "을 전체 화면 런처에서 여세요. 음악이 재생되면 LaunchMe가 런처 뒤에 앨범 아트워크를 자동으로 표시합니다. 재생이 일시 정지되거나 멈추면 선택한 배경화면으로 돌아옵니다.",
+    "Music Wallpaper requires": "음악 배경화면에는 다음이 필요합니다:",
+    ". It affects the launcher background. The Dock's": ". 런처 배경에 영향을 줍니다. Dock의",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "위젯은 macOS 데스크탑 배경화면을 별도로 바꿉니다."
   },
   "pageOverrides": {
     "pricing/index.html": {

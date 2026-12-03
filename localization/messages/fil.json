@@ -3032,7 +3032,15 @@
     "Artwork → Vinyl": "Artwork → Vinyl",
     ", then enable": ", pagkatapos ay i-enable ang",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "sa control bar. Nagiging lyric surface ang sleeve artwork habang nananatili ang presentasyon ng record.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Gamitin ang mga lyric text-size control para sa mas madaling pagbasa. Bahagi ng Vinyl presentation ang toggle na ito; ang pagpili ng ibang full-screen artwork mode ay gumagamit ng sariling view ng mode na iyon."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Gamitin ang mga lyric text-size control para sa mas madaling pagbasa. Bahagi ng Vinyl presentation ang toggle na ito; ang pagpili ng ibang full-screen artwork mode ay gumagamit ng sariling view ng mode na iyon.",
+    "Music Wallpaper — Music | LaunchMe Help": "Music Wallpaper — Musika | LaunchMe Help",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Buksan ang **Settings → Appearance → Music Wallpaper** sa full-screen launcher. Kapag may tumutugtog na musika, awtomatikong ipinapakita ng LaunchMe ang album artwork sa likod ng launcher. Kapag na-pause o huminto ang playback, babalik ang napili mong wallpaper.",
+    "Settings → Appearance → Music Wallpaper": "Settings → Appearance → Music Wallpaper",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "sa full-screen launcher. Kapag may tumutugtog na musika, awtomatikong ipinapakita ng LaunchMe ang album artwork sa likod ng launcher. Kapag na-pause o huminto ang playback, babalik ang napili mong wallpaper.",
+    "Music Wallpaper requires": "Kailangan ng Music Wallpaper ang",
+    ". It affects the launcher background. The Dock's": ". Naaapektuhan nito ang background ng launcher. Hiwalay na binabago ng",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "widget ng Dock ang macOS desktop wallpaper."
   },
   "pageOverrides": {
     "pricing/index.html": {

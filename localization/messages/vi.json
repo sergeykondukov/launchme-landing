@@ -2982,7 +2982,15 @@
     "Artwork → Vinyl": "Ảnh bìa → Vinyl",
     ", then enable": ", rồi bật",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "trên thanh điều khiển. Ảnh bìa của bao đĩa trở thành bề mặt hiển thị lời, còn phần trình bày đĩa vẫn giữ nguyên.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Dùng các điều khiển cỡ chữ lời bài hát để dễ đọc. Nút bật tắt này thuộc về phần trình bày Vinyl; chọn chế độ ảnh bìa toàn màn hình khác sẽ dùng chế độ xem riêng của chế độ đó."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Dùng các điều khiển cỡ chữ lời bài hát để dễ đọc. Nút bật tắt này thuộc về phần trình bày Vinyl; chọn chế độ ảnh bìa toàn màn hình khác sẽ dùng chế độ xem riêng của chế độ đó.",
+    "Music Wallpaper — Music | LaunchMe Help": "Hình nền nhạc — Nhạc | Trợ giúp LaunchMe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Mở **Cài đặt → Giao diện → Hình nền nhạc** trong trình khởi chạy toàn màn hình. Khi nhạc phát, LaunchMe tự động hiển thị ảnh bìa album phía sau trình khởi chạy. Khi phát tạm dừng hoặc dừng, hình nền đã chọn của bạn quay lại.",
+    "Settings → Appearance → Music Wallpaper": "Cài đặt → Giao diện → Hình nền nhạc",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "trong trình khởi chạy toàn màn hình. Khi nhạc phát, LaunchMe tự động hiển thị ảnh bìa album phía sau trình khởi chạy. Khi phát tạm dừng hoặc dừng, hình nền đã chọn của bạn quay lại.",
+    "Music Wallpaper requires": "Hình nền nhạc yêu cầu",
+    ". It affects the launcher background. The Dock's": ". Nó ảnh hưởng đến nền của trình khởi chạy. Widget",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "của Dock thay đổi hình nền màn hình macOS một cách riêng biệt."
   },
   "pageOverrides": {
     "pricing/index.html": {

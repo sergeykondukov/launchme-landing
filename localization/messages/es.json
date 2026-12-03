@@ -3436,7 +3436,15 @@
     "Artwork → Vinyl": "Carátula → Vinilo",
     ", then enable": ", y activa",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "en la barra de controles. La carátula de la funda se convierte en la superficie de la letra mientras se mantiene la presentación del disco.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Usa los controles de tamaño del texto para leer mejor. Este interruptor pertenece a la presentación Vinilo; elegir otro modo de carátula a pantalla completa usa la vista de ese modo."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Usa los controles de tamaño del texto para leer mejor. Este interruptor pertenece a la presentación Vinilo; elegir otro modo de carátula a pantalla completa usa la vista de ese modo.",
+    "Music Wallpaper — Music | LaunchMe Help": "Fondo de música — Música | Ayuda de LaunchMe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Abre **Ajustes → Aspecto → Fondo de música** en el lanzador a pantalla completa. Cuando suena música, LaunchMe muestra automáticamente la carátula del álbum detrás del lanzador. Cuando la reproducción se pausa o se detiene, vuelve el fondo que elegiste.",
+    "Settings → Appearance → Music Wallpaper": "Ajustes → Aspecto → Fondo de música",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "en el lanzador a pantalla completa. Cuando suena música, LaunchMe muestra automáticamente la carátula del álbum detrás del lanzador. Cuando la reproducción se pausa o se detiene, vuelve el fondo que elegiste.",
+    "Music Wallpaper requires": "El fondo de música requiere",
+    ". It affects the launcher background. The Dock's": ". Afecta al fondo del lanzador. El widget",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "del Dock cambia por separado el fondo de escritorio de macOS."
   },
   "pageOverrides": {
     "pricing/index.html": {

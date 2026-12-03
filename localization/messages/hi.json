@@ -3035,7 +3035,15 @@
     "Artwork → Vinyl": "Artwork → Vinyl",
     ", then enable": "फिर कंट्रोल बार पर चालू करें",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "स्लीव आर्टवर्क बोल की सतह बन जाता है जबकि रिकॉर्ड प्रस्तुति बनी रहती है।",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "पढ़ने में आसानी के लिए बोल के टेक्स्ट-आकार नियंत्रण इस्तेमाल करें। यह टॉगल Vinyl प्रस्तुति का हिस्सा है; दूसरा फ़ुल-स्क्रीन आर्टवर्क मोड चुनने पर उस मोड का अपना व्यू इस्तेमाल होता है।"
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "पढ़ने में आसानी के लिए बोल के टेक्स्ट-आकार नियंत्रण इस्तेमाल करें। यह टॉगल Vinyl प्रस्तुति का हिस्सा है; दूसरा फ़ुल-स्क्रीन आर्टवर्क मोड चुनने पर उस मोड का अपना व्यू इस्तेमाल होता है।",
+    "Music Wallpaper — Music | LaunchMe Help": "म्यूज़िक वॉलपेपर — संगीत | LaunchMe सहायता",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "फ़ुल-स्क्रीन लॉन्चर में **Settings → Appearance → Music Wallpaper** खोलें। संगीत चलने पर LaunchMe लॉन्चर के पीछे अपने-आप एल्बम आर्टवर्क दिखाता है। प्लेबैक रुकने या बंद होने पर आपका चुना हुआ वॉलपेपर लौट आता है।",
+    "Settings → Appearance → Music Wallpaper": "Settings → Appearance → Music Wallpaper",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "फ़ुल-स्क्रीन लॉन्चर में। संगीत चलने पर LaunchMe लॉन्चर के पीछे अपने-आप एल्बम आर्टवर्क दिखाता है। प्लेबैक रुकने या बंद होने पर आपका चुना हुआ वॉलपेपर लौट आता है।",
+    "Music Wallpaper requires": "Music Wallpaper के लिए ज़रूरी है",
+    ". It affects the launcher background. The Dock's": "। यह लॉन्चर बैकग्राउंड को प्रभावित करता है। Dock का",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "विजेट macOS डेस्कटॉप वॉलपेपर को अलग से बदलता है।"
   },
   "pageOverrides": {
     "pricing/index.html": {

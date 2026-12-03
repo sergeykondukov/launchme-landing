@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 54,
+    "completeDraftPages": 55,
     "missingPages": {
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 20,
@@ -41,10 +41,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -161,7 +157,7 @@
     }
   },
   "es": {
-    "completeDraftPages": 62,
+    "completeDraftPages": 63,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 68,
@@ -170,10 +166,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -290,7 +282,7 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 59,
+    "completeDraftPages": 60,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 58,
@@ -311,10 +303,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -431,7 +419,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -476,10 +464,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -596,15 +580,11 @@
     }
   },
   "fr": {
-    "completeDraftPages": 63,
+    "completeDraftPages": 64,
     "missingPages": {
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -721,7 +701,7 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 56,
+    "completeDraftPages": 57,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 14,
@@ -754,10 +734,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -874,7 +850,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 56,
+    "completeDraftPages": 57,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 28,
@@ -907,10 +883,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -1027,7 +999,7 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -1072,10 +1044,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -1192,7 +1160,7 @@
     }
   },
   "ja": {
-    "completeDraftPages": 56,
+    "completeDraftPages": 57,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 9,
@@ -1225,10 +1193,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -1345,7 +1309,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 56,
@@ -1390,10 +1354,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -1510,7 +1470,7 @@
     }
   },
   "ru": {
-    "completeDraftPages": 61,
+    "completeDraftPages": 62,
     "missingPages": {
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 18,
@@ -1523,10 +1483,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -1643,7 +1599,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 62,
+    "completeDraftPages": 63,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
@@ -1652,10 +1608,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -1772,7 +1724,7 @@
     }
   },
   "vi": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -1817,10 +1769,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -1937,7 +1885,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 59,
+    "completeDraftPages": 60,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 15,
@@ -1958,10 +1906,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -2078,7 +2022,7 @@
     }
   },
   "uk": {
-    "completeDraftPages": 59,
+    "completeDraftPages": 60,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 64,
@@ -2099,10 +2043,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -2219,7 +2159,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 59,
@@ -2264,10 +2204,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,
@@ -2384,7 +2320,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 57,
@@ -2429,10 +2365,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/music-wallpaper/index.html": {
-        "missingUnits": 12,
-        "totalUnits": 103
       },
       "help/direct/music/playback-controls/index.html": {
         "missingUnits": 19,

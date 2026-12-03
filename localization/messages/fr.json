@@ -3503,7 +3503,15 @@
     "Artwork → Vinyl": "Pochette → Vinyle",
     ", then enable": ", puis activez",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "dans la barre de commandes. La pochette de la jaquette devient la surface des paroles, tandis que la présentation du disque reste.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Utilisez les commandes de taille du texte pour la lisibilité. Ce commutateur appartient à la présentation Vinyle ; choisir un autre mode de pochette plein écran utilise la vue propre à ce mode."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Utilisez les commandes de taille du texte pour la lisibilité. Ce commutateur appartient à la présentation Vinyle ; choisir un autre mode de pochette plein écran utilise la vue propre à ce mode.",
+    "Music Wallpaper — Music | LaunchMe Help": "Fond d’écran musical — Musique | Aide LaunchMe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Ouvrez **Réglages → Apparence → Fond d’écran musical** dans le lanceur plein écran. Lorsque la musique joue, LaunchMe affiche automatiquement la pochette de l’album derrière le lanceur. Lorsque la lecture est mise en pause ou s’arrête, votre fond d’écran sélectionné revient.",
+    "Settings → Appearance → Music Wallpaper": "Réglages → Apparence → Fond d’écran musical",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "dans le lanceur plein écran. Lorsque la musique joue, LaunchMe affiche automatiquement la pochette de l’album derrière le lanceur. Lorsque la lecture est mise en pause ou s’arrête, votre fond d’écran sélectionné revient.",
+    "Music Wallpaper requires": "Le fond d’écran musical nécessite",
+    ". It affects the launcher background. The Dock's": ". Il affecte l’arrière-plan du lanceur. Le widget",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "du Dock modifie séparément le fond d’écran du bureau macOS."
   },
   "pageOverrides": {
     "pricing/index.html": {

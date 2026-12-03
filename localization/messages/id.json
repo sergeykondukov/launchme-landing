@@ -3341,7 +3341,15 @@
     "Artwork → Vinyl": "Sampul → Vinyl",
     ", then enable": ", lalu aktifkan",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "pada bilah kontrol. Sampul sleeve menjadi permukaan lirik sementara penyajian piringan tetap ada.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Gunakan kontrol ukuran teks lirik agar mudah dibaca. Sakelar ini milik penyajian Vinyl; memilih mode sampul layar penuh lain memakai tampilan mode tersebut."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Gunakan kontrol ukuran teks lirik agar mudah dibaca. Sakelar ini milik penyajian Vinyl; memilih mode sampul layar penuh lain memakai tampilan mode tersebut.",
+    "Music Wallpaper — Music | LaunchMe Help": "Wallpaper Musik — Musik | Bantuan LaunchMe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Buka **Pengaturan → Tampilan → Wallpaper Musik** di peluncur layar penuh. Saat musik diputar, LaunchMe menampilkan sampul album secara otomatis di belakang peluncur. Saat pemutaran dijeda atau berhenti, wallpaper pilihan Anda kembali.",
+    "Settings → Appearance → Music Wallpaper": "Pengaturan → Tampilan → Wallpaper Musik",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "di peluncur layar penuh. Saat musik diputar, LaunchMe menampilkan sampul album secara otomatis di belakang peluncur. Saat pemutaran dijeda atau berhenti, wallpaper pilihan Anda kembali.",
+    "Music Wallpaper requires": "Wallpaper Musik memerlukan",
+    ". It affects the launcher background. The Dock's": ". Ini memengaruhi latar peluncur. Widget",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "di Dock mengubah wallpaper desktop macOS secara terpisah."
   },
   "pageOverrides": {
     "pricing/index.html": {

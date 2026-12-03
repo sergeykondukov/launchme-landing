@@ -3294,7 +3294,15 @@
     "Artwork → Vinyl": "Обкладинка → Vinyl",
     ", then enable": ", а потім увімкніть",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "на панелі керування. Обкладинка конверта стає поверхнею для тексту, а подання платівки залишається.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Скористайтеся елементами керування розміром тексту для зручності читання. Цей перемикач належить до подання Vinyl; вибір іншого повноекранного режиму обкладинки використовує власний вигляд цього режиму."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Скористайтеся елементами керування розміром тексту для зручності читання. Цей перемикач належить до подання Vinyl; вибір іншого повноекранного режиму обкладинки використовує власний вигляд цього режиму.",
+    "Music Wallpaper — Music | LaunchMe Help": "Музичні шпалери — Музика | Довідка LaunchMe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Відкрийте **Налаштування → Вигляд → Музичні шпалери** у повноекранному лаунчері. Коли грає музика, LaunchMe автоматично показує обкладинку альбому за лаунчером. Коли відтворення призупиняється або зупиняється, повертаються вибрані вами шпалери.",
+    "Settings → Appearance → Music Wallpaper": "Налаштування → Вигляд → Музичні шпалери",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "у повноекранному лаунчері. Коли грає музика, LaunchMe автоматично показує обкладинку альбому за лаунчером. Коли відтворення призупиняється або зупиняється, повертаються вибрані вами шпалери.",
+    "Music Wallpaper requires": "Музичні шпалери потребують",
+    ". It affects the launcher background. The Dock's": ". Вони впливають на тло лаунчера. Віджет",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "у Dock окремо змінює шпалери робочого столу macOS."
   },
   "pageOverrides": {
     "pricing/index.html": {

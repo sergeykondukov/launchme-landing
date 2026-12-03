@@ -3431,7 +3431,15 @@
     "Artwork → Vinyl": "Copertina → Vinile",
     ", then enable": ", poi abilita",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "nella barra di controllo. La copertina della custodia diventa la superficie dei testi mentre la presentazione del disco resta.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Usa i controlli della dimensione del testo per la leggibilità. Questo interruttore appartiene alla presentazione Vinile; scegliere un’altra modalità di copertina a schermo intero usa la vista propria di quella modalità."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Usa i controlli della dimensione del testo per la leggibilità. Questo interruttore appartiene alla presentazione Vinile; scegliere un’altra modalità di copertina a schermo intero usa la vista propria di quella modalità.",
+    "Music Wallpaper — Music | LaunchMe Help": "Sfondo musicale — Musica | Aiuto LaunchMe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Apri **Impostazioni → Aspetto → Sfondo musicale** nel launcher a schermo intero. Quando la musica è in riproduzione, LaunchMe mostra automaticamente la copertina dell’album dietro il launcher. Quando la riproduzione si ferma o va in pausa, torna lo sfondo che hai selezionato.",
+    "Settings → Appearance → Music Wallpaper": "Impostazioni → Aspetto → Sfondo musicale",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "nel launcher a schermo intero. Quando la musica è in riproduzione, LaunchMe mostra automaticamente la copertina dell’album dietro il launcher. Quando la riproduzione si ferma o va in pausa, torna lo sfondo che hai selezionato.",
+    "Music Wallpaper requires": "Lo sfondo musicale richiede",
+    ". It affects the launcher background. The Dock's": ". Riguarda lo sfondo del launcher. Il widget",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "del Dock cambia separatamente lo sfondo della scrivania di macOS."
   },
   "pageOverrides": {
     "pricing/index.html": {

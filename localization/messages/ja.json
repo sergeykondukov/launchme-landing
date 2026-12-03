@@ -3213,7 +3213,15 @@
     "Artwork → Vinyl": "アートワーク → バイナル",
     ", then enable": "を選び、コントロールバーで次をオンにします:",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "スリーブのアートワークが歌詞の表示面になり、レコードの演出はそのまま残ります。",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "読みやすさのために、歌詞のテキストサイズコントロールを使います。このトグルはバイナルの演出に属します。別のフルスクリーンアートワークモードを選ぶと、そのモード独自の表示が使われます。"
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "読みやすさのために、歌詞のテキストサイズコントロールを使います。このトグルはバイナルの演出に属します。別のフルスクリーンアートワークモードを選ぶと、そのモード独自の表示が使われます。",
+    "Music Wallpaper — Music | LaunchMe Help": "ミュージック壁紙 — ミュージック | LaunchMe ヘルプ",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "フルスクリーンランチャーで **設定 → 外観 → ミュージック壁紙** を開きます。音楽が再生されると、LaunchMe はランチャーの背面にアルバムのアートワークを自動で表示します。再生が一時停止または停止すると、選択した壁紙に戻ります。",
+    "Settings → Appearance → Music Wallpaper": "設定 → 外観 → ミュージック壁紙",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "をフルスクリーンランチャーで開きます。音楽が再生されると、LaunchMe はランチャーの背面にアルバムのアートワークを自動で表示します。再生が一時停止または停止すると、選択した壁紙に戻ります。",
+    "Music Wallpaper requires": "ミュージック壁紙には次が必要です:",
+    ". It affects the launcher background. The Dock's": "。ランチャーの背景に影響します。Dock の",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "ウィジェットは、macOS のデスクトップ壁紙を別に変更します。"
   },
   "pageOverrides": {
     "pricing/index.html": {

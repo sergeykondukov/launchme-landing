@@ -3034,7 +3034,15 @@
     "Artwork → Vinyl": "Okładka → Vinyl",
     ", then enable": ", a następnie włącz",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "na pasku sterowania. Okładka koperty staje się powierzchnią tekstu, a prezentacja płyty pozostaje.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Użyj elementów sterowania rozmiarem tekstu, aby poprawić czytelność. Ten przełącznik należy do prezentacji Vinyl; wybór innego pełnoekranowego trybu okładki używa własnego widoku tego trybu."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Użyj elementów sterowania rozmiarem tekstu, aby poprawić czytelność. Ten przełącznik należy do prezentacji Vinyl; wybór innego pełnoekranowego trybu okładki używa własnego widoku tego trybu.",
+    "Music Wallpaper — Music | LaunchMe Help": "Tapeta muzyczna — Muzyka | Pomoc LaunchMe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Otwórz **Ustawienia → Wygląd → Tapeta muzyczna** w pełnoekranowym launcherze. Gdy gra muzyka, LaunchMe automatycznie pokazuje okładkę albumu za launcherem. Gdy odtwarzanie jest wstrzymane lub zatrzymane, wraca wybrana tapeta.",
+    "Settings → Appearance → Music Wallpaper": "Ustawienia → Wygląd → Tapeta muzyczna",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "w pełnoekranowym launcherze. Gdy gra muzyka, LaunchMe automatycznie pokazuje okładkę albumu za launcherem. Gdy odtwarzanie jest wstrzymane lub zatrzymane, wraca wybrana tapeta.",
+    "Music Wallpaper requires": "Tapeta muzyczna wymaga",
+    ". It affects the launcher background. The Dock's": ". Wpływa na tło launchera. Widżet",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "w Docku osobno zmienia tapetę pulpitu macOS."
   },
   "pageOverrides": {
     "pricing/index.html": {

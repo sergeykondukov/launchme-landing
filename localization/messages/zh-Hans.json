@@ -2981,7 +2981,15 @@
     "Artwork → Vinyl": "封面 → 黑胶",
     ", then enable": "，然后在控制栏上开启",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "。唱片外套的封面会变成歌词界面，同时保留唱片的呈现。",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "使用歌词文字大小控件以提升可读性。此开关属于黑胶呈现；选择其他全屏封面模式会使用该模式自己的视图。"
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "使用歌词文字大小控件以提升可读性。此开关属于黑胶呈现；选择其他全屏封面模式会使用该模式自己的视图。",
+    "Music Wallpaper — Music | LaunchMe Help": "音乐壁纸 — 音乐 | LaunchMe 帮助",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "在全屏启动台中打开**设置 → 外观 → 音乐壁纸**。音乐播放时，LaunchMe 会在启动台后方自动显示专辑封面。播放暂停或停止后，会恢复你所选的壁纸。",
+    "Settings → Appearance → Music Wallpaper": "设置 → 外观 → 音乐壁纸",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "，在全屏启动台中。音乐播放时，LaunchMe 会在启动台后方自动显示专辑封面。播放暂停或停止后，会恢复你所选的壁纸。",
+    "Music Wallpaper requires": "音乐壁纸需要",
+    ". It affects the launcher background. The Dock's": "。它影响启动台背景。Dock 的",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "小组件则另外更改 macOS 桌面壁纸。"
   },
   "pageOverrides": {
     "pricing/index.html": {

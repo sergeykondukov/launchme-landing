@@ -3124,7 +3124,15 @@
     "Artwork → Vinyl": "Cover → Vinyl",
     ", then enable": ", dann aktiviere",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "in der Steuerleiste. Das Hüllen-Cover wird zur Textfläche, während die Plattendarstellung erhalten bleibt.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Nutze die Textgrößen-Steuerung für bessere Lesbarkeit. Dieser Schalter gehört zur Vinyl-Darstellung; ein anderer Vollbild-Cover-Modus nutzt seine eigene Ansicht."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Nutze die Textgrößen-Steuerung für bessere Lesbarkeit. Dieser Schalter gehört zur Vinyl-Darstellung; ein anderer Vollbild-Cover-Modus nutzt seine eigene Ansicht.",
+    "Music Wallpaper — Music | LaunchMe Help": "Musik-Hintergrund — Musik | LaunchMe Hilfe",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Öffne **Einstellungen → Darstellung → Musik-Hintergrund** im Vollbild-Launcher. Wenn Musik läuft, zeigt LaunchMe automatisch das Albumcover hinter dem Launcher. Wird die Wiedergabe pausiert oder beendet, kehrt dein gewählter Hintergrund zurück.",
+    "Settings → Appearance → Music Wallpaper": "Einstellungen → Darstellung → Musik-Hintergrund",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "im Vollbild-Launcher. Wenn Musik läuft, zeigt LaunchMe automatisch das Albumcover hinter dem Launcher. Wird die Wiedergabe pausiert oder beendet, kehrt dein gewählter Hintergrund zurück.",
+    "Music Wallpaper requires": "Der Musik-Hintergrund erfordert",
+    ". It affects the launcher background. The Dock's": ". Er betrifft den Launcher-Hintergrund. Das Widget",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "des Docks ändert den macOS-Schreibtischhintergrund separat."
   },
   "pageOverrides": {
     "pricing/index.html": {

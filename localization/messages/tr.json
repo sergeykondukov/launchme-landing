@@ -2983,7 +2983,15 @@
     "Artwork → Vinyl": "Kapak → Vinil",
     ", then enable": ", ardından kontrol çubuğunda şunu etkinleştirin:",
     "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": ". Kılıf kapağı söz yüzeyi olurken plak sunumu korunur.",
-    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Okunabilirlik için söz metni boyutu kontrollerini kullanın. Bu anahtar Vinil sunumuna aittir; farklı bir tam ekran kapak modu seçmek o modun kendi görünümünü kullanır."
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Okunabilirlik için söz metni boyutu kontrollerini kullanın. Bu anahtar Vinil sunumuna aittir; farklı bir tam ekran kapak modu seçmek o modun kendi görünümünü kullanır.",
+    "Music Wallpaper — Music | LaunchMe Help": "Müzik Duvar Kâğıdı — Müzik | LaunchMe Yardım",
+    "Open **Settings → Appearance → Music Wallpaper** in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "Tam ekran başlatıcıda **Ayarlar → Görünüm → Müzik Duvar Kâğıdı**'nı açın. Müzik çalarken LaunchMe, başlatıcının arkasında otomatik olarak albüm kapağını gösterir. Çalma duraklatıldığında veya durduğunda seçtiğiniz duvar kâğıdı geri gelir.",
+    "Settings → Appearance → Music Wallpaper": "Ayarlar → Görünüm → Müzik Duvar Kâğıdı",
+    "in the full-screen launcher. When music plays, LaunchMe shows automatic album artwork behind the launcher. When playback pauses or stops, your selected wallpaper returns.": "tam ekran başlatıcıda. Müzik çalarken LaunchMe, başlatıcının arkasında otomatik olarak albüm kapağını gösterir. Çalma duraklatıldığında veya durduğunda seçtiğiniz duvar kâğıdı geri gelir.",
+    "Music Wallpaper requires": "Müzik Duvar Kâğıdı şunu gerektirir:",
+    ". It affects the launcher background. The Dock's": ". Başlatıcı arka planını etkiler. Dock'un",
+    "Glowing": "Glowing",
+    "widget changes the macOS desktop wallpaper separately.": "widget'ı ise macOS masaüstü duvar kâğıdını ayrı olarak değiştirir."
   },
   "pageOverrides": {
     "pricing/index.html": {
