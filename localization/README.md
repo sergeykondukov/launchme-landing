@@ -1,7 +1,8 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. Ninety-four complete page translations are available for local review
-(Support, Pricing, Press Assets, Music and Spaces Themes in all 17 target locales, plus the Russian, German and French home pages and Russian, German and French Dock/Notch pages); no translations are published.
+This is an **incomplete Phase 1**, isolated from production. **90 of 93 pages are translated as local drafts in each of the 17 target locales**
+(1,530 complete page translations). The three remaining pages (Privacy Policy, Terms, Refunds) deliberately stay English-only by owner decision, with no translated URLs;
+no translations are published and all preview output is noindex.
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -64,8 +65,8 @@ Published pages require all checks explicitly true:
 
 Source changes invalidate publication by hash. Missing/extra/empty units, invalid Unicode
 replacement characters and changed named interpolation and printf tokens fail publication. Drafts do not
-get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **94 / 1,581 complete draft target
-page translations; 0 published** (93 pages × 17 additional locales). No native linguistic review performed.
+get URLs, switcher entries, hreflang or sitemap entries. Current coverage: **1,530 / 1,581 complete draft target
+page translations; 0 published** (93 pages × 17 additional locales; the 51 missing are the three legal pages, kept in English by decision). No native linguistic review performed.
 English remains the fallback through existing URLs, never through fake translated pages.
 
 Add a page: create it through the existing English generators with its real canonical, run
@@ -113,6 +114,42 @@ stale source, review gates, draft exclusion, source offset accuracy and script e
    after existing generators, stage without indexing, review and approve production release.
 7. Extend sales regression testing to sandbox checkout and app callbacks in an authorized
    configured environment. Do not change checkout locale/currency or region from site language.
+
+## Translating pages in bulk
+
+Day-to-day translation uses plain dictionaries (`messages/<locale>.json`, English string -> translation), shared between pages:
+
+```sh
+python3 scripts/localization/page_batch.py dump <page-prefix>          # untranslated strings, numbered once for all locales
+python3 scripts/localization/page_batch.py merge <page-prefix> <json>   # {"de": {"1": "..."}, ...}; adds only absent messages
+python3 scripts/localization/missing.py                                # what is still missing
+python3 scripts/localization/prepare.py                                # rebuild coverage.json
+```
+
+`merge` validates placeholders and empty values and never overwrites an existing translation. Source strings are split around
+inline code/labels; a translation must keep the same number of fragments as the source, otherwise later fragments shift.
+Product and feature names (LaunchMe, Spaces, Workflows, Clipboard, Hot Corners, ...) stay in English.
+**The preview builds once at start-up: restart `localization:review` (port 3001) after adding translations.**
+
+## Blog comparison table
+
+`js/comparison-table.js` renders the feature table from `blog/data/comparison-data.json` using absolute paths, so it also works under
+`/<locale>/blog/`. On non-English pages it reads `blog/data/comparison-i18n.json` (caption, header, Yes/PAID labels and the
+translated feature names for each locale, keyed by `<html lang>`) and falls back to English for missing keys.
+Adding a feature row or locale means updating that file. English pages behave exactly as before.
+
+## Analytics by language
+
+- `content_language` is attached to the existing GA4 `config` call in each localized copy of `cookie-consent.js` (only after consent, as before).
+  Language stays a separate dimension from country and currency, which GA derives itself.
+- `language_switch` (`previous_language`, `target_language`) fires on manual switcher clicks when `gtag` exists.
+- `locale_suggestion_shown` / `locale_suggestion_accepted` are **not implemented**; no suggestion banner exists yet.
+- Register `content_language` as a GA4 custom dimension to report by it. No purchase or checkout tracking was changed.
+
+## Checkout
+
+`/paddle/` and `/account/` are protected: they are never localized, stay English and keep working as today (the app opens them; no website page links to them).
+Checkout language, currency and region are not derived from the site language.
 
 ## Official references consulted
 

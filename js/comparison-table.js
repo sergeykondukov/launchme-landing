@@ -12,7 +12,10 @@
   const CAPTION_STYLE = 'text-align:left;font-size:18px;font-weight:700;padding:16px 18px;background:rgba(255,255,255,0.04);color:#e6f1fa;border-bottom:1px solid rgba(255,255,255,0.12);';
   const WRAPPER_STYLE = 'margin:32px 0;width:100%;overflow-x:auto;';
 
-  function renderTable(container, data, competitor) {
+  function renderTable(container, data, competitor, tr) {
+    tr = tr || {};
+    var names = tr.names || {};
+    var capTpl = tr.caption || 'Features comparison LaunchMe vs {name}';
     if (!data || !data.features || !data.competitors || !competitor) return;
     const comp = data.competitors[competitor];
     if (!comp) return;
@@ -23,13 +26,19 @@
     const last = features.length - 1;
 
     let html = '<div class="blog-comparison-table-wrap" style="' + WRAPPER_STYLE + '">';
-    html += '<table class="blog-comparison-table" aria-label="Features comparison LaunchMe vs ' + escapeHtml(competitorName) + '" style="' + TABLE_STYLE + '">';
-    html += '<caption style="' + CAPTION_STYLE + '">Features comparison LaunchMe vs ' + escapeHtml(competitorName) + '</caption>';
+    html += '<table class="blog-comparison-table" aria-label="' + escapeHtml(capTpl.replace('{name}', competitorName)) + '" style="' + TABLE_STYLE + '">';
+    html += '<caption style="' + CAPTION_STYLE + '">' + escapeHtml(capTpl.replace('{name}', competitorName)) + '</caption>';
     html += '<thead><tr>';
-    html += '<th scope="col" style="' + TH_STYLE + 'text-align:left;">Features</th>';
+    html += '<th scope="col" style="' + TH_STYLE + 'text-align:left;">' + escapeHtml(tr.features || 'Features') + '</th>';
     html += '<th scope="col" style="' + TH_STYLE + 'text-align:center;">LaunchMe</th>';
     html += '<th scope="col" style="' + TH_STYLE + 'text-align:center;">' + escapeHtml(competitorName) + '</th>';
     html += '</tr></thead><tbody>';
+
+    function label(v) {
+      if (v === 'Yes' && tr.yes) return tr.yes;
+      if (v === 'PAID' && tr.paid) return tr.paid;
+      return v;
+    }
 
     features.forEach(function (row, i) {
       const feature = row[0];
@@ -38,9 +47,9 @@
       const rowStyle = i === last ? CELL_LAST_STYLE : CELL_STYLE;
       const tdCenter = rowStyle + CELL_CENTER;
       html += '<tr>';
-      html += '<td style="' + rowStyle + '">' + escapeHtml(feature) + '</td>';
-      html += '<td style="' + tdCenter + '">' + escapeHtml(launchMe) + '</td>';
-      html += '<td style="' + tdCenter + '">' + escapeHtml(compVal) + '</td>';
+      html += '<td style="' + rowStyle + '">' + escapeHtml(names[feature] || feature) + '</td>';
+      html += '<td style="' + tdCenter + '">' + escapeHtml(label(launchMe)) + '</td>';
+      html += '<td style="' + tdCenter + '">' + escapeHtml(label(compVal)) + '</td>';
       html += '</tr>';
     });
 
@@ -59,13 +68,21 @@
     if (containers.length === 0) return;
 
     var firstEl = document.querySelector('[data-comparison-table]');
-    var dataPath = (firstEl && firstEl.getAttribute('data-source')) || 'data/comparison-data.json';
-    fetch(dataPath)
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
+    var dataPath = (firstEl && firstEl.getAttribute('data-source')) || '/blog/data/comparison-data.json';
+    var lang = document.documentElement.getAttribute('lang') || 'en';
+    var isEnglish = lang.toLowerCase().split('-')[0] === 'en';
+    var loadData = fetch(dataPath).then(function (r) { return r.json(); });
+    var loadStrings = isEnglish
+      ? Promise.resolve({})
+      : fetch('/blog/data/comparison-i18n.json')
+          .then(function (r) { return r.json(); })
+          .then(function (all) { return all[lang] || {}; })
+          .catch(function () { return {}; });
+    Promise.all([loadData, loadStrings])
+      .then(function (res) {
         containers.forEach(function (el) {
           const competitor = el.getAttribute('data-competitor');
-          if (competitor) renderTable(el, data, competitor);
+          if (competitor) renderTable(el, res[0], competitor, res[1]);
         });
       })
       .catch(function () {});
