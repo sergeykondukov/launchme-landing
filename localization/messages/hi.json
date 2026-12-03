@@ -2736,7 +2736,18 @@
     "uses the new Space immediately;": "नए Space को तुरंत इस्तेमाल करता है;",
     "Later": "Later",
     "keeps your current one.": "आपका मौजूदा Space रखता है।",
-    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "ऐप के नए संस्करण से बनी थीम के लिए अपडेट ज़रूरी हो सकता है। अगर फ़ाइल क्षतिग्रस्त है या समर्थित थीम नहीं है, तो नई प्रति लें। Notch डिज़ाइन इम्पोर्ट करने से हर Space के लिए अलग Notch लेआउट चालू हो सकते हैं; फिर एक साझा लेआउट चाहिए तो इसे Notch सेटिंग्स में बदलें।"
+    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "ऐप के नए संस्करण से बनी थीम के लिए अपडेट ज़रूरी हो सकता है। अगर फ़ाइल क्षतिग्रस्त है या समर्थित थीम नहीं है, तो नई प्रति लें। Notch डिज़ाइन इम्पोर्ट करने से हर Space के लिए अलग Notch लेआउट चालू हो सकते हैं; फिर एक साझा लेआउट चाहिए तो इसे Notch सेटिंग्स में बदलें।",
+    "Troubleshooting — Full Screen Launcher | LaunchMe Help": "समस्या निवारण — फ़ुल स्क्रीन लॉन्चर | LaunchMe सहायता",
+    "#### Grid tools are missing": "#### ग्रिड टूल गायब हैं",
+    "Turn on": "चालू करें",
+    ". Categories-only view does not show the grid's folder, sorting, and widget tools.": "केवल-कैटेगरी व्यू में ग्रिड के फ़ोल्डर, छँटाई और विजेट टूल नहीं दिखते।",
+    "A paid feature is locked": "कोई सशुल्क सुविधा लॉक है",
+    "Check the plan shown in Account, use": "Account में दिखाया गया प्लान जाँचें, इस्तेमाल करें",
+    ", and confirm that this Mac has an active slot. Sign in to the account used for the purchase.": "और पुष्टि करें कि इस Mac का एक सक्रिय स्लॉट है। जिस खाते से ख़रीदारी की थी उसमें साइन इन करें।",
+    "Clipboard cannot read a file": "क्लिपबोर्ड फ़ाइल नहीं पढ़ पा रहा",
+    "Grant access to the containing folder. For screenshots, also check the selected screenshot destination. Granting Full Disk Access for Focus does not replace these folder grants.": "उस फ़ाइल वाले फ़ोल्डर की पहुँच दें। स्क्रीनशॉट के लिए चुना गया स्क्रीनशॉट स्थान भी जाँचें। Focus को Full Disk Access देना इन फ़ोल्डर अनुमतियों की जगह नहीं लेता।",
+    "A layout or theme cannot be restored": "लेआउट या थीम बहाल नहीं हो पा रही",
+    "Launchpad restoration needs a readable old database. Theme import needs a supported, intact theme file and an app version new enough to read it. The error message tells you which condition to address.": "Launchpad बहाली के लिए पढ़ने योग्य पुराना डेटाबेस चाहिए। थीम इम्पोर्ट के लिए समर्थित, सही-सलामत थीम फ़ाइल और उसे पढ़ने लायक नया ऐप संस्करण चाहिए। त्रुटि संदेश बताता है कि किस स्थिति को ठीक करना है।"
   },
   "pageOverrides": {
     "pricing/index.html": {

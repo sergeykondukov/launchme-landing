@@ -3000,7 +3000,18 @@
     "Go to image 13": "Ir para a imagem 13",
     "14 of 14": "14 de 14",
     "Go to image 14": "Ir para a imagem 14",
-    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Depois de instalado, o tema aparece em Spaces e pode ser editado normalmente. Um tema criado com uma versão mais recente do app pode exigir atualização. Se o arquivo estiver danificado ou não for um tema compatível, obtenha uma cópia nova. Importar um design de notch pode ativar layouts de notch por Space; altere isso nas configurações do Notch se quiser voltar a um layout único."
+    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Depois de instalado, o tema aparece em Spaces e pode ser editado normalmente. Um tema criado com uma versão mais recente do app pode exigir atualização. Se o arquivo estiver danificado ou não for um tema compatível, obtenha uma cópia nova. Importar um design de notch pode ativar layouts de notch por Space; altere isso nas configurações do Notch se quiser voltar a um layout único.",
+    "Troubleshooting — Full Screen Launcher | LaunchMe Help": "Solução de problemas — Launcher em tela cheia | Ajuda do LaunchMe",
+    "#### Grid tools are missing": "#### As ferramentas da grade não aparecem",
+    "Turn on": "Ative",
+    ". Categories-only view does not show the grid's folder, sorting, and widget tools.": "A visualização somente de categorias não mostra as ferramentas de pasta, ordenação e widget da grade.",
+    "A paid feature is locked": "Um recurso pago está bloqueado",
+    "Check the plan shown in Account, use": "Verifique o plano mostrado em Conta, use",
+    ", and confirm that this Mac has an active slot. Sign in to the account used for the purchase.": "e confirme que este Mac tem um slot ativo. Entre na conta usada na compra.",
+    "Clipboard cannot read a file": "A Área de Transferência não consegue ler um arquivo",
+    "Grant access to the containing folder. For screenshots, also check the selected screenshot destination. Granting Full Disk Access for Focus does not replace these folder grants.": "Conceda acesso à pasta que contém o arquivo. Para capturas de tela, verifique também o destino selecionado. Conceder Acesso Total ao Disco para o Focus não substitui essas permissões de pasta.",
+    "A layout or theme cannot be restored": "Não é possível restaurar um layout ou tema",
+    "Launchpad restoration needs a readable old database. Theme import needs a supported, intact theme file and an app version new enough to read it. The error message tells you which condition to address.": "Restaurar o Launchpad exige um banco de dados antigo legível. Importar um tema exige um arquivo de tema compatível e intacto e uma versão do app nova o bastante para lê-lo. A mensagem de erro indica qual condição resolver."
   },
   "pageOverrides": {
     "pricing/index.html": {

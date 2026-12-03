@@ -3042,7 +3042,18 @@
     "uses the new Space immediately;": "langsung memakai Space baru;",
     "Later": "Nanti",
     "keeps your current one.": "mempertahankan yang sekarang.",
-    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Tema yang dibuat dengan versi app yang lebih baru mungkin memerlukan pembaruan. Jika file rusak atau bukan tema yang didukung, dapatkan salinan baru. Mengimpor desain notch dapat mengaktifkan tata letak notch per-Space; ubah di pengaturan Notch jika Anda ingin satu tata letak bersama lagi."
+    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Tema yang dibuat dengan versi app yang lebih baru mungkin memerlukan pembaruan. Jika file rusak atau bukan tema yang didukung, dapatkan salinan baru. Mengimpor desain notch dapat mengaktifkan tata letak notch per-Space; ubah di pengaturan Notch jika Anda ingin satu tata letak bersama lagi.",
+    "Troubleshooting — Full Screen Launcher | LaunchMe Help": "Pemecahan masalah — Peluncur Layar Penuh | Bantuan LaunchMe",
+    "#### Grid tools are missing": "#### Alat grid tidak muncul",
+    "Turn on": "Aktifkan",
+    ". Categories-only view does not show the grid's folder, sorting, and widget tools.": "Tampilan khusus kategori tidak menampilkan alat folder, pengurutan, dan widget milik grid.",
+    "A paid feature is locked": "Fitur berbayar terkunci",
+    "Check the plan shown in Account, use": "Periksa paket yang ditampilkan di Akun, gunakan",
+    ", and confirm that this Mac has an active slot. Sign in to the account used for the purchase.": "dan pastikan Mac ini memiliki slot aktif. Masuk ke akun yang dipakai untuk pembelian.",
+    "Clipboard cannot read a file": "Clipboard tidak dapat membaca file",
+    "Grant access to the containing folder. For screenshots, also check the selected screenshot destination. Granting Full Disk Access for Focus does not replace these folder grants.": "Berikan akses ke folder yang memuatnya. Untuk tangkapan layar, periksa juga tujuan tangkapan layar yang dipilih. Memberi Akses Disk Penuh untuk Focus tidak menggantikan izin folder ini.",
+    "A layout or theme cannot be restored": "Tata letak atau tema tidak dapat dipulihkan",
+    "Launchpad restoration needs a readable old database. Theme import needs a supported, intact theme file and an app version new enough to read it. The error message tells you which condition to address.": "Pemulihan Launchpad memerlukan basis data lama yang dapat dibaca. Impor tema memerlukan file tema yang didukung dan utuh serta versi app yang cukup baru untuk membacanya. Pesan kesalahan menunjukkan kondisi mana yang perlu diatasi."
   },
   "pageOverrides": {
     "pricing/index.html": {

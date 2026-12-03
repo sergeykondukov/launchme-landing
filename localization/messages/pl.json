@@ -2735,7 +2735,18 @@
     "uses the new Space immediately;": "od razu używa nowego Space;",
     "Later": "Później",
     "keeps your current one.": "zachowuje bieżący.",
-    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Motyw utworzony w nowszej wersji aplikacji może wymagać aktualizacji. Jeśli plik jest uszkodzony lub nie jest obsługiwanym motywem, pobierz nową kopię. Zaimportowanie projektu notcha może włączyć układy notcha dla poszczególnych Spaces; zmień to w ustawieniach Notch, jeśli chcesz znów mieć jeden wspólny układ."
+    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Motyw utworzony w nowszej wersji aplikacji może wymagać aktualizacji. Jeśli plik jest uszkodzony lub nie jest obsługiwanym motywem, pobierz nową kopię. Zaimportowanie projektu notcha może włączyć układy notcha dla poszczególnych Spaces; zmień to w ustawieniach Notch, jeśli chcesz znów mieć jeden wspólny układ.",
+    "Troubleshooting — Full Screen Launcher | LaunchMe Help": "Rozwiązywanie problemów — Launcher pełnoekranowy | Pomoc LaunchMe",
+    "#### Grid tools are missing": "#### Brakuje narzędzi siatki",
+    "Turn on": "Włącz",
+    ". Categories-only view does not show the grid's folder, sorting, and widget tools.": "Widok tylko z kategoriami nie pokazuje narzędzi siatki do folderów, sortowania i widżetów.",
+    "A paid feature is locked": "Płatna funkcja jest zablokowana",
+    "Check the plan shown in Account, use": "Sprawdź plan wyświetlany w sekcji Konto, użyj",
+    ", and confirm that this Mac has an active slot. Sign in to the account used for the purchase.": "i upewnij się, że ten Mac ma aktywny slot. Zaloguj się na konto użyte do zakupu.",
+    "Clipboard cannot read a file": "Schowek nie może odczytać pliku",
+    "Grant access to the containing folder. For screenshots, also check the selected screenshot destination. Granting Full Disk Access for Focus does not replace these folder grants.": "Przyznaj dostęp do folderu, który go zawiera. W przypadku zrzutów ekranu sprawdź też wybrany folder docelowy. Przyznanie Focus pełnego dostępu do dysku nie zastępuje tych uprawnień do folderów.",
+    "A layout or theme cannot be restored": "Nie można przywrócić układu lub motywu",
+    "Launchpad restoration needs a readable old database. Theme import needs a supported, intact theme file and an app version new enough to read it. The error message tells you which condition to address.": "Przywrócenie Launchpada wymaga czytelnej starej bazy danych. Import motywu wymaga obsługiwanego, nieuszkodzonego pliku motywu i wystarczająco nowej wersji aplikacji. Komunikat o błędzie wskazuje, który warunek należy spełnić."
   },
   "pageOverrides": {
     "pricing/index.html": {

@@ -2733,7 +2733,18 @@
     "uses the new Space immediately;": "ay agad na ginagamit ang bagong Space;",
     "Later": "Later",
     "keeps your current one.": "ay pinananatili ang kasalukuyan mo.",
-    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Maaaring mangailangan ng update ang temang ginawa gamit ang mas bagong bersyon ng app. Kung sira ang file o hindi suportadong tema, kumuha ng bagong kopya. Ang pag-import ng notch design ay maaaring mag-enable ng per-Space na notch layout; baguhin ito sa Notch settings kung gusto mo ulit ng iisang shared na layout."
+    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Maaaring mangailangan ng update ang temang ginawa gamit ang mas bagong bersyon ng app. Kung sira ang file o hindi suportadong tema, kumuha ng bagong kopya. Ang pag-import ng notch design ay maaaring mag-enable ng per-Space na notch layout; baguhin ito sa Notch settings kung gusto mo ulit ng iisang shared na layout.",
+    "Troubleshooting — Full Screen Launcher | LaunchMe Help": "Pag-troubleshoot — Full Screen Launcher | LaunchMe Help",
+    "#### Grid tools are missing": "#### Nawawala ang mga grid tool",
+    "Turn on": "I-on ang",
+    ". Categories-only view does not show the grid's folder, sorting, and widget tools.": "Hindi ipinapakita ng Categories-only view ang mga tool ng grid para sa folder, pag-sort, at widget.",
+    "A paid feature is locked": "Naka-lock ang isang bayad na feature",
+    "Check the plan shown in Account, use": "Tingnan ang planong ipinapakita sa Account, gamitin ang",
+    ", and confirm that this Mac has an active slot. Sign in to the account used for the purchase.": "at tiyaking may aktibong slot ang Mac na ito. Mag-sign in sa account na ginamit sa pagbili.",
+    "Clipboard cannot read a file": "Hindi mabasa ng Clipboard ang isang file",
+    "Grant access to the containing folder. For screenshots, also check the selected screenshot destination. Granting Full Disk Access for Focus does not replace these folder grants.": "Bigyan ng access ang folder na naglalaman nito. Para sa mga screenshot, tingnan din ang napiling destinasyon ng screenshot. Hindi pinapalitan ng pagbibigay ng Full Disk Access sa Focus ang mga folder permission na ito.",
+    "A layout or theme cannot be restored": "Hindi maibalik ang isang layout o tema",
+    "Launchpad restoration needs a readable old database. Theme import needs a supported, intact theme file and an app version new enough to read it. The error message tells you which condition to address.": "Kailangan ng pagpapanumbalik ng Launchpad ng nababasang lumang database. Kailangan ng pag-import ng tema ng suportado at buong theme file at bersyon ng app na sapat ang bago para mabasa ito. Sinasabi ng error message kung aling kondisyon ang dapat ayusin."
   },
   "pageOverrides": {
     "pricing/index.html": {

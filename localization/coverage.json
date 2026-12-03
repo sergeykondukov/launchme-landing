@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 43,
+    "completeDraftPages": 44,
     "missingPages": {
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 20,
@@ -41,10 +41,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -167,7 +163,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -374,7 +370,7 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 48,
+    "completeDraftPages": 49,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 58,
@@ -395,10 +391,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -521,7 +513,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -559,7 +551,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 42,
+    "completeDraftPages": 43,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -604,10 +596,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -730,7 +718,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 32,
+        "missingUnits": 31,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -768,15 +756,11 @@
     }
   },
   "fr": {
-    "completeDraftPages": 52,
+    "completeDraftPages": 53,
     "missingPages": {
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -899,7 +883,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -937,7 +921,7 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 45,
+    "completeDraftPages": 46,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 14,
@@ -970,10 +954,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -1096,7 +1076,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -1134,7 +1114,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 45,
+    "completeDraftPages": 46,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 28,
@@ -1167,10 +1147,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 9,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -1293,7 +1269,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -1701,7 +1677,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 42,
+    "completeDraftPages": 43,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 56,
@@ -1746,10 +1722,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -1872,7 +1844,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 32,
+        "missingUnits": 31,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -2051,7 +2023,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 51,
+    "completeDraftPages": 52,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
@@ -2060,10 +2032,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -2186,7 +2154,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -2429,7 +2397,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 48,
+    "completeDraftPages": 49,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 15,
@@ -2450,10 +2418,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
       },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
@@ -2576,7 +2540,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -2783,7 +2747,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 42,
+    "completeDraftPages": 43,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 59,
@@ -2829,10 +2793,6 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
-      },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
         "totalUnits": 169
@@ -2954,7 +2914,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 32,
+        "missingUnits": 31,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
@@ -2992,7 +2952,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 42,
+    "completeDraftPages": 43,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 57,
@@ -3038,10 +2998,6 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/launcher/troubleshooting/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 107
-      },
       "help/direct/launcher/widgets/index.html": {
         "missingUnits": 44,
         "totalUnits": 169
@@ -3163,7 +3119,7 @@
         "totalUnits": 159
       },
       "help/direct/notch/search/index.html": {
-        "missingUnits": 32,
+        "missingUnits": 31,
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {

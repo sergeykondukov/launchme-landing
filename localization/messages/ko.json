@@ -2897,7 +2897,16 @@
     "Launcher tools": "런처 도구",
     "Spaces Themes": "Spaces Themes",
     "Tutorial": "튜토리얼",
-    "provide access to the features described above. Grid-specific tools require Classic view. Tutorial appears when the app's tutorial settings allow it.": "은(는) 위에서 설명한 기능에 접근할 수 있게 합니다. 그리드 전용 도구는 클래식 보기가 필요합니다. 튜토리얼은 앱의 튜토리얼 설정이 허용할 때 나타납니다."
+    "provide access to the features described above. Grid-specific tools require Classic view. Tutorial appears when the app's tutorial settings allow it.": "은(는) 위에서 설명한 기능에 접근할 수 있게 합니다. 그리드 전용 도구는 클래식 보기가 필요합니다. 튜토리얼은 앱의 튜토리얼 설정이 허용할 때 나타납니다.",
+    "Turn on": "켜세요:",
+    ". Categories-only view does not show the grid's folder, sorting, and widget tools.": "카테고리 전용 보기에서는 그리드의 폴더, 정렬, 위젯 도구가 표시되지 않습니다.",
+    "A paid feature is locked": "유료 기능이 잠겨 있음",
+    "Check the plan shown in Account, use": "계정에 표시된 플랜을 확인하고",
+    ", and confirm that this Mac has an active slot. Sign in to the account used for the purchase.": "을(를) 사용해 이 Mac에 활성 슬롯이 있는지 확인하세요. 구매에 사용한 계정으로 로그인하세요.",
+    "Clipboard cannot read a file": "클립보드가 파일을 읽을 수 없음",
+    "Grant access to the containing folder. For screenshots, also check the selected screenshot destination. Granting Full Disk Access for Focus does not replace these folder grants.": "해당 파일이 들어 있는 폴더에 대한 접근을 허용하세요. 스크린샷의 경우 선택한 스크린샷 저장 위치도 확인하세요. Focus에 전체 디스크 접근 권한을 주더라도 이 폴더 권한을 대신하지 않습니다.",
+    "A layout or theme cannot be restored": "레이아웃 또는 테마를 복원할 수 없음",
+    "Launchpad restoration needs a readable old database. Theme import needs a supported, intact theme file and an app version new enough to read it. The error message tells you which condition to address.": "Launchpad 복원에는 읽을 수 있는 이전 데이터베이스가 필요합니다. 테마 가져오기에는 지원되는 온전한 테마 파일과 이를 읽을 수 있을 만큼 새로운 앱 버전이 필요합니다. 오류 메시지에 해결해야 할 조건이 표시됩니다."
   },
   "pageOverrides": {
     "pricing/index.html": {

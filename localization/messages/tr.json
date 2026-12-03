@@ -2684,7 +2684,18 @@
     "uses the new Space immediately;": "yeni Space'i hemen kullanır;",
     "Later": "Sonra",
     "keeps your current one.": "mevcut olanı korur.",
-    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Daha yeni bir uygulama sürümüyle yapılmış bir tema güncelleme gerektirebilir. Dosya hasarlıysa veya desteklenen bir tema değilse yeni bir kopya edinin. Notch tasarımını içe aktarmak Space başına Notch düzenlerini etkinleştirebilir; yeniden tek ortak düzen istiyorsanız bunu Notch ayarlarından değiştirin."
+    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Daha yeni bir uygulama sürümüyle yapılmış bir tema güncelleme gerektirebilir. Dosya hasarlıysa veya desteklenen bir tema değilse yeni bir kopya edinin. Notch tasarımını içe aktarmak Space başına Notch düzenlerini etkinleştirebilir; yeniden tek ortak düzen istiyorsanız bunu Notch ayarlarından değiştirin.",
+    "Troubleshooting — Full Screen Launcher | LaunchMe Help": "Sorun giderme — Tam Ekran Başlatıcı | LaunchMe Yardım",
+    "#### Grid tools are missing": "#### Izgara araçları eksik",
+    "Turn on": "Şunu açın:",
+    ". Categories-only view does not show the grid's folder, sorting, and widget tools.": "Yalnızca kategori görünümü, ızgaranın klasör, sıralama ve widget araçlarını göstermez.",
+    "A paid feature is locked": "Ücretli bir özellik kilitli",
+    "Check the plan shown in Account, use": "Hesap bölümünde gösterilen planı kontrol edin, şunu kullanın:",
+    ", and confirm that this Mac has an active slot. Sign in to the account used for the purchase.": "ve bu Mac'in etkin bir yuvası olduğunu doğrulayın. Satın alma için kullanılan hesapta oturum açın.",
+    "Clipboard cannot read a file": "Pano bir dosyayı okuyamıyor",
+    "Grant access to the containing folder. For screenshots, also check the selected screenshot destination. Granting Full Disk Access for Focus does not replace these folder grants.": "İçeren klasöre erişim verin. Ekran görüntüleri için seçili ekran görüntüsü hedefini de kontrol edin. Focus için Tam Disk Erişimi vermek bu klasör izinlerinin yerini tutmaz.",
+    "A layout or theme cannot be restored": "Bir düzen veya tema geri yüklenemiyor",
+    "Launchpad restoration needs a readable old database. Theme import needs a supported, intact theme file and an app version new enough to read it. The error message tells you which condition to address.": "Launchpad geri yükleme okunabilir bir eski veritabanı gerektirir. Tema içe aktarma, desteklenen ve sağlam bir tema dosyası ile onu okuyacak kadar yeni bir uygulama sürümü gerektirir. Hata mesajı hangi koşulun giderilmesi gerektiğini söyler."
   },
   "pageOverrides": {
     "pricing/index.html": {
