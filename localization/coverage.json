@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 49,
+    "completeDraftPages": 50,
     "missingPages": {
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 20,
@@ -41,10 +41,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -181,7 +177,7 @@
     }
   },
   "es": {
-    "completeDraftPages": 57,
+    "completeDraftPages": 58,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 68,
@@ -190,10 +186,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -330,7 +322,7 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 54,
+    "completeDraftPages": 55,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 58,
@@ -351,10 +343,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -491,7 +479,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 48,
+    "completeDraftPages": 49,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -536,10 +524,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -676,15 +660,11 @@
     }
   },
   "fr": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 59,
     "missingPages": {
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -821,7 +801,7 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 51,
+    "completeDraftPages": 52,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 14,
@@ -854,10 +834,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -994,7 +970,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 51,
+    "completeDraftPages": 52,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 28,
@@ -1027,10 +1003,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -1344,7 +1316,7 @@
     }
   },
   "ja": {
-    "completeDraftPages": 51,
+    "completeDraftPages": 52,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 9,
@@ -1377,10 +1349,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -1517,7 +1485,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 48,
+    "completeDraftPages": 49,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 56,
@@ -1562,10 +1530,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -1843,7 +1807,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 57,
+    "completeDraftPages": 58,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
@@ -1852,10 +1816,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -1992,7 +1952,7 @@
     }
   },
   "vi": {
-    "completeDraftPages": 48,
+    "completeDraftPages": 49,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -2037,10 +1997,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -2177,7 +2133,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 54,
+    "completeDraftPages": 55,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 15,
@@ -2198,10 +2154,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -2338,7 +2290,7 @@
     }
   },
   "uk": {
-    "completeDraftPages": 54,
+    "completeDraftPages": 55,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 64,
@@ -2359,10 +2311,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -2499,7 +2447,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 48,
+    "completeDraftPages": 49,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 59,
@@ -2544,10 +2492,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
@@ -2684,7 +2628,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 48,
+    "completeDraftPages": 49,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 57,
@@ -2729,10 +2673,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/dock-players/index.html": {
-        "missingUnits": 30,
-        "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
         "missingUnits": 45,
