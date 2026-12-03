@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 59,
+    "completeDraftPages": 65,
     "missingPages": {
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 20,
@@ -42,32 +42,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -119,11 +95,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -141,7 +117,7 @@
     }
   },
   "es": {
-    "completeDraftPages": 67,
+    "completeDraftPages": 73,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 68,
@@ -151,32 +127,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -228,11 +180,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -250,7 +202,7 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 64,
+    "completeDraftPages": 70,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 58,
@@ -272,32 +224,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -349,11 +277,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -371,7 +299,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 64,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -417,32 +345,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -494,11 +398,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -516,38 +420,14 @@
     }
   },
   "fr": {
-    "completeDraftPages": 68,
+    "completeDraftPages": 74,
     "missingPages": {
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -599,11 +479,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -621,7 +501,7 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 61,
+    "completeDraftPages": 67,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 14,
@@ -655,32 +535,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -732,11 +588,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -754,7 +610,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 61,
+    "completeDraftPages": 67,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 28,
@@ -788,32 +644,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -865,11 +697,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -887,7 +719,7 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 64,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -933,32 +765,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -1010,11 +818,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -1032,7 +840,7 @@
     }
   },
   "ja": {
-    "completeDraftPages": 61,
+    "completeDraftPages": 67,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 9,
@@ -1066,32 +874,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -1143,11 +927,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -1165,7 +949,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 64,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 56,
@@ -1211,32 +995,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -1288,11 +1048,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -1310,7 +1070,7 @@
     }
   },
   "ru": {
-    "completeDraftPages": 66,
+    "completeDraftPages": 72,
     "missingPages": {
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 18,
@@ -1324,32 +1084,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -1401,11 +1137,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -1423,7 +1159,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 67,
+    "completeDraftPages": 73,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
@@ -1433,32 +1169,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -1510,11 +1222,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -1532,7 +1244,7 @@
     }
   },
   "vi": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 64,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -1578,32 +1290,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -1655,11 +1343,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -1677,7 +1365,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 64,
+    "completeDraftPages": 70,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 15,
@@ -1699,32 +1387,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -1776,11 +1440,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -1798,7 +1462,7 @@
     }
   },
   "uk": {
-    "completeDraftPages": 64,
+    "completeDraftPages": 70,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 64,
@@ -1820,32 +1484,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -1897,11 +1537,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -1919,7 +1559,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 64,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 59,
@@ -1965,32 +1605,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -2042,11 +1658,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
@@ -2064,7 +1680,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 64,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 57,
@@ -2110,32 +1726,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/notch/calendar-events/index.html": {
-        "missingUnits": 2,
-        "totalUnits": 103
-      },
-      "help/direct/notch/clipboard/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 126
-      },
-      "help/direct/notch/connectivity/index.html": {
-        "missingUnits": 10,
-        "totalUnits": 100
-      },
-      "help/direct/notch/displays-and-visibility/index.html": {
-        "missingUnits": 18,
-        "totalUnits": 111
-      },
-      "help/direct/notch/focus/index.html": {
-        "missingUnits": 16,
-        "totalUnits": 112
-      },
-      "help/direct/notch/getting-started/index.html": {
-        "missingUnits": 13,
-        "totalUnits": 104
-      },
       "help/direct/notch/home-and-navigation/index.html": {
-        "missingUnits": 36,
+        "missingUnits": 6,
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
@@ -2187,11 +1779,11 @@
         "totalUnits": 114
       },
       "help/direct/notch/troubleshooting/index.html": {
-        "missingUnits": 30,
+        "missingUnits": 27,
         "totalUnits": 123
       },
       "help/direct/notch/widgets-and-shortcuts/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 122
       },
       "privacy/index.html": {
