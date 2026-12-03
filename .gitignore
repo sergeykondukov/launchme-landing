@@ -12,3 +12,4 @@ js/paddle-config.js
 # Isolated localization preview, never production output
 .localization-build/
 __pycache__/
+.localization-work/
