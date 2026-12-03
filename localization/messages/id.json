@@ -3349,7 +3349,22 @@
     "Music Wallpaper requires": "Wallpaper Musik memerlukan",
     ". It affects the launcher background. The Dock's": ". Ini memengaruhi latar peluncur. Widget",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "di Dock mengubah wallpaper desktop macOS secara terpisah."
+    "widget changes the macOS desktop wallpaper separately.": "di Dock mengubah wallpaper desktop macOS secara terpisah.",
+    "Playback controls — Music | LaunchMe Help": "Kontrol pemutaran — Musik | Bantuan LaunchMe",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "Gunakan **Putar / Jeda**, **Lagu sebelumnya**, dan **Lagu berikutnya** pada widget Musik. Kontrol progres memungkinkan Anda mencari posisi saat sumber melaporkan durasi lagu yang dapat dipakai dan mendukung perintah itu.",
+    "Play / Pause": "Putar / Jeda",
+    "Previous track": "Lagu sebelumnya",
+    "Next track": "Lagu berikutnya",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "pada widget Musik. Kontrol progres memungkinkan Anda mencari posisi saat sumber melaporkan durasi lagu yang dapat dipakai dan mendukung perintah itu.",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "Pemutar yang ditampilkan di peluncur layar penuh, Notch, dan Dock bersifat bersama. Menjeda lagu dari satu permukaan memperbarui yang lain. Gaya visual tiap widget tetap bisa berbeda.",
+    "Volume and opening the source": "Volume dan membuka sumber",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "Gunakan kontrol speaker pada pemutar yang didukung untuk menampilkan penggeser volume. Kontrol ini mengatur volume keluaran Mac, bukan streaming musik LaunchMe yang terpisah. Jika keluaran yang dipilih tidak mendukung volume perangkat lunak, kontrol mungkin tidak tersedia.",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "Di pemutar mengambang, klik judul lagu atau artis untuk membuka app yang menyediakan musik. Ini memungkinkan Anda kembali ke antrean atau pustaka asli tanpa menutup pemutar.",
+    "Shuffle and favorites": "Acak dan favorit",
+    "Launcher and notch Music widgets can expose": "Widget Musik di peluncur dan notch dapat menampilkan",
+    "Shuffle": "Acak",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "untuk Spotify dan Apple Music. Kontrol hati menandai atau membatalkan tanda lagu saat ini sebagai favorit di Apple Music.",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "Sumber menentukan kontrol mana yang bermakna. Browser dan sesi sistem lain tidak memiliki integrasi acak atau favorit bawaan pemutar."
   },
   "pageOverrides": {
     "pricing/index.html": {

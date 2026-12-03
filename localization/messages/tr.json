@@ -2991,7 +2991,22 @@
     "Music Wallpaper requires": "Müzik Duvar Kâğıdı şunu gerektirir:",
     ". It affects the launcher background. The Dock's": ". Başlatıcı arka planını etkiler. Dock'un",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "widget'ı ise macOS masaüstü duvar kâğıdını ayrı olarak değiştirir."
+    "widget changes the macOS desktop wallpaper separately.": "widget'ı ise macOS masaüstü duvar kâğıdını ayrı olarak değiştirir.",
+    "Playback controls — Music | LaunchMe Help": "Çalma kontrolleri — Müzik | LaunchMe Yardım",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "Bir Müzik widget'ında **Oynat / Duraklat**, **Önceki parça** ve **Sonraki parça**'yı kullanın. Kaynak kullanılabilir bir parça süresi bildirdiğinde ve komutu desteklediğinde, bir ilerleme kontrolü ileri sarmanıza olanak tanır.",
+    "Play / Pause": "Oynat / Duraklat",
+    "Previous track": "Önceki parça",
+    "Next track": "Sonraki parça",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "bir Müzik widget'ında. Kaynak kullanılabilir bir parça süresi bildirdiğinde ve komutu desteklediğinde, bir ilerleme kontrolü ileri sarmanıza olanak tanır.",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "Tam ekran başlatıcıda, Notch'ta ve Dock'ta gösterilen çalar ortaktır. Bir parçayı bir yüzeyden duraklatmak diğerlerini günceller. Her widget'ın görsel stili yine de farklı olabilir.",
+    "Volume and opening the source": "Ses düzeyi ve kaynağı açma",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "Ses düzeyi kaydırıcısını göstermek için desteklenen çalarlarda hoparlör kontrolünü kullanın. Ayrı bir LaunchMe müzik akışını değil, Mac'in çıkış ses düzeyini ayarlar. Seçili çıkış yazılım ses düzeyini desteklemiyorsa kontrol kullanılamayabilir.",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "Yüzen çalarda, müziği sağlayan uygulamayı açmak için parça başlığına veya sanatçıya tıklayın. Bu, çaları kapatmadan özgün sıraya veya kitaplığa dönmenizi sağlar.",
+    "Shuffle and favorites": "Karıştırma ve favoriler",
+    "Launcher and notch Music widgets can expose": "Başlatıcı ve Notch Müzik widget'ları şunları gösterebilir:",
+    "Shuffle": "Karıştır",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "Spotify ve Apple Music için. Kalp kontrolü, geçerli parçayı Apple Music'te favori olarak işaretler veya işareti kaldırır.",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "Hangi kontrollerin anlamlı olduğunu kaynak belirler. Tarayıcı ve diğer sistem oturumlarında yerel çaların karıştırma veya favori entegrasyonu yoktur."
   },
   "pageOverrides": {
     "pricing/index.html": {

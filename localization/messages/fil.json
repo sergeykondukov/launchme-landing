@@ -3040,7 +3040,22 @@
     "Music Wallpaper requires": "Kailangan ng Music Wallpaper ang",
     ". It affects the launcher background. The Dock's": ". Naaapektuhan nito ang background ng launcher. Hiwalay na binabago ng",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "widget ng Dock ang macOS desktop wallpaper."
+    "widget changes the macOS desktop wallpaper separately.": "widget ng Dock ang macOS desktop wallpaper.",
+    "Playback controls — Music | LaunchMe Help": "Mga playback control — Musika | LaunchMe Help",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "Gamitin ang **Play / Pause**, **Previous track**, at **Next track** sa Music widget. Pinapayagan ka ng progress control na mag-seek kapag nag-ulat ang source ng magagamit na tagal ng track at sinusuportahan nito ang command.",
+    "Play / Pause": "Play / Pause",
+    "Previous track": "Previous track",
+    "Next track": "Next track",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "sa Music widget. Pinapayagan ka ng progress control na mag-seek kapag nag-ulat ang source ng magagamit na tagal ng track at sinusuportahan nito ang command.",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "Shared ang player na ipinapakita sa full-screen launcher, Notch, at Dock. Ina-update ng pag-pause ng track mula sa isang surface ang iba pa. Maaari pa ring magkaiba ang visual style ng bawat widget.",
+    "Volume and opening the source": "Volume at pagbubukas ng source",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "Gamitin ang speaker control sa mga suportadong player para ipakita ang volume slider. Inaayos nito ang output volume ng Mac, hindi isang hiwalay na LaunchMe music stream. Kung hindi sinusuportahan ng napiling output ang software volume, maaaring hindi available ang control.",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "Sa floating player, i-click ang pamagat ng track o artist para buksan ang app na nagbibigay ng musika. Pinapabalik ka nito sa orihinal na queue o library nang hindi isinasara ang player.",
+    "Shuffle and favorites": "Shuffle at mga paborito",
+    "Launcher and notch Music widgets can expose": "Maaaring ipakita ng mga Music widget ng launcher at notch ang",
+    "Shuffle": "Shuffle",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "para sa Spotify at Apple Music. Minamarkahan o inaalis ng heart control ang marka ng kasalukuyang track bilang paborito sa Apple Music.",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "Ang source ang nagtatakda kung aling mga control ang may saysay. Walang native na shuffle o favorite integration ng player ang browser at iba pang system session."
   },
   "pageOverrides": {
     "pricing/index.html": {

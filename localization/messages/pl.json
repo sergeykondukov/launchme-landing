@@ -3042,7 +3042,22 @@
     "Music Wallpaper requires": "Tapeta muzyczna wymaga",
     ". It affects the launcher background. The Dock's": ". Wpływa na tło launchera. Widżet",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "w Docku osobno zmienia tapetę pulpitu macOS."
+    "widget changes the macOS desktop wallpaper separately.": "w Docku osobno zmienia tapetę pulpitu macOS.",
+    "Playback controls — Music | LaunchMe Help": "Sterowanie odtwarzaniem — Muzyka | Pomoc LaunchMe",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "Używaj **Odtwórz / Wstrzymaj**, **Poprzedni utwór** i **Następny utwór** w widżecie Muzyka. Element postępu pozwala przewijać, gdy źródło podaje użyteczną długość utworu i obsługuje to polecenie.",
+    "Play / Pause": "Odtwórz / Wstrzymaj",
+    "Previous track": "Poprzedni utwór",
+    "Next track": "Następny utwór",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "w widżecie Muzyka. Element postępu pozwala przewijać, gdy źródło podaje użyteczną długość utworu i obsługuje to polecenie.",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "Odtwarzacz pokazywany w pełnoekranowym launcherze, notchu i Docku jest wspólny. Wstrzymanie utworu na jednej powierzchni aktualizuje pozostałe. Styl wizualny każdego widżetu nadal może być inny.",
+    "Volume and opening the source": "Głośność i otwieranie źródła",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "Użyj kontrolki głośnika na obsługiwanych odtwarzaczach, aby pokazać suwak głośności. Reguluje on głośność wyjściową Maca, a nie osobny strumień muzyczny LaunchMe. Jeśli wybrane wyjście nie obsługuje głośności programowej, kontrolka może być niedostępna.",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "W pływającym odtwarzaczu kliknij tytuł utworu lub wykonawcę, aby otworzyć aplikację dostarczającą muzykę. Dzięki temu wrócisz do oryginalnej kolejki lub biblioteki bez zamykania odtwarzacza.",
+    "Shuffle and favorites": "Losowo i ulubione",
+    "Launcher and notch Music widgets can expose": "Widżety Muzyka w launcherze i notchu mogą pokazywać",
+    "Shuffle": "Losowo",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "dla Spotify i Apple Music. Serce oznacza lub odznacza bieżący utwór jako ulubiony w Apple Music.",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "To źródło decyduje, które elementy sterowania mają sens. Przeglądarka i inne sesje systemowe nie mają natywnej integracji losowania ani ulubionych odtwarzacza."
   },
   "pageOverrides": {
     "pricing/index.html": {

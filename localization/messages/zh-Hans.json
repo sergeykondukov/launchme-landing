@@ -2989,7 +2989,22 @@
     "Music Wallpaper requires": "音乐壁纸需要",
     ". It affects the launcher background. The Dock's": "。它影响启动台背景。Dock 的",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "小组件则另外更改 macOS 桌面壁纸。"
+    "widget changes the macOS desktop wallpaper separately.": "小组件则另外更改 macOS 桌面壁纸。",
+    "Playback controls — Music | LaunchMe Help": "播放控制 — 音乐 | LaunchMe 帮助",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "在音乐小组件上使用**播放 / 暂停**、**上一首**和**下一首**。当来源报告了可用的曲目时长并支持该命令时，可通过进度控件跳转。",
+    "Play / Pause": "播放 / 暂停",
+    "Previous track": "上一首",
+    "Next track": "下一首",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "，在音乐小组件上。当来源报告了可用的曲目时长并支持该命令时，可通过进度控件跳转。",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "全屏启动台、Notch 和 Dock 中显示的播放器是共用的。在一处暂停曲目，其他位置也会同步更新。各小组件的视觉样式仍可不同。",
+    "Volume and opening the source": "音量与打开来源",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "在受支持的播放器上使用扬声器控件显示音量滑块。它调节的是 Mac 的输出音量，而不是单独的 LaunchMe 音乐流。如果所选输出不支持软件音量，该控件可能不可用。",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "在悬浮播放器中，点按曲目标题或艺人即可打开提供音乐的 App。这样无需关闭播放器就能回到原来的队列或资料库。",
+    "Shuffle and favorites": "随机播放与收藏",
+    "Launcher and notch Music widgets can expose": "启动台和 Notch 的音乐小组件可以显示",
+    "Shuffle": "随机播放",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "适用于 Spotify 和 Apple Music。爱心控件可在 Apple Music 中将当前曲目标记为收藏或取消收藏。",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "哪些控件有意义取决于来源。浏览器及其他系统会话不具备原生播放器的随机播放或收藏集成。"
   },
   "pageOverrides": {
     "pricing/index.html": {

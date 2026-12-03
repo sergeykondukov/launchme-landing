@@ -3416,6 +3416,21 @@
     "Music Wallpaper requires": "Для музыкальных обоев требуется",
     ". It affects the launcher background. The Dock's": ". Они влияют на фон лаунчера. Виджет",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "в Dock отдельно меняет обои рабочего стола macOS."
+    "widget changes the macOS desktop wallpaper separately.": "в Dock отдельно меняет обои рабочего стола macOS.",
+    "Playback controls — Music | LaunchMe Help": "Управление воспроизведением — Музыка | Справка LaunchMe",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "Используйте **Воспроизведение / Пауза**, **Предыдущий трек** и **Следующий трек** в виджете «Музыка». Элемент прогресса позволяет перематывать, если источник сообщает пригодную длительность трека и поддерживает эту команду.",
+    "Play / Pause": "Воспроизведение / Пауза",
+    "Previous track": "Предыдущий трек",
+    "Next track": "Следующий трек",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "в виджете «Музыка». Элемент прогресса позволяет перематывать, если источник сообщает пригодную длительность трека и поддерживает эту команду.",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "Плеер, показанный в полноэкранном лаунчере, Notch и Dock, общий. Пауза трека на одной поверхности обновляет остальные. Визуальный стиль каждого виджета при этом может отличаться.",
+    "Volume and opening the source": "Громкость и открытие источника",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "Используйте значок динамика на поддерживаемых плеерах, чтобы открыть ползунок громкости. Он меняет выходную громкость Mac, а не отдельный музыкальный поток LaunchMe. Если выбранный выход не поддерживает программную громкость, элемент может быть недоступен.",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "В плавающем плеере нажмите на название трека или исполнителя, чтобы открыть приложение, дающее музыку. Так вы вернётесь к исходной очереди или медиатеке, не закрывая плеер.",
+    "Shuffle and favorites": "Перемешивание и избранное",
+    "Launcher and notch Music widgets can expose": "Виджеты «Музыка» в лаунчере и Notch могут показывать",
+    "Shuffle": "Перемешать",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "для Spotify и Apple Music. Сердечко добавляет текущий трек в избранное в Apple Music или убирает его оттуда.",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "Какие элементы управления имеют смысл, определяет источник. У браузера и других системных сеансов нет встроенной интеграции перемешивания или избранного, как у родного плеера."
   }
 }

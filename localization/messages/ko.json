@@ -3202,7 +3202,22 @@
     "Music Wallpaper requires": "음악 배경화면에는 다음이 필요합니다:",
     ". It affects the launcher background. The Dock's": ". 런처 배경에 영향을 줍니다. Dock의",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "위젯은 macOS 데스크탑 배경화면을 별도로 바꿉니다."
+    "widget changes the macOS desktop wallpaper separately.": "위젯은 macOS 데스크탑 배경화면을 별도로 바꿉니다.",
+    "Playback controls — Music | LaunchMe Help": "재생 컨트롤 — 음악 | LaunchMe 도움말",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "음악 위젯에서 **재생 / 일시 정지**, **이전 트랙**, **다음 트랙**을 사용하세요. 소스가 사용할 수 있는 트랙 길이를 보고하고 해당 명령을 지원하면 진행 컨트롤로 탐색할 수 있습니다.",
+    "Play / Pause": "재생 / 일시 정지",
+    "Previous track": "이전 트랙",
+    "Next track": "다음 트랙",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "음악 위젯에서 사용하세요. 소스가 사용할 수 있는 트랙 길이를 보고하고 해당 명령을 지원하면 진행 컨트롤로 탐색할 수 있습니다.",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "전체 화면 런처, Notch, Dock에 표시되는 플레이어는 공유됩니다. 한 곳에서 트랙을 일시 정지하면 다른 곳도 함께 갱신됩니다. 각 위젯의 시각적 스타일은 여전히 다를 수 있습니다.",
+    "Volume and opening the source": "볼륨과 소스 열기",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "지원되는 플레이어에서 스피커 컨트롤을 사용해 볼륨 슬라이더를 표시하세요. 별도의 LaunchMe 음악 스트림이 아니라 Mac의 출력 볼륨을 조절합니다. 선택한 출력이 소프트웨어 볼륨을 지원하지 않으면 컨트롤을 사용할 수 없을 수 있습니다.",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "플로팅 플레이어에서 트랙 제목이나 아티스트를 클릭하면 음악을 제공하는 앱이 열립니다. 플레이어를 닫지 않고도 원래의 대기열이나 보관함으로 돌아갈 수 있습니다.",
+    "Shuffle and favorites": "셔플과 즐겨찾기",
+    "Launcher and notch Music widgets can expose": "런처와 Notch의 음악 위젯은 다음을 표시할 수 있습니다:",
+    "Shuffle": "셔플",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "Spotify와 Apple Music용입니다. 하트 컨트롤은 Apple Music에서 현재 트랙을 즐겨찾기로 표시하거나 해제합니다.",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "어떤 컨트롤이 의미가 있는지는 소스가 결정합니다. 브라우저와 기타 시스템 세션에는 기본 플레이어의 셔플이나 즐겨찾기 통합이 없습니다."
   },
   "pageOverrides": {
     "pricing/index.html": {

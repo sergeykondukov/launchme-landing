@@ -3043,7 +3043,22 @@
     "Music Wallpaper requires": "Music Wallpaper के लिए ज़रूरी है",
     ". It affects the launcher background. The Dock's": "। यह लॉन्चर बैकग्राउंड को प्रभावित करता है। Dock का",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "विजेट macOS डेस्कटॉप वॉलपेपर को अलग से बदलता है।"
+    "widget changes the macOS desktop wallpaper separately.": "विजेट macOS डेस्कटॉप वॉलपेपर को अलग से बदलता है।",
+    "Playback controls — Music | LaunchMe Help": "प्लेबैक नियंत्रण — संगीत | LaunchMe सहायता",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "Music विजेट पर **Play / Pause**, **Previous track** और **Next track** इस्तेमाल करें। जब स्रोत उपयोग योग्य ट्रैक अवधि बताता है और कमांड का समर्थन करता है, तब प्रोग्रेस नियंत्रण से आप सीक कर सकते हैं।",
+    "Play / Pause": "Play / Pause",
+    "Previous track": "Previous track",
+    "Next track": "Next track",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "Music विजेट पर। जब स्रोत उपयोग योग्य ट्रैक अवधि बताता है और कमांड का समर्थन करता है, तब प्रोग्रेस नियंत्रण से आप सीक कर सकते हैं।",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "फ़ुल-स्क्रीन लॉन्चर, Notch और Dock में दिखने वाला प्लेयर साझा है। एक सतह से ट्रैक रोकने पर बाकी भी अपडेट हो जाती हैं। हर विजेट की दृश्य स्टाइल फिर भी अलग हो सकती है।",
+    "Volume and opening the source": "वॉल्यूम और स्रोत खोलना",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "समर्थित प्लेयर पर वॉल्यूम स्लाइडर दिखाने के लिए स्पीकर नियंत्रण इस्तेमाल करें। यह Mac की आउटपुट वॉल्यूम बदलता है, किसी अलग LaunchMe म्यूज़िक स्ट्रीम को नहीं। अगर चुना हुआ आउटपुट सॉफ़्टवेयर वॉल्यूम का समर्थन नहीं करता, तो नियंत्रण उपलब्ध न हो सकता है।",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "फ़्लोटिंग प्लेयर में, संगीत देने वाला ऐप खोलने के लिए ट्रैक शीर्षक या कलाकार पर क्लिक करें। इससे आप प्लेयर बंद किए बिना मूल कतार या लाइब्रेरी पर लौट सकते हैं।",
+    "Shuffle and favorites": "शफ़ल और पसंदीदा",
+    "Launcher and notch Music widgets can expose": "लॉन्चर और Notch के Music विजेट ये दिखा सकते हैं",
+    "Shuffle": "Shuffle",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "Spotify और Apple Music के लिए। दिल का नियंत्रण Apple Music में मौजूदा ट्रैक को पसंदीदा के रूप में चिह्नित या अचिह्नित करता है।",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "कौन-से नियंत्रण सार्थक हैं, यह स्रोत तय करता है। ब्राउज़र और अन्य सिस्टम सेशन में नेटिव प्लेयर का शफ़ल या पसंदीदा एकीकरण नहीं होता।"
   },
   "pageOverrides": {
     "pricing/index.html": {

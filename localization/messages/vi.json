@@ -2990,7 +2990,22 @@
     "Music Wallpaper requires": "Hình nền nhạc yêu cầu",
     ". It affects the launcher background. The Dock's": ". Nó ảnh hưởng đến nền của trình khởi chạy. Widget",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "của Dock thay đổi hình nền màn hình macOS một cách riêng biệt."
+    "widget changes the macOS desktop wallpaper separately.": "của Dock thay đổi hình nền màn hình macOS một cách riêng biệt.",
+    "Playback controls — Music | LaunchMe Help": "Điều khiển phát — Nhạc | Trợ giúp LaunchMe",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "Dùng **Phát / Tạm dừng**, **Bài trước** và **Bài tiếp theo** trên widget Nhạc. Điều khiển tiến trình cho phép bạn tua khi nguồn báo cáo thời lượng bài hát dùng được và hỗ trợ lệnh này.",
+    "Play / Pause": "Phát / Tạm dừng",
+    "Previous track": "Bài trước",
+    "Next track": "Bài tiếp theo",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "trên widget Nhạc. Điều khiển tiến trình cho phép bạn tua khi nguồn báo cáo thời lượng bài hát dùng được và hỗ trợ lệnh này.",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "Trình phát hiển thị trong trình khởi chạy toàn màn hình, Notch và Dock là dùng chung. Tạm dừng một bài hát từ một nơi sẽ cập nhật các nơi khác. Kiểu hiển thị của từng widget vẫn có thể khác nhau.",
+    "Volume and opening the source": "Âm lượng và mở nguồn",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "Dùng điều khiển loa trên các trình phát được hỗ trợ để hiện thanh trượt âm lượng. Nó điều chỉnh âm lượng đầu ra của Mac, không phải một luồng nhạc LaunchMe riêng. Nếu đầu ra đã chọn không hỗ trợ âm lượng phần mềm, điều khiển có thể không khả dụng.",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "Trong trình phát nổi, nhấp vào tên bài hát hoặc nghệ sĩ để mở ứng dụng cung cấp nhạc. Việc này giúp bạn quay lại hàng đợi hoặc thư viện gốc mà không phải đóng trình phát.",
+    "Shuffle and favorites": "Phát ngẫu nhiên và yêu thích",
+    "Launcher and notch Music widgets can expose": "Widget Nhạc của trình khởi chạy và notch có thể hiển thị",
+    "Shuffle": "Ngẫu nhiên",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "cho Spotify và Apple Music. Biểu tượng trái tim đánh dấu hoặc bỏ đánh dấu bài hát hiện tại là yêu thích trong Apple Music.",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "Nguồn quyết định điều khiển nào có ý nghĩa. Trình duyệt và các phiên hệ thống khác không có tích hợp phát ngẫu nhiên hoặc yêu thích gốc của trình phát."
   },
   "pageOverrides": {
     "pricing/index.html": {

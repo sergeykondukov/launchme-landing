@@ -3221,7 +3221,22 @@
     "Music Wallpaper requires": "ミュージック壁紙には次が必要です:",
     ". It affects the launcher background. The Dock's": "。ランチャーの背景に影響します。Dock の",
     "Glowing": "Glowing",
-    "widget changes the macOS desktop wallpaper separately.": "ウィジェットは、macOS のデスクトップ壁紙を別に変更します。"
+    "widget changes the macOS desktop wallpaper separately.": "ウィジェットは、macOS のデスクトップ壁紙を別に変更します。",
+    "Playback controls — Music | LaunchMe Help": "再生コントロール — ミュージック | LaunchMe ヘルプ",
+    "Use **Play / Pause**, **Previous track**, and **Next track** on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "ミュージックウィジェットで **再生 / 一時停止**、**前のトラック**、**次のトラック** を使います。ソースが利用可能なトラックの長さを報告し、そのコマンドに対応していれば、進行コントロールでシークできます。",
+    "Play / Pause": "再生 / 一時停止",
+    "Previous track": "前のトラック",
+    "Next track": "次のトラック",
+    "on a Music widget. A progress control lets you seek when the source reports a usable track duration and supports the command.": "をミュージックウィジェットで使います。ソースが利用可能なトラックの長さを報告し、そのコマンドに対応していれば、進行コントロールでシークできます。",
+    "The player shown in the full-screen launcher, Notch, and Dock is shared. Pausing a track from one surface updates the others. Each widget's visual style can still be different.": "フルスクリーンランチャー、Notch、Dock に表示されるプレーヤーは共有されています。ある場所でトラックを一時停止すると、ほかも更新されます。各ウィジェットの見た目のスタイルは異なっていても構いません。",
+    "Volume and opening the source": "音量とソースを開く",
+    "Use the speaker control on supported players to reveal the volume slider. It adjusts the Mac's output volume, rather than changing a separate LaunchMe music stream. If the selected output does not support software volume, the control may be unavailable.": "対応するプレーヤーでスピーカーのコントロールを使うと、音量スライダーが表示されます。これは LaunchMe 専用の音楽ストリームではなく、Mac の出力音量を調整します。選択した出力がソフトウェア音量に対応していない場合、コントロールは使えないことがあります。",
+    "In the floating player, click the track title or artist to open the app providing the music. This lets you return to the original queue or library without closing the player.": "フローティングプレーヤーでは、トラックのタイトルまたはアーティストをクリックすると、音楽を提供しているアプリが開きます。プレーヤーを閉じずに、元のキューやライブラリに戻れます。",
+    "Shuffle and favorites": "シャッフルとお気に入り",
+    "Launcher and notch Music widgets can expose": "ランチャーと Notch のミュージックウィジェットでは次を表示できます:",
+    "Shuffle": "シャッフル",
+    "for Spotify and Apple Music. The heart control marks or unmarks the current track as a favorite in Apple Music.": "Spotify と Apple Music 向けです。ハートのコントロールは、Apple Music で現在のトラックをお気に入りに追加または解除します。",
+    "The source determines which controls are meaningful. Browser and other system sessions do not have the native player's shuffle or favorite integration.": "どのコントロールが意味を持つかはソースによって決まります。ブラウザやその他のシステムセッションには、ネイティブプレーヤーのシャッフルやお気に入りの連携はありません。"
   },
   "pageOverrides": {
     "pricing/index.html": {
