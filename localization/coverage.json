@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 56,
+    "completeDraftPages": 57,
     "missingPages": {
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 20,
@@ -41,10 +41,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -153,7 +149,7 @@
     }
   },
   "es": {
-    "completeDraftPages": 64,
+    "completeDraftPages": 65,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 68,
@@ -162,10 +158,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -274,7 +266,7 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 61,
+    "completeDraftPages": 62,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 58,
@@ -295,10 +287,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -407,7 +395,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 55,
+    "completeDraftPages": 56,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -452,10 +440,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -564,15 +548,11 @@
     }
   },
   "fr": {
-    "completeDraftPages": 65,
+    "completeDraftPages": 66,
     "missingPages": {
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -681,7 +661,7 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 59,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 14,
@@ -714,10 +694,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -826,7 +802,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 59,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 28,
@@ -859,10 +835,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -971,7 +943,7 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 55,
+    "completeDraftPages": 56,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -1016,10 +988,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -1128,7 +1096,7 @@
     }
   },
   "ja": {
-    "completeDraftPages": 58,
+    "completeDraftPages": 59,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 9,
@@ -1161,10 +1129,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -1273,7 +1237,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 55,
+    "completeDraftPages": 56,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 56,
@@ -1318,10 +1282,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -1430,7 +1390,7 @@
     }
   },
   "ru": {
-    "completeDraftPages": 63,
+    "completeDraftPages": 64,
     "missingPages": {
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 18,
@@ -1443,10 +1403,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -1555,7 +1511,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 64,
+    "completeDraftPages": 65,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
@@ -1564,10 +1520,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -1676,7 +1628,7 @@
     }
   },
   "vi": {
-    "completeDraftPages": 55,
+    "completeDraftPages": 56,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -1721,10 +1673,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -1833,7 +1781,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 61,
+    "completeDraftPages": 62,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 15,
@@ -1854,10 +1802,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -1966,7 +1910,7 @@
     }
   },
   "uk": {
-    "completeDraftPages": 61,
+    "completeDraftPages": 62,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 64,
@@ -1987,10 +1931,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -2099,7 +2039,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 55,
+    "completeDraftPages": 56,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 59,
@@ -2144,10 +2084,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
@@ -2256,7 +2192,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 55,
+    "completeDraftPages": 56,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 57,
@@ -2301,10 +2237,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 27,
-        "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
         "missingUnits": 34,
