@@ -607,18 +607,10 @@
     }
   },
   "tr": {
-    "completeDraftPages": 29,
+    "completeDraftPages": 31,
     "missingPages": {
-      "blog/launchme-update-2-0-notch.html": {
-        "missingUnits": 1,
-        "totalUnits": 104
-      },
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 88,
-        "totalUnits": 168
-      },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 125,
+        "missingUnits": 123,
         "totalUnits": 182
       },
       "blog/launchme-vs-appgrid.html": {
@@ -1515,14 +1507,10 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 49,
+    "completeDraftPages": 50,
     "missingPages": {
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 28,
-        "totalUnits": 168
-      },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 124,
+        "missingUnits": 123,
         "totalUnits": 182
       },
       "blog/launchme-vs-appgrid.html": {
@@ -2488,14 +2476,10 @@
     }
   },
   "vi": {
-    "completeDraftPages": 42,
+    "completeDraftPages": 43,
     "missingPages": {
-      "blog/launchme-update-3-0-dock.html": {
-        "missingUnits": 59,
-        "totalUnits": 168
-      },
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 125,
+        "missingUnits": 123,
         "totalUnits": 182
       },
       "blog/launchme-vs-appgrid.html": {
