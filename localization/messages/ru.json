@@ -3387,6 +3387,27 @@
     "These styles use a background derived from the current song's artwork.": "Эти стили используют фон, полученный из обложки текущей песни.",
     "keeps the text-and-controls layout;": "сохраняет компоновку из текста и элементов управления;",
     "adds the record presentation.": "добавляет презентацию пластинки.",
-    "Select them in the Music widget editor in the launcher or notch, or in the floating player's style menu. The background changes with the artwork. Because these styles draw their own color surface, the ordinary widget background controls do not apply.": "Выберите их в редакторе виджета «Музыка» в лаунчере или Notch либо в меню стилей плавающего плеера. Фон меняется вместе с обложкой. Поскольку эти стили рисуют собственную цветную поверхность, обычные элементы управления фоном виджета не применяются."
+    "Select them in the Music widget editor in the launcher or notch, or in the floating player's style menu. The background changes with the artwork. Because these styles draw their own color surface, the ordinary widget background controls do not apply.": "Выберите их в редакторе виджета «Музыка» в лаунчере или Notch либо в меню стилей плавающего плеера. Фон меняется вместе с обложкой. Поскольку эти стили рисуют собственную цветную поверхность, обычные элементы управления фоном виджета не применяются.",
+    "Lyrics — Music | LaunchMe Help": "Тексты песен — Музыка | Справка LaunchMe",
+    "Use **Lyrics** in the notch or Dynamic Island, the floating player's context menu, or the full-screen Vinyl player's controls. Lyrics follow the shared current track.": "Используйте **Тексты** в Notch или Dynamic Island, в контекстном меню плавающего плеера или в элементах управления полноэкранного плеера Vinyl. Тексты следуют общему текущему треку.",
+    "in the notch or Dynamic Island, the floating player's context menu, or the full-screen Vinyl player's controls. Lyrics follow the shared current track.": "в Notch или Dynamic Island, в контекстном меню плавающего плеера или в элементах управления полноэкранного плеера Vinyl. Тексты следуют общему текущему треку.",
+    "Synced lines and scrolling": "Синхронизированные строки и прокрутка",
+    "When time-synced lyrics are available, the current line is highlighted and follows playback. Click a timed line to jump to that point in the track when the player supports seeking.": "Если доступны тексты, синхронизированные по времени, текущая строка подсвечивается и следует за воспроизведением. Нажмите на строку с меткой времени, чтобы перейти к этому месту трека, если плеер поддерживает перемотку.",
+    "Scroll to read ahead or look back. Automatic following pauses while you browse, then returns after about three seconds without scrolling.": "Прокручивайте, чтобы прочитать дальше или вернуться назад. Автоматическое следование приостанавливается, пока вы листаете, и возвращается примерно через три секунды без прокрутки.",
+    "A / A": "A / A",
+    "controls in the full-screen Vinyl lyrics view adjust text size.": "в полноэкранном виде текстов Vinyl меняют размер текста.",
+    "Some songs have plain lyrics without timestamps. Those can be read and scrolled, but they cannot follow playback or seek by line.": "У некоторых песен есть простой текст без меток времени. Его можно читать и прокручивать, но он не следует за воспроизведением и не позволяет перематывать по строкам.",
+    "Instrumental": "Инструментальная",
+    "No lyrics found": "Тексты не найдены",
+    "describe different results; a missing lyric is not a playback error.": "описывают разные результаты; отсутствие текста не является ошибкой воспроизведения.",
+    "Lyrics are looked up online using the track information. Availability depends on the song and the information supplied by the player.": "Тексты ищутся онлайн по данным о треке. Доступность зависит от песни и от информации, которую передаёт плеер.",
+    "Floating player lyrics": "Тексты в плавающем плеере",
+    "from the floating player's context menu or use its lyrics control. Lyrics work in square and vertical layouts, including": "из контекстного меню плавающего плеера или используйте его кнопку текстов. Тексты работают в квадратных и вертикальных макетах, включая",
+    "Some layouts switch to a cover-based lyric face to give the text room. Turning Lyrics off restores the selected music style. You do not need to change your original widget's style to read lyrics.": "Некоторые макеты переключаются на вид текста на основе обложки, чтобы освободить место для текста. Отключение текстов возвращает выбранный музыкальный стиль. Чтобы читать тексты, менять стиль исходного виджета не нужно.",
+    "Full-screen Vinyl lyrics": "Тексты в полноэкранном Vinyl",
+    "Artwork → Vinyl": "Обложка → Vinyl",
+    ", then enable": "затем включите",
+    "on the control bar. The sleeve artwork becomes the lyric surface while the record presentation remains.": "на панели управления. Обложка конверта становится поверхностью для текста, а презентация пластинки сохраняется.",
+    "Use the lyric text-size controls for readability. This toggle belongs to the Vinyl presentation; choosing a different full-screen artwork mode uses that mode's own view.": "Используйте элементы управления размером текста для удобства чтения. Этот переключатель относится к презентации Vinyl; выбор другого полноэкранного режима обложки использует собственный вид этого режима."
   }
 }
