@@ -2784,7 +2784,22 @@
     "Choose a lamp style for an ambient glow or animated light. The available styles include pixel fire, gradient lamps, halo, lava, and aurora treatments. Use the style's controls to adjust its appearance.": "Pumili ng lamp style para sa ambient glow o animated na ilaw. Kasama sa mga available na style ang pixel fire, gradient lamp, halo, lava, at aurora. Gamitin ang mga control ng style para ayusin ang hitsura nito.",
     "Affirmation": "Affirmation",
     "Enter a short message, then set its font, color, and background. Use it for a reminder, a quote, or text you want to keep on the page. The widget displays the text you enter.": "Maglagay ng maikling mensahe, pagkatapos ay itakda ang font, kulay, at background nito. Gamitin ito para sa paalala, quote, o text na gusto mong manatili sa page. Ipinapakita ng widget ang text na inilagay mo.",
-    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Idinaragdag ang Pomodoro sa pamamagitan ng notch o Dock, hindi ng full-screen widget grid."
+    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Idinaragdag ang Pomodoro sa pamamagitan ng notch o Dock, hindi ng full-screen widget grid.",
+    "Window behavior — Full Screen Launcher | LaunchMe Help": "Gawi ng window — Full Screen Launcher | LaunchMe Help",
+    "#### Always On": "#### Always On",
+    "Settings → General → Always On": "Settings → General → Always On",
+    "to keep LaunchMe open in its own macOS desktop Space rather than automatically hiding it after use. You can move it between monitors.": "para panatilihing bukas ang LaunchMe sa sarili nitong macOS desktop Space sa halip na awtomatikong itago ito pagkatapos gamitin. Maaari mo itong ilipat sa pagitan ng mga monitor.",
+    "This mode also applies to the full-screen music player. Turn it off if you want the usual temporary launcher behavior.": "Nalalapat din ang mode na ito sa full-screen music player. I-off ito kung gusto mo ang karaniwang pansamantalang gawi ng launcher.",
+    "Stage Manager": "Stage Manager",
+    "Settings → General → Stage Manager": "Settings → General → Stage Manager",
+    "adjusts the launcher's window behavior so it can appear above Stage Manager without being moved aside with another app's group.": "inaayos ang gawi ng window ng launcher para lumabas ito sa ibabaw ng Stage Manager nang hindi napapaalis kasama ng grupo ng ibang app.",
+    "to open LaunchMe over the full-screen app on your current desktop Space. With it off, invoking the launcher may move you to another desktop.": "para buksan ang LaunchMe sa ibabaw ng full-screen app sa kasalukuyan mong desktop Space. Kapag naka-off, maaaring ilipat ka sa ibang desktop kapag tinawag ang launcher.",
+    "This setting controls the full-screen launcher. The Dock has its own full-screen behavior.": "Kinokontrol ng setting na ito ang full-screen launcher. May sarili ring full-screen na gawi ang Dock.",
+    "Dock icon and animations": "Dock icon at mga animation",
+    "Show icon in Dock": "Show icon in Dock",
+    "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "ang nagkokontrol kung lalabas ang LaunchMe application icon sa macOS Dock. Hindi nito ine-enable o dini-disable ang LaunchMe Dock.",
+    "Reduce animation (Beta)": "Reduce animation (Beta)",
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "ay gumagamit ng mas simpleng nasa gitnang animation sa pagbubukas ng folder. I-off ito para gamitin ang mas masalimuot na folder transition."
   },
   "pageOverrides": {
     "pricing/index.html": {

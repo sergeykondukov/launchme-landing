@@ -2734,7 +2734,22 @@
     "Choose a lamp style for an ambient glow or animated light. The available styles include pixel fire, gradient lamps, halo, lava, and aurora treatments. Use the style's controls to adjust its appearance.": "Chọn kiểu đèn cho ánh sáng không khí hoặc ánh sáng động. Các kiểu có sẵn gồm lửa pixel, đèn chuyển màu, quầng sáng, dung nham và cực quang. Dùng các điều khiển của kiểu để điều chỉnh giao diện.",
     "Affirmation": "Lời khẳng định",
     "Enter a short message, then set its font, color, and background. Use it for a reminder, a quote, or text you want to keep on the page. The widget displays the text you enter.": "Nhập một thông điệp ngắn, rồi đặt phông chữ, màu và nền. Dùng cho lời nhắc, câu trích dẫn hoặc văn bản bạn muốn giữ trên trang. Widget hiển thị đúng văn bản bạn nhập.",
-    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Pomodoro được thêm qua notch hoặc Dock, không phải qua lưới widget toàn màn hình."
+    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Pomodoro được thêm qua notch hoặc Dock, không phải qua lưới widget toàn màn hình.",
+    "Window behavior — Full Screen Launcher | LaunchMe Help": "Hành vi cửa sổ — Trình khởi chạy toàn màn hình | Trợ giúp LaunchMe",
+    "#### Always On": "#### Luôn bật",
+    "Settings → General → Always On": "Cài đặt → Chung → Luôn bật",
+    "to keep LaunchMe open in its own macOS desktop Space rather than automatically hiding it after use. You can move it between monitors.": "để giữ LaunchMe mở trong Space màn hình nền macOS riêng thay vì tự động ẩn sau khi dùng. Bạn có thể di chuyển nó giữa các màn hình.",
+    "This mode also applies to the full-screen music player. Turn it off if you want the usual temporary launcher behavior.": "Chế độ này cũng áp dụng cho trình phát nhạc toàn màn hình. Hãy tắt nếu bạn muốn hành vi tạm thời thông thường của trình khởi chạy.",
+    "Stage Manager": "Stage Manager",
+    "Settings → General → Stage Manager": "Cài đặt → Chung → Stage Manager",
+    "adjusts the launcher's window behavior so it can appear above Stage Manager without being moved aside with another app's group.": "điều chỉnh hành vi cửa sổ của trình khởi chạy để nó có thể xuất hiện phía trên Stage Manager mà không bị đẩy sang bên cùng nhóm của ứng dụng khác.",
+    "to open LaunchMe over the full-screen app on your current desktop Space. With it off, invoking the launcher may move you to another desktop.": "để mở LaunchMe phía trên ứng dụng toàn màn hình trong Space màn hình nền hiện tại. Khi tắt, việc gọi trình khởi chạy có thể đưa bạn sang một màn hình nền khác.",
+    "This setting controls the full-screen launcher. The Dock has its own full-screen behavior.": "Cài đặt này điều khiển trình khởi chạy toàn màn hình. Dock có hành vi toàn màn hình riêng.",
+    "Dock icon and animations": "Biểu tượng Dock và hiệu ứng",
+    "Show icon in Dock": "Hiện biểu tượng trong Dock",
+    "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "quyết định biểu tượng ứng dụng LaunchMe có xuất hiện trong Dock của macOS hay không. Nó không bật hay tắt LaunchMe Dock.",
+    "Reduce animation (Beta)": "Giảm hiệu ứng (Beta)",
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "dùng hiệu ứng mở thư mục đơn giản hơn, căn giữa. Hãy tắt để dùng hiệu ứng chuyển thư mục công phu hơn."
   },
   "pageOverrides": {
     "pricing/index.html": {

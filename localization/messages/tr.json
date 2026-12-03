@@ -2735,7 +2735,22 @@
     "Choose a lamp style for an ambient glow or animated light. The available styles include pixel fire, gradient lamps, halo, lava, and aurora treatments. Use the style's controls to adjust its appearance.": "Ortam ışığı veya animasyonlu bir ışık için bir lamba stili seçin. Kullanılabilir stiller arasında piksel ateş, gradyan lambalar, halo, lav ve aurora bulunur. Görünümünü ayarlamak için stilin kontrollerini kullanın.",
     "Affirmation": "Olumlama",
     "Enter a short message, then set its font, color, and background. Use it for a reminder, a quote, or text you want to keep on the page. The widget displays the text you enter.": "Kısa bir mesaj girin, ardından yazı tipini, rengini ve arka planını ayarlayın. Bir hatırlatma, bir alıntı veya sayfada tutmak istediğiniz bir metin için kullanın. Widget, girdiğiniz metni gösterir.",
-    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Pomodoro, tam ekran widget ızgarasından değil, Notch veya Dock üzerinden eklenir."
+    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Pomodoro, tam ekran widget ızgarasından değil, Notch veya Dock üzerinden eklenir.",
+    "Window behavior — Full Screen Launcher | LaunchMe Help": "Pencere davranışı — Tam Ekran Başlatıcı | LaunchMe Yardım",
+    "#### Always On": "#### Her Zaman Açık",
+    "Settings → General → Always On": "Ayarlar → Genel → Her Zaman Açık",
+    "to keep LaunchMe open in its own macOS desktop Space rather than automatically hiding it after use. You can move it between monitors.": "LaunchMe'nin kullanımdan sonra otomatik gizlenmek yerine kendi macOS masaüstü Space'inde açık kalması için. Onu monitörler arasında taşıyabilirsiniz.",
+    "This mode also applies to the full-screen music player. Turn it off if you want the usual temporary launcher behavior.": "Bu mod tam ekran müzik çalar için de geçerlidir. Alışılmış geçici başlatıcı davranışını istiyorsanız kapatın.",
+    "Stage Manager": "Stage Manager",
+    "Settings → General → Stage Manager": "Ayarlar → Genel → Stage Manager",
+    "adjusts the launcher's window behavior so it can appear above Stage Manager without being moved aside with another app's group.": "başlatıcının pencere davranışını, başka bir uygulamanın grubuyla yana itilmeden Stage Manager'ın üzerinde görünebilecek şekilde ayarlar.",
+    "to open LaunchMe over the full-screen app on your current desktop Space. With it off, invoking the launcher may move you to another desktop.": "LaunchMe'yi geçerli masaüstü Space'inizdeki tam ekran uygulamanın üzerinde açmak için. Kapalıyken başlatıcıyı çağırmak sizi başka bir masaüstüne taşıyabilir.",
+    "This setting controls the full-screen launcher. The Dock has its own full-screen behavior.": "Bu ayar tam ekran başlatıcıyı denetler. Dock'un kendi tam ekran davranışı vardır.",
+    "Dock icon and animations": "Dock ikonu ve animasyonlar",
+    "Show icon in Dock": "Dock'ta ikonu göster",
+    "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "LaunchMe uygulama ikonunun macOS Dock'unda görünüp görünmeyeceğini belirler. LaunchMe Dock'u açıp kapatmaz.",
+    "Reduce animation (Beta)": "Animasyonu azalt (Beta)",
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "daha basit, ortalanmış bir klasör açma animasyonu kullanır. Daha ayrıntılı klasör geçişini kullanmak için kapatın."
   },
   "pageOverrides": {
     "pricing/index.html": {

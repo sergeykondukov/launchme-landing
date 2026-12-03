@@ -2965,7 +2965,22 @@
     "Choose a lamp style for an ambient glow or animated light. The available styles include pixel fire, gradient lamps, halo, lava, and aurora treatments. Use the style's controls to adjust its appearance.": "雰囲気のある光やアニメーションの光に使うランプのスタイルを選びます。ピクセルの炎、グラデーションランプ、ハロー、溶岩、オーロラなどのスタイルがあります。スタイルのコントロールで見た目を調整します。",
     "Affirmation": "アファメーション",
     "Enter a short message, then set its font, color, and background. Use it for a reminder, a quote, or text you want to keep on the page. The widget displays the text you enter.": "短いメッセージを入力し、フォント、色、背景を設定します。リマインダーや引用、ページに残しておきたい文章に使えます。ウィジェットには入力したテキストが表示されます。",
-    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Pomodoro は、全画面のウィジェットグリッドではなく、Notch または Dock から追加します。"
+    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Pomodoro は、全画面のウィジェットグリッドではなく、Notch または Dock から追加します。",
+    "Window behavior — Full Screen Launcher | LaunchMe Help": "ウィンドウの動作 — フルスクリーンランチャー | LaunchMe ヘルプ",
+    "#### Always On": "#### 常にオン",
+    "Settings → General → Always On": "設定 → 一般 → 常にオン",
+    "to keep LaunchMe open in its own macOS desktop Space rather than automatically hiding it after use. You can move it between monitors.": "を有効にすると、LaunchMe は使用後に自動で非表示にならず、専用の macOS デスクトップ Space で開いたままになります。モニター間で移動することもできます。",
+    "This mode also applies to the full-screen music player. Turn it off if you want the usual temporary launcher behavior.": "このモードはフルスクリーンの音楽プレーヤーにも適用されます。通常の一時的なランチャーの動作にしたい場合はオフにしてください。",
+    "Stage Manager": "Stage Manager",
+    "Settings → General → Stage Manager": "設定 → 一般 → Stage Manager",
+    "adjusts the launcher's window behavior so it can appear above Stage Manager without being moved aside with another app's group.": "は、他のアプリのグループと一緒に脇へ移動されることなく、ランチャーが Stage Manager の上に表示されるよう、ウィンドウの動作を調整します。",
+    "to open LaunchMe over the full-screen app on your current desktop Space. With it off, invoking the launcher may move you to another desktop.": "を有効にすると、現在のデスクトップ Space のフルスクリーンアプリの上に LaunchMe が開きます。オフの場合、ランチャーを呼び出すと別のデスクトップに移動することがあります。",
+    "This setting controls the full-screen launcher. The Dock has its own full-screen behavior.": "この設定はフルスクリーンランチャーを制御します。Dock には独自のフルスクリーン動作があります。",
+    "Dock icon and animations": "Dock アイコンとアニメーション",
+    "Show icon in Dock": "Dock にアイコンを表示",
+    "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "は、LaunchMe アプリのアイコンを macOS の Dock に表示するかどうかを制御します。LaunchMe Dock の有効・無効は切り替えません。",
+    "Reduce animation (Beta)": "アニメーションを減らす（ベータ）",
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "は、より簡素な中央配置のフォルダ展開アニメーションを使用します。より凝ったフォルダのトランジションを使うにはオフにしてください。"
   },
   "pageOverrides": {
     "pricing/index.html": {

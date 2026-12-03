@@ -3051,7 +3051,22 @@
     "Choose a lamp style for an ambient glow or animated light. The available styles include pixel fire, gradient lamps, halo, lava, and aurora treatments. Use the style's controls to adjust its appearance.": "Escolha um estilo de lâmpada para um brilho ambiente ou uma luz animada. Os estilos disponíveis incluem fogo em pixels, lâmpadas em degradê, halo, lava e aurora. Use os controles do estilo para ajustar a aparência.",
     "Affirmation": "Afirmação",
     "Enter a short message, then set its font, color, and background. Use it for a reminder, a quote, or text you want to keep on the page. The widget displays the text you enter.": "Digite uma mensagem curta e defina fonte, cor e fundo. Use para um lembrete, uma citação ou um texto que queira manter na página. O widget exibe o texto digitado.",
-    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "O Pomodoro é adicionado pelo notch ou pelo Dock, e não pela grade de widgets em tela cheia."
+    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "O Pomodoro é adicionado pelo notch ou pelo Dock, e não pela grade de widgets em tela cheia.",
+    "Window behavior — Full Screen Launcher | LaunchMe Help": "Comportamento da janela — Launcher em tela cheia | Ajuda do LaunchMe",
+    "#### Always On": "#### Sempre ativo",
+    "Settings → General → Always On": "Configurações → Geral → Sempre ativo",
+    "to keep LaunchMe open in its own macOS desktop Space rather than automatically hiding it after use. You can move it between monitors.": "para manter o LaunchMe aberto em seu próprio Space da mesa do macOS, em vez de ocultá-lo automaticamente após o uso. Você pode movê-lo entre monitores.",
+    "This mode also applies to the full-screen music player. Turn it off if you want the usual temporary launcher behavior.": "Este modo também vale para o player de música em tela cheia. Desative-o se preferir o comportamento temporário habitual do launcher.",
+    "Stage Manager": "Stage Manager",
+    "Settings → General → Stage Manager": "Configurações → Geral → Stage Manager",
+    "adjusts the launcher's window behavior so it can appear above Stage Manager without being moved aside with another app's group.": "ajusta o comportamento da janela do launcher para que ele possa aparecer acima do Stage Manager sem ser afastado junto com o grupo de outro app.",
+    "to open LaunchMe over the full-screen app on your current desktop Space. With it off, invoking the launcher may move you to another desktop.": "para abrir o LaunchMe sobre o app em tela cheia no seu Space de mesa atual. Desativado, invocar o launcher pode levar você a outra mesa.",
+    "This setting controls the full-screen launcher. The Dock has its own full-screen behavior.": "Esta configuração controla o launcher em tela cheia. O Dock tem seu próprio comportamento em tela cheia.",
+    "Dock icon and animations": "Ícone do Dock e animações",
+    "Show icon in Dock": "Mostrar ícone no Dock",
+    "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "controla se o ícone do aplicativo LaunchMe aparece no Dock do macOS. Não ativa nem desativa o LaunchMe Dock.",
+    "Reduce animation (Beta)": "Reduzir animação (Beta)",
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "usa uma animação de abertura de pasta mais simples e centralizada. Desative para usar a transição de pasta mais elaborada."
   },
   "pageOverrides": {
     "pricing/index.html": {
