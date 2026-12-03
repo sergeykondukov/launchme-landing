@@ -2933,7 +2933,12 @@
     "13 of 14": "13 di 14",
     "Go to image 13": "Vai all’immagine 13",
     "14 of 14": "14 di 14",
-    "Go to image 14": "Vai all’immagine 14"
+    "Go to image 14": "Vai all’immagine 14",
+    "Use the folder editor's icon controls to change its appearance. The available choices include image, symbol, and emoji options, with background controls for supported styles. Folder appearance customization requires": "Usa i controlli dell’icona nell’editor della cartella per cambiarne l’aspetto. Puoi scegliere immagine, simbolo ed emoji, con controlli dello sfondo per gli stili supportati. La personalizzazione dell’aspetto delle cartelle richiede",
+    "The material behind an opened folder is controlled separately in": "Il materiale dietro una cartella aperta si regola separatamente in",
+    "A Finder-folder shortcut points to a real location on your Mac. Opening it gives you access to that folder's files. Its contents and permissions come from macOS, rather than the app selection in a LaunchMe folder.": "Un collegamento a una cartella del Finder punta a una posizione reale sul Mac. Aprendolo accedi ai file di quella cartella. Contenuto e permessi provengono da macOS, non dalla selezione di app di una cartella LaunchMe.",
+    "You can also add Finder folders to the": "Puoi anche aggiungere cartelle del Finder al",
+    "for quick access.": "per un accesso rapido."
   },
   "pageOverrides": {
     "pricing/index.html": {
