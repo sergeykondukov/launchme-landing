@@ -21,14 +21,10 @@
     }
   },
   "es": {
-    "completeDraftPages": 89,
+    "completeDraftPages": 90,
     "missingPages": {
-      "blog/launchme-vs-raycast.html": {
-        "missingUnits": 68,
-        "totalUnits": 137
-      },
       "privacy/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 135,
         "totalUnits": 150
       },
       "refunds/index.html": {
@@ -227,14 +223,10 @@
     }
   },
   "it": {
-    "completeDraftPages": 89,
+    "completeDraftPages": 90,
     "missingPages": {
-      "blog/launchme-vs-raycast.html": {
-        "missingUnits": 74,
-        "totalUnits": 137
-      },
       "privacy/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 135,
         "totalUnits": 150
       },
       "refunds/index.html": {
@@ -269,18 +261,14 @@
     }
   },
   "id": {
-    "completeDraftPages": 88,
+    "completeDraftPages": 89,
     "missingPages": {
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 1,
         "totalUnits": 91
       },
-      "blog/launchme-vs-raycast.html": {
-        "missingUnits": 82,
-        "totalUnits": 137
-      },
       "privacy/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 135,
         "totalUnits": 150
       },
       "refunds/index.html": {
@@ -294,18 +282,14 @@
     }
   },
   "uk": {
-    "completeDraftPages": 88,
+    "completeDraftPages": 89,
     "missingPages": {
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 1,
         "totalUnits": 91
       },
-      "blog/launchme-vs-raycast.html": {
-        "missingUnits": 82,
-        "totalUnits": 137
-      },
       "privacy/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 135,
         "totalUnits": 150
       },
       "refunds/index.html": {
@@ -319,18 +303,14 @@
     }
   },
   "fil": {
-    "completeDraftPages": 88,
+    "completeDraftPages": 89,
     "missingPages": {
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 1,
         "totalUnits": 91
       },
-      "blog/launchme-vs-raycast.html": {
-        "missingUnits": 82,
-        "totalUnits": 137
-      },
       "privacy/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 135,
         "totalUnits": 150
       },
       "refunds/index.html": {
@@ -344,18 +324,14 @@
     }
   },
   "pl": {
-    "completeDraftPages": 88,
+    "completeDraftPages": 89,
     "missingPages": {
       "blog/launchme-vs-qal-pro.html": {
         "missingUnits": 1,
         "totalUnits": 91
       },
-      "blog/launchme-vs-raycast.html": {
-        "missingUnits": 82,
-        "totalUnits": 137
-      },
       "privacy/index.html": {
-        "missingUnits": 136,
+        "missingUnits": 135,
         "totalUnits": 150
       },
       "refunds/index.html": {
