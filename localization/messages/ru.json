@@ -3371,6 +3371,22 @@
     "13 of 14": "13 из 14",
     "Go to image 13": "Перейти к изображению 13",
     "14 of 14": "14 из 14",
-    "Go to image 14": "Перейти к изображению 14"
+    "Go to image 14": "Перейти к изображению 14",
+    "Vinyl shows a record presentation. In its editor, choose": "Vinyl показывает презентацию пластинки. В его редакторе выберите",
+    "Vinyl appearance → Song cover": "Внешний вид винила → Обложка песни",
+    "to use the current track's artwork, or": "чтобы использовать обложку текущего трека, или",
+    "Custom vinyl photo": "Своё фото винила",
+    "for your own image.": "для собственного изображения.",
+    "Choose image": "Выбрать изображение",
+    ", move the image in the crop view, and pinch or use the slider to zoom.": ", перемещайте изображение в режиме кадрирования и масштабируйте щипком или ползунком.",
+    "saves the crop;": "сохраняет кадрирование;",
+    "leaves the previous image.": "оставляет прежнее изображение.",
+    "removes your custom photo.": "удаляет ваше фото.",
+    "The record spins during playback when motion is enabled. Pausing playback stops the spinning presentation.": "Во время воспроизведения пластинка вращается, если включено движение. Пауза останавливает вращение.",
+    "Minimal Art Color and Vinyl Art Color": "Minimal Art Color и Vinyl Art Color",
+    "These styles use a background derived from the current song's artwork.": "Эти стили используют фон, полученный из обложки текущей песни.",
+    "keeps the text-and-controls layout;": "сохраняет компоновку из текста и элементов управления;",
+    "adds the record presentation.": "добавляет презентацию пластинки.",
+    "Select them in the Music widget editor in the launcher or notch, or in the floating player's style menu. The background changes with the artwork. Because these styles draw their own color surface, the ordinary widget background controls do not apply.": "Выберите их в редакторе виджета «Музыка» в лаунчере или Notch либо в меню стилей плавающего плеера. Фон меняется вместе с обложкой. Поскольку эти стили рисуют собственную цветную поверхность, обычные элементы управления фоном виджета не применяются."
   }
 }
