@@ -700,12 +700,8 @@
     }
   },
   "pl": {
-    "completeDraftPages": 79,
+    "completeDraftPages": 80,
     "missingPages": {
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 1,
-        "totalUnits": 182
-      },
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 58,
         "totalUnits": 93
