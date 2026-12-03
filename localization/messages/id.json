@@ -4116,7 +4116,21 @@
     "Compared with paid-first alternatives, this model gives users a safer decision path:\n                        use the app first, get value immediately, then upgrade only if deeper customization is truly needed.": "Anda dapat mencoba kustomisasi lanjutan dan fitur visual di LaunchMe, lalu memutuskan apakah tetap di Free atau membuka Pro.",
     "You can test advanced customization and visual features in LaunchMe,\n                        then decide whether to stay on Free or unlock Pro.": "Kesimpulan: LaunchMe adalah pilihan yang lebih kuat dibanding QAL Pro",
     "Verdict: LaunchMe is the stronger choice vs QAL Pro": "Jika Anda menginginkan launcher yang memberi nilai kuat tanpa memaksa risiko pembayaran langsung, LaunchMe adalah opsi yang lebih baik. Anda mendapat fungsionalitas praktis di Free, pilihan upgrade yang jelas, dan pengaturan jangka panjang yang lebih fleksibel untuk macOS 26 Tahoe.",
-    "If you want a launcher that delivers strong value without forcing immediate payment risk, LaunchMe is the better option.\n                        You get practical functionality in Free, clear upgrade choices, and a more flexible long-term setup for macOS 26 Tahoe.": "QAL Pro"
+    "If you want a launcher that delivers strong value without forcing immediate payment risk, LaunchMe is the better option.\n                        You get practical functionality in Free, clear upgrade choices, and a more flexible long-term setup for macOS 26 Tahoe.": "QAL Pro",
+    "Choose Launchie": "Pilih Launchie",
+    "if you only need a simple launcher and don’t mind paying for convenience features.": "jika Anda hanya butuh launcher sederhana dan tidak keberatan membayar untuk fitur kenyamanan.",
+    "Is LaunchMe a good Launchpad replacement for macOS 26 Tahoe?": "Apakah LaunchMe pengganti Launchpad yang baik untuk macOS 26 Tahoe?",
+    "Yes. LaunchMe is designed specifically for modern macOS workflows and provides a familiar app-launching experience with significantly more control over layout,\n                        organization, and activation.": "Ya. LaunchMe dirancang khusus untuk alur kerja macOS modern dan memberi pengalaman membuka aplikasi yang familier dengan kontrol jauh lebih besar atas tata letak, pengorganisasian, dan aktivasi.",
+    "Does LaunchMe support quick activation methods?": "Apakah LaunchMe mendukung metode aktivasi cepat?",
+    "Yes. LaunchMe supports": "Ya. LaunchMe mendukung",
+    "in the Free tier, so you can open it instantly without hunting for an icon.": "di tingkat Gratis, sehingga Anda bisa membukanya seketika tanpa mencari ikon.",
+    "Can I keep my launcher clean without uninstalling apps?": "Bisakah saya menjaga launcher tetap bersih tanpa menghapus aplikasi?",
+    "(Pro) and categories (Free), so you can keep rarely used utilities out of your main view while still having access when needed.": "(Pro) dan kategori (Gratis), sehingga utilitas yang jarang dipakai tersembunyi dari tampilan utama namun tetap bisa diakses saat dibutuhkan.",
+    "Verdict: LaunchMe is the stronger choice": "Kesimpulan: LaunchMe adalah pilihan yang lebih kuat",
+    "If you’re searching “LaunchMe vs Launchie” because you want a launcher that stays fast, looks great, and includes key workflow features without forcing you into a paid tier,\n                        LaunchMe is the clear winner. It combines customization, utility tools, and instant activation in a package that scales with your app library.": "Jika Anda mencari “LaunchMe vs Launchie” karena menginginkan launcher yang tetap cepat, tampil menarik, dan menyertakan fitur alur kerja utama tanpa memaksa Anda ke tingkat berbayar, LaunchMe jelas pemenangnya. LaunchMe menggabungkan kustomisasi, alat utilitas, dan aktivasi instan dalam paket yang berkembang bersama pustaka aplikasi Anda.",
+    "You can": "Anda dapat",
+    "download LaunchMe": "mengunduh LaunchMe",
+    "from this site\n                        and try Pro features free for 7 days to find the perfect setup for your workflow.": "dari situs ini dan mencoba fitur Pro gratis selama 7 hari untuk menemukan pengaturan yang sempurna bagi alur kerja Anda."
   },
   "pageOverrides": {
     "pricing/index.html": {
