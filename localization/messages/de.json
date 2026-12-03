@@ -3766,7 +3766,27 @@
     "Added Glowing Beats to the full-screen music player.": "Glowing Beats im Vollbild-Musikplayer hinzugefügt.",
     "Added Music Art Wallpaper in Appearance settings.": "Music Art Wallpaper in den Darstellungseinstellungen hinzugefügt.",
     "Added screenshots to the Notch Clipboard.": "Bildschirmfotos in der Notch-Zwischenablage hinzugefügt.",
-    "September 28, 2026": "28. September 2026"
+    "September 28, 2026": "28. September 2026",
+    "Customization depth": "Anpassungstiefe",
+    ": widgets, wallpapers, icon styling, and visual themes scale better for power users.": ": Widgets, Hintergründe, Symbolgestaltung und visuelle Themes skalieren für Power-User besser.",
+    "Layout control": "Layout-Kontrolle",
+    ": categories, layout options, and clean visual organization for large app collections.": ": Kategorien, Layout-Optionen und eine saubere visuelle Organisation für große App-Sammlungen.",
+    "Multi-language support": "Mehrsprachige Unterstützung",
+    "LaunchMe supports": "LaunchMe unterstützt",
+    "11 languages": "11 Sprachen",
+    ": English, Chinese, Japanese, Korean, German, Italian, Spanish, Russian,\n                        Portuguese, Hindi, and Turkish. This helps teams and individual users keep a familiar interface across different locales.": ": Englisch, Chinesisch, Japanisch, Koreanisch, Deutsch, Italienisch, Spanisch, Russisch, Portugiesisch, Hindi und Türkisch. So behalten Teams und einzelne Nutzer in verschiedenen Regionen eine vertraute Oberfläche.",
+    "Pricing and value": "Preis und Wert",
+    "LaunchMe has a very flexible pricing model: you can use a large set of features for free,\n                        or choose the Pro plan format that fits you best - Monthly subscription, Yearly subscription, or Lifetime purchase.\n                        This way, each user can pick the best option for their own workflow and budget.": "LaunchMe hat ein sehr flexibles Preismodell: Du kannst einen großen Funktionsumfang kostenlos nutzen oder das Pro-Format wählen, das am besten zu dir passt – Monatsabo, Jahresabo oder Einmalkauf. So kann jeder Nutzer die beste Option für seinen eigenen Workflow und sein Budget wählen.",
+    "LaunchMe Free already covers essential workflow capabilities and daily usage needs. For advanced customization,\n                        LaunchMe also offers a practical Pro path without losing core usability in the Free tier.": "LaunchMe Free deckt bereits die wesentlichen Workflow-Funktionen und den täglichen Bedarf ab. Für erweiterte Anpassung bietet LaunchMe außerdem einen praktischen Pro-Weg, ohne die Kernbedienbarkeit der Free-Stufe zu verlieren.",
+    "Try Pro features free for 7 days:": "Teste Pro-Funktionen 7 Tage kostenlos:",
+    "You can test widgets, live wallpapers, themes, and deeper visual customization\n                        for one week and then decide whether to stay on Free or unlock Pro.": "Du kannst Widgets, Live-Hintergründe, Themes und tiefere visuelle Anpassung eine Woche lang testen und dann entscheiden, ob du bei Free bleibst oder Pro freischaltest.",
+    "Verdict: LaunchMe is the better Launchpad Replacement": "Fazit: LaunchMe ist der bessere Launchpad-Ersatz",
+    "If you want a launcher that goes beyond a classic icon grid and supports real daily productivity, LaunchMe is the better choice over AppGrid.\n                        You get faster activation flow, stronger built-in utility tools, and richer customization with fewer workflow limits.": "Wenn du einen Launcher willst, der über ein klassisches Symbolraster hinausgeht und echte tägliche Produktivität unterstützt, ist LaunchMe die bessere Wahl gegenüber AppGrid. Du bekommst einen schnelleren Aktivierungsablauf, stärkere integrierte Hilfswerkzeuge und reichhaltigere Anpassung mit weniger Workflow-Grenzen.",
+    "You can download LaunchMe on the": "Du kannst LaunchMe auf der",
+    "and try Pro features free for 7 days.": "herunterladen und Pro-Funktionen 7 Tage kostenlos testen.",
+    "AppGrid": "AppGrid",
+    "Comparison": "Vergleich",
+    "Mac app launcher": "Mac-App-Launcher"
   },
   "pageOverrides": {
     "pricing/index.html": {
