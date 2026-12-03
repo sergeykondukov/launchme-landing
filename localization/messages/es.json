@@ -3177,7 +3177,18 @@
     "13 of 14": "13 de 14",
     "Go to image 13": "Ir a la imagen 13",
     "14 of 14": "14 de 14",
-    "Go to image 14": "Ir a la imagen 14"
+    "Go to image 14": "Ir a la imagen 14",
+    "Choose an image and adjust its framing in the editor. Use the scale and positioning controls to choose what is visible within the widget.": "Imagen",
+    "Photo Shape": "Elige una imagen y ajusta su encuadre en el editor. Usa los controles de escala y posición para decidir qué se ve dentro del widget.",
+    "Choose a photo, select a shape mask, then move and scale the image inside it. Change the mask or photo later from the editor without rebuilding your page.": "Forma de foto",
+    "Choose a GIF file to add your own animation. Adjust its supported placement and background settings in the editor. Remove the widget to take the animation off the page.": "Elige una foto, selecciona una máscara de forma y luego mueve y escala la imagen dentro de ella. Cambia la máscara o la foto más tarde desde el editor sin rehacer tu página.",
+    "Choose a built-in animation from the collection. The": "Elige un archivo GIF para añadir tu propia animación. Ajusta en el editor sus opciones de posición y fondo compatibles. Elimina el widget para quitar la animación de la página.",
+    "category includes animated cottages, snow globes, a fireplace, reindeer, penguin, Santa, gifts, and other seasonal designs. Use the editor to switch the animation and adjust its supported background settings. Only supported entries can be added; an unavailable entry remains disabled in the picker.": "Elige una animación integrada de la colección. La categoría",
+    "Lamp": "incluye casitas animadas, bolas de nieve, una chimenea, renos, un pingüino, Papá Noel, regalos y otros diseños de temporada. Usa el editor para cambiar la animación y ajustar sus opciones de fondo compatibles. Solo se pueden añadir entradas compatibles; una entrada no disponible permanece desactivada en el selector.",
+    "Choose a lamp style for an ambient glow or animated light. The available styles include pixel fire, gradient lamps, halo, lava, and aurora treatments. Use the style's controls to adjust its appearance.": "Lámpara",
+    "Affirmation": "Elige un estilo de lámpara para un brillo ambiental o una luz animada. Los estilos disponibles incluyen fuego de píxeles, lámparas con degradado, halo, lava y aurora. Usa los controles del estilo para ajustar su aspecto.",
+    "Enter a short message, then set its font, color, and background. Use it for a reminder, a quote, or text you want to keep on the page. The widget displays the text you enter.": "Afirmación",
+    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Escribe un mensaje breve y define su fuente, color y fondo. Úsalo como recordatorio, cita o texto que quieras mantener en la página. El widget muestra el texto que escribas."
   },
   "pageOverrides": {
     "pricing/index.html": {

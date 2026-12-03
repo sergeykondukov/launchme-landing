@@ -2955,7 +2955,17 @@
     "13 of 14": "13 / 14",
     "Go to image 13": "画像 13 へ移動",
     "14 of 14": "14 / 14",
-    "Go to image 14": "画像 14 へ移動"
+    "Go to image 14": "画像 14 へ移動",
+    "Photo Shape": "写真の形",
+    "Choose a photo, select a shape mask, then move and scale the image inside it. Change the mask or photo later from the editor without rebuilding your page.": "写真を選び、形のマスクを選択してから、その中で画像を移動・拡大縮小します。ページを作り直さなくても、後からエディタでマスクや写真を変更できます。",
+    "Choose a GIF file to add your own animation. Adjust its supported placement and background settings in the editor. Remove the widget to take the animation off the page.": "GIF ファイルを選んで、自分だけのアニメーションを追加します。エディタで対応する配置や背景の設定を調整できます。ページからアニメーションを外すには、ウィジェットを削除してください。",
+    "Choose a built-in animation from the collection. The": "コレクションから内蔵アニメーションを選びます。",
+    "category includes animated cottages, snow globes, a fireplace, reindeer, penguin, Santa, gifts, and other seasonal designs. Use the editor to switch the animation and adjust its supported background settings. Only supported entries can be added; an unavailable entry remains disabled in the picker.": "カテゴリには、アニメーションのコテージ、スノードーム、暖炉、トナカイ、ペンギン、サンタ、プレゼントなど季節のデザインが含まれます。エディタでアニメーションを切り替え、対応する背景設定を調整できます。追加できるのは対応しているエントリのみで、利用できないエントリはピッカーで無効のままです。",
+    "Lamp": "ランプ",
+    "Choose a lamp style for an ambient glow or animated light. The available styles include pixel fire, gradient lamps, halo, lava, and aurora treatments. Use the style's controls to adjust its appearance.": "雰囲気のある光やアニメーションの光に使うランプのスタイルを選びます。ピクセルの炎、グラデーションランプ、ハロー、溶岩、オーロラなどのスタイルがあります。スタイルのコントロールで見た目を調整します。",
+    "Affirmation": "アファメーション",
+    "Enter a short message, then set its font, color, and background. Use it for a reminder, a quote, or text you want to keep on the page. The widget displays the text you enter.": "短いメッセージを入力し、フォント、色、背景を設定します。リマインダーや引用、ページに残しておきたい文章に使えます。ウィジェットには入力したテキストが表示されます。",
+    "Pomodoro is added through the notch or Dock rather than the full-screen widget grid.": "Pomodoro は、全画面のウィジェットグリッドではなく、Notch または Dock から追加します。"
   },
   "pageOverrides": {
     "pricing/index.html": {
