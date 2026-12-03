@@ -3095,7 +3095,14 @@
     "13 of 14": "13 з 14",
     "Go to image 13": "Перейти до зображення 13",
     "14 of 14": "14 з 14",
-    "Go to image 14": "Перейти до зображення 14"
+    "Go to image 14": "Перейти до зображення 14",
+    "A sound downloads on first playback. While it loads, use": "Звук завантажується під час першого відтворення. Поки він завантажується, використовуйте",
+    "Cancel loading": "Скасувати завантаження",
+    "to stop the request. Once downloaded and retained locally, it is available offline.": "щоб зупинити запит. Після завантаження й локального збереження він доступний офлайн.",
+    "If the sound fails to play, check your connection and try again. Music in Spotify or Apple Music and Background Sounds are separate playback sources; the sound widget has its own volume.": "Якщо звук не відтворюється, перевірте з’єднання й повторіть спробу. Музика в Spotify чи Apple Music і Фонові звуки — окремі джерела відтворення; віджет звуку має власну гучність.",
+    "What happens when the Dock hides": "Що відбувається, коли Dock ховається",
+    "Hiding the Dock does not interrupt Background Sounds. Removing the widget, disabling the Dock, or switching to a Dock Space without that widget stops playback.": "Приховування Dock не перериває Фонові звуки. Вилучення віджета, вимкнення Dock або перемикання на Dock Space без цього віджета зупиняє відтворення.",
+    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Звуковий плеєр спільний для всіх дисплеїв, тож показ Dock на кількох екранах не запускає кілька копій того самого звучання."
   },
   "pageOverrides": {
     "pricing/index.html": {
