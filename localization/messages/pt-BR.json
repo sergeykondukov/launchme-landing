@@ -2999,7 +2999,8 @@
     "13 of 14": "13 de 14",
     "Go to image 13": "Ir para a imagem 13",
     "14 of 14": "14 de 14",
-    "Go to image 14": "Ir para a imagem 14"
+    "Go to image 14": "Ir para a imagem 14",
+    "A theme made with a newer app version may require an update. If the file is damaged or is not a supported theme, obtain a fresh copy. Importing a notch design can enable per-Space notch layouts; change this in Notch settings if you want one shared layout again.": "Depois de instalado, o tema aparece em Spaces e pode ser editado normalmente. Um tema criado com uma versão mais recente do app pode exigir atualização. Se o arquivo estiver danificado ou não for um tema compatível, obtenha uma cópia nova. Importar um design de notch pode ativar layouts de notch por Space; altere isso nas configurações do Notch se quiser voltar a um layout único."
   },
   "pageOverrides": {
     "pricing/index.html": {
