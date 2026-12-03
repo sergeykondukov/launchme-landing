@@ -1083,7 +1083,7 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 50,
+    "completeDraftPages": 51,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -1128,10 +1128,6 @@
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
-      },
-      "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 58,
-        "totalUnits": 171
       },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
         "missingUnits": 26,
@@ -1226,7 +1222,7 @@
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 11,
+        "missingUnits": 10,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
@@ -1735,7 +1731,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 59,
+    "completeDraftPages": 60,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
@@ -1745,12 +1741,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 71,
-        "totalUnits": 171
-      },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 27,
+        "missingUnits": 26,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
@@ -1806,7 +1798,7 @@
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 63,
+        "missingUnits": 62,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
@@ -1842,7 +1834,7 @@
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 11,
+        "missingUnits": 10,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
@@ -1876,7 +1868,7 @@
     }
   },
   "vi": {
-    "completeDraftPages": 50,
+    "completeDraftPages": 51,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -1922,12 +1914,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 71,
-        "totalUnits": 171
-      },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 27,
+        "missingUnits": 26,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
@@ -1983,7 +1971,7 @@
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 63,
+        "missingUnits": 62,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
@@ -2019,7 +2007,7 @@
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 11,
+        "missingUnits": 10,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
@@ -2053,7 +2041,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 56,
+    "completeDraftPages": 57,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 15,
@@ -2075,12 +2063,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 71,
-        "totalUnits": 171
-      },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 27,
+        "missingUnits": 26,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
@@ -2136,7 +2120,7 @@
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 63,
+        "missingUnits": 62,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
@@ -2172,7 +2156,7 @@
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 11,
+        "missingUnits": 10,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
@@ -2206,7 +2190,7 @@
     }
   },
   "uk": {
-    "completeDraftPages": 56,
+    "completeDraftPages": 57,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 64,
@@ -2228,12 +2212,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 71,
-        "totalUnits": 171
-      },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 27,
+        "missingUnits": 26,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
@@ -2289,7 +2269,7 @@
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 63,
+        "missingUnits": 62,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
@@ -2325,7 +2305,7 @@
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 11,
+        "missingUnits": 10,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
@@ -2359,7 +2339,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 50,
+    "completeDraftPages": 51,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 59,
@@ -2405,12 +2385,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 71,
-        "totalUnits": 171
-      },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 27,
+        "missingUnits": 26,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
@@ -2466,7 +2442,7 @@
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 63,
+        "missingUnits": 62,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
@@ -2502,7 +2478,7 @@
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 11,
+        "missingUnits": 10,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
@@ -2536,7 +2512,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 50,
+    "completeDraftPages": 51,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 57,
@@ -2582,12 +2558,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/full-screen-player/index.html": {
-        "missingUnits": 71,
-        "totalUnits": 171
-      },
       "help/direct/music/launcher-and-notch-widgets/index.html": {
-        "missingUnits": 27,
+        "missingUnits": 26,
         "totalUnits": 128
       },
       "help/direct/music/lyrics/index.html": {
@@ -2643,7 +2615,7 @@
         "totalUnits": 139
       },
       "help/direct/notch/messages/index.html": {
-        "missingUnits": 63,
+        "missingUnits": 62,
         "totalUnits": 157
       },
       "help/direct/notch/music/index.html": {
@@ -2679,7 +2651,7 @@
         "totalUnits": 129
       },
       "help/direct/notch/shared-settings-and-updates/index.html": {
-        "missingUnits": 11,
+        "missingUnits": 10,
         "totalUnits": 102
       },
       "help/direct/notch/spaces/index.html": {
