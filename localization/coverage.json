@@ -119,12 +119,8 @@
     }
   },
   "tr": {
-    "completeDraftPages": 79,
+    "completeDraftPages": 80,
     "missingPages": {
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 121,
-        "totalUnits": 182
-      },
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 58,
         "totalUnits": 93
@@ -299,12 +295,8 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 79,
+    "completeDraftPages": 80,
     "missingPages": {
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 121,
-        "totalUnits": 182
-      },
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 58,
         "totalUnits": 93
@@ -409,12 +401,8 @@
     }
   },
   "hi": {
-    "completeDraftPages": 79,
+    "completeDraftPages": 80,
     "missingPages": {
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 54,
-        "totalUnits": 182
-      },
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 58,
         "totalUnits": 93
@@ -524,12 +512,8 @@
     }
   },
   "vi": {
-    "completeDraftPages": 79,
+    "completeDraftPages": 80,
     "missingPages": {
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 121,
-        "totalUnits": 182
-      },
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 58,
         "totalUnits": 93
@@ -659,12 +643,8 @@
     }
   },
   "fil": {
-    "completeDraftPages": 79,
+    "completeDraftPages": 80,
     "missingPages": {
-      "blog/launchme-update-3-03.html": {
-        "missingUnits": 57,
-        "totalUnits": 182
-      },
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 58,
         "totalUnits": 93
@@ -723,7 +703,7 @@
     "completeDraftPages": 79,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
-        "missingUnits": 55,
+        "missingUnits": 1,
         "totalUnits": 182
       },
       "blog/launchme-vs-appgrid.html": {
