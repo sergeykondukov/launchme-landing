@@ -1,37 +1,33 @@
 {
   "de": {
-    "completeDraftPages": 81,
+    "completeDraftPages": 82,
     "missingPages": {
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 42,
-        "totalUnits": 93
-      },
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
         "totalUnits": 87
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 74,
+        "missingUnits": 73,
         "totalUnits": 142
       },
       "blog/launchme-vs-launchos.html": {
-        "missingUnits": 39,
+        "missingUnits": 38,
         "totalUnits": 99
       },
       "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 44,
+        "missingUnits": 43,
         "totalUnits": 91
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 83,
+        "missingUnits": 82,
         "totalUnits": 137
       },
       "changelog/index.html": {
@@ -115,38 +111,34 @@
     }
   },
   "tr": {
-    "completeDraftPages": 81,
+    "completeDraftPages": 82,
     "missingPages": {
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 42,
-        "totalUnits": 93
-      },
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
         "totalUnits": 87
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 74,
+        "missingUnits": 73,
         "totalUnits": 142
       },
       "blog/launchme-vs-launchos.html": {
-        "missingUnits": 39,
+        "missingUnits": 38,
         "totalUnits": 99
       },
       "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 44,
+        "missingUnits": 43,
         "totalUnits": 91
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 83,
+        "missingUnits": 82,
         "totalUnits": 137
       },
       "changelog/index.html": {
@@ -287,38 +279,34 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 81,
+    "completeDraftPages": 82,
     "missingPages": {
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 42,
-        "totalUnits": 93
-      },
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
         "totalUnits": 87
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 74,
+        "missingUnits": 73,
         "totalUnits": 142
       },
       "blog/launchme-vs-launchos.html": {
-        "missingUnits": 39,
+        "missingUnits": 38,
         "totalUnits": 99
       },
       "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 44,
+        "missingUnits": 43,
         "totalUnits": 91
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 83,
+        "missingUnits": 82,
         "totalUnits": 137
       },
       "changelog/index.html": {
@@ -389,38 +377,34 @@
     }
   },
   "hi": {
-    "completeDraftPages": 81,
+    "completeDraftPages": 82,
     "missingPages": {
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 42,
-        "totalUnits": 93
-      },
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
         "totalUnits": 87
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 74,
+        "missingUnits": 73,
         "totalUnits": 142
       },
       "blog/launchme-vs-launchos.html": {
-        "missingUnits": 39,
+        "missingUnits": 38,
         "totalUnits": 99
       },
       "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 44,
+        "missingUnits": 43,
         "totalUnits": 91
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 83,
+        "missingUnits": 82,
         "totalUnits": 137
       },
       "changelog/index.html": {
@@ -496,38 +480,34 @@
     }
   },
   "vi": {
-    "completeDraftPages": 81,
+    "completeDraftPages": 82,
     "missingPages": {
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 42,
-        "totalUnits": 93
-      },
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
         "totalUnits": 87
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 74,
+        "missingUnits": 73,
         "totalUnits": 142
       },
       "blog/launchme-vs-launchos.html": {
-        "missingUnits": 39,
+        "missingUnits": 38,
         "totalUnits": 99
       },
       "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 44,
+        "missingUnits": 43,
         "totalUnits": 91
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 83,
+        "missingUnits": 82,
         "totalUnits": 137
       },
       "changelog/index.html": {
@@ -623,38 +603,34 @@
     }
   },
   "fil": {
-    "completeDraftPages": 81,
+    "completeDraftPages": 82,
     "missingPages": {
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 42,
-        "totalUnits": 93
-      },
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
         "totalUnits": 87
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 74,
+        "missingUnits": 73,
         "totalUnits": 142
       },
       "blog/launchme-vs-launchos.html": {
-        "missingUnits": 39,
+        "missingUnits": 38,
         "totalUnits": 99
       },
       "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 44,
+        "missingUnits": 43,
         "totalUnits": 91
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 83,
+        "missingUnits": 82,
         "totalUnits": 137
       },
       "changelog/index.html": {
@@ -676,38 +652,34 @@
     }
   },
   "pl": {
-    "completeDraftPages": 81,
+    "completeDraftPages": 82,
     "missingPages": {
-      "blog/launchme-vs-apphub.html": {
-        "missingUnits": 42,
-        "totalUnits": 93
-      },
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 44,
         "totalUnits": 87
       },
       "blog/launchme-vs-folderx.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-hotlaunch.html": {
-        "missingUnits": 42,
+        "missingUnits": 38,
         "totalUnits": 91
       },
       "blog/launchme-vs-launchie.html": {
-        "missingUnits": 74,
+        "missingUnits": 73,
         "totalUnits": 142
       },
       "blog/launchme-vs-launchos.html": {
-        "missingUnits": 39,
+        "missingUnits": 38,
         "totalUnits": 99
       },
       "blog/launchme-vs-qal-pro.html": {
-        "missingUnits": 44,
+        "missingUnits": 43,
         "totalUnits": 91
       },
       "blog/launchme-vs-raycast.html": {
-        "missingUnits": 83,
+        "missingUnits": 82,
         "totalUnits": 137
       },
       "changelog/index.html": {
