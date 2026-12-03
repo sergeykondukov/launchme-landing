@@ -2790,7 +2790,23 @@
     "If the sound fails to play, check your connection and try again. Music in Spotify or Apple Music and Background Sounds are separate playback sources; the sound widget has its own volume.": "Nếu âm thanh không phát, hãy kiểm tra kết nối và thử lại. Nhạc trong Spotify hoặc Apple Music và Âm thanh nền là các nguồn phát riêng; widget âm thanh có âm lượng riêng.",
     "What happens when the Dock hides": "Điều gì xảy ra khi Dock ẩn",
     "Hiding the Dock does not interrupt Background Sounds. Removing the widget, disabling the Dock, or switching to a Dock Space without that widget stops playback.": "Ẩn Dock không làm gián đoạn Âm thanh nền. Gỡ widget, tắt Dock hoặc chuyển sang một Dock Space không có widget đó sẽ dừng phát.",
-    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Trình phát âm thanh được dùng chung giữa các màn hình, nên hiển thị Dock trên nhiều màn hình không khởi chạy nhiều bản của cùng một không khí."
+    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Trình phát âm thanh được dùng chung giữa các màn hình, nên hiển thị Dock trên nhiều màn hình không khởi chạy nhiều bản của cùng một không khí.",
+    "Connect a player — Music | LaunchMe Help": "Kết nối trình phát — Nhạc | Trợ giúp LaunchMe",
+    "Start playback in **Spotify** or **Apple Music**, then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": "Bắt đầu phát trong **Spotify** hoặc **Apple Music**, rồi mở widget Nhạc trong LaunchMe, notch hoặc Dock. LaunchMe dùng trình phát bạn đã có; bạn không cần đăng nhập lại dịch vụ nhạc bên trong LaunchMe.",
+    "Start playback in": "Bắt đầu phát trong",
+    "Spotify": "Spotify",
+    "Apple Music": "Apple Music",
+    ", then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": ", rồi mở widget Nhạc trong LaunchMe, notch hoặc Dock. LaunchMe dùng trình phát bạn đã có; bạn không cần đăng nhập lại dịch vụ nhạc bên trong LaunchMe.",
+    "When macOS asks to let LaunchMe control the player, allow it. If you previously denied access, open": "Khi macOS hỏi có cho phép LaunchMe điều khiển trình phát không, hãy cho phép. Nếu trước đây bạn đã từ chối, hãy mở",
+    "System Settings → Privacy & Security → Automation": "Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Tự động hóa",
+    "and enable the music app under LaunchMe.": "và bật ứng dụng nhạc dưới LaunchMe.",
+    "Connect player": "Kết nối trình phát",
+    "If a widget shows": "Nếu widget hiển thị",
+    ", open Spotify or Apple Music first, then click it. macOS needs the target app running before it can present the Automation request.": "hãy mở Spotify hoặc Apple Music trước, rồi nhấp vào đó. macOS cần ứng dụng đích đang chạy mới hiển thị được yêu cầu Tự động hóa.",
+    "Notch and Dock share the same music access. You can review Automation in either one's Permissions section.": "Notch và Dock dùng chung quyền truy cập nhạc. Bạn có thể xem Tự động hóa trong mục Quyền của một trong hai.",
+    "Other Now Playing sources": "Các nguồn Đang phát khác",
+    "LaunchMe also reads the active macOS Now Playing session for other media apps and browser playback. Track information, artwork, seeking, and skipping depend on what that source exposes to macOS.": "LaunchMe cũng đọc phiên Đang phát đang hoạt động của macOS cho các ứng dụng đa phương tiện khác và phát trong trình duyệt. Thông tin bài hát, ảnh bìa, tua và chuyển bài phụ thuộc vào những gì nguồn đó cung cấp cho macOS.",
+    "A playing Spotify or Apple Music session takes priority over the system fallback. Shuffle is available through the native Spotify and Apple Music connection; the favorite action is specific to Apple Music. Unsupported controls are disabled rather than assumed to work.": "Phiên Spotify hoặc Apple Music đang phát được ưu tiên hơn phương án dự phòng của hệ thống. Phát ngẫu nhiên có sẵn qua kết nối gốc với Spotify và Apple Music; thao tác yêu thích chỉ dành riêng cho Apple Music. Các điều khiển không được hỗ trợ sẽ bị vô hiệu hóa thay vì giả định là hoạt động."
   },
   "pageOverrides": {
     "pricing/index.html": {

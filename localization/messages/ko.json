@@ -3002,7 +3002,23 @@
     "If the sound fails to play, check your connection and try again. Music in Spotify or Apple Music and Background Sounds are separate playback sources; the sound widget has its own volume.": "사운드가 재생되지 않으면 연결을 확인하고 다시 시도하세요. Spotify나 Apple Music의 음악과 배경 사운드는 별개의 재생 소스이며, 사운드 위젯에는 자체 볼륨이 있습니다.",
     "What happens when the Dock hides": "Dock이 숨겨지면 어떻게 되나요",
     "Hiding the Dock does not interrupt Background Sounds. Removing the widget, disabling the Dock, or switching to a Dock Space without that widget stops playback.": "Dock을 숨겨도 배경 사운드는 중단되지 않습니다. 위젯을 제거하거나, Dock을 끄거나, 해당 위젯이 없는 Dock Space로 전환하면 재생이 멈춥니다.",
-    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "사운드 플레이어는 디스플레이 간에 공유되므로 여러 화면에 Dock을 표시해도 같은 분위기가 여러 개 시작되지 않습니다."
+    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "사운드 플레이어는 디스플레이 간에 공유되므로 여러 화면에 Dock을 표시해도 같은 분위기가 여러 개 시작되지 않습니다.",
+    "Connect a player — Music | LaunchMe Help": "플레이어 연결 — 음악 | LaunchMe 도움말",
+    "Start playback in **Spotify** or **Apple Music**, then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": "**Spotify** 또는 **Apple Music**에서 재생을 시작한 다음 LaunchMe, Notch 또는 Dock에서 음악 위젯을 여세요. LaunchMe는 이미 사용 중인 플레이어를 사용하므로 LaunchMe 안에서 음악 서비스에 다시 로그인할 필요가 없습니다.",
+    "Start playback in": "다음에서 재생을 시작하세요:",
+    "Spotify": "Spotify",
+    "Apple Music": "Apple Music",
+    ", then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": "그런 다음 LaunchMe, Notch 또는 Dock에서 음악 위젯을 여세요. LaunchMe는 이미 사용 중인 플레이어를 사용하므로 LaunchMe 안에서 음악 서비스에 다시 로그인할 필요가 없습니다.",
+    "When macOS asks to let LaunchMe control the player, allow it. If you previously denied access, open": "macOS에서 LaunchMe의 플레이어 제어를 허용할지 물으면 허용하세요. 이전에 접근을 거부했다면 다음을 여세요:",
+    "System Settings → Privacy & Security → Automation": "시스템 설정 → 개인정보 보호 및 보안 → 자동화",
+    "and enable the music app under LaunchMe.": "그리고 LaunchMe 아래의 음악 앱을 켜세요.",
+    "Connect player": "플레이어 연결",
+    "If a widget shows": "위젯에",
+    ", open Spotify or Apple Music first, then click it. macOS needs the target app running before it can present the Automation request.": "이 표시되면 먼저 Spotify나 Apple Music을 연 다음 클릭하세요. macOS가 자동화 요청을 표시하려면 대상 앱이 실행 중이어야 합니다.",
+    "Notch and Dock share the same music access. You can review Automation in either one's Permissions section.": "Notch와 Dock은 같은 음악 접근 권한을 공유합니다. 둘 중 어느 쪽이든 권한 섹션에서 자동화를 확인할 수 있습니다.",
+    "Other Now Playing sources": "기타 지금 재생 중 소스",
+    "LaunchMe also reads the active macOS Now Playing session for other media apps and browser playback. Track information, artwork, seeking, and skipping depend on what that source exposes to macOS.": "LaunchMe는 다른 미디어 앱과 브라우저 재생을 위해 활성화된 macOS 지금 재생 중 세션도 읽습니다. 트랙 정보, 아트워크, 탐색 및 건너뛰기는 해당 소스가 macOS에 제공하는 내용에 따라 달라집니다.",
+    "A playing Spotify or Apple Music session takes priority over the system fallback. Shuffle is available through the native Spotify and Apple Music connection; the favorite action is specific to Apple Music. Unsupported controls are disabled rather than assumed to work.": "재생 중인 Spotify 또는 Apple Music 세션이 시스템 대체 소스보다 우선합니다. 셔플은 Spotify 및 Apple Music 기본 연결을 통해 사용할 수 있으며, 즐겨찾기 동작은 Apple Music 전용입니다. 지원되지 않는 컨트롤은 작동한다고 가정하지 않고 비활성화됩니다."
   },
   "pageOverrides": {
     "pricing/index.html": {

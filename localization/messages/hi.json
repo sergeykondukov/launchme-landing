@@ -2843,7 +2843,23 @@
     "If the sound fails to play, check your connection and try again. Music in Spotify or Apple Music and Background Sounds are separate playback sources; the sound widget has its own volume.": "अगर साउंड नहीं चलता, तो अपना कनेक्शन जाँचें और फिर कोशिश करें। Spotify या Apple Music का संगीत और Background Sounds अलग प्लेबैक स्रोत हैं; साउंड विजेट का अपना वॉल्यूम है।",
     "What happens when the Dock hides": "Dock छिपने पर क्या होता है",
     "Hiding the Dock does not interrupt Background Sounds. Removing the widget, disabling the Dock, or switching to a Dock Space without that widget stops playback.": "Dock छिपाने से Background Sounds नहीं रुकते। विजेट हटाने, Dock बंद करने या उस विजेट के बिना किसी Dock Space पर जाने से प्लेबैक रुक जाता है।",
-    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "साउंड प्लेयर सभी डिस्प्ले में साझा है, इसलिए कई स्क्रीन पर Dock दिखाने से उसी माहौल की कई प्रतियाँ शुरू नहीं होतीं।"
+    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "साउंड प्लेयर सभी डिस्प्ले में साझा है, इसलिए कई स्क्रीन पर Dock दिखाने से उसी माहौल की कई प्रतियाँ शुरू नहीं होतीं।",
+    "Connect a player — Music | LaunchMe Help": "प्लेयर कनेक्ट करना — संगीत | LaunchMe सहायता",
+    "Start playback in **Spotify** or **Apple Music**, then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": "**Spotify** या **Apple Music** में प्लेबैक शुरू करें, फिर LaunchMe, Notch या Dock में Music विजेट खोलें। LaunchMe वही प्लेयर इस्तेमाल करता है जो आपके पास पहले से है; LaunchMe के अंदर म्यूज़िक सेवा में दोबारा साइन इन करने की ज़रूरत नहीं है।",
+    "Start playback in": "प्लेबैक शुरू करें",
+    "Spotify": "Spotify",
+    "Apple Music": "Apple Music",
+    ", then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": ", फिर LaunchMe, Notch या Dock में Music विजेट खोलें। LaunchMe वही प्लेयर इस्तेमाल करता है जो आपके पास पहले से है; LaunchMe के अंदर म्यूज़िक सेवा में दोबारा साइन इन करने की ज़रूरत नहीं है।",
+    "When macOS asks to let LaunchMe control the player, allow it. If you previously denied access, open": "जब macOS पूछे कि क्या LaunchMe को प्लेयर नियंत्रित करने दें, तो अनुमति दें। अगर आपने पहले पहुँच अस्वीकार की थी, तो खोलें",
+    "System Settings → Privacy & Security → Automation": "System Settings → Privacy & Security → Automation",
+    "and enable the music app under LaunchMe.": "और LaunchMe के अंतर्गत म्यूज़िक ऐप चालू करें।",
+    "Connect player": "Connect player",
+    "If a widget shows": "अगर कोई विजेट दिखाए",
+    ", open Spotify or Apple Music first, then click it. macOS needs the target app running before it can present the Automation request.": "तो पहले Spotify या Apple Music खोलें, फिर उस पर क्लिक करें। Automation अनुरोध दिखाने से पहले macOS को लक्ष्य ऐप का चलता होना ज़रूरी है।",
+    "Notch and Dock share the same music access. You can review Automation in either one's Permissions section.": "Notch और Dock एक ही संगीत पहुँच साझा करते हैं। आप दोनों में से किसी के Permissions सेक्शन में Automation देख सकते हैं।",
+    "Other Now Playing sources": "अन्य Now Playing स्रोत",
+    "LaunchMe also reads the active macOS Now Playing session for other media apps and browser playback. Track information, artwork, seeking, and skipping depend on what that source exposes to macOS.": "LaunchMe दूसरे मीडिया ऐप्स और ब्राउज़र प्लेबैक के लिए सक्रिय macOS Now Playing सेशन भी पढ़ता है। ट्रैक जानकारी, आर्टवर्क, सीक और स्किप इस पर निर्भर करते हैं कि वह स्रोत macOS को क्या उपलब्ध कराता है।",
+    "A playing Spotify or Apple Music session takes priority over the system fallback. Shuffle is available through the native Spotify and Apple Music connection; the favorite action is specific to Apple Music. Unsupported controls are disabled rather than assumed to work.": "चलता हुआ Spotify या Apple Music सेशन सिस्टम फ़ॉलबैक पर प्राथमिकता पाता है। शफ़ल नेटिव Spotify और Apple Music कनेक्शन से उपलब्ध है; पसंदीदा क्रिया Apple Music के लिए विशिष्ट है। असमर्थित नियंत्रण यह मानकर नहीं रखे जाते कि वे काम करेंगे, बल्कि अक्षम रहते हैं।"
   },
   "pageOverrides": {
     "pricing/index.html": {

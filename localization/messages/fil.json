@@ -2840,7 +2840,23 @@
     "If the sound fails to play, check your connection and try again. Music in Spotify or Apple Music and Background Sounds are separate playback sources; the sound widget has its own volume.": "Kung hindi mag-play ang tunog, tingnan ang koneksyon mo at subukang muli. Magkahiwalay na pinagmumulan ng playback ang musika sa Spotify o Apple Music at ang Background Sounds; may sarili nitong volume ang sound widget.",
     "What happens when the Dock hides": "Ano ang mangyayari kapag nagtago ang Dock",
     "Hiding the Dock does not interrupt Background Sounds. Removing the widget, disabling the Dock, or switching to a Dock Space without that widget stops playback.": "Hindi nakakaantala sa Background Sounds ang pagtatago ng Dock. Ang pag-alis ng widget, pag-disable ng Dock, o paglipat sa Dock Space na walang widget na iyon ay hihinto sa playback.",
-    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Shared sa lahat ng display ang sound player, kaya ang pagpapakita ng Dock sa maraming screen ay hindi nagsisimula ng maraming kopya ng parehong ambience."
+    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Shared sa lahat ng display ang sound player, kaya ang pagpapakita ng Dock sa maraming screen ay hindi nagsisimula ng maraming kopya ng parehong ambience.",
+    "Connect a player — Music | LaunchMe Help": "Pagkonekta ng player — Musika | LaunchMe Help",
+    "Start playback in **Spotify** or **Apple Music**, then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": "Simulan ang playback sa **Spotify** o **Apple Music**, pagkatapos ay magbukas ng Music widget sa LaunchMe, notch, o Dock. Ginagamit ng LaunchMe ang player na mayroon ka na; hindi mo na kailangang mag-sign in muli sa music service sa loob ng LaunchMe.",
+    "Start playback in": "Simulan ang playback sa",
+    "Spotify": "Spotify",
+    "Apple Music": "Apple Music",
+    ", then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": ", pagkatapos ay magbukas ng Music widget sa LaunchMe, notch, o Dock. Ginagamit ng LaunchMe ang player na mayroon ka na; hindi mo na kailangang mag-sign in muli sa music service sa loob ng LaunchMe.",
+    "When macOS asks to let LaunchMe control the player, allow it. If you previously denied access, open": "Kapag nagtanong ang macOS kung papayagan ang LaunchMe na kontrolin ang player, payagan ito. Kung tinanggihan mo dati ang access, buksan ang",
+    "System Settings → Privacy & Security → Automation": "System Settings → Privacy & Security → Automation",
+    "and enable the music app under LaunchMe.": "at i-enable ang music app sa ilalim ng LaunchMe.",
+    "Connect player": "Connect player",
+    "If a widget shows": "Kung may ipinapakita ang widget na",
+    ", open Spotify or Apple Music first, then click it. macOS needs the target app running before it can present the Automation request.": "buksan muna ang Spotify o Apple Music, pagkatapos ay i-click ito. Kailangan ng macOS na tumatakbo ang target na app bago nito maipakita ang Automation request.",
+    "Notch and Dock share the same music access. You can review Automation in either one's Permissions section.": "Magkabahagi ang notch at Dock sa parehong access sa musika. Maaari mong suriin ang Automation sa Permissions section ng alinman sa dalawa.",
+    "Other Now Playing sources": "Iba pang Now Playing source",
+    "LaunchMe also reads the active macOS Now Playing session for other media apps and browser playback. Track information, artwork, seeking, and skipping depend on what that source exposes to macOS.": "Binabasa rin ng LaunchMe ang aktibong macOS Now Playing session para sa ibang media app at browser playback. Nakadepende ang impormasyon ng track, artwork, seeking, at skipping sa inilalantad ng source na iyon sa macOS.",
+    "A playing Spotify or Apple Music session takes priority over the system fallback. Shuffle is available through the native Spotify and Apple Music connection; the favorite action is specific to Apple Music. Unsupported controls are disabled rather than assumed to work.": "Mas inuuna ang tumutugtog na Spotify o Apple Music session kaysa sa system fallback. Available ang shuffle sa pamamagitan ng native na koneksyon ng Spotify at Apple Music; partikular sa Apple Music ang favorite action. Dini-disable ang mga hindi suportadong control sa halip na ipagpalagay na gumagana ang mga ito."
   },
   "pageOverrides": {
     "pricing/index.html": {

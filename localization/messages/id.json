@@ -3149,7 +3149,23 @@
     "If the sound fails to play, check your connection and try again. Music in Spotify or Apple Music and Background Sounds are separate playback sources; the sound widget has its own volume.": "Jika suara gagal diputar, periksa koneksi dan coba lagi. Musik di Spotify atau Apple Music dan Suara Latar adalah sumber pemutaran terpisah; widget suara memiliki volume sendiri.",
     "What happens when the Dock hides": "Apa yang terjadi saat Dock disembunyikan",
     "Hiding the Dock does not interrupt Background Sounds. Removing the widget, disabling the Dock, or switching to a Dock Space without that widget stops playback.": "Menyembunyikan Dock tidak menghentikan Suara Latar. Menghapus widget, menonaktifkan Dock, atau beralih ke Dock Space tanpa widget itu akan menghentikan pemutaran.",
-    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Pemutar suara dibagikan di semua layar, jadi menampilkan Dock di beberapa layar tidak memulai beberapa salinan suasana yang sama."
+    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Pemutar suara dibagikan di semua layar, jadi menampilkan Dock di beberapa layar tidak memulai beberapa salinan suasana yang sama.",
+    "Connect a player — Music | LaunchMe Help": "Hubungkan pemutar — Musik | Bantuan LaunchMe",
+    "Start playback in **Spotify** or **Apple Music**, then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": "Mulai pemutaran di **Spotify** atau **Apple Music**, lalu buka widget Musik di LaunchMe, notch, atau Dock. LaunchMe memakai pemutar yang sudah Anda miliki; Anda tidak perlu masuk lagi ke layanan musik di dalam LaunchMe.",
+    "Start playback in": "Mulai pemutaran di",
+    "Spotify": "Spotify",
+    "Apple Music": "Apple Music",
+    ", then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": ", lalu buka widget Musik di LaunchMe, notch, atau Dock. LaunchMe memakai pemutar yang sudah Anda miliki; Anda tidak perlu masuk lagi ke layanan musik di dalam LaunchMe.",
+    "When macOS asks to let LaunchMe control the player, allow it. If you previously denied access, open": "Saat macOS menanyakan apakah LaunchMe boleh mengontrol pemutar, izinkan. Jika sebelumnya Anda menolak akses, buka",
+    "System Settings → Privacy & Security → Automation": "Pengaturan Sistem → Privasi & Keamanan → Otomatisasi",
+    "and enable the music app under LaunchMe.": "dan aktifkan app musik di bawah LaunchMe.",
+    "Connect player": "Hubungkan pemutar",
+    "If a widget shows": "Jika widget menampilkan",
+    ", open Spotify or Apple Music first, then click it. macOS needs the target app running before it can present the Automation request.": "buka Spotify atau Apple Music terlebih dahulu, lalu klik. macOS memerlukan app tujuan berjalan sebelum dapat menampilkan permintaan Otomatisasi.",
+    "Notch and Dock share the same music access. You can review Automation in either one's Permissions section.": "Notch dan Dock berbagi akses musik yang sama. Anda dapat meninjau Otomatisasi di bagian Izin salah satunya.",
+    "Other Now Playing sources": "Sumber Sedang Diputar lainnya",
+    "LaunchMe also reads the active macOS Now Playing session for other media apps and browser playback. Track information, artwork, seeking, and skipping depend on what that source exposes to macOS.": "LaunchMe juga membaca sesi Sedang Diputar macOS yang aktif untuk app media lain dan pemutaran di browser. Informasi lagu, sampul, pencarian posisi, dan lompat bergantung pada apa yang disediakan sumber itu ke macOS.",
+    "A playing Spotify or Apple Music session takes priority over the system fallback. Shuffle is available through the native Spotify and Apple Music connection; the favorite action is specific to Apple Music. Unsupported controls are disabled rather than assumed to work.": "Sesi Spotify atau Apple Music yang sedang diputar diprioritaskan di atas cadangan sistem. Acak tersedia melalui koneksi native Spotify dan Apple Music; aksi favorit khusus untuk Apple Music. Kontrol yang tidak didukung dinonaktifkan, bukan diasumsikan berfungsi."
   },
   "pageOverrides": {
     "pricing/index.html": {

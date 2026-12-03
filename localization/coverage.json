@@ -1,6 +1,6 @@
 {
   "de": {
-    "completeDraftPages": 48,
+    "completeDraftPages": 49,
     "missingPages": {
       "blog/launchme-vs-appgrid.html": {
         "missingUnits": 20,
@@ -42,12 +42,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -75,7 +71,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -185,7 +181,7 @@
     }
   },
   "es": {
-    "completeDraftPages": 56,
+    "completeDraftPages": 57,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 68,
@@ -195,12 +191,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -228,7 +220,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -338,7 +330,7 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 58,
@@ -360,12 +352,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -393,7 +381,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -503,7 +491,7 @@
     }
   },
   "tr": {
-    "completeDraftPages": 47,
+    "completeDraftPages": 48,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -549,12 +537,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -582,7 +566,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -692,18 +676,14 @@
     }
   },
   "fr": {
-    "completeDraftPages": 57,
+    "completeDraftPages": 58,
     "missingPages": {
       "changelog/index.html": {
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -731,7 +711,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -841,7 +821,7 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 50,
+    "completeDraftPages": 51,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 14,
@@ -875,12 +855,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -908,7 +884,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -1018,7 +994,7 @@
     }
   },
   "ko": {
-    "completeDraftPages": 50,
+    "completeDraftPages": 51,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 28,
@@ -1052,12 +1028,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -1085,7 +1057,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -1372,7 +1344,7 @@
     }
   },
   "ja": {
-    "completeDraftPages": 50,
+    "completeDraftPages": 51,
     "missingPages": {
       "blog/launchme-vs-buho-launchpad.html": {
         "missingUnits": 9,
@@ -1406,12 +1378,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -1439,7 +1407,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -1549,7 +1517,7 @@
     }
   },
   "hi": {
-    "completeDraftPages": 47,
+    "completeDraftPages": 48,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 56,
@@ -1595,12 +1563,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -1628,7 +1592,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -1879,7 +1843,7 @@
     }
   },
   "it": {
-    "completeDraftPages": 56,
+    "completeDraftPages": 57,
     "missingPages": {
       "blog/launchme-vs-raycast.html": {
         "missingUnits": 74,
@@ -1889,12 +1853,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -1922,7 +1882,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -2032,7 +1992,7 @@
     }
   },
   "vi": {
-    "completeDraftPages": 47,
+    "completeDraftPages": 48,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 123,
@@ -2078,12 +2038,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -2111,7 +2067,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -2221,7 +2177,7 @@
     }
   },
   "id": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 15,
@@ -2243,12 +2199,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -2276,7 +2228,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -2386,7 +2338,7 @@
     }
   },
   "uk": {
-    "completeDraftPages": 53,
+    "completeDraftPages": 54,
     "missingPages": {
       "blog/launchme-vs-launchie.html": {
         "missingUnits": 64,
@@ -2408,12 +2360,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -2441,7 +2389,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -2551,7 +2499,7 @@
     }
   },
   "fil": {
-    "completeDraftPages": 47,
+    "completeDraftPages": 48,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 59,
@@ -2597,12 +2545,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -2630,7 +2574,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {
@@ -2740,7 +2684,7 @@
     }
   },
   "pl": {
-    "completeDraftPages": 47,
+    "completeDraftPages": 48,
     "missingPages": {
       "blog/launchme-update-3-03.html": {
         "missingUnits": 57,
@@ -2786,12 +2730,8 @@
         "missingUnits": 287,
         "totalUnits": 387
       },
-      "help/direct/music/connect-a-player/index.html": {
-        "missingUnits": 21,
-        "totalUnits": 111
-      },
       "help/direct/music/dock-players/index.html": {
-        "missingUnits": 31,
+        "missingUnits": 30,
         "totalUnits": 123
       },
       "help/direct/music/floating-desktop-player/index.html": {
@@ -2819,7 +2759,7 @@
         "totalUnits": 110
       },
       "help/direct/music/troubleshooting/index.html": {
-        "missingUnits": 28,
+        "missingUnits": 27,
         "totalUnits": 120
       },
       "help/direct/notch/appearance/index.html": {

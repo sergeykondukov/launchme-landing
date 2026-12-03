@@ -3239,7 +3239,23 @@
     "If the sound fails to play, check your connection and try again. Music in Spotify or Apple Music and Background Sounds are separate playback sources; the sound widget has its own volume.": "Se il suono non si riproduce, controlla la connessione e riprova. La musica di Spotify o Apple Music e i Suoni di sottofondo sono sorgenti di riproduzione separate; il widget dei suoni ha un proprio volume.",
     "What happens when the Dock hides": "Cosa succede quando il Dock si nasconde",
     "Hiding the Dock does not interrupt Background Sounds. Removing the widget, disabling the Dock, or switching to a Dock Space without that widget stops playback.": "Nascondere il Dock non interrompe i Suoni di sottofondo. Rimuovere il widget, disattivare il Dock o passare a uno Space del Dock senza quel widget interrompe la riproduzione.",
-    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Il player dei suoni è condiviso tra i display, quindi mostrare il Dock su più schermi non avvia più copie della stessa atmosfera."
+    "The sound player is shared across displays, so showing the Dock on several screens does not start several copies of the same ambience.": "Il player dei suoni è condiviso tra i display, quindi mostrare il Dock su più schermi non avvia più copie della stessa atmosfera.",
+    "Connect a player — Music | LaunchMe Help": "Collegare un player — Musica | Aiuto LaunchMe",
+    "Start playback in **Spotify** or **Apple Music**, then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": "Avvia la riproduzione in **Spotify** o **Apple Music**, poi apri un widget Musica in LaunchMe, nel notch o nel Dock. LaunchMe usa il player che hai già; non devi accedere di nuovo al servizio musicale all’interno di LaunchMe.",
+    "Start playback in": "Avvia la riproduzione in",
+    "Spotify": "Spotify",
+    "Apple Music": "Apple Music",
+    ", then open a Music widget in LaunchMe, the notch, or the Dock. LaunchMe uses the player you already have; you do not need to sign in to the music service again inside LaunchMe.": ", poi apri un widget Musica in LaunchMe, nel notch o nel Dock. LaunchMe usa il player che hai già; non devi accedere di nuovo al servizio musicale all’interno di LaunchMe.",
+    "When macOS asks to let LaunchMe control the player, allow it. If you previously denied access, open": "Quando macOS chiede di consentire a LaunchMe di controllare il player, consenti. Se in precedenza hai negato l’accesso, apri",
+    "System Settings → Privacy & Security → Automation": "Impostazioni di Sistema → Privacy e sicurezza → Automazione",
+    "and enable the music app under LaunchMe.": "e abilita l’app musicale sotto LaunchMe.",
+    "Connect player": "Collega player",
+    "If a widget shows": "Se un widget mostra",
+    ", open Spotify or Apple Music first, then click it. macOS needs the target app running before it can present the Automation request.": "apri prima Spotify o Apple Music, poi fai clic. macOS ha bisogno che l’app di destinazione sia in esecuzione per poter mostrare la richiesta di Automazione.",
+    "Notch and Dock share the same music access. You can review Automation in either one's Permissions section.": "Notch e Dock condividono lo stesso accesso alla musica. Puoi controllare l’Automazione nella sezione Permessi di uno dei due.",
+    "Other Now Playing sources": "Altre sorgenti di In riproduzione",
+    "LaunchMe also reads the active macOS Now Playing session for other media apps and browser playback. Track information, artwork, seeking, and skipping depend on what that source exposes to macOS.": "LaunchMe legge anche la sessione In riproduzione attiva di macOS per altre app multimediali e per la riproduzione nel browser. Informazioni sul brano, copertina, avanzamento e salto dipendono da ciò che quella sorgente espone a macOS.",
+    "A playing Spotify or Apple Music session takes priority over the system fallback. Shuffle is available through the native Spotify and Apple Music connection; the favorite action is specific to Apple Music. Unsupported controls are disabled rather than assumed to work.": "Una sessione Spotify o Apple Music in riproduzione ha la precedenza sul ripiego di sistema. La riproduzione casuale è disponibile tramite la connessione nativa a Spotify e Apple Music; l’azione Preferito è specifica di Apple Music. I controlli non supportati sono disattivati anziché dati per funzionanti."
   },
   "pageOverrides": {
     "pricing/index.html": {
