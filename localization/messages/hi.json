@@ -2802,7 +2802,18 @@
     "Show icon in Dock": "Show icon in Dock",
     "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "तय करता है कि LaunchMe ऐप आइकन macOS Dock में दिखे या नहीं। यह LaunchMe Dock को चालू या बंद नहीं करता।",
     "Reduce animation (Beta)": "Reduce animation (Beta)",
-    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "फ़ोल्डर खोलने के लिए ज़्यादा सरल, केंद्रित एनिमेशन इस्तेमाल करता है। ज़्यादा विस्तृत फ़ोल्डर ट्रांज़िशन के लिए इसे बंद करें।"
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "फ़ोल्डर खोलने के लिए ज़्यादा सरल, केंद्रित एनिमेशन इस्तेमाल करता है। ज़्यादा विस्तृत फ़ोल्डर ट्रांज़िशन के लिए इसे बंद करें।",
+    "Workflows — Full Screen Launcher | LaunchMe Help": "वर्कफ़्लो — फ़ुल स्क्रीन लॉन्चर | LaunchMe सहायता",
+    "#### Creating a Workflow": "#### Workflow बनाना",
+    "Settings → Apps → Workflows → Create Workflow": "Settings → Apps → Workflows → Create Workflow",
+    ". Enter a name, choose an icon or image, select the apps to launch, and add Finder folders to open.": "। नाम लिखें, आइकन या छवि चुनें, लॉन्च किए जाने वाले ऐप्स चुनें और खोले जाने वाले Finder फ़ोल्डर जोड़ें।",
+    "Launch interval (seconds)": "Launch interval (seconds)",
+    "controls the spacing between launches. Save the Workflow to use it as a launcher item. Workflows require": "लॉन्च के बीच का अंतराल तय करता है। Workflow को सहेजें ताकि उसे लॉन्चर आइटम की तरह इस्तेमाल कर सकें। Workflow के लिए ज़रूरी है",
+    "Running and editing": "चलाना और संपादित करना",
+    "Open a Workflow to launch its configured apps and folders. Right-click and choose": "अपने कॉन्फ़िगर किए ऐप्स और फ़ोल्डर लॉन्च करने के लिए कोई Workflow खोलें। राइट-क्लिक करें और चुनें",
+    "to change its contents or appearance.": "उसकी सामग्री या दिखावट बदलने के लिए।",
+    "Delete Workflow": "Delete Workflow",
+    "removes the shortcut. It does not delete the apps or Finder folders. You can also pin a Workflow to the notch or Dock.": "शॉर्टकट हटा देता है। यह ऐप्स या Finder फ़ोल्डर नहीं मिटाता। आप किसी Workflow को Notch या Dock में पिन भी कर सकते हैं।"
   },
   "pageOverrides": {
     "pricing/index.html": {

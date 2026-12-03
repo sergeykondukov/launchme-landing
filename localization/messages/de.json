@@ -2891,7 +2891,18 @@
     "Show icon in Dock": "Symbol im Dock anzeigen",
     "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "legt fest, ob das LaunchMe-Programmsymbol im macOS-Dock erscheint. Es aktiviert oder deaktiviert das LaunchMe Dock nicht.",
     "Reduce animation (Beta)": "Animation reduzieren (Beta)",
-    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "verwendet eine einfachere, zentrierte Animation beim Öffnen von Ordnern. Schalte es aus, um den aufwendigeren Ordnerübergang zu nutzen."
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "verwendet eine einfachere, zentrierte Animation beim Öffnen von Ordnern. Schalte es aus, um den aufwendigeren Ordnerübergang zu nutzen.",
+    "Workflows — Full Screen Launcher | LaunchMe Help": "Workflows — Vollbild-Launcher | LaunchMe Hilfe",
+    "#### Creating a Workflow": "#### Einen Workflow erstellen",
+    "Settings → Apps → Workflows → Create Workflow": "Einstellungen → Apps → Workflows → Workflow erstellen",
+    ". Enter a name, choose an icon or image, select the apps to launch, and add Finder folders to open.": ". Gib einen Namen ein, wähle ein Symbol oder Bild, wähle die zu startenden Apps und füge Finder-Ordner hinzu, die geöffnet werden sollen.",
+    "Launch interval (seconds)": "Startintervall (Sekunden)",
+    "controls the spacing between launches. Save the Workflow to use it as a launcher item. Workflows require": "legt den Abstand zwischen den Starts fest. Sichere den Workflow, um ihn als Launcher-Objekt zu nutzen. Workflows erfordern",
+    "Running and editing": "Ausführen und bearbeiten",
+    "Open a Workflow to launch its configured apps and folders. Right-click and choose": "Öffne einen Workflow, um seine konfigurierten Apps und Ordner zu starten. Klicke mit der rechten Maustaste und wähle",
+    "to change its contents or appearance.": "um Inhalt oder Darstellung zu ändern.",
+    "Delete Workflow": "Workflow löschen",
+    "removes the shortcut. It does not delete the apps or Finder folders. You can also pin a Workflow to the notch or Dock.": "entfernt das Kürzel. Apps und Finder-Ordner werden nicht gelöscht. Du kannst einen Workflow auch an die Notch oder das Dock anheften."
   },
   "pageOverrides": {
     "pricing/index.html": {

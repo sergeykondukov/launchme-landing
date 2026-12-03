@@ -2799,7 +2799,18 @@
     "Show icon in Dock": "Show icon in Dock",
     "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "ang nagkokontrol kung lalabas ang LaunchMe application icon sa macOS Dock. Hindi nito ine-enable o dini-disable ang LaunchMe Dock.",
     "Reduce animation (Beta)": "Reduce animation (Beta)",
-    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "ay gumagamit ng mas simpleng nasa gitnang animation sa pagbubukas ng folder. I-off ito para gamitin ang mas masalimuot na folder transition."
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "ay gumagamit ng mas simpleng nasa gitnang animation sa pagbubukas ng folder. I-off ito para gamitin ang mas masalimuot na folder transition.",
+    "Workflows — Full Screen Launcher | LaunchMe Help": "Mga Workflow — Full Screen Launcher | LaunchMe Help",
+    "#### Creating a Workflow": "#### Paggawa ng Workflow",
+    "Settings → Apps → Workflows → Create Workflow": "Settings → Apps → Workflows → Create Workflow",
+    ". Enter a name, choose an icon or image, select the apps to launch, and add Finder folders to open.": ". Maglagay ng pangalan, pumili ng icon o larawan, piliin ang mga app na ilulunsad, at magdagdag ng mga Finder folder na bubuksan.",
+    "Launch interval (seconds)": "Launch interval (seconds)",
+    "controls the spacing between launches. Save the Workflow to use it as a launcher item. Workflows require": "ang kumokontrol sa pagitan ng mga paglulunsad. I-save ang Workflow para magamit ito bilang item ng launcher. Kailangan ng mga Workflow ang",
+    "Running and editing": "Pagpapatakbo at pag-edit",
+    "Open a Workflow to launch its configured apps and folders. Right-click and choose": "Magbukas ng Workflow para ilunsad ang mga naka-configure nitong app at folder. I-right-click at piliin ang",
+    "to change its contents or appearance.": "para baguhin ang laman o hitsura nito.",
+    "Delete Workflow": "Delete Workflow",
+    "removes the shortcut. It does not delete the apps or Finder folders. You can also pin a Workflow to the notch or Dock.": "ay inaalis ang shortcut. Hindi nito binubura ang mga app o Finder folder. Maaari mo ring i-pin ang Workflow sa notch o Dock."
   },
   "pageOverrides": {
     "pricing/index.html": {

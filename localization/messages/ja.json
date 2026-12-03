@@ -2980,7 +2980,18 @@
     "Show icon in Dock": "Dock にアイコンを表示",
     "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "は、LaunchMe アプリのアイコンを macOS の Dock に表示するかどうかを制御します。LaunchMe Dock の有効・無効は切り替えません。",
     "Reduce animation (Beta)": "アニメーションを減らす（ベータ）",
-    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "は、より簡素な中央配置のフォルダ展開アニメーションを使用します。より凝ったフォルダのトランジションを使うにはオフにしてください。"
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "は、より簡素な中央配置のフォルダ展開アニメーションを使用します。より凝ったフォルダのトランジションを使うにはオフにしてください。",
+    "Workflows — Full Screen Launcher | LaunchMe Help": "ワークフロー — フルスクリーンランチャー | LaunchMe ヘルプ",
+    "#### Creating a Workflow": "#### ワークフローの作成",
+    "Settings → Apps → Workflows → Create Workflow": "設定 → アプリ → ワークフロー → ワークフローを作成",
+    ". Enter a name, choose an icon or image, select the apps to launch, and add Finder folders to open.": "。名前を入力し、アイコンまたは画像を選び、起動するアプリを選択して、開く Finder フォルダを追加します。",
+    "Launch interval (seconds)": "起動間隔（秒）",
+    "controls the spacing between launches. Save the Workflow to use it as a launcher item. Workflows require": "は、起動と起動の間隔を調整します。ワークフローを保存すると、ランチャーの項目として使えます。ワークフローには次が必要です:",
+    "Running and editing": "実行と編集",
+    "Open a Workflow to launch its configured apps and folders. Right-click and choose": "ワークフローを開くと、設定したアプリとフォルダが起動します。右クリックして次を選びます:",
+    "to change its contents or appearance.": "内容や見た目を変更するには。",
+    "Delete Workflow": "ワークフローを削除",
+    "removes the shortcut. It does not delete the apps or Finder folders. You can also pin a Workflow to the notch or Dock.": "はショートカットを削除します。アプリや Finder フォルダは削除されません。ワークフローを Notch や Dock にピン留めすることもできます。"
   },
   "pageOverrides": {
     "pricing/index.html": {

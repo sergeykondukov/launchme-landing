@@ -2750,7 +2750,18 @@
     "Show icon in Dock": "Dock'ta ikonu göster",
     "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "LaunchMe uygulama ikonunun macOS Dock'unda görünüp görünmeyeceğini belirler. LaunchMe Dock'u açıp kapatmaz.",
     "Reduce animation (Beta)": "Animasyonu azalt (Beta)",
-    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "daha basit, ortalanmış bir klasör açma animasyonu kullanır. Daha ayrıntılı klasör geçişini kullanmak için kapatın."
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "daha basit, ortalanmış bir klasör açma animasyonu kullanır. Daha ayrıntılı klasör geçişini kullanmak için kapatın.",
+    "Workflows — Full Screen Launcher | LaunchMe Help": "İş Akışları — Tam Ekran Başlatıcı | LaunchMe Yardım",
+    "#### Creating a Workflow": "#### İş Akışı oluşturma",
+    "Settings → Apps → Workflows → Create Workflow": "Ayarlar → Uygulamalar → İş Akışları → İş Akışı Oluştur",
+    ". Enter a name, choose an icon or image, select the apps to launch, and add Finder folders to open.": ". Bir ad girin, bir ikon veya görsel seçin, başlatılacak uygulamaları seçin ve açılacak Finder klasörlerini ekleyin.",
+    "Launch interval (seconds)": "Başlatma aralığı (saniye)",
+    "controls the spacing between launches. Save the Workflow to use it as a launcher item. Workflows require": "başlatmalar arasındaki aralığı belirler. Bir başlatıcı öğesi olarak kullanmak için İş Akışı'nı kaydedin. İş Akışları şunu gerektirir:",
+    "Running and editing": "Çalıştırma ve düzenleme",
+    "Open a Workflow to launch its configured apps and folders. Right-click and choose": "Yapılandırılmış uygulamalarını ve klasörlerini başlatmak için bir İş Akışı açın. Sağ tıklayın ve şunu seçin:",
+    "to change its contents or appearance.": "içeriğini veya görünümünü değiştirmek için.",
+    "Delete Workflow": "İş Akışını Sil",
+    "removes the shortcut. It does not delete the apps or Finder folders. You can also pin a Workflow to the notch or Dock.": "kısayolu kaldırır. Uygulamaları veya Finder klasörlerini silmez. Bir İş Akışını Notch'a veya Dock'a da sabitleyebilirsiniz."
   },
   "pageOverrides": {
     "pricing/index.html": {

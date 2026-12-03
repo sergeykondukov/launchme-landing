@@ -2961,7 +2961,18 @@
     "Show icon in Dock": "Dock에 아이콘 표시",
     "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "은(는) LaunchMe 앱 아이콘이 macOS Dock에 표시되는지를 제어합니다. LaunchMe Dock을 켜거나 끄지는 않습니다.",
     "Reduce animation (Beta)": "애니메이션 줄이기(베타)",
-    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "은(는) 더 단순한 가운데 정렬 폴더 열기 애니메이션을 사용합니다. 더 정교한 폴더 전환을 사용하려면 끄세요."
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "은(는) 더 단순한 가운데 정렬 폴더 열기 애니메이션을 사용합니다. 더 정교한 폴더 전환을 사용하려면 끄세요.",
+    "Workflows — Full Screen Launcher | LaunchMe Help": "워크플로 — 전체 화면 런처 | LaunchMe 도움말",
+    "#### Creating a Workflow": "#### 워크플로 만들기",
+    "Settings → Apps → Workflows → Create Workflow": "설정 → 앱 → 워크플로 → 워크플로 만들기",
+    ". Enter a name, choose an icon or image, select the apps to launch, and add Finder folders to open.": "를 선택하세요. 이름을 입력하고, 아이콘이나 이미지를 고르고, 실행할 앱을 선택하고, 열 Finder 폴더를 추가하세요.",
+    "Launch interval (seconds)": "실행 간격(초)",
+    "controls the spacing between launches. Save the Workflow to use it as a launcher item. Workflows require": "은(는) 실행 사이의 간격을 조절합니다. 워크플로를 저장하면 런처 항목으로 사용할 수 있습니다. 워크플로에는 다음이 필요합니다:",
+    "Running and editing": "실행 및 편집",
+    "Open a Workflow to launch its configured apps and folders. Right-click and choose": "워크플로를 열면 설정된 앱과 폴더가 실행됩니다. 마우스 오른쪽 버튼을 클릭하고 다음을 선택하세요:",
+    "to change its contents or appearance.": "내용이나 모양을 변경하려면.",
+    "Delete Workflow": "워크플로 삭제",
+    "removes the shortcut. It does not delete the apps or Finder folders. You can also pin a Workflow to the notch or Dock.": "는 바로가기를 제거합니다. 앱이나 Finder 폴더는 삭제되지 않습니다. 워크플로를 Notch나 Dock에 고정할 수도 있습니다."
   },
   "pageOverrides": {
     "pricing/index.html": {

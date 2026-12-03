@@ -2749,7 +2749,18 @@
     "Show icon in Dock": "Hiện biểu tượng trong Dock",
     "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "quyết định biểu tượng ứng dụng LaunchMe có xuất hiện trong Dock của macOS hay không. Nó không bật hay tắt LaunchMe Dock.",
     "Reduce animation (Beta)": "Giảm hiệu ứng (Beta)",
-    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "dùng hiệu ứng mở thư mục đơn giản hơn, căn giữa. Hãy tắt để dùng hiệu ứng chuyển thư mục công phu hơn."
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "dùng hiệu ứng mở thư mục đơn giản hơn, căn giữa. Hãy tắt để dùng hiệu ứng chuyển thư mục công phu hơn.",
+    "Workflows — Full Screen Launcher | LaunchMe Help": "Workflow — Trình khởi chạy toàn màn hình | Trợ giúp LaunchMe",
+    "#### Creating a Workflow": "#### Tạo Workflow",
+    "Settings → Apps → Workflows → Create Workflow": "Cài đặt → Ứng dụng → Workflow → Tạo Workflow",
+    ". Enter a name, choose an icon or image, select the apps to launch, and add Finder folders to open.": ". Nhập tên, chọn biểu tượng hoặc hình ảnh, chọn các ứng dụng cần khởi chạy và thêm các thư mục Finder cần mở.",
+    "Launch interval (seconds)": "Khoảng cách khởi chạy (giây)",
+    "controls the spacing between launches. Save the Workflow to use it as a launcher item. Workflows require": "điều khiển khoảng cách giữa các lần khởi chạy. Lưu Workflow để dùng như một mục của trình khởi chạy. Workflow yêu cầu",
+    "Running and editing": "Chạy và chỉnh sửa",
+    "Open a Workflow to launch its configured apps and folders. Right-click and choose": "Mở một Workflow để khởi chạy các ứng dụng và thư mục đã cấu hình. Nhấp chuột phải và chọn",
+    "to change its contents or appearance.": "để thay đổi nội dung hoặc giao diện.",
+    "Delete Workflow": "Xóa Workflow",
+    "removes the shortcut. It does not delete the apps or Finder folders. You can also pin a Workflow to the notch or Dock.": "gỡ lối tắt. Nó không xóa các ứng dụng hay thư mục Finder. Bạn cũng có thể ghim Workflow vào notch hoặc Dock."
   },
   "pageOverrides": {
     "pricing/index.html": {

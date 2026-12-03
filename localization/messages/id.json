@@ -3108,7 +3108,18 @@
     "Show icon in Dock": "Tampilkan ikon di Dock",
     "controls whether the LaunchMe application icon appears in the macOS Dock. It does not enable or disable LaunchMe Dock.": "mengatur apakah ikon aplikasi LaunchMe muncul di Dock macOS. Ini tidak mengaktifkan atau menonaktifkan LaunchMe Dock.",
     "Reduce animation (Beta)": "Kurangi animasi (Beta)",
-    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "memakai animasi pembukaan folder yang lebih sederhana dan terpusat. Matikan untuk memakai transisi folder yang lebih rumit."
+    "uses a simpler centered folder-opening animation. Turn it off to use the more elaborate folder transition.": "memakai animasi pembukaan folder yang lebih sederhana dan terpusat. Matikan untuk memakai transisi folder yang lebih rumit.",
+    "Workflows — Full Screen Launcher | LaunchMe Help": "Workflow — Peluncur Layar Penuh | Bantuan LaunchMe",
+    "#### Creating a Workflow": "#### Membuat Workflow",
+    "Settings → Apps → Workflows → Create Workflow": "Pengaturan → App → Workflow → Buat Workflow",
+    ". Enter a name, choose an icon or image, select the apps to launch, and add Finder folders to open.": ". Masukkan nama, pilih ikon atau gambar, pilih app yang akan dijalankan, dan tambahkan folder Finder yang akan dibuka.",
+    "Launch interval (seconds)": "Jeda peluncuran (detik)",
+    "controls the spacing between launches. Save the Workflow to use it as a launcher item. Workflows require": "mengatur jarak antarpeluncuran. Simpan Workflow untuk memakainya sebagai item peluncur. Workflow memerlukan",
+    "Running and editing": "Menjalankan dan mengedit",
+    "Open a Workflow to launch its configured apps and folders. Right-click and choose": "Buka Workflow untuk menjalankan app dan folder yang dikonfigurasi. Klik kanan dan pilih",
+    "to change its contents or appearance.": "untuk mengubah isi atau tampilannya.",
+    "Delete Workflow": "Hapus Workflow",
+    "removes the shortcut. It does not delete the apps or Finder folders. You can also pin a Workflow to the notch or Dock.": "menghapus pintasan. Tidak menghapus app atau folder Finder. Anda juga dapat menyematkan Workflow ke notch atau Dock."
   },
   "pageOverrides": {
     "pricing/index.html": {
