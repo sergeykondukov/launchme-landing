@@ -1,8 +1,9 @@
 # Localization infrastructure — implementation status
 
-This is an **incomplete Phase 1**, isolated from production. **90 of 93 pages are translated as local drafts in each of the 17 target locales**
-(1,530 complete page translations). The three remaining pages (Privacy Policy, Terms, Refunds) deliberately stay English-only by owner decision, with no translated URLs;
-no translations are published and all preview output is noindex.
+**Ready to publish (owner decision 2026-12-04):** 90 of 93 pages are published in each of the 17 target locales (1,530 localized pages).
+Privacy Policy, Terms and Refunds stay English-only by decision, with no translated URLs. Translations were **not reviewed by native speakers**:
+`linguisticReview` and `layoutReview` carry an explicit `owner-waived-…` marker (never `true`), to be replaced after review.
+Nothing is deployed until the branch is pushed; CI generates the localized site on every deploy (see *Publishing*).
 Approved English HTML, existing scripts, Paddle integration, account/recovery flows,
 pricing, downloads, redirects, robots and production sitemap are unchanged.
 Do not enable production output until the remaining work below is complete.
@@ -114,6 +115,26 @@ stale source, review gates, draft exclusion, source offset accuracy and script e
    after existing generators, stage without indexing, review and approve production release.
 7. Extend sales regression testing to sandbox checkout and app callbacks in an authorized
    configured environment. Do not change checkout locale/currency or region from site language.
+
+## Publishing
+
+```sh
+python3 scripts/localization/prepare.py --publish   # mark complete pages published (owner-waived reviews); also refreshes text from messages/
+python3 scripts/localization/publish.py             # production build into .localization-publish/ (validated)
+python3 scripts/localization/serve.py --production --port 3003   # serve it exactly as deployed (indexable, real robots.txt)
+python3 scripts/localization/check_production.py --origin http://127.0.0.1:3003   # 200/canonical/hreflang/internal-link audit of every sitemap URL
+```
+
+- CI (`deploy-github-pages.yml`) runs `publish.py --into-site .` after `pnpm run build`, before uploading the Pages artifact. The generated files are never committed.
+- Output: `/de/…`, … localized pages, English pages with hreflang + language switcher, shared-script copies in `localized-assets/`,
+  and per-language sitemaps `/sitemaps/sitemap-<prefix>.xml` listed in `/sitemaps/index.xml` (referenced from `robots.txt`; the existing
+  `/sitemap.xml` and help sitemap are unchanged). No invented `lastmod`.
+- A published page whose English source changed is **skipped** (English fallback, no hreflang, no sitemap entry) with a CI warning;
+  it never blocks a deploy. Re-run `prepare.py` after adding translations to refresh it.
+- Edit a published translation: change `messages/<locale>.json` (or a `pageOverrides` entry) and run `prepare.py`. Once a native reviewer
+  sets `linguisticReview: true` on a page, `prepare.py` stops overwriting that page — edit it in `<locale>.json` instead.
+- The English generators change a few tracked files during `pnpm run build` (cookie-consent tag order, Spaces cards). Those regenerated
+  files are committed so Git matches what CI deploys; if `build` changes tracked files again, commit them and re-run `catalog.py` + `prepare.py`.
 
 ## Translating pages in bulk
 

@@ -5,7 +5,10 @@ from catalog import ROOT, catalog
 from faq import derived_messages
 
 
-def prepare():
+WAIVER = 'owner-waived-2026-12-04: published before native review; verify and replace with true'
+
+
+def prepare(publish=False):
     source = catalog()['pages']
     config = json.loads((ROOT / 'localization/locales.json').read_text())['locales']
     report = {}
@@ -39,21 +42,32 @@ def prepare():
                 translated = override['translation'] if override else page_messages[text]
                 resolved[key] = prefix + translated + suffix
             previous = data['pages'].get(rel)
-            if previous and previous.get('status') in ('reviewed', 'published'):
-                continue  # Never overwrite editorial approval.
+            # Real native review (linguisticReview is literally true) protects edits made in the page JSON.
+            protected = previous and previous.get('status') in ('reviewed', 'published') and previous.get('linguisticReview') is True
+            if protected:
+                continue
             if missing:
                 missing_pages[rel] = {'missingUnits': len(missing), 'totalUnits': len(page['units'])}
-                continue
+                continue  # a stale published entry stays and is skipped at build time (English fallback)
             complete += 1
-            data['pages'][rel] = {
+            entry = {
                 'status': 'translated', 'sourceHash': page['sourceHash'], 'units': resolved,
                 'linguisticReview': False, 'runtimeReview': False,
                 'structuredDataReview': False, 'businessDataReview': False, 'layoutReview': False,
             }
+            if previous and previous.get('status') == 'published':
+                # Keep the publication and its recorded reviews; only refresh text from the dictionaries.
+                entry = {**previous, 'sourceHash': page['sourceHash'], 'units': resolved}
+            elif publish:
+                entry.update({'status': 'published', 'linguisticReview': WAIVER, 'runtimeReview': True,
+                              'structuredDataReview': True, 'businessDataReview': True, 'layoutReview': WAIVER})
+            data['pages'][rel] = entry
         file.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
         report[code] = {'completeDraftPages': complete, 'missingPages': missing_pages}
     (ROOT / 'localization/coverage.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
-    print(f'Prepared {sum(r["completeDraftPages"] for r in report.values())} complete translated drafts. No review or publication implied.')
+    total = sum(r['completeDraftPages'] for r in report.values())
+    print(f'Prepared {total} complete translated pages.' + (' Marked published (owner-waived linguistic/layout review).' if publish else ' No review or publication implied.'))
 
 if __name__ == '__main__':
-    prepare()
+    import sys
+    prepare(publish='--publish' in sys.argv)

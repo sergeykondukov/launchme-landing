@@ -90,8 +90,10 @@ class RenderingTests(unittest.TestCase):
             if file.stem not in {'de','es','pt-BR','tr','fr','pt-PT','ko','zh-Hans','ja','hi','ru','it','vi','id','uk','fil','pl'}:continue
             data=json.loads(file.read_text())
             page=data['pages']['support/index.html']
-            self.assertEqual(page['status'],'translated')
-            self.assertFalse(page['linguisticReview'])
+            self.assertIn(page['status'],('translated','published'))
+            # A native linguistic review must never be claimed: false, or an explicit owner waiver string.
+            review=page['linguisticReview']
+            self.assertTrue(review is False or (isinstance(review,str) and review.startswith('owner-waived')),review)
             self.assertEqual(set(page['units']),set(sources['support/index.html']['units']))
 
 if __name__=='__main__':unittest.main()

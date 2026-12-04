@@ -6,3 +6,4 @@ Allow: /
 
 Sitemap: https://launchmeapp.com/sitemap.xml
 Sitemap: https://launchmeapp.com/help/direct/sitemap.xml
+Sitemap: https://launchmeapp.com/sitemaps/index.xml

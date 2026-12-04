@@ -13,3 +13,6 @@ js/paddle-config.js
 .localization-build/
 __pycache__/
 .localization-work/
+.localization-stage/
+.localization-publish/
+.localization-publish-test/

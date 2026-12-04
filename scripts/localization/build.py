@@ -37,6 +37,19 @@ def validate_locales(locales):
 def placeholders(value):
     return sorted(re.findall(r'\{\{[^}]+\}\}|\$\{[^}]+\}|(?<!\{)\{[A-Za-z_][\w.]*\}(?!\})|%(?:\([^)]+\))?[sdif]', value))
 
+# Production build only: a published page whose English source changed is skipped (English fallback,
+# no hreflang, no sitemap entry) instead of failing the whole deployment. Set by publish.py.
+SKIP_OUTDATED = False
+OUTDATED = []
+WAIVER_PREFIX = 'owner-waived'
+
+def review_passed(entry, check):
+    value = entry.get(check)
+    if value is True:
+        return True
+    # Owner may publish before a native/layout review; the waiver is explicit and auditable in the JSON.
+    return check in ('linguisticReview', 'layoutReview') and isinstance(value, str) and value.startswith(WAIVER_PREFIX)
+
 def load_inputs(include_translated=False):
     locales = json.loads((ROOT / 'localization/locales.json').read_text())['locales']
     validate_locales(locales)
@@ -58,6 +71,9 @@ def load_inputs(include_translated=False):
                 continue
             route, source, parser = sources[rel]
             if entry.get('sourceHash') != page_digest(source):
+                if SKIP_OUTDATED and entry['status'] == 'published':
+                    OUTDATED.append((code, rel))
+                    continue
                 raise ValueError(f'Outdated source: {code}/{rel}')
             units = entry.get('units', {})
             if units.keys() != parser.units.keys():
@@ -70,7 +86,7 @@ def load_inputs(include_translated=False):
             # Static text extraction alone cannot certify client-generated text or JSON-LD.
             # Require explicit review of each of these surfaces before SEO publication.
             for check in ('linguisticReview', 'runtimeReview', 'structuredDataReview', 'businessDataReview', 'layoutReview'):
-                if entry['status'] == 'published' and entry.get(check) is not True:
+                if entry['status'] == 'published' and not review_passed(entry, check):
                     raise ValueError(f'Missing {check}: {code}/{rel}')
             translations[(code, rel)] = entry
     return locales, sources, translations

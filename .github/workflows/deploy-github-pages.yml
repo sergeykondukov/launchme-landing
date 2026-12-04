@@ -78,6 +78,15 @@ jobs:
           test -f js/paddle-config.js
           test -f spaces/catalog.json
 
+      # Generate the localized site from published translations AFTER the main build, so shared scripts
+      # (cookie consent, dock, header) and English pages are final. Fails on invalid canonical/hreflang/
+      # sitemap output. Writes only into the CI workspace — never committed.
+      - name: Build localized site (published translations, hreflang, sitemaps)
+        run: |
+          python3 scripts/localization/publish.py --into-site .
+          test -f sitemaps/index.xml
+          test -f de/index.html
+
       # The Pages artifact must be small; node_modules is huge and not served to visitors.
       - name: Remove node_modules before upload
         run: rm -rf node_modules
