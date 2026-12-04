@@ -2,6 +2,78 @@
   "schemaVersion": 1,
   "themes": [
     {
+      "id": "halloween",
+      "themeId": "22E51A1C-A6C8-44EC-9FC5-1E8888BAF2A4",
+      "name": "Halloween",
+      "description": "",
+      "order": 1,
+      "screenshotURL": "/spaces/halloween/screenshot.jpg",
+      "downloadURL": "/spaces/halloween/Halloween.launchmetheme",
+      "fileSize": 32690366,
+      "sha256": "9d02f1f692fe452f2f911cbb82846dd9405a054d4ddfc9f2629e73466f4c2aab",
+      "packageSchemaVersion": 1,
+      "createdWithAppVersion": "2.08.1",
+      "author": [
+        {
+          "name": "LaunchMe",
+          "url": "https://www.instagram.com/launchmeapp"
+        }
+      ],
+      "wallpaper": [
+        {
+          "name": "Universtock",
+          "url": "https://unsplash.com/@universtock",
+          "type": "regular"
+        }
+      ],
+      "widgets": [
+        {
+          "name": "LaunchMe"
+        }
+      ],
+      "icons": [
+        {
+          "name": "LaunchMe"
+        }
+      ]
+    },
+    {
+      "id": "spooky",
+      "themeId": "73B37352-4F6D-4568-A764-46AB44412F6F",
+      "name": "Spooky",
+      "description": "",
+      "order": 2,
+      "screenshotURL": "/spaces/spooky/screenshot.jpg",
+      "downloadURL": "/spaces/spooky/Spooky.launchmetheme",
+      "fileSize": 20678990,
+      "sha256": "d686bbb2b242404bb05784eb7f88eef7ffd35473f422dff0c736ef0b50dd3249",
+      "packageSchemaVersion": 1,
+      "createdWithAppVersion": "2.08.1",
+      "author": [
+        {
+          "name": "LaunchMe",
+          "url": "https://www.instagram.com/launchmeapp"
+        }
+      ],
+      "wallpaper": [
+        {
+          "name": "LaunchMe",
+          "url": "https://www.instagram.com/launchmeapp",
+          "type": "regular"
+        }
+      ],
+      "widgets": [
+        {
+          "name": "LaunchMe"
+        }
+      ],
+      "icons": [
+        {
+          "name": "LaunchMe"
+        }
+      ]
+    },
+    {
       "id": "launchme-logo-light",
       "themeId": "2D17FDBA-6DC7-4C58-B25A-E59075840909",
       "name": "LaunchMe Logo Light",
@@ -84,42 +156,6 @@
       ],
       "widgets": [],
       "icons": []
-    },
-    {
-      "id": "halloween",
-      "themeId": "587FE9A9-E144-458C-873A-8FC55C3CA23A",
-      "name": "Halloween",
-      "description": "",
-      "order": 1,
-      "screenshotURL": "/spaces/halloween/screenshot.jpg",
-      "downloadURL": "/spaces/halloween/Halloween.launchmetheme",
-      "fileSize": 25460166,
-      "sha256": "959b87b4d5d4a38d2c028e1d497de3bce1730e10220a09cfa9842faf3f36d3e6",
-      "packageSchemaVersion": 1,
-      "createdWithAppVersion": "2.08.0",
-      "author": [
-        {
-          "name": "LaunchMe",
-          "url": "https://www.instagram.com/launchmeapp"
-        }
-      ],
-      "wallpaper": [
-        {
-          "name": "Universtock",
-          "url": "https://unsplash.com/@universtock",
-          "type": "regular"
-        }
-      ],
-      "widgets": [
-        {
-          "name": "LaunchMe"
-        }
-      ],
-      "icons": [
-        {
-          "name": "LaunchMe"
-        }
-      ]
     },
     {
       "id": "launchme-logo-black",
@@ -264,42 +300,6 @@
         }
       ],
       "icons": []
-    },
-    {
-      "id": "spooky",
-      "themeId": "73B37352-4F6D-4568-A764-46AB44412F6F",
-      "name": "Spooky",
-      "description": "",
-      "order": 2,
-      "screenshotURL": "/spaces/spooky/screenshot.jpg",
-      "downloadURL": "/spaces/spooky/Spooky.launchmetheme",
-      "fileSize": 13448463,
-      "sha256": "0334d022a493722040e81f52eaf427d7bde31ae7f4cb716af5b6b6bc12458f2c",
-      "packageSchemaVersion": 1,
-      "createdWithAppVersion": "2.08.0",
-      "author": [
-        {
-          "name": "LaunchMe",
-          "url": "https://www.instagram.com/launchmeapp"
-        }
-      ],
-      "wallpaper": [
-        {
-          "name": "LaunchMe",
-          "url": "https://www.instagram.com/launchmeapp",
-          "type": "regular"
-        }
-      ],
-      "widgets": [
-        {
-          "name": "LaunchMe"
-        }
-      ],
-      "icons": [
-        {
-          "name": "LaunchMe"
-        }
-      ]
     }
   ]
 }
