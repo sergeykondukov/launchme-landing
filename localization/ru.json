@@ -380,7 +380,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "9e1f0bf5d05c407260512b81568fcbee6f0665f7920734fe4b8e7dcd06d60173",
+      "sourceHash": "7d3690be9c000cbb957d2eaf5d4620f54a8085ecdf801a2a72f8171bb7c9956d",
       "units": {
         "text:00000": "LaunchMe — Настраиваемый лаунчер приложений для Mac",
         "attribute:00001": "LaunchMe — лучшая альтернатива Launchpad для Mac на macOS 26 Tahoe. Полноэкранный лаунчер, папки, обои, виджеты и многое другое.",
