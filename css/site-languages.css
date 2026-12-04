@@ -48,3 +48,15 @@ html:not(:lang(en)) .footer-links { display: grid; grid-template-columns: repeat
 .site-language-suggestion a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .site-language-suggestion button { flex: none; width: 28px; height: 28px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.14); color: inherit; font-size: 18px; line-height: 1; cursor: pointer; }
 .site-language-suggestion button:focus-visible, .site-language-suggestion a:focus-visible { outline: 2px solid #8fc7ff; outline-offset: 2px; }
+
+.site-language-suggestion .site-language-suggestion__accept { background: #2f9e5b; color: #fff; font-size: 15px; }
+
+/* Hover / press feedback for the suggestion buttons. */
+.site-language-suggestion button { transition: background-color .18s ease, transform .12s ease, box-shadow .18s ease; }
+.site-language-suggestion button:hover { transform: scale(1.1); }
+.site-language-suggestion button:active { transform: scale(.92); }
+.site-language-suggestion .site-language-suggestion__accept:hover { background: #3cbf73; box-shadow: 0 0 0 4px rgba(60, 191, 115, .28); }
+.site-language-suggestion .site-language-suggestion__accept:active { background: #1f7a45; box-shadow: 0 0 0 2px rgba(60, 191, 115, .4); }
+.site-language-suggestion button:not(.site-language-suggestion__accept):hover { background: rgba(255, 99, 99, .85); box-shadow: 0 0 0 4px rgba(255, 99, 99, .25); }
+.site-language-suggestion button:not(.site-language-suggestion__accept):active { background: rgba(200, 55, 55, .95); box-shadow: 0 0 0 2px rgba(255, 99, 99, .35); }
+@media (prefers-reduced-motion: reduce) { .site-language-suggestion button { transition: none; } .site-language-suggestion button:hover, .site-language-suggestion button:active { transform: none; } }

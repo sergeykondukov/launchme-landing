@@ -75,8 +75,25 @@
       try { localStorage.setItem('launchme-locale-suggestion-dismissed', '1'); } catch (_) { /* storage optional */ }
       bar.remove();
     });
-    bar.append(label, go, close);
+    const accept = document.createElement('button');
+    accept.type = 'button';
+    accept.className = 'site-language-suggestion__accept';
+    accept.textContent = '\u2713';
+    accept.setAttribute('aria-label', text[0] + ' ' + go.textContent);
+    accept.addEventListener('click', () => go.click());
+    bar.append(label, go, accept, close);
     document.body.appendChild(bar);
+    // Sit flush against the fixed header, whatever its height on this page.
+    const header = document.querySelector('header');
+    // The header slides away on scroll: follow its visible bottom edge frame by frame
+    // (never above the top of the screen), so the strip rises with it and returns with it.
+    let lastTop = null;
+    const place = () => {
+      const top = header ? Math.max(0, Math.round(header.getBoundingClientRect().bottom)) : 0;
+      if (top !== lastTop) { bar.style.top = top + 'px'; lastTop = top; }
+      if (bar.isConnected) requestAnimationFrame(place);
+    };
+    place();
     if (typeof window.gtag === 'function') {
       window.gtag('event', 'locale_suggestion_shown', { previous_language: current, target_language: target });
     }
