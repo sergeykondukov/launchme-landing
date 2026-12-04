@@ -82,19 +82,15 @@
     accept.setAttribute('aria-label', text[0] + ' ' + go.textContent);
     accept.addEventListener('click', () => go.click());
     bar.append(label, go, accept, close);
-    document.body.appendChild(bar);
-    // Sit flush against the fixed header, whatever its height on this page.
-    const header = document.querySelector('header');
-    // The header slides away on scroll: follow its visible bottom edge frame by frame
-    // (never above the top of the screen), so the strip rises with it and returns with it.
-    let lastTop = null;
-    const place = () => {
-      // Tuck 1px under the header (it sits above the strip) so fractional pixels never leave a gap.
-      const top = header ? Math.max(0, Math.floor(header.getBoundingClientRect().bottom) - 1) : 0;
-      if (top !== lastTop) { bar.style.top = top + 'px'; lastTop = top; }
-      if (bar.isConnected) requestAnimationFrame(place);
-    };
-    place();
+    // Preferred: live inside the fixed header, right under its bottom edge. It then has exactly the
+    // header's width, no gap, and rises/returns with the header when it hides on scroll.
+    const header = document.querySelector('.lp-header');
+    if (header) {
+      bar.classList.add('site-language-suggestion--in-header');
+      header.appendChild(bar);
+    } else {
+      document.body.appendChild(bar);
+    }
     if (typeof window.gtag === 'function') {
       window.gtag('event', 'locale_suggestion_shown', { previous_language: current, target_language: target });
     }

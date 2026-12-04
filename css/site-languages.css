@@ -60,3 +60,6 @@ html:not(:lang(en)) .footer-links { display: grid; grid-template-columns: repeat
 .site-language-suggestion button:not(.site-language-suggestion__accept):hover { background: rgba(255, 99, 99, .85); box-shadow: 0 0 0 4px rgba(255, 99, 99, .25); }
 .site-language-suggestion button:not(.site-language-suggestion__accept):active { background: rgba(200, 55, 55, .95); box-shadow: 0 0 0 2px rgba(255, 99, 99, .35); }
 @media (prefers-reduced-motion: reduce) { .site-language-suggestion button { transition: none; } .site-language-suggestion button:hover, .site-language-suggestion button:active { transform: none; } }
+
+/* Inside the header: same width as the header, under its edge, follows its hide/show transform. */
+.site-language-suggestion.site-language-suggestion--in-header { position: absolute; top: 100%; left: 0; right: 0; width: auto; z-index: auto; pointer-events: auto; }
