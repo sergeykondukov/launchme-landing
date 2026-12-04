@@ -32,13 +32,16 @@ class SharedFooterTests(unittest.TestCase):
         self.assertEqual(list(parser.units.values()),['Body'])
 
     def test_component_translation_requires_every_shared_string(self):
+        dmg_path = json.loads(subprocess.check_output(
+            ['node', str(ROOT / 'scripts/shared-footer.mjs'), '--json'], text=True
+        ))['dmgPath']
         with self.assertRaisesRegex(ValueError,'shared footer translation'):
             translated_footer(footer_markup(),'ru',{})
         for file in (ROOT/'localization/messages').glob('*.json'):
             data=json.loads(file.read_text())
             component=translated_footer(footer_markup(),data['locale'],data['messages'])
             self.assertIn('class="site-footer"',component)
-            self.assertIn('/updates/LaunchMeDirect-3.03.0.dmg',component)
+            self.assertIn(f'href="{dmg_path}"',component)
             self.assertIn('data-cookie-settings',component)
 
     def test_generator_discovers_all_pages_without_mutating_source(self):

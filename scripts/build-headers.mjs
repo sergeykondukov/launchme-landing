@@ -165,6 +165,9 @@ function main() {
 
     block = indentPartial(block);
 
+    // The partial owns these scripts, including on pages with legacy head copies.
+    html = html.replace(/<head\b[^>]*>[\s\S]*?<\/head>/i, head =>
+      head.replace(/<script\b[^>]*\bsrc="\/js\/header-(?:menu|scroll)\.js"[^>]*>\s*<\/script>/g, ''));
     html = html.replace(HEADER_RE, block);
     fs.writeFileSync(filePath, html, 'utf8');
     updated++;

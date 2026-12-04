@@ -1,3 +1,27 @@
+# 3.04.0 | 2026-12-04
+
+![LaunchMe 3.04.0](/images/changelog/changelog-3-04-0.png)
+## New Features
+- Business widgets for the Dock: track revenue, sales, MRR, and subscriptions from Paddle, Polar, Stripe, Dodo Payments, and RevenueCat.
+- Business analytics dashboard: explore charts, select reporting periods, compare performance, and customize the metrics displayed by business widgets.
+- Rounded screen corners: customize the bottom corner radius of the built-in display, with an option to hide corner overlays in screenshots and screen recordings.
+- Multi-display Dock setup: keep the macOS Dock on your main display while using the LaunchMe Dock on other displays.
+- Per-display Dynamic Island positioning: adjust the distance from the top edge independently for each display.
+- New Notch Search actions: open results, copy files or paths, and reveal files in Finder.
+- Search exclusions: permanently hide selected files and notes from search results.
+
+## Improvements
+- Smoother floating music player transitions between styles, sizes, and lyrics mode.
+- Refined artwork, vinyl player appearance, and playback control layouts.
+- Improved Dynamic Island spacing.
+- Separate clipboard history limits for copied colors.
+- Expanded help guides covering the Dock, Notch, search, music, Messages, and notifications.
+- Translated the website Help page and all other website pages into all supported languages.
+
+## Bug Fixes
+- Improved drag-and-drop reliability in Notch Pocket.
+- Fixed lyrics disappearing in Half Cover mode during player transitions.
+
 # 3.03.0 | 2026-11-28
 
 ![LaunchMe 3.03 — Notch and Dynamic Island with music, widgets and search](/images/changelog/3.03/changelog-3-03-0.png)
