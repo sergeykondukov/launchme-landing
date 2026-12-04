@@ -7,6 +7,8 @@
   var toggle = header && header.querySelector('.lp-nav-toggle');
   var nav = header && header.querySelector('.lp-nav');
   if (!header || !toggle || !nav) return;
+  if (toggle.dataset.headerMenuInitialized) return;
+  toggle.dataset.headerMenuInitialized = 'true';
 
   function closeMenu() {
     header.classList.remove('is-menu-open');
