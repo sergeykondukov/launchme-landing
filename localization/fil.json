@@ -1181,7 +1181,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "9e1f0bf5d05c407260512b81568fcbee6f0665f7920734fe4b8e7dcd06d60173",
+      "sourceHash": "7d3690be9c000cbb957d2eaf5d4620f54a8085ecdf801a2a72f8171bb7c9956d",
       "units": {
         "text:00000": "LaunchMe — Nako-customize na App Launcher para sa Mac",
         "attribute:00001": "Ang LaunchMe ang pinakamahusay na alternatibo sa Launchpad para sa Mac sa macOS 26 Tahoe. Full-screen na launcher, mga folder, wallpaper, widget, at marami pang iba.",

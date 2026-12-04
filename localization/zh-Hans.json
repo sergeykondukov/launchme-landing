@@ -2460,7 +2460,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "9e1f0bf5d05c407260512b81568fcbee6f0665f7920734fe4b8e7dcd06d60173",
+      "sourceHash": "7d3690be9c000cbb957d2eaf5d4620f54a8085ecdf801a2a72f8171bb7c9956d",
       "units": {
         "text:00000": "LaunchMe — 可自定义的 Mac 应用启动器",
         "attribute:00001": "LaunchMe 是 macOS 26 Tahoe 上最好的 Launchpad 替代品。全屏启动器、文件夹、壁纸、小组件等，应有尽有。",
