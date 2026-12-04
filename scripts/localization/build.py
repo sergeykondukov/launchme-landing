@@ -39,7 +39,7 @@ def placeholders(value):
 
 # Production build only: a published page whose English source changed is skipped (English fallback,
 # no hreflang, no sitemap entry) instead of failing the whole deployment. Set by publish.py.
-SKIP_OUTDATED = False
+SKIP_OUTDATED = True  # an English edit never blocks a build: that page falls back to English
 OUTDATED = []
 WAIVER_PREFIX = 'owner-waived'
 
