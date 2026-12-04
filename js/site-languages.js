@@ -89,7 +89,8 @@
     // (never above the top of the screen), so the strip rises with it and returns with it.
     let lastTop = null;
     const place = () => {
-      const top = header ? Math.max(0, Math.round(header.getBoundingClientRect().bottom)) : 0;
+      // Tuck 1px under the header (it sits above the strip) so fractional pixels never leave a gap.
+      const top = header ? Math.max(0, Math.floor(header.getBoundingClientRect().bottom) - 1) : 0;
       if (top !== lastTop) { bar.style.top = top + 'px'; lastTop = top; }
       if (bar.isConnected) requestAnimationFrame(place);
     };
