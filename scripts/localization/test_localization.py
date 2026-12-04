@@ -44,7 +44,11 @@ class LocalizationTests(unittest.TestCase):
     def test_incomplete_and_outdated_rejected(self):
         for mutate in (lambda e:e['units'].pop(next(iter(e['units']))), lambda e:e.update(sourceHash='old'), lambda e:e.update(runtimeReview=False), lambda e:e['units'].update(extra='text'), lambda e:e['units'].update({next(iter(e['units'])):''})):
             entry = copy.deepcopy(self.entry); mutate(entry); self.write(entry)
-            with self.assertRaises(ValueError): build.load_inputs()
+            build.SKIP_OUTDATED = False  # strict mode: outdated hash raises
+            try:
+                with self.assertRaises(ValueError): build.load_inputs()
+            finally:
+                build.SKIP_OUTDATED = True
 
     def test_drafts_not_published(self):
         self.entry['status']='draft'; self.write(self.entry)
