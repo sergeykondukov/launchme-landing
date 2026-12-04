@@ -3,7 +3,7 @@
   "pages": {
     "support/index.html": {
       "status": "published",
-      "sourceHash": "172a9b4dde4b2ee8e35a3ce092ed0ae628aec1eb738a1e3939b371737800585d",
+      "sourceHash": "e7f69e9378bc61439c0c346787bce846797f24d5a7c318d97681806535866a09",
       "units": {
         "text:00000": "LaunchMe — Destek",
         "attribute:00001": "LaunchMe Desteği: Mac uygulama başlatıcısı, sorun giderme ve geri bildirim için bize ulaşın.",
@@ -40,7 +40,7 @@
     },
     "pricing/index.html": {
       "status": "published",
-      "sourceHash": "01575a12bc0e813608510a691022e9903a365eac9336b4a744b9a7b1334a45c6",
+      "sourceHash": "c768bca27922dbf5b2a896fc52082a805fd4710acae3b571608600d000673de2",
       "units": {
         "text:00000": "LaunchMe — Fiyatlar",
         "attribute:00001": "LaunchMe fiyatları: ücretsiz başlatıcı veya Spaces, Workflows, araç takımları ve duvar kâğıtlarıyla LaunchMe Pro. Aylık, yıllık ve ömür boyu planlar.",
@@ -197,7 +197,7 @@
     },
     "press-assets/index.html": {
       "status": "published",
-      "sourceHash": "dfc25ec6ecd1cf85f20da75e6d96c92ba666c5862158cda075a5beb9f11a7fc6",
+      "sourceHash": "a39ccac44e0e6034cf4c1f20a3fc703900c5d2c77c9942156ac82583756cd137",
       "units": {
         "text:00000": "Basın materyalleri — Mac için LaunchMe",
         "attribute:00001": "LaunchMe basın materyallerini indirin: PNG biçiminde uygulama simgeleri, logolar ve ekran görüntüleri. Medya ve yayınlar için resmi marka materyalleri.",
@@ -263,7 +263,7 @@
     },
     "music/index.html": {
       "status": "published",
-      "sourceHash": "cd52b7e4d8e5cd2725083f2fbd6c1f94c619c103c1b912dedb25302e7b87d040",
+      "sourceHash": "efc1b51b8859214168822011feaf4b48ba1f41cea26b73f8028efdd244e46628",
       "units": {
         "text:00000": "Mac için LaunchMe müzik araç takımları ve tam ekran oynatıcı",
         "attribute:00001": "LaunchMe müzik araç takımlarını, animasyonlu kapaklara sahip tam ekran oynatıcıyı, plak stillerini ve etkileyici müzik duvar kâğıtlarını keşfedin.",
@@ -380,7 +380,7 @@
     },
     "spaces-themes/index.html": {
       "status": "published",
-      "sourceHash": "eef6cce20d482bf88e62cdae38fdaa83cc0d8d117aa2222a0638d16cf4688454",
+      "sourceHash": "1304132cb343e523288e0d89c32452b205b8aec5a3e3613164c5e2058155b84c",
       "units": {
         "text:00000": "LaunchMe — Spaces temaları",
         "attribute:00001": "Hazır LaunchMe Spaces indirin: duvar kâğıdı, araç takımları, yerleşim ve özel simgeler içeren tam çalışma alanları. Bir Space’i tek tıkla kurun.",
@@ -537,7 +537,7 @@
     },
     "dock/index.html": {
       "status": "published",
-      "sourceHash": "b81be610c7d1a98645ac077752d0ee0ebbaad7da06b1fc4a3b82ccc592604431",
+      "sourceHash": "f779c916f5b482b6fbdd2086fe3e336c84d19016e728d919a3f25ae9eb3d1b3d",
       "units": {
         "text:00000": "LaunchMe Dock — Daha kişisel. Daha üretken.",
         "attribute:00001": "LaunchMe ile Mac Dock’unuzu kendinize göre düzenleyin. Özelleştirilebilir düzenleri, araç takımlarını, Dock Spaces’i ve her monitöre özel Dock’u keşfedin.",
@@ -862,7 +862,7 @@
     },
     "notch/index.html": {
       "status": "published",
-      "sourceHash": "6a270a153531e2a968e7debd6bc4475c4f5f2ddc5ac7352a29334e4ca35671c4",
+      "sourceHash": "4ca777ed0559635054758779409730ef1763ee9a05a69b6fb8d59869333aadb3",
       "units": {
         "text:00000": "LaunchMe Notch — Daha kişisel. Daha üretken.",
         "attribute:00001": "Mac için LaunchMe Notch ve Dynamic Island: özelleştirilebilir araç takımları, bildirimler, eşzamanlı şarkı sözleriyle müzik, Notch araması, hızlı dosya işlemleri ve canlı etkinlikler.",
@@ -1187,7 +1187,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "7d3690be9c000cbb957d2eaf5d4620f54a8085ecdf801a2a72f8171bb7c9956d",
+      "sourceHash": "1e6aaa9c4a6b00f3092e1b02c8b3feb24de5e164820b6b5d71a013046397b3cb",
       "units": {
         "text:00000": "LaunchMe — Mac için özelleştirilebilir uygulama başlatıcı",
         "attribute:00001": "LaunchMe, macOS 26 Tahoe’da Mac için en iyi Launchpad alternatifidir. Tam ekran başlatıcı, klasörler, duvar kâğıtları, araç takımları ve çok daha fazlası.",
@@ -1681,7 +1681,7 @@
     },
     "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
       "status": "published",
-      "sourceHash": "e02625d329485f2b014f9f72397ebe16c0a597f193ff5454dff92d80779e969d",
+      "sourceHash": "1572bfd4bd409dd13538cf3db4e6691679c5f77da02d0b2df4e3efa2c3033628",
       "units": {
         "text:00000": "macOS 26 Tahoe’da Launchpad nasıl geri getirilir | LaunchMe",
         "attribute:00001": "Apple, macOS 26 Tahoe’da Launchpad’i kaldırdı. macOS 26 Tahoe’da Launchpad’i nasıl geri getireceğinizi ve Mac için LaunchMe uygulama başlatıcısıyla onu nasıl daha da iyileştireceğinizi öğrenin.",
@@ -1794,7 +1794,7 @@
     },
     "blog/index.html": {
       "status": "published",
-      "sourceHash": "6fe6bb1a42dce3ce908a44281c7a7f59b69d8287148699e8c5e73b40989e850e",
+      "sourceHash": "66ea69580df89a8919dd1b34d14116c860ba1b446f55b0519d1e9bf978fb2947",
       "units": {
         "text:00000": "LaunchMe Blog — Haberler, rehberler ve uygulama başlatıcılar hakkında bilgiler",
         "attribute:00001": "LaunchMe blog: macOS 26 Tahoe’da Launchpad’in kaldırılması, uygulama başlatıcı karşılaştırmaları ve Mac’te gelişmiş uygulama yönetimi.",
@@ -1916,7 +1916,7 @@
     },
     "blog/launchme-update-1-111.html": {
       "status": "published",
-      "sourceHash": "9d5486b0d6a5ce9d00971277da2978a33043871c1999d8157bbd15693cbe2660",
+      "sourceHash": "efe7209289451c922de2a4ce8569311876cb00342f6d8bbc58facf283a25ad37",
       "units": {
         "text:00000": "1.111 güncellemesi LaunchMe kullanıcılarına neler getiriyor | LaunchMe Blog",
         "attribute:00001": "LaunchMe 1.111: Spaces, Workflows, hava durumu ve güneş duvar kâğıtları, dosya arama, Pano. macOS 26 Tahoe için yeni nesil başlatıcı.",
@@ -2065,7 +2065,7 @@
     },
     "blog/launchme-update-1-118.html": {
       "status": "published",
-      "sourceHash": "78cb7df2d687c1934d78d7a0f2171f5b296658ab6af3111a669c304ca39e2f94",
+      "sourceHash": "290c06e68fcc7b4b48d787ec08e4eb843ab8eab5c90fb38f98963182db4db88a",
       "units": {
         "text:00000": "LaunchMe güncellemesi 1.118: Yeni araç takımlarına yakından bakış | LaunchMe Blog",
         "attribute:00001": "LaunchMe 1.118: Müzik ve Hava durumu araç takımları, ücretsiz Liquid Glass, uygulamaları yeniden adlandırma, hareketle açma ve Mac uygulama başlatıcı kullanıcıları için performans düzeltmeleri.",
@@ -2238,7 +2238,7 @@
     },
     "help/index.html": {
       "status": "published",
-      "sourceHash": "72231ab5d2899b7252140a08384a51f3ec1b915d38d5b50798aa9750384bcdbb",
+      "sourceHash": "e6970cc7c06089e0fb9737535a1f4032bcfa3fa48854d69ca234e7ba012d4867",
       "units": {
         "text:00000": "LaunchMe — Yardım merkezi | Destek ve yanıtlar",
         "attribute:00001": "Mac için uygulama başlatıcısı LaunchMe hakkında yardım alın. Sık sorulan soruların yanıtlarını, eğitimleri, sorun giderme kılavuzlarını ve destek kaynaklarını bulun.",
@@ -2438,7 +2438,7 @@
     },
     "help/direct/index.html": {
       "status": "published",
-      "sourceHash": "d5cd46cf12ce3de634414441244ca9900e82983d67ae5ded21206f364c5720e3",
+      "sourceHash": "5b6d6e82e34e933664963396c361824d5243384c6a6abf7c9e6eef275f8680c8",
       "units": {
         "text:00000": "LaunchMe Yardım merkezi | Başlatıcı, Notch, Dock ve Müzik kılavuzları",
         "attribute:00001": "LaunchMe’yi macOS 26 ve 27’de kurun ve özelleştirin. Tam ekran başlatıcı, Notch, Dock, Müzik, araç takımları, Spaces ve izinler için kılavuzları okuyun.",
@@ -2611,7 +2611,7 @@
     },
     "help/direct/dock/appearance/index.html": {
       "status": "published",
-      "sourceHash": "44a742f9bc6e58c111034cc4422f4bd5e0314cc11542fd38fc7fe70c165ee29d",
+      "sourceHash": "9b8c243c0f5d380c899489ccee1edb335b99dd9eb5e656ed3fc68ef9be9492b2",
       "units": {
         "text:00000": "Görünüm — Dock | LaunchMe Yardım",
         "attribute:00001": "#### Hazır ayarlar",
@@ -2804,7 +2804,7 @@
     },
     "help/direct/dock/apps-and-folders/index.html": {
       "status": "published",
-      "sourceHash": "1dd3d2424e477e16c6c1c82634400c496dcb4990685ce9fc82f8e307c4ad263c",
+      "sourceHash": "1fa8b5881c37c15cfadd8fe4c683b0cfb8576b684d394c2df80e7193834fec1f",
       "units": {
         "text:00000": "Uygulamalar ve klasörler — Dock | LaunchMe Yardım",
         "attribute:00001": "#### Uygulama ekleme",
@@ -2988,7 +2988,7 @@
     },
     "help/direct/dock/context-menus/index.html": {
       "status": "published",
-      "sourceHash": "a74c88b95c09d8ea39315d44421d87f17c7900978ca6b6da0a36574ae22c4f42",
+      "sourceHash": "4eabee938b77203d71b9787b89a1689a08f49e72adaf13ff8467755126ab64ff",
       "units": {
         "text:00000": "Bağlam menüleri — Dock | LaunchMe Yardım",
         "attribute:00001": "Arka plana sağ tıklayarak **Uygulama ekle…**, **Uygulamalarla klasör oluştur**, **LaunchMe klasörü ekle**, **Finder klasörü ekle…**, **Workflow oluştur**, **Ayırıcı ekle**, **Araç takımları** ve **Dock ayarları** seçeneklerine ulaşın.",
@@ -3118,7 +3118,7 @@
     },
     "help/direct/dock/displays/index.html": {
       "status": "published",
-      "sourceHash": "c9748eb5d7f6b5c86a534b87d32c76373bdec1fee8c6590e9cffa6c746af5e09",
+      "sourceHash": "0174acc8db883cbcbeeb3651ff000062ddf47323709673c1e3967519843b05ac",
       "units": {
         "text:00000": "Ekranlar — Dock | LaunchMe Yardım",
         "attribute:00001": "#### Tek ekran veya tüm ekranlar",
@@ -3242,7 +3242,7 @@
     },
     "help/direct/dock/finder-downloads-and-trash/index.html": {
       "status": "published",
-      "sourceHash": "717e3104cc0bb59b91cf24e414f13511bb3bd3a90c9bda8c70b4301566bfa1ac",
+      "sourceHash": "3b33099177a8f1e96018d382187602f43017f9dada88f26b5e244783898f7914",
       "units": {
         "text:00000": "Finder, İndirilenler ve Çöp Sepeti — Dock | LaunchMe Yardım",
         "attribute:00001": "Bu sistem öğeleri **Dock ayarları → Dock öğeleri** bölümünde birbirinden bağımsız olarak etkinleştirilebilir. Dock satırı içinde taşınabilirler de.",
@@ -3397,7 +3397,7 @@
     },
     "help/direct/dock/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "3b2b1a497d06d17f8bd8983e6b27a9cf4c5409b4dec12903ec28d3602284b5d3",
+      "sourceHash": "260a4b7093fbff6c57c0543026cb759d41aab25d30c1054bfa1920942fbbc55f",
       "units": {
         "text:00000": "Başlarken — Dock | LaunchMe Yardım",
         "attribute:00001": "**LaunchMe menü çubuğu → Dock ayarları → Genel** bölümünü açın ve Dock’u etkinleştirin. Ana uygulamanın Genel ayarlarında **LaunchMe Dock**’u da etkinleştirebilirsiniz.",
@@ -3517,7 +3517,7 @@
     },
     "help/direct/dock/glowing-wallpaper/index.html": {
       "status": "published",
-      "sourceHash": "cc3b3287126f4872f19ffdf1a65bd85730547d7531c5b97ebe601985edb2c402",
+      "sourceHash": "dcdfb4a43391433308f4fe9922c91ae3d982fbaf6d91bf77619fa7542c2fb29e",
       "units": {
         "text:00000": "Parlayan duvar kâğıdı — Dock | LaunchMe Yardım",
         "attribute:00001": "Araç takımı galerisinden **Duvar kâğıdı → Parlayan** öğesini ekleyin. Bu araç takımı yalnızca Dock’un yüzeyini değil, **macOS masaüstü duvar kâğıdınızı** değiştirir.",
@@ -3686,7 +3686,7 @@
     },
     "help/direct/dock/layout/index.html": {
       "status": "published",
-      "sourceHash": "ae169bd49b478572364494f965db6fb0e7be16ce9000069c64dedbffb0dd1ac8",
+      "sourceHash": "1bca9f46d1faccfc13dfcbce6e8a9f85b87b533d6e94151e2ccc666677a0edd1",
       "units": {
         "text:00000": "Yerleşim — Dock | LaunchMe Yardım",
         "attribute:00001": "#### Öğeleri yeniden düzenleme",
@@ -3856,7 +3856,7 @@
     },
     "help/direct/dock/permissions/index.html": {
       "status": "published",
-      "sourceHash": "b53b2d5f91c1e25e805b3fb5a2a89eb735d6bee394ebd5068c3760021122584a",
+      "sourceHash": "ee46a2573fe9ec4657aed7edc0d7fc54c8d7f5ac91b5f356e4d140c77323e5f1",
       "units": {
         "text:00000": "İzinler — Dock | LaunchMe Yardım",
         "attribute:00001": "**Dock ayarları → İzinler**, Notch ile ortak izinleri gösterir. Kullandığınız özellikler için gerekenleri verin.",
@@ -3973,7 +3973,7 @@
     },
     "help/direct/dock/shared-settings/index.html": {
       "status": "published",
-      "sourceHash": "405ae8733caee25f1277dec68e42cdb8f44eb43c66569f0ecd08690a6d4d63cf",
+      "sourceHash": "2f267b8f631d277035997494e7494f4e9d213fea71aec5664bb646ae86119ccb",
       "units": {
         "text:00000": "Ortak ayarlar — Dock | LaunchMe Yardım",
         "attribute:00001": "**Dock ayarları → Kısayollar**, Notch ayarlarıyla aynı ana ızgara, Notch araması ve tam ekran müzik kısayollarını düzenler. Yeni bir kısayol kaydetmek için bir atamaya çift tıklayın. Bkz. [Kısayollar ve hareketler](full-screen-launcher.en.md#shortcuts-and-gestures).",
@@ -4088,7 +4088,7 @@
     },
     "help/direct/dock/spaces/index.html": {
       "status": "published",
-      "sourceHash": "432b99331776810002613f07c049932f48fbc35a306613152efe81324981bf8d",
+      "sourceHash": "6deb4ceeef5e9efb37e285ef420ee114ec94b085bad4617c6d2d379f2f558954",
       "units": {
         "text:00000": "Dock Spaces — Dock | LaunchMe Yardım",
         "attribute:00001": "**Dock ayarları → Dock Spaces** bölümünü açın ve **Dock Spaces’i etkinleştir** seçeneğini açın. Dock Spaces için **Pro** gerekir.",
@@ -4230,7 +4230,7 @@
     },
     "help/direct/dock/the-macos-dock/index.html": {
       "status": "published",
-      "sourceHash": "ae1c67433fc8cb51372e739988f399a3b1c14571d443a06f8e6bc20939754ea7",
+      "sourceHash": "23dfacbb8bbf6371bef3da2c2448d04ad8d5c2fcc182fb1df3987e432bafccf6",
       "units": {
         "text:00000": "macOS Dock’u — Dock | LaunchMe Yardım",
         "attribute:00001": "LaunchMe’nin Apple Dock’uyla birlikte nasıl çalışacağını seçmek için **Dock ayarları → Genel → Sistem Dock’u** bölümünü açın.",
@@ -4354,7 +4354,7 @@
     },
     "help/direct/dock/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "87fe85165b99e0f89d61ac2c391918774e1b1a33496e289fe9b1363644fc153c",
+      "sourceHash": "3558eb2aae6637203924b4d88a507447e8a55ac15343bbb1fb1d9703fa74b964",
       "units": {
         "text:00000": "Sorun giderme — Dock | LaunchMe Yardım",
         "attribute:00001": "#### Dock’u göremiyorum",
@@ -4485,7 +4485,7 @@
     },
     "help/direct/dock/widgets/index.html": {
       "status": "published",
-      "sourceHash": "fe4898976119350a5dc9ccbf33f0b05d5adf1ffaf36618ebe0b1d54bdbb6b0e1",
+      "sourceHash": "126901c11f57b71e9baa72c5a16a2c2ee10700c0a7dea8f92cf6afb0f5307778",
       "units": {
         "text:00000": "Araç takımları — Dock | LaunchMe Yardım",
         "attribute:00001": "Dock’a sağ tıklayın ve **Araç takımları**’nı seçin. Galeride arama yapın veya bir kategori seçin. Bir araç takımı için **Ekle**’ye ya da tek örnekli mevcut bir araç takımının stilini değiştirirken **Uygula**’ya tıklayın.",
@@ -4780,7 +4780,7 @@
     },
     "help/direct/launcher/account-and-maintenance/index.html": {
       "status": "published",
-      "sourceHash": "aefba40d3c1f99ae0a8004e0660b6ad84fe802d1ae300d3c9d980b4051c2d2d9",
+      "sourceHash": "c1c5d7e72a12a7b73d083dfed6fbcb9de652e648225656fb569da1d9f27baf5d",
       "units": {
         "text:00000": "Hesap ve bakım — Tam ekran başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Oturum açma ve lisans",
@@ -4963,7 +4963,7 @@
     },
     "blog/launchme-update-2-0-notch.html": {
       "status": "published",
-      "sourceHash": "54e9c752b46229917246055625e5be7f821021bd3afb8c7d3cbf2bc9c5289ee6",
+      "sourceHash": "475ebbb439a84e4aa0c50436dce84814251cdeceea897f9df709f7d2761894a1",
       "units": {
         "text:00000": "LaunchMe güncellemesi 2.0: Merhaba Notch | LaunchMe Blog",
         "attribute:00001": "LaunchMe 2.0, Notch entegrasyonunu getiriyor: Mac uygulama başlatıcı kullanıcıları için araç takımları, Spaces eşzamanlama, Pano, AirDrop, Pocket, Zamanlayıcı ve kompakt Notch.",
@@ -5078,7 +5078,7 @@
     },
     "blog/launchme-update-3-0-dock.html": {
       "status": "published",
-      "sourceHash": "b79993490031ad34a180b8287e27fff9749abb372b783ffd85eb4ed008cc4f90",
+      "sourceHash": "a5c0c8749798286cd1a48d63b29322deb1dc6ce160ac47061e5352ecc8f4cf7a",
       "units": {
         "text:00000": "LaunchMe güncellemesi v3.0: Merhaba Dock | LaunchMe Blog",
         "attribute:00001": "v3.0’da LaunchMe Dock ile tanışın: özelleştirilebilir Mac Dock araç takımları, Dock Spaces, Finder klasörleri, müzik ve her ekran için yerleşimler. Mac’inizi gerçekten size ait hissettirin.",
@@ -5257,7 +5257,7 @@
     },
     "help/direct/launcher/appearance/index.html": {
       "status": "published",
-      "sourceHash": "0f7a50b005a8197f996b94599c41b668170c405f6d764b23e4d3dec4dfba4d41",
+      "sourceHash": "971f75d50421b72c462176d3d4a2855adfa4ace8a51f301dd2ed89926603e431",
       "units": {
         "text:00000": "Görünüm — Tam ekran başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Açık, Koyu ve Sistem",
@@ -5467,7 +5467,7 @@
     },
     "help/direct/launcher/apps-and-layout/index.html": {
       "status": "published",
-      "sourceHash": "ed73971c000d9a4dd325365d4e2e231338d7629df9ff5adeac9e9a5e09b79b6c",
+      "sourceHash": "daed2d570c35d8b71c9285a94933fe80aedce77e7b6f5340c6bd5468e294c3e5",
       "units": {
         "text:00000": "Uygulamalar ve düzen — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Uygulamaları taşıma",
@@ -5632,7 +5632,7 @@
     },
     "help/direct/launcher/categories/index.html": {
       "status": "published",
-      "sourceHash": "c6ffc3407f2018454249ccfcfd32cbbbf19ebe2063b7f0e19ed40c12971f840e",
+      "sourceHash": "29c779928c11db6087ba60414d881da2bb0cfcf3b1b7a44e300f0f7d0c6f2646",
       "units": {
         "text:00000": "Kategoriler — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "Kategoriler sayfasını yapılandırmak için **Ayarlar → Uygulamalar** bölümünü açın.",
@@ -5752,7 +5752,7 @@
     },
     "help/direct/launcher/clipboard/index.html": {
       "status": "published",
-      "sourceHash": "8d8aa98329ccf5a2195ebf8c0d5d26519a22c153dd2ed43c6a357f84c40b6a9b",
+      "sourceHash": "e4987ff929ced9c4b9a56de03709d562f84cb9ac9c97d5478af877fdf580df4c",
       "units": {
         "text:00000": "Pano — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Önceki bir öğeyi kopyalama",
@@ -5910,7 +5910,7 @@
     },
     "help/direct/launcher/folders/index.html": {
       "status": "published",
-      "sourceHash": "88a7114192dbe47beb8129046b955db88094d85f091b7bdc8c2f23a24fe6782e",
+      "sourceHash": "4ff6a1ec5b7ba7aa049181330ae3990e05a26f590528c0bae95824fc08841f26",
       "units": {
         "text:00000": "Klasörler — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Klasör oluşturma",
@@ -6055,7 +6055,7 @@
     },
     "help/direct/launcher/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "e029f257dec80883143d5916cf52d64a23f514e08e6074060b57932989f010e0",
+      "sourceHash": "c35912b026cb1b39b04c0a9e3af223e152dac8e14213d2c7a01fdc9d995cbdca",
       "units": {
         "text:00000": "Başlarken — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "LaunchMe'yi menü çubuğundan açın, Dock ikonuna tıklayın veya **⌘4** tuşlarına basın. Bir uygulamayı başlatmak için tıklayın ya da adıyla bulmak için aramayı kullanın.",
@@ -6190,7 +6190,7 @@
     },
     "help/direct/launcher/menus/index.html": {
       "status": "published",
-      "sourceHash": "0d85074d9585dcc26b1b074fa91fade0d3e670d5dbd0b50f11e51a055725b6e6",
+      "sourceHash": "c633e0285d5623aa51101f855cbbfd0a071f0df103aee141bbeb6d9feb47fdbf",
       "units": {
         "text:00000": "Menüler — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Menü çubuğu",
@@ -6335,7 +6335,7 @@
     },
     "help/direct/launcher/search/index.html": {
       "status": "published",
-      "sourceHash": "dfe28d505f278a9afff3e8e533f38c6176ba2442cb8f4aedd8d23fe79260d684",
+      "sourceHash": "499d8e56c7f8e49778ca2826ed15b3bbbbdd7bc1e384d26935fc3842c68808a0",
       "units": {
         "text:00000": "Arama — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Arama modları",
@@ -6490,7 +6490,7 @@
     },
     "help/direct/launcher/shortcuts-and-gestures/index.html": {
       "status": "published",
-      "sourceHash": "cbae4c27ceb13899e6cfaef6df0cb85f9c985d72922dbae483a36cba08872ce3",
+      "sourceHash": "18c08513b4b350a646fe06d64ee363c1e90940dca3cab8bfc1df43a19614fad0",
       "units": {
         "text:00000": "Kısayollar ve hareketler — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Klavye kısayolu",
@@ -6659,7 +6659,7 @@
     },
     "help/direct/launcher/sorting-and-saved-layouts/index.html": {
       "status": "published",
-      "sourceHash": "fbcd84894b3e41bd9d4e34eb7c00388a90f8bf17edaabd7b1248ae7605a25a89",
+      "sourceHash": "83e2bdb22d040228a37c8699afce622693e6d394623861802d3055a7d43d6657",
       "units": {
         "text:00000": "Sıralama ve kayıtlı düzenler — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### A–Z sırala",
@@ -6795,7 +6795,7 @@
     },
     "help/direct/launcher/spaces-and-themes/index.html": {
       "status": "published",
-      "sourceHash": "94bb61af0ad06826a5fa861f432a8e5fbea376250b60864991d3e9e10c89c37c",
+      "sourceHash": "ac7f1ef6afdd01f829a41ee5a7374d25eaceefddcb08e4d1f1e30c3915cc354a",
       "units": {
         "text:00000": "Spaces ve temalar — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Space oluşturma",
@@ -6951,7 +6951,7 @@
     },
     "help/direct/launcher/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "0dd45b2ba25a7c62b2cdaca15d144076bd93aa260cbcda8e91081ddeb17f3c09",
+      "sourceHash": "9169ce3934e491073e2d052a1cf969e5957c95a1dc171bc2919431b2a1c1ad5d",
       "units": {
         "text:00000": "Sorun giderme — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Izgara araçları eksik",
@@ -7069,7 +7069,7 @@
     },
     "help/direct/launcher/widgets/index.html": {
       "status": "published",
-      "sourceHash": "22a314bf5c805f449e8ef6c8c10902b0f9ed75727f10e9623e87a77c2fdbd1a0",
+      "sourceHash": "11e87b90b86cdea1c52754d2ae44628dcb29e1b51170d47b7129e1c57b78f1e7",
       "units": {
         "text:00000": "Widget'lar — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "Başlatıcı araçlarını açın ve **Widget ekle**'yi seçin. Bir widget seçin, sunulan boyutlarından birini seçin ve ızgaraya ekleyin. Düzenlemek veya kaldırmak için bağlam menüsünü kullanın. Widget'lar **Pro** gerektirir.",
@@ -7249,7 +7249,7 @@
     },
     "help/direct/launcher/window-behavior/index.html": {
       "status": "published",
-      "sourceHash": "5a6e74702478bc924caad210c61edc71b5f885fe46990a0802c50b7ace8d1555",
+      "sourceHash": "0ba3a9fdf0f8f17b7303471ac8f6607a7bade51958e98055227e585559ff7bb0",
       "units": {
         "text:00000": "Pencere davranışı — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### Her Zaman Açık",
@@ -7373,7 +7373,7 @@
     },
     "help/direct/launcher/workflows/index.html": {
       "status": "published",
-      "sourceHash": "77f6222d079e93e839d13f589d501f6a0a1fbcd1504abe054c6cd18e8ce037a4",
+      "sourceHash": "e54d01d92f894e4fff5c7c8b74ef8943cddf993d3e03896196458635effea53b",
       "units": {
         "text:00000": "İş Akışları — Tam Ekran Başlatıcı | LaunchMe Yardım",
         "attribute:00001": "#### İş Akışı oluşturma",
@@ -7492,7 +7492,7 @@
     },
     "help/direct/music/background-sounds/index.html": {
       "status": "published",
-      "sourceHash": "5cd2a0b2732a31d95f08f083751b3af8d997ac294a2486e89cbdae3432cbffcd",
+      "sourceHash": "3224f3507cf9f851b58254cd659537ed7f554b2e239c1911fedb4042a3ebde8e",
       "units": {
         "text:00000": "Arka Plan Sesleri — Müzik | LaunchMe Yardım",
         "attribute:00001": "**Dock → Widget'lar → Farkındalık** bölümünü açın ve **Arka Plan Sesleri**'ni ekleyin. Bir ortam seçmek için ses seçiciyi kullanın, ardından oynat'a basın. Widget'ın kaydırıcısı ses düzeyini kontrol eder.",
@@ -7635,7 +7635,7 @@
     },
     "help/direct/music/connect-a-player/index.html": {
       "status": "published",
-      "sourceHash": "a2ce1b899fb754d7a0d642cd22fa9be49944e139023cba4ff0df8288baf5a7b0",
+      "sourceHash": "12278550d529793060981be406c84dbc39c116a4efbf6f81dbe78a1967aa05df",
       "units": {
         "text:00000": "Bir çalar bağlama — Müzik | LaunchMe Yardım",
         "attribute:00001": "**Spotify** veya **Apple Music**'te çalmayı başlatın, ardından LaunchMe'de, Notch'ta veya Dock'ta bir Müzik widget'ı açın. LaunchMe zaten sahip olduğunuz çaları kullanır; LaunchMe içinde müzik servisinde yeniden oturum açmanız gerekmez.",
@@ -7757,7 +7757,7 @@
     },
     "help/direct/music/dock-players/index.html": {
       "status": "published",
-      "sourceHash": "f73af7cc2e9e949b2590722930506305bda2a5d516abaea218887ec47bbc297a",
+      "sourceHash": "be0f65c4cce229191ff8f1e869024fa9947dccbe2a9d44132928214b7cdf6f4b",
       "units": {
         "text:00000": "Dock çalarları — Müzik | LaunchMe Yardım",
         "attribute:00001": "Dock'a sağ tıklayın, **Widget'lar → Müzik**'i seçin ve bir tasarım belirleyin. Başka bir Müzik tasarımı seçmek, ikinci bağımsız bir çalar eklemek yerine Dock'un Müzik widget'ını günceller.",
@@ -7891,7 +7891,7 @@
     },
     "help/direct/music/floating-desktop-player/index.html": {
       "status": "published",
-      "sourceHash": "be61895c247c13d5b04c8dc0e4e9b924e244e8ac7cfb9ef1c536db3d36fa3bac",
+      "sourceHash": "592f07cc0ac5f3c35aa6586a83c058041ac1eba27dd0e5c59757393ecc506180",
       "units": {
         "text:00000": "Yüzen masaüstü çalar — Müzik | LaunchMe Yardım",
         "attribute:00001": "Ana ızgaradaki, Notch'taki veya Dock'taki bir Müzik widget'ına sağ tıklayın ve **Masaüstüne Getir**'i seçin. Desteklenen bir müzik widget'ını Notch'tan veya Dock'tan masaüstüne de sürükleyebilirsiniz.",
@@ -8054,7 +8054,7 @@
     },
     "help/direct/music/full-screen-player/index.html": {
       "status": "published",
-      "sourceHash": "3466b4f0eda23d3285864d186ecdc892e1e82b675e2982d7e1bdda85c5c3946e",
+      "sourceHash": "fa1997053e759c690899d51056a2730c39dda50aecd9df910e5651859b9fc210",
       "units": {
         "text:00000": "Tam ekran çalar — Müzik | LaunchMe Yardım",
         "attribute:00001": "Başlatıcıdaki veya Notch'taki bir Müzik widget'ında **Tam ekran**'a tıklayın. Dock'taki kapak ve plak düzenleri de onu açan bir kapak görseli veya plak alanı sunar.",
@@ -8236,7 +8236,7 @@
     },
     "help/direct/music/launcher-and-notch-widgets/index.html": {
       "status": "published",
-      "sourceHash": "ea1b94d2042b7e1bf638a101ae6fda8c88b6c622bb4dd24a8f303f39155fcb1f",
+      "sourceHash": "86830f51228a04954c653b168ccde925ee2646ca337133b0a9c095ba6455ce1d",
       "units": {
         "text:00000": "Başlatıcı ve Notch widget'ları — Müzik | LaunchMe Yardım",
         "attribute:00001": "Başlatıcının veya Notch'un widget seçicisinden **Müzik**'i ekleyin. Düzenlemek için widget'a sağ tıklayın. Müzik widget'ları **Pro** gerektirir.",
@@ -8375,7 +8375,7 @@
     },
     "help/direct/music/lyrics/index.html": {
       "status": "published",
-      "sourceHash": "d1f4005e9f5dcab6a34a41611106ef80ce8b90c0ed30d4e113bc4c661e8c42de",
+      "sourceHash": "6a9bc8bc054c34d786b0957f548b2db5e02de89c7ab8dccccc2a92fe35a1b923",
       "units": {
         "text:00000": "Şarkı sözleri — Müzik | LaunchMe Yardım",
         "attribute:00001": "**Şarkı sözleri**'ni Notch'ta veya Dynamic Island'da, yüzen çaların bağlam menüsünde ya da tam ekran Vinil çaların kontrollerinde kullanın. Şarkı sözleri ortak geçerli parçayı izler.",
@@ -8510,7 +8510,7 @@
     },
     "help/direct/music/music-wallpaper/index.html": {
       "status": "published",
-      "sourceHash": "a10e878fc6ffa7ef6c48fba4f840e2453a9565dae973f5bc9b124f992e248748",
+      "sourceHash": "2dcb13e220792072e0ef0af592c14722b68635572a53d2eaa652b43338760054",
       "units": {
         "text:00000": "Müzik Duvar Kâğıdı — Müzik | LaunchMe Yardım",
         "attribute:00001": "Tam ekran başlatıcıda **Ayarlar → Görünüm → Müzik Duvar Kâğıdı**'nı açın. Müzik çalarken LaunchMe, başlatıcının arkasında otomatik olarak albüm kapağını gösterir. Çalma duraklatıldığında veya durduğunda seçtiğiniz duvar kâğıdı geri gelir.",
@@ -8624,7 +8624,7 @@
     },
     "help/direct/music/playback-controls/index.html": {
       "status": "published",
-      "sourceHash": "418d2ca0acced18cb369575fba9abe99f890dafcdcce1a6cf9bebe18a9bf385b",
+      "sourceHash": "ff9de4ae2c0d9574578f066b860e45561cacd3800125e96d2470aafce073cc5f",
       "units": {
         "text:00000": "Çalma kontrolleri — Müzik | LaunchMe Yardım",
         "attribute:00001": "Bir Müzik widget'ında **Oynat / Duraklat**, **Önceki parça** ve **Sonraki parça**'yı kullanın. Kaynak kullanılabilir bir parça süresi bildirdiğinde ve komutu desteklediğinde, bir ilerleme kontrolü ileri sarmanıza olanak tanır.",
@@ -8745,7 +8745,7 @@
     },
     "help/direct/music/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "64cedb89daed728eac9f40d703256c9e3625b75b23964c22952d07e8f2088b84",
+      "sourceHash": "f775380904bfb8bd723ff774563303afd3a64e5b51ae6b82d450cb6988532af1",
       "units": {
         "text:00000": "Sorun giderme — Müzik | LaunchMe Yardım",
         "attribute:00001": "#### “Music veya Spotify'da bir şey çalın”",
@@ -8876,7 +8876,7 @@
     },
     "help/direct/notch/appearance/index.html": {
       "status": "published",
-      "sourceHash": "934225e1967c98a869805a1766860364ce8d6ae908a6edebde1da36709bbb525",
+      "sourceHash": "df1fd2c35c64539d8dd66cfab2e6b9343f98e0732b3369bc57a4931fe76dbc6a",
       "units": {
         "text:00000": "Görünüm — Notch | LaunchMe Yardım",
         "attribute:00001": "Notch'un kendisini değiştirmek için **Notch ayarları → Genel**'i açın.",
@@ -9020,7 +9020,7 @@
     },
     "help/direct/notch/battery/index.html": {
       "status": "published",
-      "sourceHash": "5e13e7758248124b7aebdb2769096274c3ba563fb12a9005f3b75116a2a8b535",
+      "sourceHash": "833137f66f8e3cb7cd6fc5aa8f79d6b91c00d576541f030e4a40a25414775f06",
       "units": {
         "text:00000": "Pil — Notch | LaunchMe Yardım",
         "attribute:00001": "Şarj, tam pil ve düşük pil uyarılarını etkinleştirmek için **Notch ayarları → Pil**'i açın.",
@@ -9140,7 +9140,7 @@
     },
     "help/direct/notch/calendar-events/index.html": {
       "status": "published",
-      "sourceHash": "da5d4596c5e0f56567adc6d48dd5526b022a94c66ddcfd5433c23848bcc09e53",
+      "sourceHash": "b5bd85fd7a75bc25773d25b6247e9cdc3302fdaf3ffb080a8a2feec6bff942e4",
       "units": {
         "text:00000": "Takvim etkinlikleri — Notch | LaunchMe Yardım",
         "attribute:00001": "**Notch ayarları → Takvim**'i açın ve gerekirse Takvim erişimi verin. Hangi takvimlerin dahil edileceğini seçin. Aynı seçimler Notch, Dock ve ana penceredeki etkinlik widget'ları için de geçerlidir ve Dock ayarlarından da değiştirilebilir.",
@@ -9254,7 +9254,7 @@
     },
     "help/direct/notch/clipboard/index.html": {
       "status": "published",
-      "sourceHash": "e93c9583bb602397aaf36189c683ddb383d25680bd396f5d1562a25476b85da0",
+      "sourceHash": "b3fc07d8a31fdc1434657777fb74c3b85df584c644e930643014e7acb256f74d",
       "units": {
         "text:00000": "Pano — Notch | LaunchMe Yardım",
         "attribute:00001": "Notch araç çubuğunda **Pano**'yu açın. Bu, başlatıcının Pano aramasında kullanılan geçmişin aynısıdır.",
@@ -9391,7 +9391,7 @@
     },
     "help/direct/notch/connectivity/index.html": {
       "status": "published",
-      "sourceHash": "d6f67229fb409b87a93e02e96bac4e4cb21d9db0bacd686d2d5da17613778a26",
+      "sourceHash": "00c98a8f25cb967c2c4136a6beb9d3ff5cef05ad3582b7dd956af7525afba198",
       "units": {
         "text:00000": "Bağlantı — Notch | LaunchMe Yardım",
         "attribute:00001": "Bluetooth bağlantı ve bağlantı kesme uyarılarını ile ağ değişikliği uyarılarını etkinleştirmek için **Notch ayarları → Bağlantı**'yı açın.",
@@ -9502,7 +9502,7 @@
     },
     "help/direct/notch/displays-and-visibility/index.html": {
       "status": "published",
-      "sourceHash": "8063d1cf2d8a9b38ed472199814c4858763723d947a9b17f742d4ec3bc58b14f",
+      "sourceHash": "784f8eb13a85d7be555b1a8a56e8a6319900c1731b04474b1f031a96fd12440f",
       "units": {
         "text:00000": "Ekranlar ve görünürlük — Notch | LaunchMe Yardım",
         "attribute:00001": "#### Şurada göster",
@@ -9624,7 +9624,7 @@
     },
     "help/direct/notch/focus/index.html": {
       "status": "published",
-      "sourceHash": "8a589d22f2f964f05f4f737493611e7a51f9c08e6975149aa341ef55e71040c6",
+      "sourceHash": "dfe5fd8d0d76627355c35931018a8b5b1063451ff04c1db0c620fa3d31a6d0d4",
       "units": {
         "text:00000": "Odak — Notch | LaunchMe Yardım",
         "attribute:00001": "Etkin macOS Odak modunuzdaki değişiklikleri göstermek için **Notch ayarları → Odak**'ta Odak'ı etkinleştirin. Geçici başlık, modun adını, sembolünü ve rengini kullanır. Görünme için **Süre**'yi ayarlayın.",
@@ -9747,7 +9747,7 @@
     },
     "help/direct/notch/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "f5c5e0ac5f451b9c85ee01846f1556bba3d1f9554ee3db7f9755891fae357ee4",
+      "sourceHash": "6017266488531b3e9cc8b68cb891549b5bf904505f59e9ab7dafa7ae5fed4027",
       "units": {
         "text:00000": "Başlarken — Notch | LaunchMe Yardım",
         "attribute:00001": "**Ayarlar → Genel → LaunchMe Notch**'ı açın, etkinleştirin ve izin kurulumunu izleyin. Tam Notch **Pro** gerektirir. Pro olmadan karşılama görünümü özelliği tanıtır ve yükseltme sunar.",
@@ -9862,7 +9862,7 @@
     },
     "help/direct/notch/home-and-navigation/index.html": {
       "status": "published",
-      "sourceHash": "a2c89e7436a278ca353b8a58a9e2f45535091724845e4e6a4f4ff13a05a83833",
+      "sourceHash": "8e419edb27f859366bb28a7eb385baa78e9861ca8fa0f152447ccea19f602565",
       "units": {
         "text:00000": "Ana sayfa ve gezinme — Notch | LaunchMe Yardım",
         "attribute:00001": "Genişletilmiş Notch size **Ana Sayfa**, **Pocket**, **Pano**, **Zamanlayıcı**, **Arama**, **Şarkı Sözleri**, **Widget ekle** ve **Ayarlar**'a erişim sağlar. Müzikle ilgili kontroller geçerli çalma durumuna bağlıdır.",
@@ -10012,7 +10012,7 @@
     },
     "help/direct/notch/messages/index.html": {
       "status": "published",
-      "sourceHash": "e5fc641a02f4b12b3b4b451f0c8217b664f786070fe0f61749fbaa1ebf27f928",
+      "sourceHash": "9496e8b9de6c29f3fc447feb34255226fd35b772f5dfed81e4a921f6f1c9ae65",
       "units": {
         "text:00000": "Mesajlar — Notch | LaunchMe Yardım",
         "attribute:00001": "**Notch ayarları → Kompakt Notch → iMessage → Gelen iMessage'ları göster**'i açın. Mesajlar'ı **Bildirimler**'den de etkinleştirebilirsiniz. Mac'in mevcut Mesajlar hesabını kullanır ve yeni gelen mesajları gösterir; etkinleştirmek konuşma geçmişinizi içe aktarmaz.",
@@ -10180,7 +10180,7 @@
     },
     "help/direct/notch/music/index.html": {
       "status": "published",
-      "sourceHash": "b247c7e548688e84f3c1dab6fb8f80837905680ae9d58b91282fc7240e854aae",
+      "sourceHash": "7d9305f0f2175124da97cdfcc153c4ce98c5c95a2c5c3a4234216917d637d8ac",
       "units": {
         "text:00000": "Müzik — Notch | LaunchMe Yardım",
         "attribute:00001": "Kompakt Notch albüm kapağını ve çalma etkinliğini gösterebilir. Çalma kontrolleri için genişletin. Ana görünümdeki bir Müzik widget'ı ek stiller ve tam ekran çalar kontrolü sunar.",
@@ -10303,7 +10303,7 @@
     },
     "help/direct/notch/notifications-and-system-indicators/index.html": {
       "status": "published",
-      "sourceHash": "0a6b1a245706e9fecf7c395d9aed83f69811af20dfe149b91706046feca46d8b",
+      "sourceHash": "8e8a3919aedb7ae69500f40bcd425299ad473e326b97dd17860ab7a60e35999d",
       "units": {
         "text:00000": "Bildirimler ve sistem göstergeleri — Notch | LaunchMe Yardım",
         "attribute:00001": "Notch'ta veya Dynamic Island'da hangi uyarıların görüneceğini seçmek için **Notch ayarları → Bildirimler**'i açın. Anahtarlar arasında **Mesajlar**, **Pil ve Şarj**, **İndirmeler**, **Bluetooth Aygıtları**, **Wi-Fi ve Ağ**, **Odak**, **Takvim Bildirimleri**, **Uygulama Kaldırıldı** ve **Zamanlayıcı ve Pomodoro** bulunur.",
@@ -10452,7 +10452,7 @@
     },
     "help/direct/notch/permissions/index.html": {
       "status": "published",
-      "sourceHash": "53740645522c93ffd4f000f6255c60b1bc47adb91d47c1db432310fdea9f984d",
+      "sourceHash": "1e85f2358c5b75d8b0f7128b91a71412e3161ba22011eeeb9663c7a8f1c8184a",
       "units": {
         "text:00000": "İzinler — Notch | LaunchMe Yardım",
         "attribute:00001": "**Notch ayarları → İzinler**'i açın. Kullandığınız özellikler için izinleri verin:",
@@ -10590,7 +10590,7 @@
     },
     "help/direct/notch/pocket/index.html": {
       "status": "published",
-      "sourceHash": "01875ab270fed20f7813ecbb94e7bf48eb5f5ffcee3df704f42d732e9e2cc6c0",
+      "sourceHash": "158f6883fb7ff75188fb53703028f1c45306f91641d0bd46235f061fa301b7c5",
       "units": {
         "text:00000": "Pocket — Notch | LaunchMe Yardım",
         "attribute:00001": "Çalışırken yakınınızda tutmak için dosyaları **Pocket**'a sürükleyin. Notch dosyaları, başlatıcı kısayollarını ve klasör kısayollarını kendi alanlarına ayırır.",
@@ -10720,7 +10720,7 @@
     },
     "help/direct/notch/pomodoro/index.html": {
       "status": "published",
-      "sourceHash": "8af3ce37f63060194966254b4b71d004a16a6b0b611cc84cddc70a4d893690f5",
+      "sourceHash": "9ae1efc619b79f89f6dc5d52b9e30413eb7c21f7fe756f45a14162614b82e06a",
       "units": {
         "text:00000": "Pomodoro — Notch | LaunchMe Yardım",
         "attribute:00001": "Notch widget seçicisinden **Pomodoro**'yu ekleyin. Bir odak oturumu başlatmak için **Başlat**'a tıklayın. **Duraklat** kalan süreyi tutar; **Devam** sürdürür.",
@@ -10872,7 +10872,7 @@
     },
     "help/direct/notch/quick-file-actions/index.html": {
       "status": "published",
-      "sourceHash": "648fd2c179cb7b6af11ffb762ce0b01546ccfaa4ed1ff993d512ba19ec7f12bb",
+      "sourceHash": "83dc7c78080a103f173a5a8ab79658efcacc9ba4a7a19c79cba1236084d62b16",
       "units": {
         "text:00000": "Hızlı dosya eylemleri — Notch | LaunchMe Yardım",
         "attribute:00001": "Finder'dan, bir Dock klasöründen veya Pocket'tan bir dosyayı Notch'un üzerine sürükleyin. Eylem alanı **Arka Planı Kaldır**, **Dönüştür**, **AirDrop** ve **Arşivle** sunar. Kullanmak için bir karoya bırakın. Birden fazla dosyayı birlikte bırakabilirsiniz.",
@@ -11042,7 +11042,7 @@
     },
     "help/direct/notch/shared-settings-and-updates/index.html": {
       "status": "published",
-      "sourceHash": "5bf56b6ad3203a369e8dfa1bd867f264047dbe16b0ef2c266ab67c6dcc9de549",
+      "sourceHash": "69a0cbf836bec8c1b24e65457e6e844e818ec51a3ede1b5c5532bf157dbf1a7d",
       "units": {
         "text:00000": "Ortak ayarlar ve güncellemeler — Notch | LaunchMe Yardım",
         "attribute:00001": "**Kısayollar**, ana ızgara, Notch Araması ve tam ekran müzik çalar için genel atamaları düzenler. **Müzik**, yüzen çaların arka planını ve diğer pencerelerin üzerinde kalıp kalmadığını denetler. Her iki sayfa da değerlerini Dock ayarlarıyla paylaşır.",
@@ -11155,7 +11155,7 @@
     },
     "help/direct/notch/spaces/index.html": {
       "status": "published",
-      "sourceHash": "50366858547090974979ebd50e434b7ba3942291d32df6516ac3e4e37a95b360",
+      "sourceHash": "ef9e5650ced6e61a7663c9b06fcfb446c61c8a4424c7973a591a801ee25fd882",
       "units": {
         "text:00000": "Spaces — Notch | LaunchMe Yardım",
         "attribute:00001": "LaunchMe Spaces'in tek bir Notch düzenini paylaşıp paylaşmayacağını seçmek için **Notch ayarları → Spaces**'i açın.",
@@ -11268,7 +11268,7 @@
     },
     "help/direct/notch/notch-and-dynamic-island/index.html": {
       "status": "published",
-      "sourceHash": "325c1c42b2cfce5e0079cf9e338b23335f359c0fbe88130697719b8b65c6d5f2",
+      "sourceHash": "0aa0216423c2c9c5ec0c2c93d304763d50376c5e332ed76f554806298c8fba0d",
       "units": {
         "text:00000": "Notch ve Dynamic Island — Notch | LaunchMe Yardım",
         "attribute:00001": "**Notch ayarları → Genel → Notch / Dynamic Island**'ı açın. Ekranın kamera çentiği etrafında düzenlenmiş bir sunum için **Notch**'u, hap biçimli bir panel için **Dynamic Island**'ı seçin. Dynamic Island fiziksel çentiği olmayan ekranlarda da çalışır.",
@@ -11396,7 +11396,7 @@
     },
     "help/direct/notch/search/index.html": {
       "status": "published",
-      "sourceHash": "7b9792bc1696d3cb6ab17dfd54a1b3bb2cb6cb03f8390a177b5e2325798a4056",
+      "sourceHash": "4e4d24c10741c75d1f7a3c82586dd35c6a50e5d01cac0c4a4367eb86beac38a3",
       "units": {
         "text:00000": "Arama — Notch | LaunchMe Yardım",
         "attribute:00001": "Aramayı Notch'tan açın ya da genel kısayolu etkinken **⌘F**'ye basın. Aynı arama Dynamic Island'da da kullanılabilir. Uygulamaları ve dizinlenmiş dosyaları aramak, bir ifadeyi hesaplamak veya Notlar araması etkinken Apple Notlar'ı bulmak için yazın.",
@@ -11536,7 +11536,7 @@
     },
     "help/direct/notch/timer/index.html": {
       "status": "published",
-      "sourceHash": "ea148f4407cc4df7c13bf74d57be41340798fb6983a042d4cb97bca9ea281c72",
+      "sourceHash": "5ed621352d76bdf759eef56d856104bb9037ce74b65b730cc666a59f1e880d10",
       "units": {
         "text:00000": "Zamanlayıcı — Notch | LaunchMe Yardım",
         "attribute:00001": "Notch araç çubuğunda **Zamanlayıcı**'yı açın. Bir ön ayar seçin veya bir süre belirleyin, ardından **Zamanlayıcıyı başlat**'a tıklayın. Gerektiğinde çalışan geri sayımın duraklat, devam ve iptal kontrollerini kullanın.",
@@ -11661,7 +11661,7 @@
     },
     "help/direct/notch/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "cb4f1d6eef4e5da94d4528eac9003b6aa187626e55689a769dfdf71f9ee2bdec",
+      "sourceHash": "b42ef830dbfd7be95ef271a46e854bf41e80d770ed8e8e9fab9fe4574b8fd7b4",
       "units": {
         "text:00000": "Sorun giderme — Notch | LaunchMe Yardım",
         "attribute:00001": "#### Notch görünmüyor",
@@ -11795,7 +11795,7 @@
     },
     "help/direct/notch/widgets-and-shortcuts/index.html": {
       "status": "published",
-      "sourceHash": "a54bebcb5a61be1d8b8594b28bafba3038b72d0fa7eca799afa0a9b45680b76c",
+      "sourceHash": "8822aa737f4b7f89937568b748ed04f66fc5014e865250f3e05b139d55b76dd0",
       "units": {
         "text:00000": "Widget'lar ve kısayollar — Notch | LaunchMe Yardım",
         "attribute:00001": "#### Widget ekleme",
@@ -11928,7 +11928,7 @@
     },
     "blog/launchme-update-3-03.html": {
       "status": "published",
-      "sourceHash": "ab4363236e90d49705874f9a1c39956288ed37b76d80de8e6f001200599170e0",
+      "sourceHash": "80d443671b9e153e7a15c8dae22d308a6e4a901aba35ac1fa24c8c2968dfb1ca",
       "units": {
         "text:00000": "LaunchMe Güncellemesi 3.03: Yüzen Müzik Çalar ve Senkronize Şarkı Sözleri | LaunchMe Blog",
         "attribute:00001": "LaunchMe 3.03; yüzen bir Mac müzik çalar, Notch'ta senkronize şarkı sözleri, Apple Notlar ile birleşik Notch ve Dynamic Island araması ve daha fazlasını getiriyor.",
@@ -12121,7 +12121,7 @@
     },
     "blog/launchme-vs-appgrid.html": {
       "status": "published",
-      "sourceHash": "58fcda638efddb07d87b86b2010a01990263954fa0c3831a791e6ec030c12b18",
+      "sourceHash": "73b9d79b65c0e72141c0b926bf7d3e2f11efe4020578ce4097547dcd93220e38",
       "units": {
         "text:00000": "LaunchMe ve AppGrid - macOS 26 için Launchpad Alternatifi | LaunchMe",
         "attribute:00001": "LaunchMe ve AppGrid: macOS 26 Tahoe için hangi Launchpad alternatifi? Özellikleri, ücretsiz ve Pro sınırlarını, iş akışını karşılaştırın.",
@@ -12225,7 +12225,7 @@
     },
     "blog/launchme-vs-apphub.html": {
       "status": "published",
-      "sourceHash": "2c7c4d4f4bb05070a0a4c3f2a4fd3c2008248660dd75cab2f036d4051706785d",
+      "sourceHash": "acb35913917176247d3bca21c66809b2217052ffaacf24353a1ae1d0c155f454",
       "units": {
         "text:00000": "LaunchMe ve AppHub - macOS 26 için Launchpad Alternatifi | LaunchMe",
         "attribute:00001": "LaunchMe ve AppHub: macOS 26 Tahoe için hangi Launchpad alternatifi? Ücretsiz ve ücretli, iş akışı kalitesi karşılaştırması.",
@@ -12329,7 +12329,7 @@
     },
     "changelog/index.html": {
       "status": "published",
-      "sourceHash": "675797a31aec5c00da124bce86e60169e6e73e1c9cdf2097336e65907c413571",
+      "sourceHash": "896ade869aaea295b010f3ac1f7773fbf6e7fd09c18abe05b669611856d9c265",
       "units": {
         "text:00000": "Değişiklik Günlüğü — LaunchMe",
         "attribute:00001": "LaunchMe'deki yenilikleri görün: web sitemizden indirilen Mac başlatıcısı için sürüm notları, yeni özellikler, hata düzeltmeleri ve iyileştirmeler.",
@@ -12747,7 +12747,7 @@
     },
     "blog/launchme-vs-buho-launchpad.html": {
       "status": "published",
-      "sourceHash": "15427dd2d0b1cb1207e1163186c427a5c9dd4e958b4cff32ff7161f1a4cf2943",
+      "sourceHash": "c06186204dc6ea5286d1a86868771003ec1b44b55b273738cc96a4012b35d397",
       "units": {
         "text:00000": "LaunchMe ve BuhoLaunchpad - macOS 26 için Launchpad Alternatifi | LaunchMe",
         "attribute:00001": "LaunchMe ve BuhoLaunchpad: fiyatlandırmayı, ücretsiz özellikleri, hareketle etkinleştirmeyi, düzen kontrollerini ve macOS 26 Tahoe günlük iş akışı için LaunchMe'nin neden daha iyi olduğunu karşılaştırın.",
@@ -12845,7 +12845,7 @@
     },
     "blog/launchme-vs-folderx.html": {
       "status": "published",
-      "sourceHash": "57ea4fdccceb7c8a85586352df390511c205947f222c7fc4202ff2ab7640b0ee",
+      "sourceHash": "b2f22cdd5b8ca8d7b75be2d260fa7c617e3ab15c2106f797182d783a694a37a4",
       "units": {
         "text:00000": "LaunchMe ve FolderX - macOS 26 için Launchpad Alternatifi | LaunchMe",
         "attribute:00001": "LaunchMe ve FolderX: macOS 26 Tahoe için hangi Launchpad alternatifi? Ücretsiz özellikleri ve iş akışı derinliğini karşılaştırın.",
@@ -12947,7 +12947,7 @@
     },
     "blog/launchme-vs-hotlaunch.html": {
       "status": "published",
-      "sourceHash": "2db2a4825cd50789f4d6369c5f4215c3fbe58ad3c929950195be67e9ff0ba153",
+      "sourceHash": "59828889d9293114f11c09218a8ecf6b01eba03ee96e977356b948202ffe6bfd",
       "units": {
         "text:00000": "LaunchMe vs HotLaunch - macOS 26 için Launchpad Alternatifi | LaunchMe",
         "attribute:00001": "LaunchMe vs HotLaunch: macOS 26 Tahoe için hangi Launchpad alternatifi? Özellikleri, ücretsiz ve ücretli farkı ile günlük iş akışını karşılaştırın.",
@@ -13049,7 +13049,7 @@
     },
     "blog/launchme-vs-launchos.html": {
       "status": "published",
-      "sourceHash": "c16d989c82209f33c54ff756a400bdbd035c0e28e874bbff550509d686f60893",
+      "sourceHash": "0a6eb923fa1df8b44e619236c61d0032b894567f797b81cc56a9c070fa6a1700",
       "units": {
         "text:00000": "LaunchMe vs LaunchOS - macOS 26 için Launchpad Alternatifi | LaunchMe",
         "attribute:00001": "LaunchMe vs LaunchOS: macOS 26 Tahoe için hangi Launchpad alternatifi? Özellikleri, ücretsiz ve ücretli farkı ile iş akışı hızını karşılaştırın.",
@@ -13159,7 +13159,7 @@
     },
     "blog/launchme-vs-launchie.html": {
       "status": "published",
-      "sourceHash": "5d1a87d7b22dddfcf3006b07300ee9f0e7dc899e79bd95a81789c9eab7b17bea",
+      "sourceHash": "72d1401b8f4be2ff65f60a3abdea56705ab2c7509396337489cd69f67a90c10a",
       "units": {
         "text:00000": "LaunchMe vs Launchie - macOS 26 için Launchpad Alternatifi | LaunchMe",
         "attribute:00001": "LaunchMe vs Launchie: macOS 26 Tahoe için en iyi Launchpad alternatifi? Özellikleri, fiyatı, hareketleri ve iş akışını karşılaştırın.",
@@ -13312,7 +13312,7 @@
     },
     "blog/launchme-vs-raycast.html": {
       "status": "published",
-      "sourceHash": "c1b19f7e942e887a3143e4a567435851ddbb8411c06471e38aabbeae2b0b7626",
+      "sourceHash": "09aca3dc3ea36fb6180e18e93e1b8e4ec78c7fdfabf1d79d169fae685028edc4",
       "units": {
         "text:00000": "LaunchMe vs Raycast - macOS 26 için En İyi Mac Uygulama Başlatıcısı | LaunchMe",
         "attribute:00001": "LaunchMe vs Raycast: macOS 26 için görsel uygulama başlatıcı ile komut paletini karşılaştırın. Özellikler, fiyat, Spaces, Workflows ve hangisinin iş akışınıza uyduğu.",
@@ -13460,7 +13460,7 @@
     },
     "blog/launchme-vs-qal-pro.html": {
       "status": "published",
-      "sourceHash": "66322a2ad7ffed51b4af29052cf52c5bcdcd931c645a992e64f6dcb60e39f1ed",
+      "sourceHash": "8a465b55c0c92011f5eb6eed9e1d1444d14ac72548d97b9f68d627250e505c06",
       "units": {
         "text:00000": "LaunchMe vs QAL Pro - macOS 26 için Launchpad Alternatifi | LaunchMe",
         "attribute:00001": "LaunchMe vs QAL Pro: macOS 26 Tahoe'da fiyatı, özellik erişimini ve günlük iş akışını karşılaştırın. LaunchMe'nin birçok ücretsiz özellikle neden daha fazla değer sunduğunu görün.",

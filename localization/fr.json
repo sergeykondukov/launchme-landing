@@ -3,7 +3,7 @@
   "pages": {
     "support/index.html": {
       "status": "published",
-      "sourceHash": "172a9b4dde4b2ee8e35a3ce092ed0ae628aec1eb738a1e3939b371737800585d",
+      "sourceHash": "e7f69e9378bc61439c0c346787bce846797f24d5a7c318d97681806535866a09",
       "units": {
         "text:00000": "LaunchMe — Assistance",
         "attribute:00001": "Assistance LaunchMe : aide sur le lanceur d’apps pour Mac, résolution des problèmes et commentaires.",
@@ -40,7 +40,7 @@
     },
     "pricing/index.html": {
       "status": "published",
-      "sourceHash": "01575a12bc0e813608510a691022e9903a365eac9336b4a744b9a7b1334a45c6",
+      "sourceHash": "c768bca27922dbf5b2a896fc52082a805fd4710acae3b571608600d000673de2",
       "units": {
         "text:00000": "LaunchMe — Tarifs",
         "attribute:00001": "Tarifs LaunchMe : lanceur gratuit ou LaunchMe Pro avec Spaces, Workflows, widgets et fonds d’écran. Formules mensuelle, annuelle et à vie.",
@@ -197,7 +197,7 @@
     },
     "press-assets/index.html": {
       "status": "published",
-      "sourceHash": "dfc25ec6ecd1cf85f20da75e6d96c92ba666c5862158cda075a5beb9f11a7fc6",
+      "sourceHash": "a39ccac44e0e6034cf4c1f20a3fc703900c5d2c77c9942156ac82583756cd137",
       "units": {
         "text:00000": "Ressources presse — LaunchMe pour Mac",
         "attribute:00001": "Téléchargez les ressources presse de LaunchMe : icônes de l’app, logos et captures d’écran au format PNG. Supports officiels pour les médias et publications.",
@@ -263,7 +263,7 @@
     },
     "music/index.html": {
       "status": "published",
-      "sourceHash": "cd52b7e4d8e5cd2725083f2fbd6c1f94c619c103c1b912dedb25302e7b87d040",
+      "sourceHash": "efc1b51b8859214168822011feaf4b48ba1f41cea26b73f8028efdd244e46628",
       "units": {
         "text:00000": "Widgets musicaux et lecteur plein écran LaunchMe pour Mac",
         "attribute:00001": "Découvrez les widgets musicaux LaunchMe, le lecteur plein écran aux pochettes animées, les styles vinyle et les fonds d’écran musicaux immersifs.",
@@ -380,7 +380,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "7d3690be9c000cbb957d2eaf5d4620f54a8085ecdf801a2a72f8171bb7c9956d",
+      "sourceHash": "1e6aaa9c4a6b00f3092e1b02c8b3feb24de5e164820b6b5d71a013046397b3cb",
       "units": {
         "text:00000": "LaunchMe — Lanceur d’apps personnalisable pour Mac",
         "attribute:00001": "LaunchMe est la meilleure alternative à Launchpad sur Mac avec macOS 26 Tahoe. Lanceur plein écran, dossiers, fonds d’écran, widgets et bien plus.",
@@ -874,7 +874,7 @@
     },
     "spaces-themes/index.html": {
       "status": "published",
-      "sourceHash": "eef6cce20d482bf88e62cdae38fdaa83cc0d8d117aa2222a0638d16cf4688454",
+      "sourceHash": "1304132cb343e523288e0d89c32452b205b8aec5a3e3613164c5e2058155b84c",
       "units": {
         "text:00000": "LaunchMe — Thèmes Spaces",
         "attribute:00001": "Téléchargez des Spaces LaunchMe prêts à l’emploi : espaces de travail complets avec fond d’écran, widgets, disposition et icônes personnalisées. Installez un Space en un clic.",
@@ -1031,7 +1031,7 @@
     },
     "dock/index.html": {
       "status": "published",
-      "sourceHash": "b81be610c7d1a98645ac077752d0ee0ebbaad7da06b1fc4a3b82ccc592604431",
+      "sourceHash": "f779c916f5b482b6fbdd2086fe3e336c84d19016e728d919a3f25ae9eb3d1b3d",
       "units": {
         "text:00000": "LaunchMe Dock — Plus personnel. Plus productif.",
         "attribute:00001": "Personnalisez le Dock de votre Mac avec LaunchMe. Découvrez les dispositions, widgets, Dock Spaces et un Dock différent pour chaque moniteur.",
@@ -1356,7 +1356,7 @@
     },
     "notch/index.html": {
       "status": "published",
-      "sourceHash": "6a270a153531e2a968e7debd6bc4475c4f5f2ddc5ac7352a29334e4ca35671c4",
+      "sourceHash": "4ca777ed0559635054758779409730ef1763ee9a05a69b6fb8d59869333aadb3",
       "units": {
         "text:00000": "LaunchMe Notch — Plus personnel. Plus productif.",
         "attribute:00001": "LaunchMe Notch et Dynamic Island pour Mac : widgets personnalisables, notifications, musique et paroles synchronisées, recherche dans Notch, actions rapides sur les fichiers et Live Activities.",
@@ -1681,7 +1681,7 @@
     },
     "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
       "status": "published",
-      "sourceHash": "e02625d329485f2b014f9f72397ebe16c0a597f193ff5454dff92d80779e969d",
+      "sourceHash": "1572bfd4bd409dd13538cf3db4e6691679c5f77da02d0b2df4e3efa2c3033628",
       "units": {
         "text:00000": "Comment retrouver le Launchpad sur macOS 26 Tahoe | LaunchMe",
         "attribute:00001": "Apple a supprimé le Launchpad dans macOS 26 Tahoe. Découvrez comment retrouver le Launchpad sur macOS 26 Tahoe et l’améliorer avec LaunchMe, le lanceur d’apps pour Mac.",
@@ -1794,7 +1794,7 @@
     },
     "blog/index.html": {
       "status": "published",
-      "sourceHash": "6fe6bb1a42dce3ce908a44281c7a7f59b69d8287148699e8c5e73b40989e850e",
+      "sourceHash": "66ea69580df89a8919dd1b34d14116c860ba1b446f55b0519d1e9bf978fb2947",
       "units": {
         "text:00000": "Blog LaunchMe — Actualités, guides et décryptages sur les lanceurs d’apps",
         "attribute:00001": "Blog LaunchMe : la suppression du Launchpad dans macOS 26 Tahoe, des comparatifs de lanceurs d’apps et la gestion avancée des apps sur Mac.",
@@ -1916,7 +1916,7 @@
     },
     "blog/launchme-update-1-111.html": {
       "status": "published",
-      "sourceHash": "9d5486b0d6a5ce9d00971277da2978a33043871c1999d8157bbd15693cbe2660",
+      "sourceHash": "efe7209289451c922de2a4ce8569311876cb00342f6d8bbc58facf283a25ad37",
       "units": {
         "text:00000": "Ce que la mise à jour 1.111 apporte aux utilisateurs de LaunchMe | Blog LaunchMe",
         "attribute:00001": "LaunchMe 1.111 : Spaces, Workflows, fonds d’écran météo et solaires, recherche de fichiers, presse-papiers. Le lanceur nouvelle génération pour macOS 26 Tahoe.",
@@ -2065,7 +2065,7 @@
     },
     "blog/launchme-update-1-118.html": {
       "status": "published",
-      "sourceHash": "78cb7df2d687c1934d78d7a0f2171f5b296658ab6af3111a669c304ca39e2f94",
+      "sourceHash": "290c06e68fcc7b4b48d787ec08e4eb843ab8eab5c90fb38f98963182db4db88a",
       "units": {
         "text:00000": "Mise à jour LaunchMe 1.118 : tour d’horizon des nouveaux widgets | Blog LaunchMe",
         "attribute:00001": "LaunchMe 1.118 : widgets Musique et Météo, Liquid Glass gratuit, renommage des apps, ouverture par geste et améliorations de performances pour les utilisateurs du lanceur d’apps pour Mac.",
@@ -2238,7 +2238,7 @@
     },
     "help/index.html": {
       "status": "published",
-      "sourceHash": "72231ab5d2899b7252140a08384a51f3ec1b915d38d5b50798aa9750384bcdbb",
+      "sourceHash": "e6970cc7c06089e0fb9737535a1f4032bcfa3fa48854d69ca234e7ba012d4867",
       "units": {
         "text:00000": "LaunchMe - Centre d’aide | Assistance et réponses",
         "attribute:00001": "Obtenez de l’aide pour LaunchMe, le lanceur d’apps pour Mac. Trouvez des réponses aux questions fréquentes, des tutoriels, des guides de dépannage et des ressources d’assistance.",
@@ -2438,7 +2438,7 @@
     },
     "help/direct/index.html": {
       "status": "published",
-      "sourceHash": "d5cd46cf12ce3de634414441244ca9900e82983d67ae5ded21206f364c5720e3",
+      "sourceHash": "5b6d6e82e34e933664963396c361824d5243384c6a6abf7c9e6eef275f8680c8",
       "units": {
         "text:00000": "Centre d’aide LaunchMe | Guides du lanceur, de Notch, du Dock et de Music",
         "attribute:00001": "Installez et personnalisez LaunchMe sur macOS 26 et 27. Consultez les guides du lanceur plein écran, de Notch, du Dock, de Music, des widgets, de Spaces et des autorisations.",
@@ -2611,7 +2611,7 @@
     },
     "help/direct/dock/appearance/index.html": {
       "status": "published",
-      "sourceHash": "44a742f9bc6e58c111034cc4422f4bd5e0314cc11542fd38fc7fe70c165ee29d",
+      "sourceHash": "9b8c243c0f5d380c899489ccee1edb335b99dd9eb5e656ed3fc68ef9be9492b2",
       "units": {
         "text:00000": "Apparence — Dock | Aide LaunchMe",
         "attribute:00001": "#### Préréglages",
@@ -2804,7 +2804,7 @@
     },
     "blog/launchme-update-2-0-notch.html": {
       "status": "published",
-      "sourceHash": "54e9c752b46229917246055625e5be7f821021bd3afb8c7d3cbf2bc9c5289ee6",
+      "sourceHash": "475ebbb439a84e4aa0c50436dce84814251cdeceea897f9df709f7d2761894a1",
       "units": {
         "text:00000": "Mise à jour LaunchMe 2.0 : Hello Notch | Blog LaunchMe",
         "attribute:00001": "LaunchMe 2.0 intègre le Notch : widgets, synchronisation des Spaces, presse-papiers, AirDrop, Pocket, minuteur et Notch compact pour les utilisateurs du lanceur d’apps pour Mac.",
@@ -2919,7 +2919,7 @@
     },
     "blog/launchme-update-3-0-dock.html": {
       "status": "published",
-      "sourceHash": "b79993490031ad34a180b8287e27fff9749abb372b783ffd85eb4ed008cc4f90",
+      "sourceHash": "a5c0c8749798286cd1a48d63b29322deb1dc6ce160ac47061e5352ecc8f4cf7a",
       "units": {
         "text:00000": "Mise à jour LaunchMe v3.0 : Hello Dock | Blog LaunchMe",
         "attribute:00001": "Découvrez LaunchMe Dock dans la v3.0 : widgets de Dock personnalisables pour Mac, Dock Spaces, dossiers du Finder, musique et dispositions pour chaque écran. Un Mac qui vous ressemble.",
@@ -3098,7 +3098,7 @@
     },
     "help/direct/dock/apps-and-folders/index.html": {
       "status": "published",
-      "sourceHash": "1dd3d2424e477e16c6c1c82634400c496dcb4990685ce9fc82f8e307c4ad263c",
+      "sourceHash": "1fa8b5881c37c15cfadd8fe4c683b0cfb8576b684d394c2df80e7193834fec1f",
       "units": {
         "text:00000": "Apps et dossiers — Dock | Aide LaunchMe",
         "attribute:00001": "#### Ajouter une app",
@@ -3282,7 +3282,7 @@
     },
     "help/direct/dock/context-menus/index.html": {
       "status": "published",
-      "sourceHash": "a74c88b95c09d8ea39315d44421d87f17c7900978ca6b6da0a36574ae22c4f42",
+      "sourceHash": "4eabee938b77203d71b9787b89a1689a08f49e72adaf13ff8467755126ab64ff",
       "units": {
         "text:00000": "Menus contextuels — Dock | Aide LaunchMe",
         "attribute:00001": "Faites un clic droit sur l’arrière-plan pour accéder à **Ajouter une application…**, **Créer un dossier avec des apps**, **Ajouter un dossier LaunchMe**, **Ajouter un dossier du Finder…**, **Créer un Workflow**, **Ajouter un séparateur**, **Widgets** et **Réglages du Dock**.",
@@ -3412,7 +3412,7 @@
     },
     "help/direct/dock/displays/index.html": {
       "status": "published",
-      "sourceHash": "c9748eb5d7f6b5c86a534b87d32c76373bdec1fee8c6590e9cffa6c746af5e09",
+      "sourceHash": "0174acc8db883cbcbeeb3651ff000062ddf47323709673c1e3967519843b05ac",
       "units": {
         "text:00000": "Écrans — Dock | Aide LaunchMe",
         "attribute:00001": "#### Un écran ou tous les écrans",
@@ -3536,7 +3536,7 @@
     },
     "help/direct/dock/finder-downloads-and-trash/index.html": {
       "status": "published",
-      "sourceHash": "717e3104cc0bb59b91cf24e414f13511bb3bd3a90c9bda8c70b4301566bfa1ac",
+      "sourceHash": "3b33099177a8f1e96018d382187602f43017f9dada88f26b5e244783898f7914",
       "units": {
         "text:00000": "Finder, Téléchargements et Corbeille — Dock | Aide LaunchMe",
         "attribute:00001": "Ces éléments système peuvent être activés indépendamment dans **Réglages du Dock → Éléments du Dock**. Ils peuvent aussi être déplacés dans la rangée du Dock.",
@@ -3691,7 +3691,7 @@
     },
     "help/direct/dock/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "3b2b1a497d06d17f8bd8983e6b27a9cf4c5409b4dec12903ec28d3602284b5d3",
+      "sourceHash": "260a4b7093fbff6c57c0543026cb759d41aab25d30c1054bfa1920942fbbc55f",
       "units": {
         "text:00000": "Premiers pas — Dock | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Barre des menus LaunchMe → Réglages du Dock → Général** et activez le Dock. Vous pouvez aussi activer **LaunchMe Dock** dans les réglages généraux de l’app principale.",
@@ -3811,7 +3811,7 @@
     },
     "help/direct/dock/glowing-wallpaper/index.html": {
       "status": "published",
-      "sourceHash": "cc3b3287126f4872f19ffdf1a65bd85730547d7531c5b97ebe601985edb2c402",
+      "sourceHash": "dcdfb4a43391433308f4fe9922c91ae3d982fbaf6d91bf77619fa7542c2fb29e",
       "units": {
         "text:00000": "Fond d’écran lumineux — Dock | Aide LaunchMe",
         "attribute:00001": "Ajoutez **Fond d’écran → Lumineux** depuis la galerie de widgets. Ce widget modifie votre **fond d’écran du bureau macOS**, et pas seulement la surface du Dock.",
@@ -3980,7 +3980,7 @@
     },
     "help/direct/dock/layout/index.html": {
       "status": "published",
-      "sourceHash": "ae169bd49b478572364494f965db6fb0e7be16ce9000069c64dedbffb0dd1ac8",
+      "sourceHash": "1bca9f46d1faccfc13dfcbce6e8a9f85b87b533d6e94151e2ccc666677a0edd1",
       "units": {
         "text:00000": "Disposition — Dock | Aide LaunchMe",
         "attribute:00001": "#### Réorganiser les éléments",
@@ -4150,7 +4150,7 @@
     },
     "help/direct/dock/permissions/index.html": {
       "status": "published",
-      "sourceHash": "b53b2d5f91c1e25e805b3fb5a2a89eb735d6bee394ebd5068c3760021122584a",
+      "sourceHash": "ee46a2573fe9ec4657aed7edc0d7fc54c8d7f5ac91b5f356e4d140c77323e5f1",
       "units": {
         "text:00000": "Autorisations — Dock | Aide LaunchMe",
         "attribute:00001": "**Réglages du Dock → Autorisations** affiche les autorisations partagées avec Notch. Accordez celles nécessaires aux fonctionnalités que vous utilisez.",
@@ -4267,7 +4267,7 @@
     },
     "help/direct/dock/shared-settings/index.html": {
       "status": "published",
-      "sourceHash": "405ae8733caee25f1277dec68e42cdb8f44eb43c66569f0ecd08690a6d4d63cf",
+      "sourceHash": "2f267b8f631d277035997494e7494f4e9d213fea71aec5664bb646ae86119ccb",
       "units": {
         "text:00000": "Réglages partagés — Dock | Aide LaunchMe",
         "attribute:00001": "**Réglages du Dock → Raccourcis** modifie les mêmes raccourcis de grille principale, de recherche Notch et de musique plein écran que les réglages de Notch. Double-cliquez sur une attribution pour en enregistrer une nouvelle. Voir [Raccourcis et gestes](full-screen-launcher.en.md#shortcuts-and-gestures).",
@@ -4382,7 +4382,7 @@
     },
     "help/direct/dock/spaces/index.html": {
       "status": "published",
-      "sourceHash": "432b99331776810002613f07c049932f48fbc35a306613152efe81324981bf8d",
+      "sourceHash": "6deb4ceeef5e9efb37e285ef420ee114ec94b085bad4617c6d2d379f2f558954",
       "units": {
         "text:00000": "Dock Spaces — Dock | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du Dock → Dock Spaces** et activez **Activer les Dock Spaces**. Les Dock Spaces nécessitent **Pro**.",
@@ -4524,7 +4524,7 @@
     },
     "help/direct/dock/the-macos-dock/index.html": {
       "status": "published",
-      "sourceHash": "ae1c67433fc8cb51372e739988f399a3b1c14571d443a06f8e6bc20939754ea7",
+      "sourceHash": "23dfacbb8bbf6371bef3da2c2448d04ad8d5c2fcc182fb1df3987e432bafccf6",
       "units": {
         "text:00000": "Le Dock de macOS — Dock | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du Dock → Général → Dock système** pour choisir comment LaunchMe fonctionne avec le Dock d’Apple.",
@@ -4648,7 +4648,7 @@
     },
     "blog/launchme-update-3-03.html": {
       "status": "published",
-      "sourceHash": "ab4363236e90d49705874f9a1c39956288ed37b76d80de8e6f001200599170e0",
+      "sourceHash": "80d443671b9e153e7a15c8dae22d308a6e4a901aba35ac1fa24c8c2968dfb1ca",
       "units": {
         "text:00000": "Mise à jour LaunchMe 3.03 : lecteur de musique flottant et paroles synchronisées | Blog LaunchMe",
         "attribute:00001": "LaunchMe 3.03 ajoute un lecteur de musique flottant pour Mac, des paroles synchronisées dans le Notch, une recherche unifiée dans le Notch et la Dynamic Island avec Apple Notes, et plus encore.",
@@ -4841,7 +4841,7 @@
     },
     "blog/launchme-vs-appgrid.html": {
       "status": "published",
-      "sourceHash": "58fcda638efddb07d87b86b2010a01990263954fa0c3831a791e6ec030c12b18",
+      "sourceHash": "73b9d79b65c0e72141c0b926bf7d3e2f11efe4020578ce4097547dcd93220e38",
       "units": {
         "text:00000": "LaunchMe vs AppGrid - Remplaçant du Launchpad pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs AppGrid : quel remplaçant du Launchpad pour macOS 26 Tahoe ? Comparez les fonctionnalités, les limites gratuit vs Pro et le flux de travail.",
@@ -4945,7 +4945,7 @@
     },
     "blog/launchme-vs-apphub.html": {
       "status": "published",
-      "sourceHash": "2c7c4d4f4bb05070a0a4c3f2a4fd3c2008248660dd75cab2f036d4051706785d",
+      "sourceHash": "acb35913917176247d3bca21c66809b2217052ffaacf24353a1ae1d0c155f454",
       "units": {
         "text:00000": "LaunchMe vs AppHub - Remplaçant du Launchpad pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs AppHub : quel remplaçant du Launchpad pour macOS 26 Tahoe ? Comparez gratuit vs payant et la qualité d’utilisation.",
@@ -5049,7 +5049,7 @@
     },
     "blog/launchme-vs-buho-launchpad.html": {
       "status": "published",
-      "sourceHash": "15427dd2d0b1cb1207e1163186c427a5c9dd4e958b4cff32ff7161f1a4cf2943",
+      "sourceHash": "c06186204dc6ea5286d1a86868771003ec1b44b55b273738cc96a4012b35d397",
       "units": {
         "text:00000": "LaunchMe vs BuhoLaunchpad - Remplaçant du Launchpad pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs BuhoLaunchpad : comparez les tarifs, les fonctionnalités gratuites, l’ouverture par geste, le contrôle de la disposition, et découvrez pourquoi LaunchMe est meilleur au quotidien sur macOS 26 Tahoe.",
@@ -5147,7 +5147,7 @@
     },
     "blog/launchme-vs-folderx.html": {
       "status": "published",
-      "sourceHash": "57ea4fdccceb7c8a85586352df390511c205947f222c7fc4202ff2ab7640b0ee",
+      "sourceHash": "b2f22cdd5b8ca8d7b75be2d260fa7c617e3ab15c2106f797182d783a694a37a4",
       "units": {
         "text:00000": "LaunchMe vs FolderX - Remplaçant du Launchpad pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs FolderX : quel remplaçant du Launchpad pour macOS 26 Tahoe ? Comparez les fonctionnalités gratuites et la richesse d’utilisation.",
@@ -5249,7 +5249,7 @@
     },
     "blog/launchme-vs-hotlaunch.html": {
       "status": "published",
-      "sourceHash": "2db2a4825cd50789f4d6369c5f4215c3fbe58ad3c929950195be67e9ff0ba153",
+      "sourceHash": "59828889d9293114f11c09218a8ecf6b01eba03ee96e977356b948202ffe6bfd",
       "units": {
         "text:00000": "LaunchMe vs HotLaunch - Remplaçant du Launchpad pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs HotLaunch : quel remplaçant du Launchpad pour macOS 26 Tahoe ? Comparez les fonctionnalités, gratuit vs payant et l’usage quotidien.",
@@ -5351,7 +5351,7 @@
     },
     "blog/launchme-vs-launchie.html": {
       "status": "published",
-      "sourceHash": "5d1a87d7b22dddfcf3006b07300ee9f0e7dc899e79bd95a81789c9eab7b17bea",
+      "sourceHash": "72d1401b8f4be2ff65f60a3abdea56705ab2c7509396337489cd69f67a90c10a",
       "units": {
         "text:00000": "LaunchMe vs Launchie - Remplaçant du Launchpad pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs Launchie : le meilleur remplaçant du Launchpad pour macOS 26 Tahoe ? Comparez fonctionnalités, tarifs, gestes et usage quotidien.",
@@ -5504,7 +5504,7 @@
     },
     "blog/launchme-vs-launchos.html": {
       "status": "published",
-      "sourceHash": "c16d989c82209f33c54ff756a400bdbd035c0e28e874bbff550509d686f60893",
+      "sourceHash": "0a6eb923fa1df8b44e619236c61d0032b894567f797b81cc56a9c070fa6a1700",
       "units": {
         "text:00000": "LaunchMe vs LaunchOS - Remplaçant du Launchpad pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs LaunchOS : quel remplaçant du Launchpad pour macOS 26 Tahoe ? Comparez fonctionnalités, gratuit vs payant et rapidité d’utilisation.",
@@ -5614,7 +5614,7 @@
     },
     "blog/launchme-vs-qal-pro.html": {
       "status": "published",
-      "sourceHash": "66322a2ad7ffed51b4af29052cf52c5bcdcd931c645a992e64f6dcb60e39f1ed",
+      "sourceHash": "8a465b55c0c92011f5eb6eed9e1d1444d14ac72548d97b9f68d627250e505c06",
       "units": {
         "text:00000": "LaunchMe vs QAL Pro - Remplaçant du Launchpad pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs QAL Pro : comparez les tarifs, l’accès aux fonctionnalités et l’usage quotidien sur macOS 26 Tahoe. Découvrez pourquoi LaunchMe offre plus de valeur avec de nombreuses fonctionnalités gratuites.",
@@ -5716,7 +5716,7 @@
     },
     "blog/launchme-vs-raycast.html": {
       "status": "published",
-      "sourceHash": "c1b19f7e942e887a3143e4a567435851ddbb8411c06471e38aabbeae2b0b7626",
+      "sourceHash": "09aca3dc3ea36fb6180e18e93e1b8e4ec78c7fdfabf1d79d169fae685028edc4",
       "units": {
         "text:00000": "LaunchMe vs Raycast - Le meilleur lanceur d’apps pour macOS 26 | LaunchMe",
         "attribute:00001": "LaunchMe vs Raycast : lanceur d’apps visuel contre palette de commandes pour macOS 26. Fonctionnalités, tarifs, Spaces, Workflows, et lequel correspond à votre façon de travailler.",
@@ -5864,7 +5864,7 @@
     },
     "help/direct/dock/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "87fe85165b99e0f89d61ac2c391918774e1b1a33496e289fe9b1363644fc153c",
+      "sourceHash": "3558eb2aae6637203924b4d88a507447e8a55ac15343bbb1fb1d9703fa74b964",
       "units": {
         "text:00000": "Dépannage — Dock | Aide LaunchMe",
         "attribute:00001": "#### Je ne vois pas le Dock",
@@ -5995,7 +5995,7 @@
     },
     "help/direct/dock/widgets/index.html": {
       "status": "published",
-      "sourceHash": "fe4898976119350a5dc9ccbf33f0b05d5adf1ffaf36618ebe0b1d54bdbb6b0e1",
+      "sourceHash": "126901c11f57b71e9baa72c5a16a2c2ee10700c0a7dea8f92cf6afb0f5307778",
       "units": {
         "text:00000": "Widgets — Dock | Aide LaunchMe",
         "attribute:00001": "Faites un clic droit sur le Dock et choisissez **Widgets**. Effectuez une recherche dans la galerie ou sélectionnez une catégorie. Cliquez sur **Ajouter** pour un widget, ou sur **Appliquer** pour changer le style d’un widget existant à instance unique.",
@@ -6290,7 +6290,7 @@
     },
     "help/direct/launcher/account-and-maintenance/index.html": {
       "status": "published",
-      "sourceHash": "aefba40d3c1f99ae0a8004e0660b6ad84fe802d1ae300d3c9d980b4051c2d2d9",
+      "sourceHash": "c1c5d7e72a12a7b73d083dfed6fbcb9de652e648225656fb569da1d9f27baf5d",
       "units": {
         "text:00000": "Compte et maintenance — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Connexion et licence",
@@ -6473,7 +6473,7 @@
     },
     "help/direct/launcher/appearance/index.html": {
       "status": "published",
-      "sourceHash": "0f7a50b005a8197f996b94599c41b668170c405f6d764b23e4d3dec4dfba4d41",
+      "sourceHash": "971f75d50421b72c462176d3d4a2855adfa4ace8a51f301dd2ed89926603e431",
       "units": {
         "text:00000": "Apparence — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Clair, sombre et système",
@@ -6683,7 +6683,7 @@
     },
     "help/direct/launcher/apps-and-layout/index.html": {
       "status": "published",
-      "sourceHash": "ed73971c000d9a4dd325365d4e2e231338d7629df9ff5adeac9e9a5e09b79b6c",
+      "sourceHash": "daed2d570c35d8b71c9285a94933fe80aedce77e7b6f5340c6bd5468e294c3e5",
       "units": {
         "text:00000": "Apps et disposition — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Déplacer des apps",
@@ -6848,7 +6848,7 @@
     },
     "help/direct/launcher/categories/index.html": {
       "status": "published",
-      "sourceHash": "c6ffc3407f2018454249ccfcfd32cbbbf19ebe2063b7f0e19ed40c12971f840e",
+      "sourceHash": "29c779928c11db6087ba60414d881da2bb0cfcf3b1b7a44e300f0f7d0c6f2646",
       "units": {
         "text:00000": "Catégories — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages → Apps** pour configurer la page des catégories.",
@@ -6968,7 +6968,7 @@
     },
     "help/direct/launcher/clipboard/index.html": {
       "status": "published",
-      "sourceHash": "8d8aa98329ccf5a2195ebf8c0d5d26519a22c153dd2ed43c6a357f84c40b6a9b",
+      "sourceHash": "e4987ff929ced9c4b9a56de03709d562f84cb9ac9c97d5478af877fdf580df4c",
       "units": {
         "text:00000": "Presse-papiers — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Copier un élément précédent",
@@ -7126,7 +7126,7 @@
     },
     "help/direct/launcher/folders/index.html": {
       "status": "published",
-      "sourceHash": "88a7114192dbe47beb8129046b955db88094d85f091b7bdc8c2f23a24fe6782e",
+      "sourceHash": "4ff6a1ec5b7ba7aa049181330ae3990e05a26f590528c0bae95824fc08841f26",
       "units": {
         "text:00000": "Dossiers — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Créer un dossier",
@@ -7271,7 +7271,7 @@
     },
     "help/direct/launcher/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "e029f257dec80883143d5916cf52d64a23f514e08e6074060b57932989f010e0",
+      "sourceHash": "c35912b026cb1b39b04c0a9e3af223e152dac8e14213d2c7a01fdc9d995cbdca",
       "units": {
         "text:00000": "Prise en main — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "Ouvrez LaunchMe depuis la barre des menus, cliquez sur son icône du Dock ou appuyez sur **⌘4**. Cliquez sur une app pour la lancer, ou utilisez la recherche pour la trouver par son nom.",
@@ -7406,7 +7406,7 @@
     },
     "help/direct/launcher/menus/index.html": {
       "status": "published",
-      "sourceHash": "0d85074d9585dcc26b1b074fa91fade0d3e670d5dbd0b50f11e51a055725b6e6",
+      "sourceHash": "c633e0285d5623aa51101f855cbbfd0a071f0df103aee141bbeb6d9feb47fdbf",
       "units": {
         "text:00000": "Menus — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Barre des menus",
@@ -7551,7 +7551,7 @@
     },
     "help/direct/launcher/search/index.html": {
       "status": "published",
-      "sourceHash": "dfe28d505f278a9afff3e8e533f38c6176ba2442cb8f4aedd8d23fe79260d684",
+      "sourceHash": "499d8e56c7f8e49778ca2826ed15b3bbbbdd7bc1e384d26935fc3842c68808a0",
       "units": {
         "text:00000": "Recherche — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Modes de recherche",
@@ -7706,7 +7706,7 @@
     },
     "help/direct/launcher/shortcuts-and-gestures/index.html": {
       "status": "published",
-      "sourceHash": "cbae4c27ceb13899e6cfaef6df0cb85f9c985d72922dbae483a36cba08872ce3",
+      "sourceHash": "18c08513b4b350a646fe06d64ee363c1e90940dca3cab8bfc1df43a19614fad0",
       "units": {
         "text:00000": "Raccourcis et gestes — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Raccourci clavier",
@@ -7875,7 +7875,7 @@
     },
     "help/direct/launcher/sorting-and-saved-layouts/index.html": {
       "status": "published",
-      "sourceHash": "fbcd84894b3e41bd9d4e34eb7c00388a90f8bf17edaabd7b1248ae7605a25a89",
+      "sourceHash": "83e2bdb22d040228a37c8699afce622693e6d394623861802d3055a7d43d6657",
       "units": {
         "text:00000": "Tri et dispositions enregistrées — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Trier de A à Z",
@@ -8011,7 +8011,7 @@
     },
     "help/direct/launcher/spaces-and-themes/index.html": {
       "status": "published",
-      "sourceHash": "94bb61af0ad06826a5fa861f432a8e5fbea376250b60864991d3e9e10c89c37c",
+      "sourceHash": "ac7f1ef6afdd01f829a41ee5a7374d25eaceefddcb08e4d1f1e30c3915cc354a",
       "units": {
         "text:00000": "Spaces et thèmes — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Créer un Space",
@@ -8167,7 +8167,7 @@
     },
     "help/direct/launcher/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "0dd45b2ba25a7c62b2cdaca15d144076bd93aa260cbcda8e91081ddeb17f3c09",
+      "sourceHash": "9169ce3934e491073e2d052a1cf969e5957c95a1dc171bc2919431b2a1c1ad5d",
       "units": {
         "text:00000": "Dépannage — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Les outils de la grille sont absents",
@@ -8285,7 +8285,7 @@
     },
     "help/direct/launcher/widgets/index.html": {
       "status": "published",
-      "sourceHash": "22a314bf5c805f449e8ef6c8c10902b0f9ed75727f10e9623e87a77c2fdbd1a0",
+      "sourceHash": "11e87b90b86cdea1c52754d2ae44628dcb29e1b51170d47b7129e1c57b78f1e7",
       "units": {
         "text:00000": "Widgets — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "Ouvrez les outils du lanceur et choisissez **Ajouter un widget**. Sélectionnez un widget, choisissez l’une de ses tailles proposées et ajoutez-le à la grille. Utilisez son menu contextuel pour le modifier ou le supprimer. Les widgets nécessitent **Pro**.",
@@ -8465,7 +8465,7 @@
     },
     "help/direct/launcher/window-behavior/index.html": {
       "status": "published",
-      "sourceHash": "5a6e74702478bc924caad210c61edc71b5f885fe46990a0802c50b7ace8d1555",
+      "sourceHash": "0ba3a9fdf0f8f17b7303471ac8f6607a7bade51958e98055227e585559ff7bb0",
       "units": {
         "text:00000": "Comportement de la fenêtre — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Toujours actif",
@@ -8589,7 +8589,7 @@
     },
     "help/direct/launcher/workflows/index.html": {
       "status": "published",
-      "sourceHash": "77f6222d079e93e839d13f589d501f6a0a1fbcd1504abe054c6cd18e8ce037a4",
+      "sourceHash": "e54d01d92f894e4fff5c7c8b74ef8943cddf993d3e03896196458635effea53b",
       "units": {
         "text:00000": "Workflows — Lanceur plein écran | Aide LaunchMe",
         "attribute:00001": "#### Créer un Workflow",
@@ -8708,7 +8708,7 @@
     },
     "help/direct/music/background-sounds/index.html": {
       "status": "published",
-      "sourceHash": "5cd2a0b2732a31d95f08f083751b3af8d997ac294a2486e89cbdae3432cbffcd",
+      "sourceHash": "3224f3507cf9f851b58254cd659537ed7f554b2e239c1911fedb4042a3ebde8e",
       "units": {
         "text:00000": "Sons d’ambiance — Musique | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Dock → Widgets → Pleine conscience** et ajoutez **Sons d’ambiance**. Utilisez le sélecteur de son pour choisir une ambiance, puis appuyez sur lecture. Le curseur du widget règle son volume.",
@@ -8851,7 +8851,7 @@
     },
     "help/direct/music/connect-a-player/index.html": {
       "status": "published",
-      "sourceHash": "a2ce1b899fb754d7a0d642cd22fa9be49944e139023cba4ff0df8288baf5a7b0",
+      "sourceHash": "12278550d529793060981be406c84dbc39c116a4efbf6f81dbe78a1967aa05df",
       "units": {
         "text:00000": "Connecter un lecteur — Musique | Aide LaunchMe",
         "attribute:00001": "Lancez la lecture dans **Spotify** ou **Apple Music**, puis ouvrez un widget Musique dans LaunchMe, le notch ou le Dock. LaunchMe utilise le lecteur que vous avez déjà ; vous n’avez pas besoin de vous reconnecter au service musical dans LaunchMe.",
@@ -8973,7 +8973,7 @@
     },
     "help/direct/music/dock-players/index.html": {
       "status": "published",
-      "sourceHash": "f73af7cc2e9e949b2590722930506305bda2a5d516abaea218887ec47bbc297a",
+      "sourceHash": "be0f65c4cce229191ff8f1e869024fa9947dccbe2a9d44132928214b7cdf6f4b",
       "units": {
         "text:00000": "Lecteurs du Dock — Musique | Aide LaunchMe",
         "attribute:00001": "Faites un clic droit sur le Dock, choisissez **Widgets → Musique** et sélectionnez un design. Choisir un autre design Musique met à jour le widget Musique du Dock au lieu d’ajouter un second lecteur indépendant.",
@@ -9107,7 +9107,7 @@
     },
     "help/direct/music/floating-desktop-player/index.html": {
       "status": "published",
-      "sourceHash": "be61895c247c13d5b04c8dc0e4e9b924e244e8ac7cfb9ef1c536db3d36fa3bac",
+      "sourceHash": "592f07cc0ac5f3c35aa6586a83c058041ac1eba27dd0e5c59757393ecc506180",
       "units": {
         "text:00000": "Lecteur flottant sur le bureau — Musique | Aide LaunchMe",
         "attribute:00001": "Faites un clic droit sur un widget Musique dans la grille principale, le notch ou le Dock et choisissez **Amener sur le bureau**. Vous pouvez aussi sortir un widget musical compatible du notch ou du Dock pour le poser sur le bureau.",
@@ -9270,7 +9270,7 @@
     },
     "help/direct/music/full-screen-player/index.html": {
       "status": "published",
-      "sourceHash": "3466b4f0eda23d3285864d186ecdc892e1e82b675e2982d7e1bdda85c5c3946e",
+      "sourceHash": "fa1997053e759c690899d51056a2730c39dda50aecd9df910e5651859b9fc210",
       "units": {
         "text:00000": "Lecteur plein écran — Musique | Aide LaunchMe",
         "attribute:00001": "Cliquez sur **Plein écran** sur un widget Musique du lanceur ou du notch. Les dispositions pochette et vinyle du Dock proposent aussi une zone de pochette ou de disque qui l’ouvre.",
@@ -9452,7 +9452,7 @@
     },
     "help/direct/music/launcher-and-notch-widgets/index.html": {
       "status": "published",
-      "sourceHash": "ea1b94d2042b7e1bf638a101ae6fda8c88b6c622bb4dd24a8f303f39155fcb1f",
+      "sourceHash": "86830f51228a04954c653b168ccde925ee2646ca337133b0a9c095ba6455ce1d",
       "units": {
         "text:00000": "Widgets du lanceur et du notch — Musique | Aide LaunchMe",
         "attribute:00001": "Ajoutez **Musique** depuis le sélecteur de widgets du lanceur ou du notch. Faites un clic droit sur le widget pour le modifier. Les widgets Musique nécessitent **Pro**.",
@@ -9591,7 +9591,7 @@
     },
     "help/direct/music/lyrics/index.html": {
       "status": "published",
-      "sourceHash": "d1f4005e9f5dcab6a34a41611106ef80ce8b90c0ed30d4e113bc4c661e8c42de",
+      "sourceHash": "6a9bc8bc054c34d786b0957f548b2db5e02de89c7ab8dccccc2a92fe35a1b923",
       "units": {
         "text:00000": "Paroles — Musique | Aide LaunchMe",
         "attribute:00001": "Utilisez **Paroles** dans le notch ou la Dynamic Island, dans le menu contextuel du lecteur flottant ou dans les commandes du lecteur Vinyle plein écran. Les paroles suivent la piste en cours partagée.",
@@ -9726,7 +9726,7 @@
     },
     "help/direct/music/music-wallpaper/index.html": {
       "status": "published",
-      "sourceHash": "a10e878fc6ffa7ef6c48fba4f840e2453a9565dae973f5bc9b124f992e248748",
+      "sourceHash": "2dcb13e220792072e0ef0af592c14722b68635572a53d2eaa652b43338760054",
       "units": {
         "text:00000": "Fond d’écran musical — Musique | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages → Apparence → Fond d’écran musical** dans le lanceur plein écran. Lorsque la musique joue, LaunchMe affiche automatiquement la pochette de l’album derrière le lanceur. Lorsque la lecture est mise en pause ou s’arrête, votre fond d’écran sélectionné revient.",
@@ -9840,7 +9840,7 @@
     },
     "help/direct/music/playback-controls/index.html": {
       "status": "published",
-      "sourceHash": "418d2ca0acced18cb369575fba9abe99f890dafcdcce1a6cf9bebe18a9bf385b",
+      "sourceHash": "ff9de4ae2c0d9574578f066b860e45561cacd3800125e96d2470aafce073cc5f",
       "units": {
         "text:00000": "Commandes de lecture — Musique | Aide LaunchMe",
         "attribute:00001": "Utilisez **Lecture / Pause**, **Piste précédente** et **Piste suivante** sur un widget Musique. Une commande de progression permet de se déplacer dans la piste lorsque la source indique une durée exploitable et prend en charge la commande.",
@@ -9961,7 +9961,7 @@
     },
     "help/direct/music/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "64cedb89daed728eac9f40d703256c9e3625b75b23964c22952d07e8f2088b84",
+      "sourceHash": "f775380904bfb8bd723ff774563303afd3a64e5b51ae6b82d450cb6988532af1",
       "units": {
         "text:00000": "Dépannage — Musique | Aide LaunchMe",
         "attribute:00001": "#### « Lancez quelque chose dans Musique ou Spotify »",
@@ -10092,7 +10092,7 @@
     },
     "help/direct/notch/appearance/index.html": {
       "status": "published",
-      "sourceHash": "934225e1967c98a869805a1766860364ce8d6ae908a6edebde1da36709bbb525",
+      "sourceHash": "df1fd2c35c64539d8dd66cfab2e6b9343f98e0732b3369bc57a4931fe76dbc6a",
       "units": {
         "text:00000": "Apparence — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Général** pour modifier le notch lui-même.",
@@ -10236,7 +10236,7 @@
     },
     "help/direct/notch/battery/index.html": {
       "status": "published",
-      "sourceHash": "5e13e7758248124b7aebdb2769096274c3ba563fb12a9005f3b75116a2a8b535",
+      "sourceHash": "833137f66f8e3cb7cd6fc5aa8f79d6b91c00d576541f030e4a40a25414775f06",
       "units": {
         "text:00000": "Batterie — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Batterie** pour activer les alertes de charge, de batterie pleine et de batterie faible.",
@@ -10356,7 +10356,7 @@
     },
     "help/direct/notch/calendar-events/index.html": {
       "status": "published",
-      "sourceHash": "da5d4596c5e0f56567adc6d48dd5526b022a94c66ddcfd5433c23848bcc09e53",
+      "sourceHash": "b5bd85fd7a75bc25773d25b6247e9cdc3302fdaf3ffb080a8a2feec6bff942e4",
       "units": {
         "text:00000": "Événements du calendrier — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Calendrier** et accordez l’accès à Calendrier si nécessaire. Sélectionnez les calendriers à inclure. Les mêmes choix s’appliquent aux widgets d’événements du notch, du Dock et de la fenêtre principale, et peuvent aussi être modifiés depuis les réglages du Dock.",
@@ -10470,7 +10470,7 @@
     },
     "help/direct/notch/clipboard/index.html": {
       "status": "published",
-      "sourceHash": "e93c9583bb602397aaf36189c683ddb383d25680bd396f5d1562a25476b85da0",
+      "sourceHash": "b3fc07d8a31fdc1434657777fb74c3b85df584c644e930643014e7acb256f74d",
       "units": {
         "text:00000": "Presse-papiers — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Presse-papiers** dans la barre d’outils du notch. C’est le même historique que celui de la recherche Presse-papiers du lanceur.",
@@ -10607,7 +10607,7 @@
     },
     "help/direct/notch/connectivity/index.html": {
       "status": "published",
-      "sourceHash": "d6f67229fb409b87a93e02e96bac4e4cb21d9db0bacd686d2d5da17613778a26",
+      "sourceHash": "00c98a8f25cb967c2c4136a6beb9d3ff5cef05ad3582b7dd956af7525afba198",
       "units": {
         "text:00000": "Connectivité — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Connectivité** pour activer les alertes de connexion et de déconnexion Bluetooth et les alertes de changement de réseau.",
@@ -10718,7 +10718,7 @@
     },
     "help/direct/notch/displays-and-visibility/index.html": {
       "status": "published",
-      "sourceHash": "8063d1cf2d8a9b38ed472199814c4858763723d947a9b17f742d4ec3bc58b14f",
+      "sourceHash": "784f8eb13a85d7be555b1a8a56e8a6319900c1731b04474b1f031a96fd12440f",
       "units": {
         "text:00000": "Écrans et visibilité — Notch | Aide LaunchMe",
         "attribute:00001": "#### Afficher sur",
@@ -10840,7 +10840,7 @@
     },
     "help/direct/notch/focus/index.html": {
       "status": "published",
-      "sourceHash": "8a589d22f2f964f05f4f737493611e7a51f9c08e6975149aa341ef55e71040c6",
+      "sourceHash": "dfe5fd8d0d76627355c35931018a8b5b1063451ff04c1db0c620fa3d31a6d0d4",
       "units": {
         "text:00000": "Concentration — Notch | Aide LaunchMe",
         "attribute:00001": "Activez Concentration dans **Réglages du notch → Concentration** pour afficher les changements de votre mode de concentration macOS actif. La bannière temporaire utilise le nom, le symbole et la couleur du mode. Réglez la **Durée** de son affichage.",
@@ -10963,7 +10963,7 @@
     },
     "help/direct/notch/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "f5c5e0ac5f451b9c85ee01846f1556bba3d1f9554ee3db7f9755891fae357ee4",
+      "sourceHash": "6017266488531b3e9cc8b68cb891549b5bf904505f59e9ab7dafa7ae5fed4027",
       "units": {
         "text:00000": "Prise en main — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages → Général → LaunchMe Notch**, activez-le et suivez la configuration des autorisations. Le notch complet nécessite **Pro**. Sans Pro, la vue de bienvenue présente la fonction et propose une mise à niveau.",
@@ -11078,7 +11078,7 @@
     },
     "help/direct/notch/home-and-navigation/index.html": {
       "status": "published",
-      "sourceHash": "a2c89e7436a278ca353b8a58a9e2f45535091724845e4e6a4f4ff13a05a83833",
+      "sourceHash": "8e419edb27f859366bb28a7eb385baa78e9861ca8fa0f152447ccea19f602565",
       "units": {
         "text:00000": "Accueil et navigation — Notch | Aide LaunchMe",
         "attribute:00001": "Le notch déployé donne accès à **Accueil**, **Pocket**, **Presse-papiers**, **Minuteur**, **Recherche**, **Paroles**, **Ajouter des widgets** et **Réglages**. Les commandes liées à la musique dépendent de l’état de lecture en cours.",
@@ -11228,7 +11228,7 @@
     },
     "help/direct/notch/messages/index.html": {
       "status": "published",
-      "sourceHash": "e5fc641a02f4b12b3b4b451f0c8217b664f786070fe0f61749fbaa1ebf27f928",
+      "sourceHash": "9496e8b9de6c29f3fc447feb34255226fd35b772f5dfed81e4a921f6f1c9ae65",
       "units": {
         "text:00000": "Messages — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Notch compact → iMessage → Afficher les iMessages entrants**. Vous pouvez aussi activer Messages depuis **Notifications**. Il utilise le compte Messages déjà présent sur le Mac et affiche les nouveaux messages entrants ; l’activer n’importe pas votre historique de conversations.",
@@ -11396,7 +11396,7 @@
     },
     "help/direct/notch/music/index.html": {
       "status": "published",
-      "sourceHash": "b247c7e548688e84f3c1dab6fb8f80837905680ae9d58b91282fc7240e854aae",
+      "sourceHash": "7d9305f0f2175124da97cdfcc153c4ce98c5c95a2c5c3a4234216917d637d8ac",
       "units": {
         "text:00000": "Musique — Notch | Aide LaunchMe",
         "attribute:00001": "Le notch compact peut afficher la pochette de l’album et l’activité de lecture. Déployez-le pour les commandes de lecture. Un widget Musique sur la vue d’accueil propose des styles supplémentaires et une commande de lecteur plein écran.",
@@ -11519,7 +11519,7 @@
     },
     "help/direct/notch/notch-and-dynamic-island/index.html": {
       "status": "published",
-      "sourceHash": "325c1c42b2cfce5e0079cf9e338b23335f359c0fbe88130697719b8b65c6d5f2",
+      "sourceHash": "0aa0216423c2c9c5ec0c2c93d304763d50376c5e332ed76f554806298c8fba0d",
       "units": {
         "text:00000": "Notch et Dynamic Island — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Général → Notch / Dynamic Island**. Choisissez **Notch** pour une présentation organisée autour de l’encoche de la caméra de l’écran, ou **Dynamic Island** pour un panneau en forme de pilule. La Dynamic Island fonctionne aussi sur les écrans sans encoche physique.",
@@ -11647,7 +11647,7 @@
     },
     "help/direct/notch/notifications-and-system-indicators/index.html": {
       "status": "published",
-      "sourceHash": "0a6b1a245706e9fecf7c395d9aed83f69811af20dfe149b91706046feca46d8b",
+      "sourceHash": "8e8a3919aedb7ae69500f40bcd425299ad473e326b97dd17860ab7a60e35999d",
       "units": {
         "text:00000": "Notifications et indicateurs système — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Notifications** pour choisir quelles alertes peuvent apparaître dans le notch ou la Dynamic Island. Les interrupteurs comprennent **Messages**, **Batterie et charge**, **Téléchargements**, **Appareils Bluetooth**, **Wi-Fi et réseau**, **Concentration**, **Notifications du calendrier**, **App désinstallée** et **Minuteur et Pomodoro**.",
@@ -11796,7 +11796,7 @@
     },
     "help/direct/notch/permissions/index.html": {
       "status": "published",
-      "sourceHash": "53740645522c93ffd4f000f6255c60b1bc47adb91d47c1db432310fdea9f984d",
+      "sourceHash": "1e85f2358c5b75d8b0f7128b91a71412e3161ba22011eeeb9663c7a8f1c8184a",
       "units": {
         "text:00000": "Autorisations — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Autorisations**. Accordez les autorisations pour les fonctions que vous utilisez :",
@@ -11934,7 +11934,7 @@
     },
     "help/direct/notch/pocket/index.html": {
       "status": "published",
-      "sourceHash": "01875ab270fed20f7813ecbb94e7bf48eb5f5ffcee3df704f42d732e9e2cc6c0",
+      "sourceHash": "158f6883fb7ff75188fb53703028f1c45306f91641d0bd46235f061fa301b7c5",
       "units": {
         "text:00000": "Pocket — Notch | Aide LaunchMe",
         "attribute:00001": "Faites glisser des fichiers dans **Pocket** pour les garder à portée de main pendant que vous travaillez. Le notch sépare les fichiers, les raccourcis du lanceur et les raccourcis de dossiers dans des zones distinctes.",
@@ -12064,7 +12064,7 @@
     },
     "help/direct/notch/pomodoro/index.html": {
       "status": "published",
-      "sourceHash": "8af3ce37f63060194966254b4b71d004a16a6b0b611cc84cddc70a4d893690f5",
+      "sourceHash": "9ae1efc619b79f89f6dc5d52b9e30413eb7c21f7fe756f45a14162614b82e06a",
       "units": {
         "text:00000": "Pomodoro — Notch | Aide LaunchMe",
         "attribute:00001": "Ajoutez **Pomodoro** depuis le sélecteur de widgets du notch. Cliquez sur **Démarrer** pour commencer une session de concentration. **Pause** conserve le temps restant ; **Reprendre** le poursuit.",
@@ -12216,7 +12216,7 @@
     },
     "help/direct/notch/quick-file-actions/index.html": {
       "status": "published",
-      "sourceHash": "648fd2c179cb7b6af11ffb762ce0b01546ccfaa4ed1ff993d512ba19ec7f12bb",
+      "sourceHash": "83dc7c78080a103f173a5a8ab79658efcacc9ba4a7a19c79cba1236084d62b16",
       "units": {
         "text:00000": "Actions rapides sur les fichiers — Notch | Aide LaunchMe",
         "attribute:00001": "Faites glisser un fichier depuis le Finder, un dossier du Dock ou Pocket sur le notch. La zone d’actions propose **Supprimer l’arrière-plan**, **Convertir**, **AirDrop** et **Archiver**. Déposez sur une tuile pour l’utiliser. Vous pouvez déposer plusieurs fichiers ensemble.",
@@ -12386,7 +12386,7 @@
     },
     "help/direct/notch/search/index.html": {
       "status": "published",
-      "sourceHash": "7b9792bc1696d3cb6ab17dfd54a1b3bb2cb6cb03f8390a177b5e2325798a4056",
+      "sourceHash": "4e4d24c10741c75d1f7a3c82586dd35c6a50e5d01cac0c4a4367eb86beac38a3",
       "units": {
         "text:00000": "Recherche — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez la Recherche depuis le notch ou appuyez sur **⌘F** si son raccourci global est activé. La même recherche est disponible dans la Dynamic Island. Saisissez pour rechercher des apps et des fichiers indexés, calculer une expression ou trouver des Notes Apple lorsque la recherche dans Notes est activée.",
@@ -12526,7 +12526,7 @@
     },
     "help/direct/notch/shared-settings-and-updates/index.html": {
       "status": "published",
-      "sourceHash": "5bf56b6ad3203a369e8dfa1bd867f264047dbe16b0ef2c266ab67c6dcc9de549",
+      "sourceHash": "69a0cbf836bec8c1b24e65457e6e844e818ec51a3ede1b5c5532bf157dbf1a7d",
       "units": {
         "text:00000": "Réglages partagés et mises à jour — Notch | Aide LaunchMe",
         "attribute:00001": "**Raccourcis** modifie les attributions globales de la grille principale, de la Recherche du notch et du lecteur de musique plein écran. **Musique** contrôle l’arrière-plan du lecteur flottant et s’il reste au-dessus des autres fenêtres. Les deux pages partagent leurs valeurs avec les réglages du Dock.",
@@ -12639,7 +12639,7 @@
     },
     "help/direct/notch/spaces/index.html": {
       "status": "published",
-      "sourceHash": "50366858547090974979ebd50e434b7ba3942291d32df6516ac3e4e37a95b360",
+      "sourceHash": "ef9e5650ced6e61a7663c9b06fcfb446c61c8a4424c7973a591a801ee25fd882",
       "units": {
         "text:00000": "Spaces — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Réglages du notch → Spaces** pour choisir si les Spaces LaunchMe partagent une même disposition du notch.",
@@ -12752,7 +12752,7 @@
     },
     "help/direct/notch/timer/index.html": {
       "status": "published",
-      "sourceHash": "ea148f4407cc4df7c13bf74d57be41340798fb6983a042d4cb97bca9ea281c72",
+      "sourceHash": "5ed621352d76bdf759eef56d856104bb9037ce74b65b730cc666a59f1e880d10",
       "units": {
         "text:00000": "Minuteur — Notch | Aide LaunchMe",
         "attribute:00001": "Ouvrez **Minuteur** dans la barre d’outils du notch. Choisissez un préréglage ou définissez une durée, puis cliquez sur **Démarrer le minuteur**. Utilisez les commandes de pause, de reprise et d’annulation du compte à rebours en cours selon vos besoins.",
@@ -12877,7 +12877,7 @@
     },
     "help/direct/notch/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "cb4f1d6eef4e5da94d4528eac9003b6aa187626e55689a769dfdf71f9ee2bdec",
+      "sourceHash": "b42ef830dbfd7be95ef271a46e854bf41e80d770ed8e8e9fab9fe4574b8fd7b4",
       "units": {
         "text:00000": "Dépannage — Notch | Aide LaunchMe",
         "attribute:00001": "#### Le notch n’apparaît pas",
@@ -13011,7 +13011,7 @@
     },
     "help/direct/notch/widgets-and-shortcuts/index.html": {
       "status": "published",
-      "sourceHash": "a54bebcb5a61be1d8b8594b28bafba3038b72d0fa7eca799afa0a9b45680b76c",
+      "sourceHash": "8822aa737f4b7f89937568b748ed04f66fc5014e865250f3e05b139d55b76dd0",
       "units": {
         "text:00000": "Widgets et raccourcis — Notch | Aide LaunchMe",
         "attribute:00001": "#### Ajouter des widgets",
@@ -13144,7 +13144,7 @@
     },
     "changelog/index.html": {
       "status": "published",
-      "sourceHash": "675797a31aec5c00da124bce86e60169e6e73e1c9cdf2097336e65907c413571",
+      "sourceHash": "896ade869aaea295b010f3ac1f7773fbf6e7fd09c18abe05b669611856d9c265",
       "units": {
         "text:00000": "Journal des modifications — LaunchMe",
         "attribute:00001": "Découvrez les nouveautés de LaunchMe. Notes de version, nouvelles fonctionnalités, corrections de bugs et améliorations du lanceur Mac téléchargé depuis notre site.",
