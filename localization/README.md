@@ -143,7 +143,9 @@ Adding a feature row or locale means updating that file. English pages behave ex
 - `content_language` is attached to the existing GA4 `config` call in each localized copy of `cookie-consent.js` (only after consent, as before).
   Language stays a separate dimension from country and currency, which GA derives itself.
 - `language_switch` (`previous_language`, `target_language`) fires on manual switcher clicks when `gtag` exists.
-- `locale_suggestion_shown` / `locale_suggestion_accepted` are **not implemented**; no suggestion banner exists yet.
+- `locale_suggestion_shown` / `locale_suggestion_accepted` (`previous_language`, `target_language`) fire from a small dismissible banner.
+  It appears only on English pages when the browser language (or saved choice) matches a published translation, is added by JS (no crawler-visible content),
+  is written in the target language, never redirects, and remembers dismissal in `localStorage`. Country/IP is not used.
 - Register `content_language` as a GA4 custom dimension to report by it. No purchase or checkout tracking was changed.
 
 ## Checkout
