@@ -4208,7 +4208,23 @@
     "Verdict": "निष्कर्ष",
     "These two apps don't really compete for the same user. Raycast is a command bar for keyboard-first workflows and developer integrations.\n                        LaunchMe is a visual app launcher for people who want a proper home base on their Mac — with organization, customization, and real automation built in.": "ये दोनों ऐप वास्तव में एक ही यूज़र के लिए मुकाबला नहीं करते। Raycast कीबोर्ड-प्रथम वर्कफ़्लो और डेवलपर इंटीग्रेशन के लिए एक कमांड बार है। LaunchMe उन लोगों के लिए विज़ुअल ऐप लॉन्चर है जो अपने Mac पर एक सही होम बेस चाहते हैं — ऑर्गनाइज़ेशन, कस्टमाइज़ेशन और असली ऑटोमेशन के साथ।",
     "If you lost Launchpad after upgrading to macOS 26 Tahoe and want something better, LaunchMe is the right pick.\n                        Raycast won't replace that. LaunchMe will.": "अगर macOS 26 Tahoe में अपग्रेड करने के बाद आपका Launchpad चला गया और आपको कुछ बेहतर चाहिए, तो LaunchMe सही चुनाव है। Raycast उसकी जगह नहीं लेगा। LaunchMe लेगा।",
-    "QAL Pro": "QAL Pro"
+    "QAL Pro": "QAL Pro",
+    "Deutsch": "Deutsch",
+    "Español": "Español",
+    "Português": "Português",
+    "Português (PT)": "Português (PT)",
+    "Türkçe": "Türkçe",
+    "Français": "Français",
+    "한국어": "한국어",
+    "简体中文": "简体中文",
+    "日本語": "日本語",
+    "हिन्दी": "हिन्दी",
+    "Русский": "Русский",
+    "Italiano": "Italiano",
+    "Tiếng Việt": "Tiếng Việt",
+    "Bahasa Indonesia": "Bahasa Indonesia",
+    "Українська": "Українська",
+    "Polski": "Polski"
   },
   "pageOverrides": {
     "pricing/index.html": {

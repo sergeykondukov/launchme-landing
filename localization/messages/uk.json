@@ -4208,7 +4208,23 @@
     "LaunchMe vs Raycast: compare visual app grid launcher vs keyboard command palette. Find out which tool wins for macOS 26 Tahoe workflows.": "LaunchMe vs Raycast: порівняйте візуальний launcher із сіткою застосунків і клавіатурну командну палітру. Дізнайтеся, що краще для macOS 26 Tahoe.",
     "LaunchMe vs Raycast: visual launcher vs command palette. Compare Spaces, Workflows, customization, and pricing for macOS 26 Tahoe.": "LaunchMe vs Raycast: візуальний launcher чи командна палітра. Порівняйте Spaces, Workflows, налаштування та ціни для macOS 26 Tahoe.",
     "Compare LaunchMe and Raycast: visual app launcher vs command palette, features, pricing, and which wins for macOS 26 Tahoe workflows.": "Порівняйте LaunchMe і Raycast: візуальний launcher чи командна палітра, функції, ціни та що краще для macOS 26 Tahoe.",
-    "QAL Pro": "QAL Pro"
+    "QAL Pro": "QAL Pro",
+    "Deutsch": "Deutsch",
+    "Español": "Español",
+    "Português": "Português",
+    "Português (PT)": "Português (PT)",
+    "Türkçe": "Türkçe",
+    "Français": "Français",
+    "한국어": "한국어",
+    "简体中文": "简体中文",
+    "日本語": "日本語",
+    "हिन्दी": "हिन्दी",
+    "Русский": "Русский",
+    "Italiano": "Italiano",
+    "Tiếng Việt": "Tiếng Việt",
+    "Bahasa Indonesia": "Bahasa Indonesia",
+    "Українська": "Українська",
+    "Polski": "Polski"
   },
   "pageOverrides": {
     "pricing/index.html": {

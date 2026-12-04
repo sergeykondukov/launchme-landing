@@ -380,7 +380,7 @@
     },
     "index.html": {
       "status": "translated",
-      "sourceHash": "4f4af3aad8d60bf30eac7119d93ce9614173cee8e449194f63e43c9da4dd9783",
+      "sourceHash": "659a3ffc62da9adf3e45a6c75b1553e1e0e08e151f982560d5c4fbcf8c060d0c",
       "units": {
         "text:00000": "LaunchMe — Anpassbarer App-Launcher für Mac",
         "attribute:00001": "LaunchMe ist die beste Launchpad-Alternative für Mac mit macOS 26 Tahoe. Vollbild-Launcher, Ordner, Hintergründe, Widgets und mehr.",
@@ -1031,7 +1031,7 @@
     },
     "dock/index.html": {
       "status": "translated",
-      "sourceHash": "2bdd3be55e3c359161f9c00747344f908bf92b7fc722d3f125ba7f78cbaa392e",
+      "sourceHash": "800560c20c61a44f6ef3d13dc2ead76b4ab79cd721782f31198b027f92e62941",
       "units": {
         "text:00000": "LaunchMe Dock — Persönlicher. Produktiver.",
         "attribute:00001": "Gestalte dein Mac Dock mit LaunchMe nach deinen Wünschen. Entdecke anpassbare Layouts, Widgets, Dock Spaces und ein eigenes Dock für jeden Monitor.",
@@ -1350,7 +1350,7 @@
     },
     "notch/index.html": {
       "status": "translated",
-      "sourceHash": "58e617263e219f1e559e3acdb18d1e3d48ee76ad1ca8e2ce0d0a2a66f585d300",
+      "sourceHash": "0e5dbf470a10142a32581207e5d9fc6f9076b556ea103016bbefe039451ecfc2",
       "units": {
         "text:00000": "LaunchMe Notch — Persönlicher. Produktiver.",
         "attribute:00001": "LaunchMe Notch und Dynamic Island für Mac: anpassbare Widgets, Benachrichtigungen, Musik mit synchronen Songtexten, Notch-Suche, schnelle Dateiaktionen und Live Activities.",

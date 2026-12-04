@@ -537,7 +537,7 @@
     },
     "dock/index.html": {
       "status": "translated",
-      "sourceHash": "2bdd3be55e3c359161f9c00747344f908bf92b7fc722d3f125ba7f78cbaa392e",
+      "sourceHash": "800560c20c61a44f6ef3d13dc2ead76b4ab79cd721782f31198b027f92e62941",
       "units": {
         "text:00000": "LaunchMe Dock — 更具个性，更高效率。",
         "attribute:00001": "用 LaunchMe 打造专属于你的 Mac Dock。探索自定义布局、小组件、Dock Spaces，以及每台显示器独立的 Dock。",
@@ -856,7 +856,7 @@
     },
     "notch/index.html": {
       "status": "translated",
-      "sourceHash": "58e617263e219f1e559e3acdb18d1e3d48ee76ad1ca8e2ce0d0a2a66f585d300",
+      "sourceHash": "0e5dbf470a10142a32581207e5d9fc6f9076b556ea103016bbefe039451ecfc2",
       "units": {
         "text:00000": "LaunchMe Notch — 更具个性，更高效率。",
         "attribute:00001": "适用于 Mac 的 LaunchMe Notch 和 Dynamic Island：可自定义的小组件、通知、同步歌词音乐、Notch 搜索、文件快捷操作及实时活动。",
@@ -2460,7 +2460,7 @@
     },
     "index.html": {
       "status": "translated",
-      "sourceHash": "4f4af3aad8d60bf30eac7119d93ce9614173cee8e449194f63e43c9da4dd9783",
+      "sourceHash": "659a3ffc62da9adf3e45a6c75b1553e1e0e08e151f982560d5c4fbcf8c060d0c",
       "units": {
         "text:00000": "LaunchMe — 可自定义的 Mac 应用启动器",
         "attribute:00001": "LaunchMe 是 macOS 26 Tahoe 上最好的 Launchpad 替代品。全屏启动器、文件夹、壁纸、小组件等，应有尽有。",

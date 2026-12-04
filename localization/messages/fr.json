@@ -4208,7 +4208,23 @@
     "Added the ability to rename apps.": "Ajout de la possibilité de renommer les apps.",
     "May 28, 2026": "28 mai 2026",
     "Small updates and improvements.": "Petites mises à jour et améliorations.",
-    "Small bug fixes and improvements.": "Petites corrections de bugs et améliorations."
+    "Small bug fixes and improvements.": "Petites corrections de bugs et améliorations.",
+    "Deutsch": "Deutsch",
+    "Español": "Español",
+    "Português": "Português",
+    "Português (PT)": "Português (PT)",
+    "Türkçe": "Türkçe",
+    "Français": "Français",
+    "한국어": "한국어",
+    "简体中文": "简体中文",
+    "日本語": "日本語",
+    "हिन्दी": "हिन्दी",
+    "Русский": "Русский",
+    "Italiano": "Italiano",
+    "Tiếng Việt": "Tiếng Việt",
+    "Bahasa Indonesia": "Bahasa Indonesia",
+    "Українська": "Українська",
+    "Polski": "Polski"
   },
   "pageOverrides": {
     "pricing/index.html": {
