@@ -8,3 +8,11 @@ node_modules/
 # Generated at build time from NEXT_PUBLIC_* (see package.json "build:account")
 js/account.bundle.js
 js/paddle-config.js
+
+# Isolated localization preview, never production output
+.localization-build/
+__pycache__/
+.localization-work/
+.localization-stage/
+.localization-publish/
+.localization-publish-test/

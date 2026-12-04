@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Build only fully reviewed page translations into an isolated preview directory."""
+import argparse
+import html
+import json
+import re
+from pathlib import Path
+from catalog import ROOT, ORIGIN, pages, page_digest
+from rendering import URLRenderer, runtime_assets
+from schema import encode_text
+from business import assert_business_unchanged
+from switcher import markup as switcher_markup, insert as insert_switcher
+from footer import translated_footer, footer_markup, replace_footer, FOOTER_RE
+
+STATUSES = {'missing', 'draft', 'translated', 'reviewed', 'published', 'outdated'}
+
+
+def validate_locales(locales):
+    codes, prefixes = set(), set()
+    for locale in locales:
+        code, prefix = locale['locale'], locale['prefix']
+        if not re.fullmatch(r'[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*', code):
+            raise ValueError(f'Invalid locale code: {code}')
+        if code in codes or prefix in prefixes:
+            raise ValueError('Duplicate locale or URL prefix')
+        if (code == 'en' and prefix != '') or (code != 'en' and not re.fullmatch(r'[a-z]{2,3}(?:-[a-z0-9]{2,8})*', prefix)):
+            raise ValueError(f'Unsafe locale prefix: {prefix}')
+        if locale['htmlLang'] != code or locale['hreflang'] != code or locale['dir'] not in ('ltr', 'rtl'):
+            raise ValueError(f'Inconsistent language metadata: {code}')
+        if any(c in locale['nativeName'] for c in '<>"'):
+            raise ValueError(f'Invalid native language name: {code}')
+        codes.add(code); prefixes.add(prefix)
+    if 'en' not in codes:
+        raise ValueError('English source locale is required')
+
+
+def placeholders(value):
+    return sorted(re.findall(r'\{\{[^}]+\}\}|\$\{[^}]+\}|(?<!\{)\{[A-Za-z_][\w.]*\}(?!\})|%(?:\([^)]+\))?[sdif]', value))
+
+# Production build only: a published page whose English source changed is skipped (English fallback,
+# no hreflang, no sitemap entry) instead of failing the whole deployment. Set by publish.py.
+SKIP_OUTDATED = False
+OUTDATED = []
+WAIVER_PREFIX = 'owner-waived'
+
+def review_passed(entry, check):
+    value = entry.get(check)
+    if value is True:
+        return True
+    # Owner may publish before a native/layout review; the waiver is explicit and auditable in the JSON.
+    return check in ('linguisticReview', 'layoutReview') and isinstance(value, str) and value.startswith(WAIVER_PREFIX)
+
+def load_inputs(include_translated=False):
+    locales = json.loads((ROOT / 'localization/locales.json').read_text())['locales']
+    validate_locales(locales)
+    sources = {rel: (route, source, parser) for rel, route, source, parser in pages()}
+    translations = {}
+    for locale in locales:
+        code = locale['locale']
+        if code == 'en':
+            continue
+        data = json.loads((ROOT / f'localization/{code}.json').read_text())
+        if data['locale'] != code:
+            raise ValueError(f'Locale mismatch: {code}')
+        for rel, entry in data['pages'].items():
+            if rel not in sources:
+                raise ValueError(f'Unknown page: {code}/{rel}')
+            if entry.get('status') not in STATUSES:
+                raise ValueError(f'Unknown translation status: {code}/{rel}')
+            if entry['status'] != 'published' and not (include_translated and entry['status'] in ('translated', 'reviewed')):
+                continue
+            route, source, parser = sources[rel]
+            if entry.get('sourceHash') != page_digest(source):
+                if SKIP_OUTDATED and entry['status'] == 'published':
+                    OUTDATED.append((code, rel))
+                    continue
+                raise ValueError(f'Outdated source: {code}/{rel}')
+            units = entry.get('units', {})
+            if units.keys() != parser.units.keys():
+                raise ValueError(f'Missing or extra translation keys: {code}/{rel}')
+            for key, value in units.items():
+                if not isinstance(value, str) or not value.strip() or '\ufffd' in value:
+                    raise ValueError(f'Empty or invalid translation: {code}/{rel}/{key}')
+                if placeholders(value) != placeholders(parser.units[key]):
+                    raise ValueError(f'Placeholder mismatch: {code}/{rel}/{key}')
+            # Static text extraction alone cannot certify client-generated text or JSON-LD.
+            # Require explicit review of each of these surfaces before SEO publication.
+            for check in ('linguisticReview', 'runtimeReview', 'structuredDataReview', 'businessDataReview', 'layoutReview'):
+                if entry['status'] == 'published' and not review_passed(entry, check):
+                    raise ValueError(f'Missing {check}: {code}/{rel}')
+            translations[(code, rel)] = entry
+    return locales, sources, translations
+
+def language_path(locale, route):
+    return '/' + locale['prefix'] + route if locale['prefix'] else route
+
+def build(out, include_translated=False):
+    out = out.resolve()
+    if out == ROOT.resolve() or out in ROOT.resolve().parents:
+        raise ValueError('Preview cannot overwrite the project or its parents')
+    locales, sources, translations = load_inputs(include_translated)
+    locale_map = {l['locale']: l for l in locales}
+    output = {}
+    footer_cache = {}
+    for rel, (route, source, parser) in sources.items():
+        available = [l for l in locales if l['locale'] == 'en' or (l['locale'], rel) in translations]
+        alternates = '\n'.join(f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{ORIGIN}{language_path(l, route)}">' for l in available)
+        alternates += f'\n<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route}">'
+        for locale in available:
+            code = locale['locale']
+            result = source
+            if code != 'en':
+                entry = translations[(code, rel)]
+                for key, (start, end, kind) in sorted(parser.spans.items(), key=lambda x: x[1][0], reverse=True):
+                    text = encode_text(entry['units'][key]) if kind == 'json' else html.escape(entry['units'][key], quote=kind == 'attribute')
+                    result = result[:start] + text + result[end:]
+                result = re.sub(r'<html\b[^>]*>', f'<html lang="{locale["htmlLang"]}" dir="{locale["dir"]}">', result, count=1)
+                localized_routes = {other_route: language_path(locale, other_route)
+                                    for other_rel, (other_route, _, _) in sources.items()
+                                    if (code, other_rel) in translations}
+                if FOOTER_RE.search(source):
+                    if code not in footer_cache:
+                        shared_messages=json.loads((ROOT / f'localization/messages/{code}.json').read_text())['messages']
+                        footer_cache[code]=translated_footer(footer_markup(),code,shared_messages)
+                    result=replace_footer(result,footer_cache[code])
+                result = URLRenderer(result, route, language_path(locale, route), localized_routes, code).render()
+                message_file = ROOT / f'localization/messages/{code}.json'
+                if message_file.exists():
+                    messages = json.loads(message_file.read_text())['messages']
+                    generated_runtime = runtime_assets(code, messages, paths={p.lstrip('/') for p in parser.scripts})
+                    for asset_path, content in generated_runtime.items():
+                        output[asset_path] = content
+                        original = '/' + asset_path.split('/', 2)[2]
+                        result = result.replace('src="' + original + '"', 'src="/' + asset_path + '"')
+            if code == 'en' and FOOTER_RE.search(source):
+                result=replace_footer(result,footer_markup())
+            if code != 'en':
+                result = re.sub(r'<meta\b[^>]*property=[\'"]og:locale(?::alternate)?[\'"][^>]*>\s*', '', result)
+                social_locale = locale.get('ogLocale', code.replace('-', '_'))
+                social_meta = f'<meta property="og:locale" content="{social_locale}">'
+                social_meta += ''.join(f'\n<meta property="og:locale:alternate" content="{l.get("ogLocale", l["locale"].replace("-", "_"))}">' for l in available if l != locale)
+                result = result.replace('</head>', social_meta + '\n</head>', 1)
+            if include_translated:
+                result = result.replace('</head>', '<meta name="robots" content="noindex, nofollow">\n</head>', 1)
+            switcher = switcher_markup(locales, locale, {l['locale'] for l in available}, route)
+            result = insert_switcher(result, switcher)
+            result = result.replace('</head>', ('' if include_translated else alternates) + '\n<link rel="stylesheet" href="/css/site-languages.css">\n<script src="/js/site-languages.js" defer></script>\n</head>', 1)
+            assert_business_unchanged(source, result, route)
+            path = (locale['prefix'] + '/' if locale['prefix'] else '') + rel
+            output[path] = result
+    out.mkdir(parents=True, exist_ok=True)
+    # Only remove files created by our previous build.
+    manifest = out / 'manifest.json'
+    if manifest.exists():
+        for rel in json.loads(manifest.read_text())['files']:
+            file = (out / rel).resolve()
+            if out.resolve() not in file.parents:
+                raise ValueError('Unsafe manifest path')
+            file.unlink(missing_ok=True)
+    for rel, source in output.items():
+        target = out / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(source)
+    urls = [ORIGIN + route for route, _, _ in sources.values()]
+    urls += [ORIGIN + language_path(locale_map[code], sources[rel][0]) for (code, rel), entry in translations.items() if entry['status'] == 'published']
+    if include_translated:
+        urls = []  # Preview is never an indexable publication.
+    sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join('<url><loc>' + html.escape(url) + '</loc></url>' for url in sorted(set(urls))) + '\n</urlset>\n'
+    (out / 'sitemap.xml').write_text(sitemap)
+    manifest.write_text(json.dumps({'files': sorted(output), 'translatedPages': len(translations), 'previewOnly': include_translated}, indent=2) + '\n')
+    print(f'Preview: {sum(path.endswith(".html") for path in output)} pages; {len(translations)} selected translations. Production untouched.')
+
+if __name__ == '__main__':
+    args = argparse.ArgumentParser()
+    args.add_argument('--validate', action='store_true')
+    args.add_argument('--include-translated', action='store_true', help='Preview complete unreviewed translations with noindex; never production')
+    args.add_argument('--output', type=Path, default=ROOT / '.localization-build')
+    options = args.parse_args()
+    if options.validate:
+        locales, sources, translations = load_inputs(options.include_translated)
+        print(f'Valid: {len(locales)} locales, {len(sources)} source pages, {len(translations)} selected complete translations.')
+    else:
+        build(options.output, options.include_translated)
