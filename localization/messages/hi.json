@@ -4247,7 +4247,15 @@
     "Translated the website Help page and all other website pages into all supported languages.": "वेबसाइट के सहायता पेज और अन्य सभी पेजों का सभी समर्थित भाषाओं में अनुवाद किया गया।",
     "Improved drag-and-drop reliability in Notch Pocket.": "Notch Pocket में ड्रैग-एंड-ड्रॉप की विश्वसनीयता बेहतर की गई।",
     "Fixed lyrics disappearing in Half Cover mode during player transitions.": "प्लेयर ट्रांज़िशन के दौरान Half Cover मोड में गीत के बोल गायब होने की समस्या ठीक की गई।",
-    "LaunchMe 3.04.0": "LaunchMe 3.04.0"
+    "LaunchMe 3.04.0": "LaunchMe 3.04.0",
+    "Featured on launch directories": "लॉन्च डायरेक्टरी में शामिल",
+    "Previous badges": "पिछले बैज",
+    "Launch directory badges": "लॉन्च डायरेक्टरी के बैज",
+    "Next badges": "अगले बैज",
+    "Featured on TinyShelf": "Featured on TinyShelf",
+    "LaunchME on Indie.Deals": "LaunchME on Indie.Deals",
+    "LaunchME on": "LaunchME on",
+    "Indie.Deals": "Indie.Deals"
   },
   "pageOverrides": {
     "pricing/index.html": {

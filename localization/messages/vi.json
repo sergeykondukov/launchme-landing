@@ -4248,7 +4248,15 @@
     "Translated the website Help page and all other website pages into all supported languages.": "Trang Trợ giúp và tất cả các trang khác của website đã được dịch sang mọi ngôn ngữ được hỗ trợ.",
     "Improved drag-and-drop reliability in Notch Pocket.": "Cải thiện độ tin cậy của thao tác kéo và thả trong Notch Pocket.",
     "Fixed lyrics disappearing in Half Cover mode during player transitions.": "Sửa lỗi lời bài hát biến mất ở chế độ Half Cover trong quá trình chuyển đổi của trình phát.",
-    "LaunchMe 3.04.0": "LaunchMe 3.04.0"
+    "LaunchMe 3.04.0": "LaunchMe 3.04.0",
+    "Featured on launch directories": "Được giới thiệu trên các danh bạ ra mắt",
+    "Previous badges": "Huy hiệu trước",
+    "Launch directory badges": "Huy hiệu danh bạ ra mắt",
+    "Next badges": "Huy hiệu tiếp theo",
+    "Featured on TinyShelf": "Featured on TinyShelf",
+    "LaunchME on Indie.Deals": "LaunchME on Indie.Deals",
+    "LaunchME on": "LaunchME on",
+    "Indie.Deals": "Indie.Deals"
   },
   "pageOverrides": {
     "pricing/index.html": {

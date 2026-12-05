@@ -4247,7 +4247,15 @@
     "Translated the website Help page and all other website pages into all supported languages.": "웹사이트 도움말 페이지와 다른 모든 페이지를 지원되는 모든 언어로 번역했습니다.",
     "Improved drag-and-drop reliability in Notch Pocket.": "Notch Pocket의 드래그 앤 드롭 안정성을 개선했습니다.",
     "Fixed lyrics disappearing in Half Cover mode during player transitions.": "플레이어 전환 중 Half Cover 모드에서 가사가 사라지는 문제를 수정했습니다.",
-    "LaunchMe 3.04.0": "LaunchMe 3.04.0"
+    "LaunchMe 3.04.0": "LaunchMe 3.04.0",
+    "Featured on launch directories": "출시 디렉터리에 소개됨",
+    "Previous badges": "이전 배지",
+    "Launch directory badges": "출시 디렉터리 배지",
+    "Next badges": "다음 배지",
+    "Featured on TinyShelf": "Featured on TinyShelf",
+    "LaunchME on Indie.Deals": "LaunchME on Indie.Deals",
+    "LaunchME on": "LaunchME on",
+    "Indie.Deals": "Indie.Deals"
   },
   "pageOverrides": {
     "pricing/index.html": {

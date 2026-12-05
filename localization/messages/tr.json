@@ -4249,7 +4249,15 @@
     "Translated the website Help page and all other website pages into all supported languages.": "Web sitesinin Yardım sayfası ve diğer tüm sayfaları desteklenen tüm dillere çevrildi.",
     "Improved drag-and-drop reliability in Notch Pocket.": "Notch Pocket’ta sürükleyip bırakma işleminin güvenilirliği artırıldı.",
     "Fixed lyrics disappearing in Half Cover mode during player transitions.": "Oynatıcı geçişleri sırasında Half Cover modunda şarkı sözlerinin kaybolması düzeltildi.",
-    "LaunchMe 3.04.0": "LaunchMe 3.04.0"
+    "LaunchMe 3.04.0": "LaunchMe 3.04.0",
+    "Featured on launch directories": "Lansman dizinlerinde öne çıkanlar",
+    "Previous badges": "Önceki rozetler",
+    "Launch directory badges": "Lansman dizini rozetleri",
+    "Next badges": "Sonraki rozetler",
+    "Featured on TinyShelf": "Featured on TinyShelf",
+    "LaunchME on Indie.Deals": "LaunchME on Indie.Deals",
+    "LaunchME on": "LaunchME on",
+    "Indie.Deals": "Indie.Deals"
   },
   "pageOverrides": {
     "pricing/index.html": {

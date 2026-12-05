@@ -1238,6 +1238,39 @@
                 </div>
             </div>
         </section>
+        <!-- Add future directory badges as another list item. -->
+        <section class="launch-badges" aria-label="Featured on launch directories" aria-roledescription="carousel">
+            <div class="container launch-badges__carousel">
+                <button class="launch-badges__arrow launch-badges__arrow--previous" type="button" aria-label="Previous badges" aria-controls="launch-badges-list" hidden>&#8592;</button>
+                <ul class="launch-badges__list" id="launch-badges-list" tabindex="0" aria-label="Launch directory badges">
+                    <li>
+                        <a class="launch-badges__badge" href="https://www.tinyshelf.co/?ref=launchmeapp.com" title="Featured on TinyShelf" target="_blank" rel="noopener noreferrer">
+                            <img src="https://www.tinyshelf.co/badge/tinyshelf-badge-light-5ca4026a.svg" alt="Featured on TinyShelf" width="216" height="64" loading="lazy">
+                        </a>
+                    </li>
+                    <li>
+                        <a class="launch-badges__badge launch-badges__badge--indie" href="https://indie.deals/p/vd77xdp8fw" target="_blank" rel="noopener noreferrer" aria-label="LaunchME on Indie.Deals">
+                            <svg width="192" height="64" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LaunchME on Indie.Deals">
+                                <title>LaunchME on Indie.Deals</title>
+                                <defs>
+                                    <linearGradient id="launch-badge-indie-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#ffffff" />
+                                        <stop offset="100%" stop-color="#e6f0fc" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="120" height="40" rx="10" fill="url(#launch-badge-indie-gradient)" />
+                                <rect x="0.75" y="0.75" width="118.5" height="38.5" rx="9.25" fill="none" stroke="#0070f3" stroke-width="1.5" stroke-opacity="0.3" />
+                                <image href="https://indie.deals/logo_badge.png" x="9.6" y="8" width="24" height="24" preserveAspectRatio="xMidYMid meet" />
+                                <text x="80.4" y="15.2" text-anchor="middle" dominant-baseline="middle" font-family="system-ui, -apple-system, sans-serif" font-size="7.2" fill="#4b5563" letter-spacing="0.01em">LaunchME on</text>
+                                <text x="80.4" y="26" text-anchor="middle" dominant-baseline="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.8" font-weight="bold" fill="#0070f3" letter-spacing="0.01em">Indie.Deals</text>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+                <button class="launch-badges__arrow launch-badges__arrow--next" type="button" aria-label="Next badges" aria-controls="launch-badges-list" hidden>&#8594;</button>
+            </div>
+        </section>
+        <script src="/js/launch-badges.js" defer></script>
     </main>
 
     <!-- Footer: brand + two link columns over an interactive mountains backdrop

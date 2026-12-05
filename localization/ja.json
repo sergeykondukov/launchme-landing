@@ -1187,7 +1187,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "1e6aaa9c4a6b00f3092e1b02c8b3feb24de5e164820b6b5d71a013046397b3cb",
+      "sourceHash": "585e978140e54ef16258f1629bc8009316bbf435a71d9ea136ba24d11c05a193",
       "units": {
         "text:00000": "LaunchMe — Mac用のカスタマイズできるアプリランチャー",
         "attribute:00001": "LaunchMeは、macOS 26 Tahoeに最適なMac用Launchpad代替アプリ。フルスクリーンランチャー、フォルダ、壁紙、ウィジェットなどを搭載。",
@@ -1671,7 +1671,18 @@
         "text:00479": "LaunchMeをダウンロード",
         "text:00480": "アプリの起動をもっとスマートに",
         "text:00481": "\n                            macOS用をダウンロード\n                        ",
-        "attribute:00482": "LaunchMeのアプリアイコン"
+        "attribute:00482": "LaunchMeのアプリアイコン",
+        "attribute:00483": "ローンチディレクトリに掲載",
+        "attribute:00484": "前のバッジ",
+        "attribute:00485": "ローンチディレクトリのバッジ",
+        "attribute:00486": "Featured on TinyShelf",
+        "attribute:00487": "Featured on TinyShelf",
+        "attribute:00488": "LaunchME on Indie.Deals",
+        "attribute:00489": "LaunchME on Indie.Deals",
+        "text:00490": "LaunchME on Indie.Deals",
+        "text:00491": "LaunchME on",
+        "text:00492": "Indie.Deals",
+        "attribute:00493": "次のバッジ"
       },
       "linguisticReview": "owner-waived-2026-12-04: published before native review; verify and replace with true",
       "runtimeReview": true,

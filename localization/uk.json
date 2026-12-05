@@ -1187,7 +1187,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "1e6aaa9c4a6b00f3092e1b02c8b3feb24de5e164820b6b5d71a013046397b3cb",
+      "sourceHash": "585e978140e54ef16258f1629bc8009316bbf435a71d9ea136ba24d11c05a193",
       "units": {
         "text:00000": "LaunchMe — налаштовуваний лаунчер застосунків для Mac",
         "attribute:00001": "LaunchMe — найкраща альтернатива Launchpad для Mac на macOS 26 Tahoe. Повноекранний лаунчер, папки, шпалери, віджети та багато іншого.",
@@ -1671,7 +1671,18 @@
         "text:00479": "Завантажити LaunchMe",
         "text:00480": "і запускайте застосунки як професіонал",
         "text:00481": "\n                            Завантажити для macOS\n                        ",
-        "attribute:00482": "Іконка застосунку LaunchMe"
+        "attribute:00482": "Іконка застосунку LaunchMe",
+        "attribute:00483": "Ми в каталогах запусків",
+        "attribute:00484": "Попередні бейджі",
+        "attribute:00485": "Бейджі каталогів запусків",
+        "attribute:00486": "Featured on TinyShelf",
+        "attribute:00487": "Featured on TinyShelf",
+        "attribute:00488": "LaunchME on Indie.Deals",
+        "attribute:00489": "LaunchME on Indie.Deals",
+        "text:00490": "LaunchME on Indie.Deals",
+        "text:00491": "LaunchME on",
+        "text:00492": "Indie.Deals",
+        "attribute:00493": "Наступні бейджі"
       },
       "linguisticReview": "owner-waived-2026-12-04: published before native review; verify and replace with true",
       "runtimeReview": true,

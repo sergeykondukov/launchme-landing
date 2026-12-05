@@ -2466,7 +2466,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "1e6aaa9c4a6b00f3092e1b02c8b3feb24de5e164820b6b5d71a013046397b3cb",
+      "sourceHash": "585e978140e54ef16258f1629bc8009316bbf435a71d9ea136ba24d11c05a193",
       "units": {
         "text:00000": "LaunchMe — 可自定义的 Mac 应用启动器",
         "attribute:00001": "LaunchMe 是 macOS 26 Tahoe 上最好的 Launchpad 替代品。全屏启动器、文件夹、壁纸、小组件等，应有尽有。",
@@ -2950,7 +2950,18 @@
         "text:00479": "下载 LaunchMe",
         "text:00480": "像专业人士一样启动应用",
         "text:00481": "\n                            下载 macOS 版\n                        ",
-        "attribute:00482": "LaunchMe 应用图标"
+        "attribute:00482": "LaunchMe 应用图标",
+        "attribute:00483": "已收录于产品发布目录",
+        "attribute:00484": "上一个徽章",
+        "attribute:00485": "产品发布目录徽章",
+        "attribute:00486": "Featured on TinyShelf",
+        "attribute:00487": "Featured on TinyShelf",
+        "attribute:00488": "LaunchME on Indie.Deals",
+        "attribute:00489": "LaunchME on Indie.Deals",
+        "text:00490": "LaunchME on Indie.Deals",
+        "text:00491": "LaunchME on",
+        "text:00492": "Indie.Deals",
+        "attribute:00493": "下一个徽章"
       },
       "linguisticReview": "owner-waived-2026-12-04: published before native review; verify and replace with true",
       "runtimeReview": true,

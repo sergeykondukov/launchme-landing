@@ -4247,7 +4247,15 @@
     "Translated the website Help page and all other website pages into all supported languages.": "Isinalin ang Help page at lahat ng iba pang pahina ng website sa lahat ng sinusuportahang wika.",
     "Improved drag-and-drop reliability in Notch Pocket.": "Pinahusay ang pagiging maaasahan ng drag-and-drop sa Notch Pocket.",
     "Fixed lyrics disappearing in Half Cover mode during player transitions.": "Inayos ang pagkawala ng lyrics sa Half Cover mode habang nagta-transition ang player.",
-    "LaunchMe 3.04.0": "LaunchMe 3.04.0"
+    "LaunchMe 3.04.0": "LaunchMe 3.04.0",
+    "Featured on launch directories": "Tampok sa mga direktoryo ng paglulunsad",
+    "Previous badges": "Mga nakaraang badge",
+    "Launch directory badges": "Mga badge ng direktoryo ng paglulunsad",
+    "Next badges": "Mga susunod na badge",
+    "Featured on TinyShelf": "Featured on TinyShelf",
+    "LaunchME on Indie.Deals": "LaunchME on Indie.Deals",
+    "LaunchME on": "LaunchME on",
+    "Indie.Deals": "Indie.Deals"
   },
   "pageOverrides": {
     "pricing/index.html": {

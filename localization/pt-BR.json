@@ -1187,7 +1187,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "1e6aaa9c4a6b00f3092e1b02c8b3feb24de5e164820b6b5d71a013046397b3cb",
+      "sourceHash": "585e978140e54ef16258f1629bc8009316bbf435a71d9ea136ba24d11c05a193",
       "units": {
         "text:00000": "LaunchMe — Lançador de apps personalizável para Mac",
         "attribute:00001": "O LaunchMe é a melhor alternativa ao Launchpad para Mac no macOS 26 Tahoe. Lançador em tela cheia, pastas, papéis de parede, widgets e muito mais.",
@@ -1671,7 +1671,18 @@
         "text:00479": "Baixar LaunchMe",
         "text:00480": "e abra apps como um profissional",
         "text:00481": "\n                            Baixar para macOS\n                        ",
-        "attribute:00482": "Ícone do app LaunchMe"
+        "attribute:00482": "Ícone do app LaunchMe",
+        "attribute:00483": "Destaque em diretórios de lançamentos",
+        "attribute:00484": "Selos anteriores",
+        "attribute:00485": "Selos de diretórios de lançamentos",
+        "attribute:00486": "Featured on TinyShelf",
+        "attribute:00487": "Featured on TinyShelf",
+        "attribute:00488": "LaunchME on Indie.Deals",
+        "attribute:00489": "LaunchME on Indie.Deals",
+        "text:00490": "LaunchME on Indie.Deals",
+        "text:00491": "LaunchME on",
+        "text:00492": "Indie.Deals",
+        "attribute:00493": "Próximos selos"
       },
       "linguisticReview": "owner-waived-2026-12-04: published before native review; verify and replace with true",
       "runtimeReview": true,
