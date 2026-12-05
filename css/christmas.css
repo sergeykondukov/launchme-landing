@@ -1,0 +1,82 @@
+/* Seasonal homepage hero; all decoration is local and needs no image downloads. */
+.xmas {
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: calc(100svh - var(--lp-header-h, 56px));
+  display: grid; place-items: center; padding: 100px 24px 105px;
+  background: #030d20; color: #f6f1e7; text-align: center;
+}
+.xmas__atmosphere { position: absolute; inset: 0; z-index: -3; background: radial-gradient(ellipse at 50% 44%, #19365b85, transparent 54%), radial-gradient(ellipse at 9% 90%, #18506c45, transparent 50%), radial-gradient(ellipse at 92% 12%, #284f7538, transparent 42%), linear-gradient(140deg,#020919,#0b1b33 56%,#030c1a); }
+.xmas__snow { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; }
+.xmas__orbit { position: absolute; width: 110%; height: 58%; top: 23%; left: -5%; border: 1px solid #d8c79d20; border-radius: 50%; z-index: -2; pointer-events: none; transform: rotate(-24deg); }
+.xmas__orbit--two { width: 82%; height: 115%; left: 9%; top: -8%; transform: rotate(34deg); border-color: #adc8e210; }
+.xmas__orbit--one::after { content: '✦'; color: #e5d5ab; font-size: 25px; position: absolute; top: 12%; right: 15%; text-shadow: 0 0 25px #e7d5a5; }
+.xmas__edition { position: absolute; top: 30px; left: 40px; right: 40px; display: flex; justify-content: space-between; font-size: 10px; letter-spacing: .22em; color: #a4b5cb; }
+.xmas__edition span:last-child { font-family: Georgia, serif; font-style: italic; font-size: 14px; letter-spacing: .03em; }
+.xmas__content { position: relative; width: min(100%, 1100px); }
+.xmas__eyebrow { display: flex; justify-content: center; align-items: center; gap: 16px; margin: 0 0 25px; color: #ccbb96; font-size: 9px; letter-spacing: .32em; }
+.xmas__eyebrow span { width: 35px; height: 1px; background: linear-gradient(90deg,transparent,#ccbb9680); }
+.xmas__eyebrow span:last-child { transform: rotate(180deg); }
+.xmas__title { position: relative; display: inline-block; margin: 0; font-family: 'Bodoni MT', Didot, 'Times New Roman', serif; font-size: clamp(72px, 10.6vw, 164px); font-weight: 400; line-height: 1.04; letter-spacing: -.065em; text-shadow: 0 4px 55px #a7c7ec16; }
+.xmas__title em { font-weight: 400; color: #e6d3ae; }
+.xmas__star { position: absolute; top: -20px; right: -37px; font-size: 50px; color: #e6d3ae; }
+.xmas__dates { margin: 24px 0 16px; color: #b4c1d2; font-size: 12px; letter-spacing: .25em; }
+.xmas__offer { margin: 0; font-size: clamp(68px, 7.2vw, 100px); font-weight: 200; letter-spacing: -.065em; line-height: 1.2; }
+.xmas__offer > span { font-size: .53em; vertical-align: 18%; margin-left: 4px; }
+.xmas__offer em { font-family: Georgia, serif; font-size: .55em; font-weight: 400; margin-left: 8px; color: #e6d3ae; }
+.xmas__note { margin: 14px 0 30px; font-size: 13px; color: #a8b8cd; font-weight: 300; }
+.xmas__code { display: inline-flex; align-items: center; gap: 24px; padding: 18px 22px; border: 1px solid #dfd3b544; border-radius: 10px; color: #f3e7cf; background: linear-gradient(120deg,#c8d8f00e,#c8d8f003); box-shadow: inset 0 1px #ffffff0a,0 10px 50px #0002; backdrop-filter: blur(12px); cursor: pointer; transition: border-color .25s, transform .25s, background .25s; }
+.xmas__code:hover { transform: translateY(-3px); border-color: #dfd3b5aa; background-color: #c8d8f010; }
+.xmas__code:focus-visible,.xmas a:focus-visible { outline: 2px solid #e6d3ae; outline-offset: 6px; }
+.xmas__code-label { color: #9eabc0; font-size: 9px; letter-spacing: .18em; }
+.xmas__code-value { font-size: 20px; letter-spacing: .16em; font-weight: 500; }
+.xmas__copy-icon { display: flex; padding-left: 20px; border-left: 1px solid #dfd3b52e; }
+.xmas__copy-icon svg { width: 18px; height: 18px; }
+.xmas__code.is-copied { border-color: #b8d6cb; }
+.xmas__status { display: block; min-height: 18px; margin-top: 12px; font-size: 10px; color: #8c9bb2; letter-spacing: .04em; }
+.xmas__shop { display: inline-flex; gap: 18px; align-items: center; justify-content: center; margin-top: 26px; padding: 12px 24px; border: 1px solid #e6d3ae; border-radius: 999px; background: #e6d3ae; color: #07162c; font-size: 13px; font-weight: 500; transition: background .2s, transform .2s; }
+.xmas__shop span { transition: transform .2s; }
+.xmas__shop:hover { background: #f3e7cf; color: #07162c; transform: translateY(-2px); }
+.xmas__shop:hover span { transform: translateY(2px); }
+.xmas__footer { position: absolute; bottom: 27px; left: 40px; right: 40px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; color: #7f91ac; font-size: 8px; letter-spacing: .16em; }
+.xmas__footer > span:first-child { justify-self: start; text-align: left; }
+.xmas__footer > span:last-child { justify-self: end; text-align: right; }
+.xmas__footer a { color: #b5c1d3; font-size: 10px; letter-spacing: .06em; }
+.xmas__footer a span { display: inline-block; margin-left: 15px; }
+#discover-launchme { scroll-margin-top: var(--lp-header-h, 56px); }
+@media(min-width: 768px) and (min-height: 900px) { .xmas__eyebrow { margin-bottom: 40px; } .xmas__note { margin-bottom: 38px; } }
+@media(max-width: 700px) {
+  .xmas { padding: 100px 22px 95px; }
+  .xmas__title { font-size: clamp(65px,15vw,105px); line-height: .98; }
+  .xmas__title em { display: block; }
+  .xmas__star { right: -20px; top: -14px; font-size: 36px; }
+  .xmas__edition { left: 22px; right: 22px; top: 23px; }
+  .xmas__eyebrow { font-size: 8px; letter-spacing: .2em; gap: 10px; }
+  .xmas__eyebrow span { width: 20px; }
+  .xmas__footer { left: 22px; right: 22px; bottom: 24px; grid-template-columns: 1fr; }
+  .xmas__footer > span { display: none; }
+  .xmas__orbit--one { width: 190%; left: -45%; }
+}
+@media(prefers-reduced-motion: reduce) { .xmas *, .xmas *::after { transition: none !important; } }
+
+/* One switch in index.html: remove body[data-season="christmas"] after the season.
+   The regular header styles remain untouched in style.css. */
+body:not([data-season="christmas"]) .xmas { display: none; }
+body[data-season="christmas"] .lp-header {
+  background: #07162c;
+  border-bottom-color: #d8c79d20;
+  --text: #f6f1e7;
+  --muted: #b4c1d2;
+}
+body[data-season="christmas"] .lp-header__inner { position: relative; z-index: 1; }
+body[data-season="christmas"] .lp-logo img { content: url('/images/logoicontext-white.png'); }
+body[data-season="christmas"] .lp-nav .lp-btn { background: #e6d3ae; color: #07162c; }
+body[data-season="christmas"] .lp-nav a:focus-visible,
+body[data-season="christmas"] .lp-logo:focus-visible,
+body[data-season="christmas"] .lp-nav-toggle:focus-visible { outline: 2px solid #e6d3ae; outline-offset: 4px; }
+.xmas-header-snow { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+body:not([data-season="christmas"]) .xmas-header-snow { display: none; }
+@media (max-width: 767px) {
+  body[data-season="christmas"] .lp-nav { background: #0b1b33; border-color: #d8c79d30; }
+  body[data-season="christmas"] .lp-header.is-menu-open .lp-nav-toggle { background: #ffffff0d; }
+  body[data-season="christmas"] .lp-nav .lp-nav__link:hover { background: #ffffff0d; color: #f6f1e7; }
+}

@@ -35,6 +35,8 @@
     <link rel="preload" href="/css/style.css" as="style">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="stylesheet" href="/css/dock.css">
+    <link rel="stylesheet" href="/css/christmas.css">
+    <script src="/js/christmas.js" defer></script>
     <script src="/js/dock.js" defer></script>
 
     <!--
@@ -235,7 +237,8 @@
 <link rel="stylesheet" href="/css/cookie-consent.css">
 <script src="/js/cookie-consent.js" defer data-ahrefs-key="O17VnQarOtoetB1zFsPYYQ"></script>
 </head>
-<body class="home-page">
+<!-- Seasonal switch: remove data-season="christmas" to restore the regular header and hide the sale hero. -->
+<body class="home-page" data-season="christmas">
     <!--
       Header / Top Navigation
       Contains logo and lightweight nav. Anchor links provide smooth scroll (handled in JS).
@@ -267,7 +270,28 @@
 
     <!-- Hero Section -->
     <main id="top">
-        <section class="hero">
+        <section class="xmas" aria-labelledby="xmas-title">
+            <div class="xmas__atmosphere" aria-hidden="true"></div>
+            <div class="xmas__orbit xmas__orbit--one" aria-hidden="true"></div>
+            <div class="xmas__orbit xmas__orbit--two" aria-hidden="true"></div>
+            <canvas class="xmas__snow" aria-hidden="true"></canvas>
+            <div class="xmas__edition" aria-hidden="true"><span>LAUNCHME</span><span>A little holiday magic</span></div>
+            <div class="xmas__content">
+                <p class="xmas__eyebrow"><span></span> THE SEASON OF A LITTLE MORE <span></span></p>
+                <h2 class="xmas__title" id="xmas-title">Christmas <em>Sale</em><span class="xmas__star" aria-hidden="true">✧</span></h2>
+                <p class="xmas__dates">5–31 December</p>
+                <p class="xmas__offer">40<span>%</span> <em>Off</em></p>
+                <p class="xmas__note">A little gift. A whole new Mac experience.</p>
+                <button class="xmas__code" type="button" aria-label="Copy discount code XMAS40">
+                    <span class="xmas__code-label">CODE</span><span class="xmas__code-value">XMAS40</span>
+                    <span class="xmas__copy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></svg></span>
+                </button>
+                <span class="xmas__status" role="status" aria-live="polite">Click to copy · Use the code on checkout</span>
+                <a class="xmas__shop" href="/updates/LaunchMeDirect-3.04.0.dmg" data-ga="direct-dmg" data-ga-area="christmas">Download for Mac <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="xmas__footer"><span>MADE FOR YOUR MAC. GIFTED WITH LOVE.</span><a href="#discover-launchme">Discover LaunchMe <span aria-hidden="true">↓</span></a><span>LET IT SNOW <span aria-hidden="true">✳</span></span></div>
+        </section>
+        <section class="hero" id="discover-launchme">
             <div class="container hero-inner">
                 <p class="hero-eyebrow">
                     <svg class="apple-glyph" viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
