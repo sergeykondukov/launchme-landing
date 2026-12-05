@@ -2380,6 +2380,26 @@ body:has(> .lp-header) {
 /* ---- Hero in dock.cool style ---- */
 /* Fixed header offset is handled by body:has(> .lp-header) padding-top. */
 .hero { padding: 64px 0 64px; }
+.hero-downloads {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  color: var(--text);
+}
+.hero-downloads__laurel { width: 36px; height: 72px; flex-shrink: 0; }
+.hero-downloads__laurel--right { transform: scaleX(-1); }
+.hero-downloads__text { display: grid; gap: 4px; margin: 0; text-align: center; }
+.hero-downloads__count { font-size: 40px; font-weight: 500; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; }
+.hero-downloads__label { font-size: 18px; font-weight: 600; line-height: 1.2; }
+@media (max-width: 767px) {
+  .hero-downloads { gap: 8px; margin-bottom: 16px; }
+  .hero-downloads__laurel { width: 30px; height: 60px; }
+  .hero-downloads__count { font-size: 34px; }
+  .hero-downloads__label { font-size: 15px; }
+}
+
 .hero-eyebrow {
   display: inline-flex;
   align-items: center;
