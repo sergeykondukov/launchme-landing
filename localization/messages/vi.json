@@ -4266,6 +4266,72 @@
         "source": "Support",
         "translation": "Hỗ trợ"
       }
+    },
+    "index.html": {
+      "text:00050": {
+        "source": "LAUNCHME",
+        "translation": "LAUNCHME"
+      },
+      "text:00051": {
+        "source": "A little holiday magic",
+        "translation": "A little holiday magic"
+      },
+      "text:00052": {
+        "source": "THE SEASON OF A LITTLE MORE",
+        "translation": "THE SEASON OF A LITTLE MORE"
+      },
+      "text:00053": {
+        "source": "Christmas",
+        "translation": "Christmas"
+      },
+      "text:00054": {
+        "source": "Sale",
+        "translation": "Sale"
+      },
+      "text:00055": {
+        "source": "5–31 December",
+        "translation": "5–31 December"
+      },
+      "text:00056": {
+        "source": "Off",
+        "translation": "Off"
+      },
+      "text:00057": {
+        "source": "A little gift. A whole new Mac experience.",
+        "translation": "A little gift. A whole new Mac experience."
+      },
+      "attribute:00058": {
+        "source": "Copy discount code XMAS40",
+        "translation": "Copy discount code XMAS40"
+      },
+      "text:00059": {
+        "source": "CODE",
+        "translation": "CODE"
+      },
+      "text:00060": {
+        "source": "XMAS40",
+        "translation": "XMAS40"
+      },
+      "text:00061": {
+        "source": "Click to copy · Use the code on checkout",
+        "translation": "Click to copy · Use the code on checkout"
+      },
+      "text:00062": {
+        "source": "Download for Mac",
+        "translation": "Download for Mac"
+      },
+      "text:00063": {
+        "source": "MADE FOR YOUR MAC. GIFTED WITH LOVE.",
+        "translation": "MADE FOR YOUR MAC. GIFTED WITH LOVE."
+      },
+      "text:00064": {
+        "source": "Discover LaunchMe",
+        "translation": "Discover LaunchMe"
+      },
+      "text:00065": {
+        "source": "LET IT SNOW",
+        "translation": "LET IT SNOW"
+      }
     }
   }
 }
