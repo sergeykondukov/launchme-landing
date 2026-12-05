@@ -88,7 +88,7 @@
   "help/direct/notch/troubleshooting/index.html": "b42ef830dbfd7be95ef271a46e854bf41e80d770ed8e8e9fab9fe4574b8fd7b4",
   "help/direct/notch/widgets-and-shortcuts/index.html": "8822aa737f4b7f89937568b748ed04f66fc5014e865250f3e05b139d55b76dd0",
   "help/index.html": "e6970cc7c06089e0fb9737535a1f4032bcfa3fa48854d69ca234e7ba012d4867",
-  "index.html": "1e6aaa9c4a6b00f3092e1b02c8b3feb24de5e164820b6b5d71a013046397b3cb",
+  "index.html": "585e978140e54ef16258f1629bc8009316bbf435a71d9ea136ba24d11c05a193",
   "js/changelog-slider.js": "dd0968f6b89d6348d407959370fc0b8568b04ec5274c37a245ca09ab75bb25c0",
   "js/comparison-table.js": "587450ccee287852b07a3cfb410187d8918917599091bfc95589c95e35fbe163",
   "js/cookie-consent.js": "e9fd417426b44267f4f68029954f372eff21768a56ec71f7c2d590d2aac5f8eb",
@@ -132,5 +132,6 @@
   "support.html": "8625de3cf0b7e79120d9301d5e0ecf00949fac779d988dad4d7d045cdefa674b",
   "support/index.html": "e7f69e9378bc61439c0c346787bce846797f24d5a7c318d97681806535866a09",
   "terms.html": "85e5cf407bb0c0847d6e9d20b2de8bab3749717ef01366b11c9a987eceb315ad",
-  "terms/index.html": "a1d3ea7680575e9e89b86ae1a6136c26dfac60d9ad95f88c6bcdf57fa7033645"
+  "terms/index.html": "a1d3ea7680575e9e89b86ae1a6136c26dfac60d9ad95f88c6bcdf57fa7033645",
+  "js/launch-badges.js": "40aee34a0950710900d8992db4522f40da6a01e4b405376dcd1b17400689f436"
 }
