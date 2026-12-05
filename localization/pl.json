@@ -1187,7 +1187,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "585e978140e54ef16258f1629bc8009316bbf435a71d9ea136ba24d11c05a193",
+      "sourceHash": "84e1ee5488f41ccd8636a2c01ed129376140a92169371c206b9f1cd34f40c07e",
       "units": {
         "text:00000": "LaunchMe — konfigurowalny launcher aplikacji na Maca",
         "attribute:00001": "LaunchMe to najlepsza alternatywa dla Launchpada na Macu z macOS 26 Tahoe. Pełnoekranowy launcher, foldery, tapety, widżety i wiele więcej.",
@@ -1682,7 +1682,8 @@
         "text:00490": "LaunchME on Indie.Deals",
         "text:00491": "LaunchME on",
         "text:00492": "Indie.Deals",
-        "attribute:00493": "Następne odznaki"
+        "attribute:00493": "LaunchMe - Featured on Startup Fame",
+        "attribute:00494": "Następne odznaki"
       },
       "linguisticReview": "owner-waived-2026-12-04: published before native review; verify and replace with true",
       "runtimeReview": true,
