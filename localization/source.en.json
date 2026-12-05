@@ -45,7 +45,7 @@
   "pages": {
     "index.html": {
       "route": "/",
-      "sourceHash": "585e978140e54ef16258f1629bc8009316bbf435a71d9ea136ba24d11c05a193",
+      "sourceHash": "84e1ee5488f41ccd8636a2c01ed129376140a92169371c206b9f1cd34f40c07e",
       "units": {
         "text:00000": "LaunchMe — Customizable App Launcher for Mac",
         "attribute:00001": "LaunchMe is the best Launchpad alternative for Mac on macOS 26 Tahoe. Full-screen launcher, folders, wallpapers, widgets, and more.",
@@ -540,7 +540,8 @@
         "text:00490": "LaunchME on Indie.Deals",
         "text:00491": "LaunchME on",
         "text:00492": "Indie.Deals",
-        "attribute:00493": "Next badges"
+        "attribute:00493": "LaunchMe - Featured on Startup Fame",
+        "attribute:00494": "Next badges"
       },
       "scriptsRequiringReview": [
         "/js/video-playback.js",
