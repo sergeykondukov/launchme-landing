@@ -53,6 +53,18 @@ class PublishBuildTests(unittest.TestCase):
         legal = (self.out / 'privacy/index.html').read_text()
         self.assertNotIn('hreflang="de"', legal)
 
+    def test_filipino_annotations_use_tl_across_all_pages(self):
+        pages = list(self.out.rglob('*.html'))
+        self.assertGreater(len(pages), 1500)
+        for path in pages:
+            page = path.read_text()
+            self.assertNotIn('hreflang="fil"', page, str(path))
+            self.assertNotIn('<html lang="fil"', page, str(path))
+        page = (self.out / 'fil/pricing/index.html').read_text()
+        self.assertIn('<html lang="tl"', page)
+        self.assertIn(f'hreflang="tl" href="{ORIGIN}/fil/pricing/"', page)
+        self.assertIn(f'<link rel="canonical" href="{ORIGIN}/fil/pricing/">', page)
+
     def test_protected_routes_are_not_localized(self):
         for locale in ('de', 'ja'):
             for route in ('paddle', 'account', 'privacy', 'terms', 'refunds'):

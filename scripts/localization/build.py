@@ -25,7 +25,10 @@ def validate_locales(locales):
             raise ValueError('Duplicate locale or URL prefix')
         if (code == 'en' and prefix != '') or (code != 'en' and not re.fullmatch(r'[a-z]{2,3}(?:-[a-z0-9]{2,8})*', prefix)):
             raise ValueError(f'Unsafe locale prefix: {prefix}')
-        if locale['htmlLang'] != code or locale['hreflang'] != code or locale['dir'] not in ('ltr', 'rtl'):
+        # Keep internal Filipino resource IDs and /fil/ URLs stable while using
+        # the ISO 639-1 Tagalog code in search-facing language annotations.
+        language = {'fil': 'tl'}.get(code, code)
+        if locale['htmlLang'] != language or locale['hreflang'] != language or locale['dir'] not in ('ltr', 'rtl'):
             raise ValueError(f'Inconsistent language metadata: {code}')
         if any(c in locale['nativeName'] for c in '<>"'):
             raise ValueError(f'Invalid native language name: {code}')
