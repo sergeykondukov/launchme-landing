@@ -56,6 +56,14 @@ class LocalizationTests(unittest.TestCase):
         self.assertFalse((self.root / 'out/ru/support/index.html').exists())
         self.assertNotIn('/ru/', (self.root / 'out/sitemap.xml').read_text())
 
+    def test_filipino_uses_iso_language_without_changing_resource_or_url(self):
+        locale = dict(self.locales[1], locale='fil', prefix='fil', htmlLang='tl', hreflang='tl')
+        build.validate_locales([self.locales[0], locale])
+        self.assertEqual(build.language_path(locale, '/support/'), '/fil/support/')
+        for field in ('htmlLang', 'hreflang'):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                build.validate_locales([self.locales[0], dict(locale, **{field: 'fil'})])
+
     def test_source_spans_are_exact_and_scripts_excluded(self):
         for key,(start,end,_) in self.parser.spans.items():
             self.assertEqual(SOURCE[start:end], self.parser.units[key])
