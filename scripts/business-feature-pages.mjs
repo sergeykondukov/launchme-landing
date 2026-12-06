@@ -101,6 +101,7 @@ const configs = [
 export function createBusinessPages(paddle) {
   return configs.map(config => {
     const { service, metrics: count } = config;
+    const assetName = service === 'Dodo Payments' ? 'dodopayments' : service.toLowerCase();
     const individualEvents = service !== 'RevenueCat';
     const metricCards = paddle.metrics.filter(metric =>
       service === 'RevenueCat' ? Object.hasOwn(config.overrides, metric.title) : service !== 'Dodo Payments' || metric.title !== 'Earnings'
@@ -136,7 +137,6 @@ export function createBusinessPages(paddle) {
       image: paddle.details[index].image.replace('/paddle-widget/paddle-', '/revenuecat-widget/revenuecat-'),
     }));
     if (individualEvents) {
-      const assetName = service === 'Dodo Payments' ? 'dodopayments' : service.toLowerCase();
       details = paddle.details.map(card => ({
         ...card,
         title: card.title.replaceAll('Paddle', service),
@@ -164,7 +164,7 @@ export function createBusinessPages(paddle) {
       slug: config.slug, service, title: `${service} Widget for Mac`, plan: 'PRO', trial: paddle.trial,
       metaTitle: `${service} Widget for Mac — Revenue & MRR | LaunchMe`,
       metaDescription: `Track ${service} revenue, MRR, subscriptions and trials in your LaunchMe Dock. Choose your metrics and explore charts${individualEvents ? ' with optional Notch alerts' : ' for your RevenueCat project'}.`,
-      description: config.intro, video: null, poster: null, posterAlt: '', debugScreen: false,
+      description: config.intro, video: `/images/features-own-page/${assetName}-widget/features-mb-${assetName}.mp4`, poster: null, posterAlt: '', debugScreen: false,
       sections: [
         { title: `Keep ${service} business metrics beside your apps`, paragraphs: [
           `Built for ${config.audience}, LaunchMe provides two widget styles. ${service} Info displays up to three selected metrics in compact rows, with percentage changes where a comparison is available. ${service} Trend shows one metric’s value and a chart for your chosen period.`,
