@@ -31,6 +31,7 @@ let count = 0;
 
 function renderCard(card, category, original) {
   const id = `${category.id}-${card.id}`;
+  const hasOwnPage = card.href === `/features/${card.id}/`;
   if (!fs.existsSync(path.join(root, card.href, 'index.html'))) throw new Error(`Missing feature destination: ${card.href}`);
   let markup = original || extraCardMarkup(card);
   if (!markup) throw new Error(`Missing source card: ${id}`);
@@ -38,7 +39,7 @@ function renderCard(card, category, original) {
   markup = markup.replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, '');
   const search = escape(`${card.title} ${category.title} ${card.plan} ${card.description || ''} ${(card.tags || []).join(' ')} ${plain(markup)} ${linkedPageText(card.href)}`);
   markup = markup.replace(/<article\b/, `<article id="${id}" data-feature data-search="${search}" aria-label="${escape(card.title)}"`)
-    .replace(/class="/, 'class="features-card ')
+    .replace(/class="/, `class="features-card ${hasOwnPage ? 'features-card--linked ' : ''}`)
     .replace(/<img\b([^>]*)>/g, (tag, attrs) => {
       // Dock uses tiny preview images until its own loader runs. Use the existing
       // optimized full source here, without loading the Dock page's interactions.
@@ -57,7 +58,7 @@ function renderCard(card, category, original) {
     .replace(/<video\b([^>]*)>/g, (tag, attrs) => /data-dock-video/.test(attrs) ? tag : tag.replace('<video', '<video data-dock-video'));
   // Use h3 for card headings underneath category h2 headings.
   markup = markup.replace(/<h2\b/g, '<h3').replace(/<\/h2>/g, '</h3>');
-  const overlay = `<span class="features-plan features-plan--${card.plan.toLowerCase()}">${card.plan} Feature</span><a class="features-card__link" href="${card.href}" aria-label="Learn more about ${escape(card.title)}"><span class="features-card__button">Learn More <span aria-hidden="true">↗</span></span></a>`;
+  const overlay = hasOwnPage ? `<span class="features-plan features-plan--${card.plan.toLowerCase()}">${card.plan} Feature</span><a class="features-card__link" href="${card.href}" aria-label="Learn more about ${escape(card.title)}"><span class="features-card__button">Learn More <span aria-hidden="true">↗</span></span></a>` : "";
   count++;
   return markup.replace('</article>', `${overlay}</article>`);
 }
