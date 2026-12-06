@@ -27,6 +27,7 @@ html:has(.features-page) { scroll-behavior: smooth; }
 .features-category-nav a { display: inline-flex; align-items: center; padding: 9px 16px; border-radius: 30px; background: #f5f5f7; color: #626267; font-size: 14px; font-weight: 550; line-height: 1.4; transition: background .2s ease, color .2s ease; }
 .features-category-nav a:hover { background: #e9e9ed; color: #1d1d1f; }
 .features-category-nav a:focus-visible { outline: 2px solid #777; outline-offset: -3px; }
+.features-hero > .features-progress-note { max-width: 640px; margin: 44px auto 0; color: #b58a00; font-size: 11px; line-height: 1.6; }
 .features-category { margin-bottom: 100px; }
 .features-category__intro { margin-bottom: 48px; text-align: center; }
 .features-category__intro h2, .features-results-title { font-size: clamp(32px, 4.5vw, 50px); font-weight: 800; line-height: 1.12; letter-spacing: -.035em; margin: 0 0 18px; background: linear-gradient(100deg, #453080 15%, #913caf 85%); background-clip: text; -webkit-background-clip: text; color: transparent; }

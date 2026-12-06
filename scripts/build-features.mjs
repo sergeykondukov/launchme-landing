@@ -120,6 +120,7 @@ ${indent(header)}
         ${categories.map(category => `<a href="#${category.id}-title">${category.title}</a>`).join('\n        ')}
       </nav>
     </div>
+    <p class="features-progress-note">We’re actively adding features and their dedicated pages. While this note is visible, this page does not yet include every LaunchMe feature, and some features do not yet have their own page.</p>
   </section>
   <div class="features-catalog container" id="features-catalog">
     <h2 class="features-results-title" id="features-results-title" role="status" aria-live="polite" aria-atomic="true" hidden></h2>

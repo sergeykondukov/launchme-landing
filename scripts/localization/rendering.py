@@ -88,6 +88,14 @@ class URLRenderer(HTMLParser):
 def runtime_assets(code, messages, root=None, paths=None):
     root = ROOT if root is None else root
     output = {}
+    if paths and 'js/features.js' in paths:
+        source = (root / 'js/features.js').read_text()
+        old = "`Found ${found.length} ${found.length === 1 ? 'Feature' : 'Features'}`"
+        phrase = 'Features found: {number}'
+        if old not in source or messages.get(phrase, '').count('{number}') != 1:
+            raise ValueError(f'Missing or invalid Features runtime translation: {code}')
+        source = source.replace(old, '(' + json.dumps(messages[phrase], ensure_ascii=False) + ').replace("{number}", String(found.length))')
+        output[f'localized-assets/{code}/js/features.js'] = source
     scripts = {
         'js/header-menu.js': [('literal', 'Open menu'), ('literal', 'Close menu')],
         'js/cookie-consent.js': [
@@ -102,6 +110,8 @@ def runtime_assets(code, messages, root=None, paths=None):
         scripts['js/sections.js'] = [('literal', 'Go to slide ')]
     if paths and 'js/music.js' in paths:
         scripts['js/music.js'] = [('literal', 'Play slideshow'), ('literal', 'Pause slideshow'), ('music-template', 'Go to widget style {number}')]
+    if paths and 'js/feature-page.js' in paths:
+        scripts['js/feature-page.js'] = [('literal', text) for text in ('Pause preview', 'Pause screen recording', 'Play preview', 'Play screen recording')]
     for path, phrases in scripts.items():
         source = (root / path).read_text()
         for kind, english in phrases:
