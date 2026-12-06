@@ -52,7 +52,7 @@ export const categories = [
     ].map(([id, service, description]) => ({
       id, title: `${service} Widget`, plan: 'PRO', eyebrow: 'Business',
       headline: [`${service} Dock Widget`, service === 'RevenueCat' ? 'Revenue & Subscription Metrics' : 'And Notch Notifications'],
-      image: '/images/features-own-page/paddle-widget/features-cards-paddle-widget.png',
+      image: `/images/features-own-page/${id === 'dodo-payments-widget' ? 'dodopayments-widget' : id}/features-cards-${id === 'dodo-payments-widget' ? 'dodopayments-widget' : id}.png`,
       description, tags: ['revenue'], href: `/features/${id}/`,
     })),
   },

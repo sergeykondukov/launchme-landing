@@ -11,8 +11,9 @@ created by `scripts/business-feature-pages.mjs` using shared layout content and
 provider-specific definitions, permissions and limitations from the app.
 
 Each provider has its own `extraCards` entry in `scripts/features-catalog.mjs`.
-All five currently use `features-cards-paddle-widget.png` as temporary artwork;
-replace each entry's image independently when the service artwork is ready.
+Each provider uses its own `features-cards-*.png` artwork in
+`images/features-own-page/`. The Dodo Payments image folder is named
+`dodopayments-widget`; its public page slug remains `dodo-payments-widget`.
 Only Paddle has a hero screenshot. The other pages retain a neutral placeholder
 until their own screenshots are supplied, and all detail cards retain placeholders.
 RevenueCat has eight metrics and no event notifications; Dodo Payments has eleven
