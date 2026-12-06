@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{pageTitle}}</title>
+  <meta name="description" content="{{metaDescription}}">
+  <link rel="canonical" href="{{url}}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{pageTitle}}">
+  <meta property="og:description" content="{{metaDescription}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="https://launchmeapp.com/images/website-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/music.css">
+  <link rel="stylesheet" href="/css/dock.css">
+  <link rel="stylesheet" href="/css/features.css">
+  <link rel="stylesheet" href="/css/feature-page.css">
+  <link rel="stylesheet" href="/css/cookie-consent.css">
+  <script src="/js/cookie-consent.js" defer></script>
+  <script src="/js/video-playback.js" defer></script>
+  <script src="/js/feature-page.js" defer></script>
+  <script src="/js/accordion.js" defer></script>
+  <script type="application/ld+json">{{schema}}</script>
+</head>
+<body class="feature-page" id="top">
+{{header}}
+<main>
+  <section class="feature-hero container" aria-labelledby="feature-title">
+    <img class="feature-hero__icon" src="/images/logo-icon.png" alt="" width="88" height="88" fetchpriority="high">
+    <p class="feature-hero__plan">{{plan}} Feature</p>
+    <h1 id="feature-title">{{title}}</h1>
+    <p class="feature-hero__description">{{description}}</p>
+    {{download}}
+    {{trial}}
+  </section>
+  <div class="feature-device container" aria-label="{{title}} preview in a MacBook Pro">
+    <div class="feature-device__stage">
+      <div class="feature-device__screen">
+        {{screenMedia}}
+      </div>
+      <img class="feature-device__frame" src="/images/features-own-page/shared/macbook-pro-2026.png" alt="MacBook Pro" width="1120" height="676" fetchpriority="high">
+    </div>
+    {{videoControl}}
+  </div>
+  <div class="feature-copy container">
+    {{sections}}
+  </div>
+  {{metrics}}
+  <section class="feature-details" aria-labelledby="feature-details-title" data-feature-carousel>
+    <div class="container feature-section-heading">
+      <h2 id="feature-details-title">Feature details</h2>
+      <p>A closer look at what {{title}} brings to your Mac workspace.</p>
+    </div>
+    <div class="feature-carousel feature-carousel--details" tabindex="0" role="region" aria-label="Feature details" data-carousel-track>
+      {{details}}
+    </div>
+    {{detailControls}}
+  </section>
+  {{setup}}
+  {{faq}}
+  <section class="feature-explore" aria-labelledby="feature-explore-title" data-feature-carousel>
+    <div class="container feature-section-heading">
+      <h2 id="feature-explore-title">Explore more</h2>
+      <p>Discover more ways to make your Mac workspace yours.</p>
+      <a class="feature-all-link" href="/features/">All features <span aria-hidden="true">›</span></a>
+    </div>
+    <div class="feature-carousel feature-carousel--explore" tabindex="0" role="region" aria-label="More LaunchMe features" data-carousel-track>
+      {{related}}
+    </div>
+    {{exploreControls}}
+  </section>
+  {{cta}}
+</main>
+{{footer}}
+</body>
+</html>

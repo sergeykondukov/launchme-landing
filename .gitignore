@@ -16,3 +16,6 @@ __pycache__/
 .localization-stage/
 .localization-publish/
 .localization-publish-test/
+
+# Local editorial instructions — never commit or release
+/FEATURE_PAGE_WRITING.local.md

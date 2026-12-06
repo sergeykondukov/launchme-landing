@@ -28,11 +28,12 @@ function loadPartial(name) {
   return fs.readFileSync(p, 'utf8');
 }
 
-function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria, dockAria, notchAria, downloadGa }) {
+function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria, dockAria, notchAria, featuresAria, downloadGa }) {
   // On the home page nav anchors are same-page (#features); elsewhere they jump home (/#features).
   const navPrefix = homeHref.startsWith('#') ? '' : '/';
   return template
     .replaceAll('__HOME_HREF__', homeHref)
+    .replaceAll('__FEATURES_ARIA__', featuresAria ? ' aria-current="page"' : '')
     .replaceAll('__NAV_PREFIX__', navPrefix)
     .replaceAll('__PRICING_ARIA__', pricingAria ? ' aria-current="page"' : '')
     .replaceAll('__DOCK_ARIA__', dockAria ? ' aria-current="page"' : '')
@@ -76,6 +77,12 @@ function indentPartial(raw, base = '    ') {
  * - account: logo + text Download link (narrow layout).
  */
 const PAGE_HEADERS = {
+  'features/polar-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'polar-widget-header' },
+  'features/stripe-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'stripe-widget-header' },
+  'features/dodo-payments-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'dodo-payments-widget-header' },
+  'features/revenuecat-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'revenuecat-widget-header' },
+  'features/paddle-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'paddle-widget-header' },
+  'features/index.html': { variant: 'marketing', homeHref: '/', featuresAria: true, downloadGa: 'features-header' },
   // Marketing bar
   'changelog/index.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'changelog-header' },
   'index.html': { variant: 'marketing', homeHref: '#top', pricingAria: false, downloadGa: 'header' },

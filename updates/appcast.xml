@@ -7,43 +7,30 @@
     <language>en</language>
     <!-- Newest release first (Sparkle reads the feed and picks the latest matching item). -->
     <item>
-      <title>Version 3.04.0</title>
-      <pubDate>Fri, 04 Dec 2026 17:05:49 +0000</pubDate>
-      <sparkle:version>186</sparkle:version>
-      <sparkle:shortVersionString>3.04.0</sparkle:shortVersionString>
+      <title>Version 3.04.1</title>
+      <pubDate>Sun, 06 Dec 2026 17:22:16 +0000</pubDate>
+      <sparkle:version>187</sparkle:version>
+      <sparkle:shortVersionString>3.04.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-        <h3>New Features</h3>
-        <ul>
-          <li>Business widgets for the Dock: track revenue, sales, MRR, and subscriptions from Paddle, Polar, Stripe, Dodo Payments, and RevenueCat.</li>
-          <li>Business analytics dashboard: explore charts, select reporting periods, compare performance, and customize the metrics displayed by business widgets.</li>
-          <li>Rounded screen corners: customize the bottom corner radius of the built-in display, with an option to hide corner overlays in screenshots and screen recordings.</li>
-          <li>Multi-display Dock setup: keep the macOS Dock on your main display while using the LaunchMe Dock on other displays.</li>
-          <li>Per-display Dynamic Island positioning: adjust the distance from the top edge independently for each display.</li>
-          <li>New Notch Search actions: open results, copy files or paths, and reveal files in Finder.</li>
-          <li>Search exclusions: permanently hide selected files and notes from search results.</li>
-        </ul>
+          <h3>New Features</h3>
+          <ul>
+            <li>Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.</li>
+            <li>Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.</li>
+            <li>RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.</li>
+            <li>"Sales &amp; Refunds" toggle in Notch notification settings. It's on by default and is disabled when the LaunchMe Notch is turned off.</li>
+          </ul>
 
-        <h3>Improvements</h3>
-        <ul>
-          <li>Smoother floating music player transitions between styles, sizes, and lyrics mode.</li>
-          <li>Refined artwork, vinyl player appearance, and playback control layouts.</li>
-          <li>Improved Dynamic Island spacing.</li>
-          <li>Separate clipboard history limits for copied colors.</li>
-          <li>Expanded help guides covering the Dock, Notch, search, music, Messages, and notifications.</li>
-          <li>Translated the website Help page and all other website pages into all supported languages.</li>
-        </ul>
-
-        <h3>Bug Fixes</h3>
-        <ul>
-          <li>Improved drag-and-drop reliability in Notch Pocket.</li>
-          <li>Fixed lyrics disappearing in Half Cover mode during player transitions.</li>
-        </ul>
+          <h3>Bug Fixes</h3>
+          <ul>
+            <li>Business widgets now match the Dock's background, with text and controls that adapt to it.</li>
+            <li>Improved floating Music Player and small issue fixes.</li>
+          </ul>
       ]]></description>
         <enclosure
-          url="https://launchmeapp.com/updates/LaunchMeDirect-3.04.0.dmg"
-          sparkle:edSignature="MAFqJcpyNjf8ng5kVXIFIQQnhSSvi1nn/lr4vSJoz3/GzN9wTuhcP5aeT/wilJWO0x1iMJbDAS2CSHSV3DRpCg=="
-          length="52875453"
+          url="https://launchmeapp.com/updates/LaunchMeDirect-3.04.1.dmg"
+          sparkle:edSignature="5lDLp1PoTSioKF17jVj/Guz/fr7OXYhNXr/OX1TgEPX9VmJ/jBgSa7GYp2PLWauwSviJl559HOQVy+HU7jWnBA=="
+          length="53124865"
           type="application/x-apple-diskimage"/>
       </item>
   </channel>

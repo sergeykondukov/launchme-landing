@@ -1,3 +1,15 @@
+# 3.04.1 | 2026-12-07
+
+## New Features
+- Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.
+- Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.
+- RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.
+- "Sales & Refunds" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.
+
+## Bug Fixes
+- Business widgets now match the Dock's background, with text and controls that adapt to it.
+- Improved floating Music Player and small issue fixes.
+
 # 3.04.0 | 2026-12-04
 
 ![LaunchMe 3.04.0](/images/changelog/changelog-3-04-0.png)
