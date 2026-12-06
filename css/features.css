@@ -33,8 +33,8 @@ html:has(.features-page) { scroll-behavior: smooth; }
 .features-category__intro h2, .features-results-title { font-size: clamp(32px, 4.5vw, 50px); font-weight: 800; line-height: 1.12; letter-spacing: -.035em; margin: 0 0 18px; background: linear-gradient(100deg, #453080 15%, #913caf 85%); background-clip: text; -webkit-background-clip: text; color: transparent; }
 .features-category__intro p { max-width: 540px; margin: 0 auto; color: #75757e; font-size: 18px; font-weight: 500; line-height: 1.4; }
 .features-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: start; }
-.features-page .features-card { transform-origin: center; transition: transform .25s ease, box-shadow .25s ease; }
-.features-page .features-card--linked:hover, .features-page .features-card--linked:focus-within { transform: scale(1.025); box-shadow: 0 12px 32px rgb(35 22 64 / .14); }
+:is(.features-page, .feature-explore) .features-card { transform-origin: center; transition: transform .25s ease, box-shadow .25s ease; }
+:is(.features-page, .feature-explore) .features-card--linked:hover, :is(.features-page, .feature-explore) .features-card--linked:focus-within { transform: scale(1.025); box-shadow: 0 12px 32px rgb(35 22 64 / .14); }
 .features-plan { position: absolute; z-index: 5; top: 18px; left: 50%; border-radius: 30px; padding: 7px 14px; font-size: 13px; font-weight: 650; line-height: 1.3; white-space: nowrap; pointer-events: none; opacity: 0; transform: translate(-50%, -4px); transition: opacity .25s ease, transform .25s ease; }
 .features-card--linked:is(:hover, :focus-within) .features-plan { opacity: 1; transform: translate(-50%, 0); }
 .features-plan--pro { background: #25212e; color: #fff; }
@@ -45,7 +45,7 @@ html:has(.features-page) { scroll-behavior: smooth; }
 /* The Notch preview is a separate video surface over a complete poster.
    Use that poster under the blur so the video's composited edge cannot show
    through the overlay in WebKit. Playback can continue behind it. */
-.features-page .features-card--linked:is(:hover, :focus-within) > .notch-messages__video { opacity: 0; transition: none; }
+:is(.features-page, .feature-explore) .features-card--linked:is(:hover, :focus-within) > .notch-messages__video { opacity: 0; transition: none; }
 .features-card--linked:is(:hover, :focus-within) .features-card__button { opacity: 1; transform: none; }
 .features-card__link:focus-visible { outline: 3px solid #00aabe; outline-offset: -5px; }
 .features-page .features-grid .lm-card--wide { grid-column: 1 / -1; aspect-ratio: 2.15; }
@@ -80,7 +80,7 @@ html:has(.features-page) { scroll-behavior: smooth; }
   .features-category__intro p { font-size: 16px; }
   .features-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .features-plan { top: 12px; font-size: 11px; padding: 5px 12px; }
-  .features-page .features-card { border-radius: 28px; }
+  :is(.features-page, .feature-explore) .features-card { border-radius: 28px; }
   .features-page .features-card > .lm-card__content { padding-top: 42px; }
   .features-page .notch-card--bottom > .lm-card__content { padding-top: 0; }
   .features-page .features-grid .lm-card--wide { aspect-ratio: 1.5; }
@@ -93,6 +93,6 @@ html:has(.features-page) { scroll-behavior: smooth; }
   .features-back-to-top:hover { transform: none; }
   html:has(.features-page) { scroll-behavior: auto; }
   .features-category-nav, .features-category-nav a { transition: none; }
-  .features-page .features-card, .features-card__link, .features-card__button, .features-plan { transition: none; }
-  .features-page .features-card--linked:is(:hover, :focus-within) { transform: none; }
+  :is(.features-page, .feature-explore) .features-card, .features-card__link, .features-card__button, .features-plan { transition: none; }
+  :is(.features-page, .feature-explore) .features-card--linked:is(:hover, :focus-within) { transform: none; }
 }

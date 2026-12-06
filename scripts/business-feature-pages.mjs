@@ -82,7 +82,7 @@ const configs = [
       MRR: 'Monthly recurring revenue from RevenueCat’s MRR chart, reported in USD. The overview endpoint can supply the current MRR value.',
       'Active subscriptions': 'Active paying subscriptions from RevenueCat’s Active Subscriptions chart. The overview endpoint can supply the current count.',
       'Avg. order': 'Revenue divided by the transaction count for the selected period. Revenue is the RevenueCat chart figure after refunds, in USD.',
-      'New subscriptions': 'New paid subscriptions, including trial conversions, from RevenueCat’s Paid Subscriptions chart.',
+      'New subscriptions': 'New paid subscriptions from RevenueCat’s Paid Subscriptions chart.',
       'Active trials': 'Active trials from RevenueCat’s Active Trials chart. The overview endpoint can supply the current active-trial count.',
       'New trials': 'Trials started in the period, from RevenueCat’s New Trials chart.',
     },
@@ -92,8 +92,8 @@ const configs = [
       'Paste the key into LaunchMe. To select a specific project, copy its Project ID from Project settings → General into the optional Project ID field. Leave it empty to use the first project returned by the API.',
     ],
     requirements: 'You need LaunchMe PRO and a RevenueCat V2 Secret API key with chart and overview read access. This connection reads one project; monetary values are in USD.',
-    question: 'Does RevenueCat support sales or trial notifications in LaunchMe?', answer: 'No. This connection reads aggregated project charts and does not supply individual sales, renewals, refunds or trial events for Notch & Dynamic Island notifications. You can still view revenue, subscription and trial metrics in the widget and dashboard.',
-    caveat: 'This integration supports eight metrics. Earnings, Refunds, Canceled subscriptions and Trial conversion are not available as separate metrics. There are no individual-event notifications. The connection requests daily chart history for the last 730 days, so All time is limited to the history actually synced, rather than the project’s entire lifetime.',
+    question: 'Does RevenueCat support sales or trial notifications in LaunchMe?', answer: 'LaunchMe shows purchases, renewals, refunds and new trials in Notch & Dynamic Island. Alerts start automatically when RevenueCat is connected and LaunchMe Notch is enabled. You can turn them off in settings.',
+    caveat: 'This integration supports eight metrics. Earnings, Refunds, Canceled subscriptions and Trial conversion are not available as separate metrics. The connection requests daily chart history for the last 730 days, so All time is limited to the history actually synced, rather than the project’s entire lifetime.',
     specialTitle: 'Choose a RevenueCat project.', specialText: 'Enter a Project ID to read a specific project, or leave the field empty to use the first project returned by the API. The widget does not combine multiple projects into one total.',
   },
 ];
@@ -101,49 +101,69 @@ const configs = [
 export function createBusinessPages(paddle) {
   return configs.map(config => {
     const { service, metrics: count } = config;
-    const eventSupport = service !== 'RevenueCat';
+    const individualEvents = service !== 'RevenueCat';
     const metricCards = paddle.metrics.filter(metric =>
       service === 'RevenueCat' ? Object.hasOwn(config.overrides, metric.title) : service !== 'Dodo Payments' || metric.title !== 'Earnings'
     ).map(metric => ({ ...metric, text: config.overrides[metric.title] || metric.text }));
     // Shared definitions only: never carry Paddle's money or MRR definitions into another provider.
     const names = metricCards.map(metric => metric.title).join(', ');
     const detail = (title, text) => ({ title, text, image: null });
-    const details = [
+    let details = [
       detail('Choose your Info rows.', `Show one, two or three of the ${count} supported metrics in ${service} Info. Each widget saves its own selected rows and period.`),
       detail('Focus with Trend.', `Choose any supported metric for ${service} Trend to see its value and a compact chart for your selected period.`),
       detail('Explore every metric.', `Open the expanded dashboard to review all ${count} metric cards. Select a card to explore its larger chart and hover for values and calculation explanations.`),
       detail('Daily checks and longer views.', 'Select today, yesterday, a rolling 7-, 28-, 30- or 90-day range, calendar weeks and months, or all available synced history. Days are counted in UTC.'),
       detail(config.specialTitle, config.specialText),
     ];
-    if (eventSupport) details.push(
+    if (individualEvents) details.push(
       detail('Sales, renewals and refunds.', `Enable ${service} alerts in LaunchMe’s Notch & Dynamic Island. Multiple sales found during one check can be combined; refunds are grouped separately.`),
       detail('Trial activity notifications.', 'Get notifications when trials start or convert to paid subscriptions. Canceled-trial alerts have a separate switch and are off by default.'),
       detail('Choose the event check interval.', 'Choose 1, 2, 5, 10 or 15 minutes in the connection panel when notifications are enabled. Event checks default to 2 minutes; use Sync now for a manual data update.'),
     );
-    else details.push(
-      detail('Subscription and trial overview.', 'Track active subscriptions, new paid subscriptions, active trials and new trials from RevenueCat charts. New paid subscriptions include trial conversions.'),
-      detail('Charts in USD.', 'Revenue and MRR are reported in USD. Revenue already accounts for refunds, although a separate Refunds metric is not available.'),
-      detail('Refresh your project data.', 'Use Sync now to update the widget and dashboard. The header shows the last sync time. There is no event-notification check interval for this integration.'),
-    );
+    else details = [
+      { ...detail('Your choice of Info rows.', `Show one, two or three of the ${count} supported metrics in ${service} Info. Each widget saves its own selected rows and period.`), size: 'small' },
+      detail('A trend for any metric.', `Choose any supported metric for ${service} Trend to see its value and a compact chart for your selected period.`),
+      detail('Periods for daily checks and longer views.', 'Select today, yesterday, a rolling 7-, 28-, 30- or 90-day range, calendar weeks and months, or all available synced history. Days are counted in UTC.'),
+      detail('Revenue and transactions.', config.overrides.Revenue),
+      detail('MRR and subscription activity.', 'Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.'),
+      detail('Trial activity.', 'Track active trials and new trials from RevenueCat charts.'),
+      detail('Sales and refund notifications.', 'Get purchase, renewal and refund alerts from App Store, Google Play and the web. Multiple events are grouped. Refunds of purchases made up to 90 days ago are detected. Dock widgets refresh when a new sale is detected.'),
+      detail('Trial notifications.', 'Get “Trial started” or “3 trials started” alerts when new trials are detected.'),
+      detail('Choose how often to check for events.', 'Check every 1, 2, 5, 10 or 15 minutes. Only changes detected after connection trigger alerts; past sales are not replayed.'),
+    ].map((card, index) => ({
+      ...card,
+      size: card.size || 'wide',
+      image: paddle.details[index].image.replace('/paddle-widget/paddle-', '/revenuecat-widget/revenuecat-'),
+    }));
+    if (individualEvents) {
+      const assetName = service === 'Dodo Payments' ? 'dodopayments' : service.toLowerCase();
+      details = paddle.details.map(card => ({
+        ...card,
+        title: card.title.replaceAll('Paddle', service),
+        text: card.text.replaceAll('Paddle', service),
+        image: card.image.replace('/paddle-widget/paddle-', `/${assetName}-widget/${assetName}-`),
+      }));
+    }
     const setup = [
       `Add ${service} Info or ${service} Trend to your LaunchMe Dock and choose Add ${service} API on the widget.`,
       ...config.connection,
       'Select Connect and Sync and wait for the initial download. Hover over the widget and open its settings to choose the metric rows or chart metric and reporting period.',
     ];
-    if (eventSupport) setup.push('For notifications, enable LaunchMe Notch in Settings → Notch, then use Notify in Notch & Dynamic Island in the API connection panel. Choose the check interval and whether to combine sales or include canceled trials.');
+    if (individualEvents) setup.push('For notifications, enable LaunchMe Notch in Settings → Notch, then use Notify in Notch & Dynamic Island in the API connection panel. Choose the check interval and whether to combine sales or include canceled trials.');
+    if (!individualEvents) setup.push(config.answer);
     const faqs = [
       { question: `Is ${service} Widget a PRO feature?`, answer: `${service} Widget is part of LaunchMe PRO. LaunchMe offers a 7-day free trial for PRO features.` },
       { question: config.question, answer: config.answer },
-      { question: `What should I know when comparing ${service} metrics?`, answer: `${config.source} ${config.caveat} Reporting days use UTC.` },
-      eventSupport
+      { question: `What should I know when comparing ${service} metrics?`, answer: individualEvents ? `${config.source} ${config.caveat} Reporting days use UTC.` : config.caveat },
+      individualEvents
         ? { question: 'Are notifications instant?', answer: 'No. LaunchMe checks for events periodically, with a default of 2 minutes and choices of 1, 2, 5, 10 or 15 minutes. LaunchMe Notch must be enabled. Historical events from before alerts were enabled are not replayed as new notifications.' }
-        : { question: 'Which RevenueCat key and project should I use?', answer: 'Use a V2 Secret API key starting with sk_, with the chart, overview and project read permissions listed above. Public SDK keys cannot read charts. Enter a Project ID for a specific project; otherwise LaunchMe uses the first project returned by the API.' },
+        : { question: 'Are notifications instant?', answer: 'RevenueCat alerts are inferred from changes in aggregated totals and may arrive a few minutes later. Product names are unavailable and amounts are rounded to whole USD. If purchases and refunds appear in the same check, both alerts omit the amount.' },
       { question: 'Where are the connection key and cached data stored?', answer: `The key is stored in macOS Keychain. LaunchMe syncs directly from ${service} and caches the data on your Mac. Choose Delete key and local data in the connection panel to remove the stored connection and cache.` },
     ];
     return {
       slug: config.slug, service, title: `${service} Widget for Mac`, plan: 'PRO', trial: paddle.trial,
       metaTitle: `${service} Widget for Mac — Revenue & MRR | LaunchMe`,
-      metaDescription: `Track ${service} revenue, MRR, subscriptions and trials in your LaunchMe Dock. Choose your metrics and explore charts${eventSupport ? ' with optional Notch alerts' : ' for your RevenueCat project'}.`,
+      metaDescription: `Track ${service} revenue, MRR, subscriptions and trials in your LaunchMe Dock. Choose your metrics and explore charts${individualEvents ? ' with optional Notch alerts' : ' for your RevenueCat project'}.`,
       description: config.intro, video: null, poster: null, posterAlt: '', debugScreen: false,
       sections: [
         { title: `Keep ${service} business metrics beside your apps`, paragraphs: [
@@ -159,6 +179,7 @@ export function createBusinessPages(paddle) {
           config.caveat,
         ] },
         { ...paddle.sections[2], paragraphs: [...paddle.sections[2].paragraphs, ...(service === 'RevenueCat' ? ['For RevenueCat, All time covers the available daily chart history synced from the last 730 days. It does not guarantee the entire lifetime history of your project.'] : [])] },
+        ...(!individualEvents ? [{ title: 'RevenueCat sales in Notch & Dynamic Island', paragraphs: [config.answer, details[6].text, details[7].text, details[8].text, faqs[3].answer] }] : []),
       ],
       metrics: metricCards, details, setup, requirements: config.requirements, faqs,
       related: ['paddle-widget', ...configs.map(c => c.slug)].filter(slug => slug !== config.slug).map(slug => `dock-${slug}`),
