@@ -384,7 +384,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "be10a7a1a528f7424b697d929ff0b7a9d34a4bb5585f9b519878ff49ae3e4eed",
+      "sourceHash": "13535a6e3f312e71f287ae641657fddc4693dc8ccda78b5fae1232b9db7e4af2",
       "units": {
         "text:00000": "LaunchMe — Lanceur d’apps personnalisable pour Mac",
         "attribute:00001": "LaunchMe est la meilleure alternative à Launchpad sur Mac avec macOS 26 Tahoe. Lanceur plein écran, dossiers, fonds d’écran, widgets et bien plus.",
@@ -1066,7 +1066,7 @@
     },
     "dock/index.html": {
       "status": "published",
-      "sourceHash": "3c15016893a4cacbbb81af52b2d82f20db4426d2a5ddd69e3b9a895be766b3e8",
+      "sourceHash": "41f86e1e8f16af1baa785b74bac662a5dfeaa913c966d9400b9f7a7a8aa90e09",
       "units": {
         "text:00000": "LaunchMe Dock — Plus personnel. Plus productif.",
         "attribute:00001": "Personnalisez le Dock de votre Mac avec LaunchMe. Découvrez les dispositions, widgets, Dock Spaces et un Dock différent pour chaque moniteur.",
@@ -1392,7 +1392,7 @@
     },
     "notch/index.html": {
       "status": "published",
-      "sourceHash": "e6f53e92c2eae7937f1037dc457262876e828e98edb412ebcb6cc1f07b339a77",
+      "sourceHash": "bc555b1dcb81c7b650d65b0b606b391a7281615ce59fdd451d8d59cd5199e056",
       "units": {
         "text:00000": "LaunchMe Notch — Plus personnel. Plus productif.",
         "attribute:00001": "LaunchMe Notch et Dynamic Island pour Mac : widgets personnalisables, notifications, musique et paroles synchronisées, recherche dans Notch, actions rapides sur les fichiers et Live Activities.",
@@ -13974,7 +13974,7 @@
     },
     "features/dodo-payments-widget/index.html": {
       "status": "published",
-      "sourceHash": "f22eb667bb70179c358c476dc8c3c672bfb1d80d4bd614551928deee12784ab3",
+      "sourceHash": "a96205b2be19b74047696da90eaa3680290b7b020f55d5fca12e6bdbb03d8863",
       "units": {
         "text:00000": "Widget Dodo Payments pour Mac — Revenus et MRR | LaunchMe",
         "attribute:00001": "Suivez les revenus, le MRR, les abonnements et les essais de Dodo Payments dans votre LaunchMe Dock. Choisissez vos métriques et explorez des graphiques, avec des alertes facultatives dans la Notch.",
@@ -14129,7 +14129,7 @@
     },
     "features/paddle-widget/index.html": {
       "status": "published",
-      "sourceHash": "b449a7bedccf341af5ffa973f085a70fa80d2bb6c5e712139ec9a2fb8b33e025",
+      "sourceHash": "a7a63733148bad91c83fdd1174b215ae143c1c55c2464e1170360b29898bb377",
       "units": {
         "text:00000": "Widget Paddle pour Mac — Revenus et MRR | LaunchMe",
         "attribute:00001": "Suivez les revenus, les ventes, le MRR et les abonnements de Paddle dans votre LaunchMe Dock. Choisissez vos métriques, explorez des graphiques et activez les notifications de ventes sur Mac.",
@@ -14286,7 +14286,7 @@
     },
     "features/polar-widget/index.html": {
       "status": "published",
-      "sourceHash": "42f2b1d6fa4f722e349e10e729ea571fae8cd64912b8abf78629556e713ca9f7",
+      "sourceHash": "7857d0001fa0e4263449510b4533e0a9de464123aa471af901d38da137cc69dc",
       "units": {
         "text:00000": "Widget Polar pour Mac — Revenus et MRR | LaunchMe",
         "attribute:00001": "Suivez les revenus, le MRR, les abonnements et les essais de Polar dans votre LaunchMe Dock. Choisissez vos métriques et explorez des graphiques, avec des alertes facultatives dans la Notch.",
@@ -14443,7 +14443,7 @@
     },
     "features/revenuecat-widget/index.html": {
       "status": "published",
-      "sourceHash": "1427cd569e017b286f5a1b14239cf9fd946fc3cad2912af98d067228596d237d",
+      "sourceHash": "fe3a76ee943fe045919f3bae170a9e062047c9014b368e0b1cc328bd4e05adcf",
       "units": {
         "text:00000": "Widget RevenueCat pour Mac — Revenus et MRR | LaunchMe",
         "attribute:00001": "Suivez les revenus, le MRR, les abonnements et les essais de RevenueCat dans votre LaunchMe Dock. Choisissez vos métriques et explorez les graphiques de votre projet RevenueCat.",
@@ -14592,7 +14592,7 @@
     },
     "features/stripe-widget/index.html": {
       "status": "published",
-      "sourceHash": "90e38e55a126f9e61bf51478bf809e3ad7e965721b48d2ec3807ed550c0a651f",
+      "sourceHash": "c379ef3c07d68c738f967dde4fa795b4c46822cacfdefc14b37c193866978420",
       "units": {
         "text:00000": "Widget Stripe pour Mac — Revenus et MRR | LaunchMe",
         "attribute:00001": "Suivez les revenus, le MRR, les abonnements et les essais de Stripe dans votre LaunchMe Dock. Choisissez vos métriques et explorez des graphiques, avec des alertes facultatives dans la Notch.",

@@ -79,10 +79,6 @@
 .feature-setup li { padding: 0 0 16px 8px; }
 .feature-setup :is(li, p) { font-size: 18px; line-height: 1.65; color: #656570; overflow-wrap: anywhere; }
 .feature-setup a { color: #087b9e; text-decoration: underline; }
-.feature-page summary.accordion-trigger { list-style: none; cursor: pointer; }
-.feature-page summary.accordion-trigger::-webkit-details-marker { display: none; }
-.feature-page details[open] > summary.accordion-trigger::after { transform: translateY(-50%) rotate(45deg); }
-.feature-page .accordion-panel { max-height: none; }
 .feature-carousel--explore { align-items: flex-start; }
 /* Match Features: 1100px container, 20px side padding, two columns and a 28px gap. */
 .feature-carousel--explore .features-card { flex: 0 0 calc((min(100vw, 1100px) - 68px) / 2); width: calc((min(100vw, 1100px) - 68px) / 2); height: auto; min-height: 0; aspect-ratio: 1 / 1; box-sizing: border-box; scroll-snap-align: start; }
