@@ -43,7 +43,9 @@
 .feature-explore { background: #f8f8f9; padding: 76px 0 64px; }
 .feature-all-link { display: inline-block; margin-top: 20px; color: #087b9e; font-size: 20px; font-weight: 750; }
 .feature-all-link:hover { color: #055975; }
-.feature-carousel--explore { padding-top: 8px; padding-bottom: 14px; }
+/* Horizontal scrolling clips vertical overflow too; reserve room for hover scale and shadows.
+   Offset the extra padding to preserve the card and control positions. */
+.feature-carousel--explore { padding-top: 40px; padding-bottom: 56px; margin-top: 16px; margin-bottom: -42px; }
 .feature-carousel--explore .music-card { flex: 0 0 510px; scroll-snap-align: start; }
 .feature-carousel--explore .music-card__background { display: block; }
 .feature-related-link { position: absolute; z-index: 4; inset: 0; display: grid; place-items: center; border-radius: inherit; }
@@ -101,7 +103,7 @@
 @media (max-width: 900px) { .feature-metrics__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .feature-metrics__grid { grid-template-columns: 1fr; } .feature-metrics { padding-bottom: 56px; } }
 
-.feature-device__placeholder { position: absolute; inset: 0; background: #f5f5f7; }
+.feature-device__placeholder { position: absolute; inset: 0; background: #000; }
 .feature-carousel--explore .features-carousel-card > .lm-card__content { position: absolute; inset: auto 0 0; padding: 24px 20px; background: linear-gradient(transparent, #ffffffed 30%); }
 
 .feature-carousel--explore .dock-card > .lm-card__content { padding-top: 52px; }
