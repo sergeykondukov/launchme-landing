@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { categories } from './features-catalog.mjs';
+import { extraCardMarkup } from './feature-card-markup.mjs';
 import { getFooterMarkup } from './shared-footer.mjs';
 import { DMG_PATH } from './site-config.mjs';
 
@@ -11,16 +12,31 @@ const escape = text => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').r
 const plain = html => html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 const indent = markup => markup.trim().split('\n').map(line => line.trim() ? `    ${line}` : '').join('\n');
 const articlePattern = /<article\b[^>]*class="[^"]*\blm-card\b[^"]*"[^>]*>[\s\S]*?<\/article>/g;
+const pageSearchCache = new Map();
+
+function linkedPageText(href) {
+  if (pageSearchCache.has(href)) return pageSearchCache.get(href);
+  const html = read(path.join(href.replace(/^\//, ''), 'index.html'));
+  // Index the feature itself, excluding navigation, related features and download copy.
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || '';
+  const text = plain(main
+    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, '')
+    .replace(/<section\b[^>]*(?:class="[^"]*\bfeature-explore\b[^"]*"|id="download")[^>]*>[\s\S]*?<\/section>/gi, ''))
+    .replace(/&(?:amp|quot|apos|lt|gt|nbsp);/g, entity => ({ '&amp;': '&', '&quot;': '"', '&apos;': "'", '&lt;': '<', '&gt;': '>', '&nbsp;': ' ' })[entity])
+    .replace(/&#(x[\da-f]+|\d+);/gi, (_, code) => String.fromCodePoint(code[0].toLowerCase() === 'x' ? parseInt(code.slice(1), 16) : Number(code)));
+  pageSearchCache.set(href, text);
+  return text;
+}
 let count = 0;
 
 function renderCard(card, category, original) {
   const id = `${category.id}-${card.id}`;
   if (!fs.existsSync(path.join(root, card.href, 'index.html'))) throw new Error(`Missing feature destination: ${card.href}`);
-  let markup = original || `<article class="lm-card features-carousel-card"><img src="${card.image}" alt="" loading="lazy" decoding="async"><div class="lm-card__content"><h3 class="lm-card__title">${escape(card.title)}</h3><p class="lm-card__subtitle">${escape(card.description)}</p></div></article>`;
+  let markup = original || extraCardMarkup(card);
   if (!markup) throw new Error(`Missing source card: ${id}`);
   // Remove the old CTA before installing a single, accessible link over the card.
   markup = markup.replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, '');
-  const search = escape(`${card.title} ${category.title} ${card.plan} ${plain(markup)}`);
+  const search = escape(`${card.title} ${category.title} ${card.plan} ${card.description || ''} ${(card.tags || []).join(' ')} ${plain(markup)} ${linkedPageText(card.href)}`);
   markup = markup.replace(/<article\b/, `<article id="${id}" data-feature data-search="${search}" aria-label="${escape(card.title)}"`)
     .replace(/class="/, 'class="features-card ')
     .replace(/<img\b([^>]*)>/g, (tag, attrs) => {

@@ -77,6 +77,11 @@ function indentPartial(raw, base = '    ') {
  * - account: logo + text Download link (narrow layout).
  */
 const PAGE_HEADERS = {
+  'features/polar-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'polar-widget-header' },
+  'features/stripe-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'stripe-widget-header' },
+  'features/dodo-payments-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'dodo-payments-widget-header' },
+  'features/revenuecat-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'revenuecat-widget-header' },
+  'features/paddle-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'paddle-widget-header' },
   'features/index.html': { variant: 'marketing', homeHref: '/', featuresAria: true, downloadGa: 'features-header' },
   // Marketing bar
   'changelog/index.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'changelog-header' },

@@ -1,0 +1,167 @@
+// Provider-specific facts verified in RevenueProvider.swift, RevenueEvents.swift and *Source.swift.
+const configs = [
+  {
+    slug: 'polar-widget', service: 'Polar', accent: 'blue', audience: 'founders and developers selling digital products and subscriptions through Polar',
+    metrics: 12,
+    intro: 'Track Polar revenue, orders, MRR and subscriptions from your LaunchMe Dock on macOS. Keep your business overview beside your apps, then expand the widget to explore charts and trial activity.',
+    source: 'Revenue, earnings, orders, MRR, active subscriptions, new subscriptions and cancellations come from Polar’s metrics endpoint. Refunds come from the refunds list, while trial activity is calculated from subscription records.',
+    overrides: {
+      Revenue: 'Revenue from Polar’s metrics: paid orders before refunds and Polar fees. Compare it with Earnings to see the separately reported net revenue.',
+      Earnings: 'Net revenue from Polar’s metrics, after refunds and Polar fees. Keep it alongside revenue to distinguish the two amounts.',
+      Orders: 'The order count reported by Polar’s metrics for the selected period.',
+      Refunds: 'Succeeded refunds from Polar’s refunds list, shown separately from the revenue chart.',
+      MRR: 'Monthly recurring revenue from Polar’s metrics API. View the recurring revenue level and its history in the widget or expanded chart.',
+      'Active subscriptions': 'Active paying subscriptions from Polar’s metrics API, shown separately from trials.',
+      'New subscriptions': 'New subscriptions reported by Polar’s metrics for the selected period.',
+      'Canceled subscriptions': 'Canceled subscriptions reported by Polar’s metrics for the selected period.',
+    },
+    connection: [
+      'In Polar, open Settings → Access Tokens and create an Organization Access Token.',
+      'Enable these read scopes: metrics:read, orders:read, refunds:read and subscriptions:read. Write access is not needed.',
+      'Paste the token into LaunchMe. For test data, create the token in Polar’s sandbox and turn on Sandbox token in the connection panel. Production and sandbox tokens belong to different environments.',
+    ],
+    requirements: 'You need LaunchMe PRO and access to a Polar organization’s access tokens. Use a token from the environment you want to monitor.',
+    question: 'Can I use a Polar sandbox account?', answer: 'Yes. Create an Organization Access Token in Polar’s sandbox and enable Sandbox token in LaunchMe’s connection panel. A production token and a sandbox token are not interchangeable.',
+    caveat: 'Polar supplies daily metrics. These are not an individual transaction feed or an hourly breakdown. If metrics cannot be loaded, check the token’s metrics:read scope and the selected environment.',
+    specialTitle: 'Production or sandbox.', specialText: 'Connect the Polar environment you want to monitor. Use Sandbox token with an access token created in the sandbox to review test data separately from production.',
+  },
+  {
+    slug: 'stripe-widget', service: 'Stripe', accent: 'purple', audience: 'founders and developers who take payments or manage subscriptions with Stripe',
+    metrics: 12,
+    intro: 'LaunchMe’s Stripe widget brings payment revenue, orders, MRR and subscription activity to your Dock on macOS. Check your business while you work, with an expanded dashboard and optional Notch notifications.',
+    source: 'Revenue, earnings, orders and refunds are calculated from Stripe balance transactions. LaunchMe calculates MRR from active and past-due subscriptions at their prices after current coupons, normalized to a month. Stripe Billing analytics can differ, for example for usage-based prices.',
+    overrides: {
+      Revenue: 'Gross volume from successful payments in your Stripe balance currency, before Stripe fees and refunds. Includes tax if you collect it.',
+      Earnings: 'The net amount added to your Stripe balance after Stripe fees. Display it separately from gross revenue.',
+      Orders: 'Successful charges and payments in the selected period.',
+      Refunds: 'Refunds deducted from your Stripe balance, shown as a separate metric.',
+      MRR: 'Calculated by LaunchMe from active and past-due subscriptions at their prices after current coupons, normalized to a month. Stripe Billing analytics may differ, particularly with usage-based prices.',
+      'Active subscriptions': 'Paying subscriptions counted from the synced subscription records, excluding trials. LaunchMe’s calculation includes active and past-due subscriptions.',
+    },
+    connection: [
+      'In Stripe, open Developers → API keys → Create restricted key.',
+      'Set Balance, Subscriptions and Coupons to Read. Write permissions are not needed.',
+      'Paste the restricted key into LaunchMe. A test key starting with rk_test_ or sk_test_ reads test-mode data; use a live key for your live business.',
+    ],
+    requirements: 'You need LaunchMe PRO and access to create a Stripe API key with the required read permissions.',
+    question: 'Will MRR exactly match Stripe Billing analytics?', answer: 'It may differ. LaunchMe calculates MRR from active and past-due subscriptions, applies current coupons and normalizes prices to a month. Usage-based pricing and differences in analytics definitions can produce different figures.',
+    caveat: 'Revenue is gross payment volume, not net earnings. MRR is calculated by LaunchMe rather than imported from Stripe Billing analytics. Use the metric information tooltips to check definitions before comparing figures.',
+    specialTitle: 'Test-mode data.', specialText: 'Use a Stripe test key to view test-mode data. The connection panel and expanded dashboard identify a recognized test key with a Test mode badge.',
+  },
+  {
+    slug: 'dodo-payments-widget', service: 'Dodo Payments', accent: 'lime', audience: 'developers and founders selling through Dodo Payments',
+    metrics: 11,
+    intro: 'Track Dodo Payments revenue, orders, MRR and trials in your LaunchMe Dock on macOS. Choose the figures you want to keep visible and expand the widget for charts, subscription activity and period comparisons.',
+    source: 'Revenue comes from succeeded payments before tax in your Dodo Payments balance currency. MRR is calculated by LaunchMe from active subscriptions’ recurring pre-tax amounts, normalized to a month. This integration has 11 metrics and does not include an Earnings metric.',
+    overrides: {
+      Revenue: 'Succeeded payments before tax, in your Dodo Payments balance currency. Payments made in a customer’s local currency use Dodo Payments’ settlement rate.',
+      Orders: 'Succeeded payments in the selected period.',
+      Refunds: 'Succeeded refunds, converted to your balance currency at the original payment’s settlement rate.',
+      MRR: 'Calculated by LaunchMe from active subscriptions’ recurring pre-tax amounts, normalized to a month.',
+      'Active subscriptions': 'Active subscriptions from the synced Dodo Payments subscription records.',
+      'Active trials': 'Subscriptions currently within their trial days. Dodo Payments does not provide a separate trial status, so LaunchMe determines this from the subscription’s trial dates.',
+    },
+    connection: [
+      'In Dodo Payments, open Developer → API Keys and create an API key.',
+      'Set Payments, Refunds and Subscriptions to Read. Write access is not needed.',
+      'Paste the key into LaunchMe. A key beginning with dodo_test_ reads test-mode data; connect a live key to monitor your live business.',
+    ],
+    requirements: 'You need LaunchMe PRO and access to create a Dodo Payments API key with the required read permissions.',
+    question: 'Does the Dodo Payments widget show earnings?', answer: 'No. This integration supports 11 metrics, including revenue, refunds and MRR, but does not include Earnings. Revenue is succeeded payment volume before tax, rather than a separate net earnings figure.',
+    caveat: 'MRR is calculated by LaunchMe. Active trials are determined from trial days rather than a separate trial status. Earnings is not available in this integration.',
+    specialTitle: 'Settlement amounts and refunds.', specialText: 'Revenue is shown in your Dodo Payments balance currency. Refunds use the original payment’s settlement rate when conversion is needed.',
+  },
+  {
+    slug: 'revenuecat-widget', service: 'RevenueCat', accent: 'coral', audience: 'app developers monitoring subscriptions and trials in a RevenueCat project',
+    metrics: 8,
+    intro: 'LaunchMe’s RevenueCat widget puts app revenue, MRR, active subscriptions and trials in your Dock on macOS. Follow a RevenueCat project’s metrics while you work and open the dashboard for charts and comparisons.',
+    source: 'LaunchMe reads aggregated RevenueCat Charts & Metrics for one project. Revenue and transaction counts come from the Revenue chart; MRR, active subscriptions, new paid subscriptions, active trials and new trials come from their corresponding charts. All monetary values are reported in USD.',
+    overrides: {
+      Revenue: 'Revenue from RevenueCat’s Revenue chart, in USD: revenue minus refunds in the period. RevenueCat rounds these daily revenue figures to whole dollars.',
+      Orders: 'Paid subscription and one-time purchase transactions from RevenueCat’s Revenue chart. This is a transaction count rather than a list of individual purchases.',
+      MRR: 'Monthly recurring revenue from RevenueCat’s MRR chart, reported in USD. The overview endpoint can supply the current MRR value.',
+      'Active subscriptions': 'Active paying subscriptions from RevenueCat’s Active Subscriptions chart. The overview endpoint can supply the current count.',
+      'Avg. order': 'Revenue divided by the transaction count for the selected period. Revenue is the RevenueCat chart figure after refunds, in USD.',
+      'New subscriptions': 'New paid subscriptions, including trial conversions, from RevenueCat’s Paid Subscriptions chart.',
+      'Active trials': 'Active trials from RevenueCat’s Active Trials chart. The overview endpoint can supply the current active-trial count.',
+      'New trials': 'Trials started in the period, from RevenueCat’s New Trials chart.',
+    },
+    connection: [
+      'In RevenueCat, open Project settings → API keys and create a new Secret API key. Choose V2; the key must start with sk_. Public SDK keys such as appl_ or test_ cannot read these charts.',
+      'Enable charts_metrics:charts:read, charts_metrics:overview:read and project_configuration:projects:read. Write access is not needed.',
+      'Paste the key into LaunchMe. To select a specific project, copy its Project ID from Project settings → General into the optional Project ID field. Leave it empty to use the first project returned by the API.',
+    ],
+    requirements: 'You need LaunchMe PRO and a RevenueCat V2 Secret API key with chart and overview read access. This connection reads one project; monetary values are in USD.',
+    question: 'Does RevenueCat support sales or trial notifications in LaunchMe?', answer: 'No. This connection reads aggregated project charts and does not supply individual sales, renewals, refunds or trial events for Notch & Dynamic Island notifications. You can still view revenue, subscription and trial metrics in the widget and dashboard.',
+    caveat: 'This integration supports eight metrics. Earnings, Refunds, Canceled subscriptions and Trial conversion are not available as separate metrics. There are no individual-event notifications. The connection requests daily chart history for the last 730 days, so All time is limited to the history actually synced, rather than the project’s entire lifetime.',
+    specialTitle: 'Choose a RevenueCat project.', specialText: 'Enter a Project ID to read a specific project, or leave the field empty to use the first project returned by the API. The widget does not combine multiple projects into one total.',
+  },
+];
+
+export function createBusinessPages(paddle) {
+  return configs.map(config => {
+    const { service, metrics: count } = config;
+    const eventSupport = service !== 'RevenueCat';
+    const metricCards = paddle.metrics.filter(metric =>
+      service === 'RevenueCat' ? Object.hasOwn(config.overrides, metric.title) : service !== 'Dodo Payments' || metric.title !== 'Earnings'
+    ).map(metric => ({ ...metric, text: config.overrides[metric.title] || metric.text }));
+    // Shared definitions only: never carry Paddle's money or MRR definitions into another provider.
+    const names = metricCards.map(metric => metric.title).join(', ');
+    const detail = (title, text) => ({ title, text, image: null });
+    const details = [
+      detail('Choose your Info rows.', `Show one, two or three of the ${count} supported metrics in ${service} Info. Each widget saves its own selected rows and period.`),
+      detail('Focus with Trend.', `Choose any supported metric for ${service} Trend to see its value and a compact chart for your selected period.`),
+      detail('Explore every metric.', `Open the expanded dashboard to review all ${count} metric cards. Select a card to explore its larger chart and hover for values and calculation explanations.`),
+      detail('Daily checks and longer views.', 'Select today, yesterday, a rolling 7-, 28-, 30- or 90-day range, calendar weeks and months, or all available synced history. Days are counted in UTC.'),
+      detail(config.specialTitle, config.specialText),
+    ];
+    if (eventSupport) details.push(
+      detail('Sales, renewals and refunds.', `Enable ${service} alerts in LaunchMe’s Notch & Dynamic Island. Multiple sales found during one check can be combined; refunds are grouped separately.`),
+      detail('Trial activity notifications.', 'Get notifications when trials start or convert to paid subscriptions. Canceled-trial alerts have a separate switch and are off by default.'),
+      detail('Choose the event check interval.', 'Choose 1, 2, 5, 10 or 15 minutes in the connection panel when notifications are enabled. Event checks default to 2 minutes; use Sync now for a manual data update.'),
+    );
+    else details.push(
+      detail('Subscription and trial overview.', 'Track active subscriptions, new paid subscriptions, active trials and new trials from RevenueCat charts. New paid subscriptions include trial conversions.'),
+      detail('Charts in USD.', 'Revenue and MRR are reported in USD. Revenue already accounts for refunds, although a separate Refunds metric is not available.'),
+      detail('Refresh your project data.', 'Use Sync now to update the widget and dashboard. The header shows the last sync time. There is no event-notification check interval for this integration.'),
+    );
+    const setup = [
+      `Add ${service} Info or ${service} Trend to your LaunchMe Dock and choose Add ${service} API on the widget.`,
+      ...config.connection,
+      'Select Connect and Sync and wait for the initial download. Hover over the widget and open its settings to choose the metric rows or chart metric and reporting period.',
+    ];
+    if (eventSupport) setup.push('For notifications, enable LaunchMe Notch in Settings → Notch, then use Notify in Notch & Dynamic Island in the API connection panel. Choose the check interval and whether to combine sales or include canceled trials.');
+    const faqs = [
+      { question: `Is ${service} Widget a PRO feature?`, answer: `${service} Widget is part of LaunchMe PRO. LaunchMe offers a 7-day free trial for PRO features.` },
+      { question: config.question, answer: config.answer },
+      { question: `What should I know when comparing ${service} metrics?`, answer: `${config.source} ${config.caveat} Reporting days use UTC.` },
+      eventSupport
+        ? { question: 'Are notifications instant?', answer: 'No. LaunchMe checks for events periodically, with a default of 2 minutes and choices of 1, 2, 5, 10 or 15 minutes. LaunchMe Notch must be enabled. Historical events from before alerts were enabled are not replayed as new notifications.' }
+        : { question: 'Which RevenueCat key and project should I use?', answer: 'Use a V2 Secret API key starting with sk_, with the chart, overview and project read permissions listed above. Public SDK keys cannot read charts. Enter a Project ID for a specific project; otherwise LaunchMe uses the first project returned by the API.' },
+      { question: 'Where are the connection key and cached data stored?', answer: `The key is stored in macOS Keychain. LaunchMe syncs directly from ${service} and caches the data on your Mac. Choose Delete key and local data in the connection panel to remove the stored connection and cache.` },
+    ];
+    return {
+      slug: config.slug, service, title: `${service} Widget for Mac`, plan: 'PRO', trial: paddle.trial,
+      metaTitle: `${service} Widget for Mac — Revenue & MRR | LaunchMe`,
+      metaDescription: `Track ${service} revenue, MRR, subscriptions and trials in your LaunchMe Dock. Choose your metrics and explore charts${eventSupport ? ' with optional Notch alerts' : ' for your RevenueCat project'}.`,
+      description: config.intro, video: null, poster: null, posterAlt: '', debugScreen: false,
+      sections: [
+        { title: `Keep ${service} business metrics beside your apps`, paragraphs: [
+          `Built for ${config.audience}, LaunchMe provides two widget styles. ${service} Info displays up to three selected metrics in compact rows, with percentage changes where a comparison is available. ${service} Trend shows one metric’s value and a chart for your chosen period.`,
+          `Both styles support these ${count} metrics: ${names}. ${service === 'RevenueCat' ? 'The default Info rows are Revenue, MRR and Active subscriptions. All monetary amounts are in USD.' : 'The default Info rows are Revenue, Orders and MRR.'} Each widget saves its own metric selection and reporting period.`,
+          config.source,
+        ] },
+        { title: `Expand your ${service} widget into an analytics dashboard`, paragraphs: [
+          `Hover over the widget and select the expand control to open the dashboard above your LaunchMe Dock. It opens with the widget’s reporting period, which you can then change independently without changing the Dock widget.`,
+          `A large chart sits above a three-column grid of ${count} metric cards. Each card contains its name, value, a small chart and a percentage change when available. Select a card to bring that metric into the main chart; a ${config.accent} outline marks the selection. Rounded cards and light or dark surfaces keep the chart and supporting metrics distinct.`,
+          `The current-period chart uses a solid ${config.accent} line with a shaded area, while a dashed line represents the previous period when available. Move the pointer across the chart to see a date and the corresponding current and previous values. MRR, active subscriptions and active trials use line charts in their cards; other metrics use bar charts.`,
+          'Hover over a metric’s information symbol to read its definition. The header shows the last sync time and includes a manual refresh button. Percentage comparisons are shown only when they can be calculated, and All time has no previous-period comparison.',
+          config.caveat,
+        ] },
+        { ...paddle.sections[2], paragraphs: [...paddle.sections[2].paragraphs, ...(service === 'RevenueCat' ? ['For RevenueCat, All time covers the available daily chart history synced from the last 730 days. It does not guarantee the entire lifetime history of your project.'] : [])] },
+      ],
+      metrics: metricCards, details, setup, requirements: config.requirements, faqs,
+      related: ['paddle-widget', ...configs.map(c => c.slug)].filter(slug => slug !== config.slug).map(slug => `dock-${slug}`),
+    };
+  });
+}

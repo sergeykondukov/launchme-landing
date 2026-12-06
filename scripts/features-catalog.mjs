@@ -42,7 +42,19 @@ export const categories = [
       ['presets', 'Dock widgets and presets', 'appearance'],
       ['business', 'Paddle, Polar, Stripe, Dodo Payments and RevenueCat widgets', 'widgets'],
       ['business-stats', 'Revenue, sales, MRR and subscriptions', 'widgets'],
-    ].map(([id, title, topic], index) => ({ id, title, index, plan: 'PRO', href: help('dock', topic) })),
+    ].map(([id, title, topic], index) => ({ id, title, index, plan: 'PRO', href: id === 'business' ? '/features/paddle-widget/' : help('dock', topic) })),
+    extraCards: [
+      ['paddle-widget', 'Paddle', 'Revenue, orders, MRR, subscriptions and Notch notifications.'],
+      ['polar-widget', 'Polar', 'Revenue, earnings, MRR, trials and Notch notifications.'],
+      ['stripe-widget', 'Stripe', 'Payments, earnings, subscriptions and Notch notifications.'],
+      ['dodo-payments-widget', 'Dodo Payments', 'Revenue, refunds, MRR, trials and Notch notifications.'],
+      ['revenuecat-widget', 'RevenueCat', 'App revenue, MRR, subscriptions and trials from RevenueCat charts.'],
+    ].map(([id, service, description]) => ({
+      id, title: `${service} Widget`, plan: 'PRO', eyebrow: 'Business',
+      headline: [`${service} Dock Widget`, service === 'RevenueCat' ? 'Revenue & Subscription Metrics' : 'And Notch Notifications'],
+      image: '/images/features-own-page/paddle-widget/features-cards-paddle-widget.png',
+      description, tags: ['revenue'], href: `/features/${id}/`,
+    })),
   },
   {
     id: 'launcher', title: 'Full Screen Apps Launcher', source: 'index.html',
