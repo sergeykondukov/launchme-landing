@@ -4659,7 +4659,14 @@
     "Revenue and transactions.": "収益と取引。",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "RevenueCatのチャートでMRR、有効な有料サブスクリプション、新しい有料サブスクリプションを確認できます。",
     "Trial activity.": "トライアルの状況。",
-    "Track active trials and new trials from RevenueCat charts.": "RevenueCatのチャートで有効なトライアルと新しいトライアルを確認できます。"
+    "Track active trials and new trials from RevenueCat charts.": "RevenueCatのチャートで有効なトライアルと新しいトライアルを確認できます。",
+    "December 7, 2026": "2026年12月7日",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Notchの決済通知：連携した決済サービス（Paddle、Polar、Stripe、Dodo Payments、RevenueCat）の新規売上、更新、返金がNotchに通知されるようになりました。同種のイベントはまとめて表示されます。",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "無料トライアルの追跡：ビジネスウィジェットに新規・進行中のトライアルとコンバージョン率が表示されます。開始、有料プランへの移行、キャンセルをNotchで通知します。キャンセル通知は個別にオン・オフできます。",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "RevenueCatの通知：RevenueCatのチャートの変化から購入、返金、トライアルを検出します。",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Notchの通知設定に「売上と返金」の切り替えを追加しました。初期設定ではオンで、LaunchMeのNotchをオフにすると無効になります。",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "ビジネスウィジェットがDockの背景に合わせて表示され、テキストや操作ボタンも背景に適応します。",
+    "Improved floating Music Player and small issue fixes.": "フローティング音楽プレーヤーを改善し、軽微な問題を修正しました。"
   },
   "pageOverrides": {
     "pricing/index.html": {

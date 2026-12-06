@@ -4660,7 +4660,14 @@
     "Revenue and transactions.": "Doanh thu và giao dịch.",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "Theo dõi MRR, đăng ký trả phí đang hoạt động và đăng ký trả phí mới qua biểu đồ RevenueCat.",
     "Trial activity.": "Hoạt động dùng thử.",
-    "Track active trials and new trials from RevenueCat charts.": "Theo dõi lượt dùng thử đang hoạt động và mới qua biểu đồ RevenueCat."
+    "Track active trials and new trials from RevenueCat charts.": "Theo dõi lượt dùng thử đang hoạt động và mới qua biểu đồ RevenueCat.",
+    "December 7, 2026": "7 tháng 12, 2026",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Thông báo thanh toán trong Notch: giao dịch bán hàng mới, lượt gia hạn và hoàn tiền từ các dịch vụ thanh toán đã kết nối (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) nay xuất hiện dưới dạng thông báo trong Notch. Các sự kiện tương tự được gộp lại.",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "Theo dõi lượt dùng thử miễn phí: các tiện ích kinh doanh giờ hiển thị lượt dùng thử mới, lượt đang hoạt động và tỷ lệ chuyển đổi. Notch thông báo khi lượt dùng thử bắt đầu, chuyển đổi hoặc bị hủy. Có thể bật hoặc tắt riêng thông báo hủy.",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "Thông báo RevenueCat: giao dịch mua, hoàn tiền và lượt dùng thử được phát hiện dựa trên thay đổi trong biểu đồ RevenueCat.",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Công tắc “Doanh số và hoàn tiền” trong cài đặt thông báo Notch. Công tắc được bật theo mặc định và bị tắt khi tắt Notch của LaunchMe.",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "Các tiện ích kinh doanh giờ phù hợp với nền Dock, với văn bản và nút điều khiển tự điều chỉnh theo nền.",
+    "Improved floating Music Player and small issue fixes.": "Cải thiện trình phát nhạc nổi và khắc phục một số lỗi nhỏ."
   },
   "pageOverrides": {
     "pricing/index.html": {

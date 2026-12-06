@@ -4659,7 +4659,14 @@
     "Revenue and transactions.": "Kita at mga transaksyon.",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "Subaybayan ang MRR, aktibong bayad na subscription at bagong bayad na subscription mula sa mga chart ng RevenueCat.",
     "Trial activity.": "Aktibidad ng trial.",
-    "Track active trials and new trials from RevenueCat charts.": "Subaybayan ang mga aktibo at bagong trial mula sa mga chart ng RevenueCat."
+    "Track active trials and new trials from RevenueCat charts.": "Subaybayan ang mga aktibo at bagong trial mula sa mga chart ng RevenueCat.",
+    "December 7, 2026": "Disyembre 7, 2026",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Mga notification sa pagbabayad sa Notch: makikita na sa Notch ang mga bagong benta, renewal, at refund mula sa mga nakakonektang serbisyo sa pagbabayad (Paddle, Polar, Stripe, Dodo Payments, RevenueCat). Pinagsasama-sama ang magkakatulad na event.",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "Pagsubaybay sa mga libreng trial: ipinapakita na ng mga business widget ang mga bago at aktibong trial at ang conversion rate. Nag-aabiso ang Notch kapag nagsimula, nag-convert, o nakansela ang isang trial. Maaaring i-on o i-off nang hiwalay ang mga alerto sa pagkansela.",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "Mga notification ng RevenueCat: natutukoy ang mga pagbili, refund, at trial mula sa mga pagbabago sa mga chart ng RevenueCat.",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "May switch na “Mga Benta at Refund” sa mga setting ng notification ng Notch. Naka-on ito bilang default at hindi aktibo kapag naka-off ang Notch ng LaunchMe.",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "Bagay na ngayon ang mga business widget sa background ng Dock, at umaangkop dito ang text at mga control.",
+    "Improved floating Music Player and small issue fixes.": "Pinahusay ang floating music player at inayos ang maliliit na problema."
   },
   "pageOverrides": {
     "pricing/index.html": {

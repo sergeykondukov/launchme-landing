@@ -4659,7 +4659,14 @@
     "Revenue and transactions.": "आय और लेनदेन।",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "RevenueCat चार्ट से MRR, सक्रिय सशुल्क और नए सशुल्क सब्सक्रिप्शन ट्रैक करें।",
     "Trial activity.": "ट्रायल गतिविधि।",
-    "Track active trials and new trials from RevenueCat charts.": "RevenueCat चार्ट से सक्रिय और नए ट्रायल ट्रैक करें।"
+    "Track active trials and new trials from RevenueCat charts.": "RevenueCat चार्ट से सक्रिय और नए ट्रायल ट्रैक करें।",
+    "December 7, 2026": "7 दिसंबर 2026",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Notch में भुगतान सूचनाएँ: कनेक्ट की गई भुगतान सेवाओं (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) से नई बिक्री, नवीनीकरण और रिफ़ंड अब Notch में सूचनाओं के रूप में दिखते हैं। मिलते-जुलते इवेंट एक साथ दिखाए जाते हैं।",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "मुफ़्त ट्रायल की ट्रैकिंग: बिज़नेस विजेट अब नए और सक्रिय ट्रायल और कन्वर्ज़न दर दिखाते हैं। ट्रायल शुरू होने, पेड प्लान में बदलने या रद्द होने पर Notch सूचना देता है। रद्द किए गए ट्रायल की सूचनाएँ अलग से चालू या बंद की जा सकती हैं।",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "RevenueCat की सूचनाएँ: RevenueCat के चार्ट में आए बदलावों से खरीदारी, रिफ़ंड और ट्रायल का पता चलता है।",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Notch की सूचना सेटिंग में “बिक्री और रिफ़ंड” का टॉगल। यह डिफ़ॉल्ट रूप से चालू है और LaunchMe का Notch बंद करने पर निष्क्रिय हो जाता है।",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "बिज़नेस विजेट अब Dock के बैकग्राउंड से मेल खाते हैं। टेक्स्ट और कंट्रोल भी उसी के अनुसार बदलते हैं।",
+    "Improved floating Music Player and small issue fixes.": "फ़्लोटिंग म्यूज़िक प्लेयर को बेहतर बनाया और छोटी समस्याएँ ठीक कीं।"
   },
   "pageOverrides": {
     "pricing/index.html": {

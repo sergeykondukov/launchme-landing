@@ -4659,7 +4659,14 @@
     "Revenue and transactions.": "Ricavi e transazioni.",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "Segui MRR, abbonamenti a pagamento attivi e nuovi abbonamenti a pagamento nei grafici RevenueCat.",
     "Trial activity.": "Attività delle prove.",
-    "Track active trials and new trials from RevenueCat charts.": "Segui prove attive e nuove prove nei grafici RevenueCat."
+    "Track active trials and new trials from RevenueCat charts.": "Segui prove attive e nuove prove nei grafici RevenueCat.",
+    "December 7, 2026": "7 dicembre 2026",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Notifiche di pagamento nella Notch: nuove vendite, rinnovi e rimborsi dai servizi di pagamento collegati (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) vengono ora mostrati nella Notch. Gli eventi simili vengono raggruppati.",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "Monitoraggio delle prove gratuite: i widget aziendali mostrano ora nuove prove, prove attive e tasso di conversione. La Notch ti avvisa quando una prova inizia, si converte o viene annullata. Puoi attivare o disattivare separatamente gli avvisi di annullamento.",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "Notifiche di RevenueCat: acquisti, rimborsi e prove vengono rilevati dalle variazioni nei grafici di RevenueCat.",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Interruttore «Vendite e rimborsi» nelle impostazioni delle notifiche della Notch. È attivo per impostazione predefinita e si disattiva quando la Notch di LaunchMe è disattivata.",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "I widget aziendali ora si abbinano allo sfondo del Dock, con testo e controlli che si adattano.",
+    "Improved floating Music Player and small issue fixes.": "Migliorato il lettore musicale flottante e corretti alcuni problemi minori."
   },
   "pageOverrides": {
     "pricing/index.html": {

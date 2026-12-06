@@ -4661,7 +4661,14 @@
     "Revenue and transactions.": "Gelir ve işlemler.",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "RevenueCat grafiklerinden MRR, aktif ücretli ve yeni ücretli abonelikleri izleyin.",
     "Trial activity.": "Deneme etkinliği.",
-    "Track active trials and new trials from RevenueCat charts.": "RevenueCat grafiklerinden aktif ve yeni denemeleri izleyin."
+    "Track active trials and new trials from RevenueCat charts.": "RevenueCat grafiklerinden aktif ve yeni denemeleri izleyin.",
+    "December 7, 2026": "7 Aralık 2026",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Notch’ta ödeme bildirimleri: Bağlı ödeme hizmetlerinden (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) gelen yeni satışlar, yenilemeler ve iadeler artık Notch’ta bildirim olarak gösteriliyor. Benzer olaylar gruplanıyor.",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "Ücretsiz deneme takibi: İş widget’ları artık yeni ve etkin denemeleri ve dönüşüm oranını gösteriyor. Notch, bir deneme başladığında, ücretliye dönüştüğünde veya iptal edildiğinde bildirim gönderiyor. İptal bildirimleri ayrı olarak açılıp kapatılabilir.",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "RevenueCat bildirimleri: Satın alımlar, iadeler ve denemeler RevenueCat grafiklerindeki değişikliklerden algılanıyor.",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Notch bildirim ayarlarına “Satışlar ve İadeler” anahtarı eklendi. Varsayılan olarak açık ve LaunchMe Notch kapatıldığında devre dışı kalıyor.",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "İş widget’ları artık Dock arka planıyla uyumlu. Metin ve denetimler arka plana göre uyarlanıyor.",
+    "Improved floating Music Player and small issue fixes.": "Yüzen müzik çalar iyileştirildi ve küçük sorunlar giderildi."
   },
   "pageOverrides": {
     "pricing/index.html": {

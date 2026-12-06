@@ -4659,7 +4659,14 @@
     "Revenue and transactions.": "Pendapatan dan transaksi.",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "Pantau MRR, langganan berbayar aktif, dan langganan berbayar baru dari grafik RevenueCat.",
     "Trial activity.": "Aktivitas uji coba.",
-    "Track active trials and new trials from RevenueCat charts.": "Pantau uji coba aktif dan baru dari grafik RevenueCat."
+    "Track active trials and new trials from RevenueCat charts.": "Pantau uji coba aktif dan baru dari grafik RevenueCat.",
+    "December 7, 2026": "7 Desember 2026",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Notifikasi pembayaran di Notch: penjualan baru, perpanjangan, dan pengembalian dana dari layanan pembayaran yang terhubung (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) kini muncul di Notch. Peristiwa serupa dikelompokkan.",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "Pelacakan uji coba gratis: widget bisnis kini menampilkan uji coba baru dan aktif serta rasio konversi. Notch memberi tahu saat uji coba dimulai, dikonversi, atau dibatalkan. Notifikasi pembatalan dapat diaktifkan atau dinonaktifkan secara terpisah.",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "Notifikasi RevenueCat: pembelian, pengembalian dana, dan uji coba dideteksi dari perubahan pada grafik RevenueCat.",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Sakelar “Penjualan dan Pengembalian Dana” di pengaturan notifikasi Notch. Sakelar ini aktif secara bawaan dan dinonaktifkan saat Notch LaunchMe dimatikan.",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "Widget bisnis kini serasi dengan latar belakang Dock, dengan teks dan kontrol yang menyesuaikan diri.",
+    "Improved floating Music Player and small issue fixes.": "Peningkatan pemutar musik mengambang dan perbaikan masalah kecil."
   },
   "pageOverrides": {
     "pricing/index.html": {

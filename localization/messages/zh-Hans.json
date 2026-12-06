@@ -4659,7 +4659,14 @@
     "Revenue and transactions.": "收入与交易。",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "通过 RevenueCat 图表跟踪 MRR、活跃付费订阅和新增付费订阅。",
     "Trial activity.": "试用活动。",
-    "Track active trials and new trials from RevenueCat charts.": "通过 RevenueCat 图表跟踪活跃试用和新增试用。"
+    "Track active trials and new trials from RevenueCat charts.": "通过 RevenueCat 图表跟踪活跃试用和新增试用。",
+    "December 7, 2026": "2026年12月7日",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Notch 支付通知：已连接的支付服务（Paddle、Polar、Stripe、Dodo Payments、RevenueCat）中的新销售、续订和退款现在会在 Notch 中显示为通知。相似事件会合并显示。",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "免费试用追踪：商业小组件现在会显示新增试用、进行中的试用和转化率。试用开始、转为付费或取消时，Notch 会发出通知。试用取消提醒可单独开启或关闭。",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "RevenueCat 通知：通过 RevenueCat 图表的变化来检测购买、退款和试用。",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Notch 通知设置新增「销售与退款」开关。默认开启，关闭 LaunchMe Notch 时会停用。",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "商业小组件现在与 Dock 背景保持一致，文字和控件也会随背景调整。",
+    "Improved floating Music Player and small issue fixes.": "改进了浮动音乐播放器，并修复了一些小问题。"
   },
   "pageOverrides": {
     "pricing/index.html": {

@@ -4659,7 +4659,14 @@
     "Revenue and transactions.": "Ingresos y transacciones.",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "Sigue el MRR, las suscripciones de pago activas y las nuevas suscripciones de pago en los gráficos de RevenueCat.",
     "Trial activity.": "Actividad de las pruebas.",
-    "Track active trials and new trials from RevenueCat charts.": "Sigue las pruebas activas y las nuevas pruebas en los gráficos de RevenueCat."
+    "Track active trials and new trials from RevenueCat charts.": "Sigue las pruebas activas y las nuevas pruebas en los gráficos de RevenueCat.",
+    "December 7, 2026": "7 de diciembre de 2026",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Notificaciones de pagos en Notch: las nuevas ventas, renovaciones y devoluciones de tus servicios de pago conectados (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) ahora aparecen en Notch. Los eventos similares se agrupan.",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "Seguimiento de pruebas gratuitas: los widgets de negocio ahora muestran las pruebas nuevas y activas y la tasa de conversión. Notch avisa cuando una prueba comienza, se convierte o se cancela. Los avisos de cancelación se pueden activar o desactivar por separado.",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "Notificaciones de RevenueCat: las compras, devoluciones y pruebas se detectan mediante cambios en los gráficos de RevenueCat.",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Interruptor «Ventas y devoluciones» en los ajustes de notificaciones de Notch. Está activado de forma predeterminada y se desactiva al apagar Notch de LaunchMe.",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "Los widgets de negocio ahora combinan con el fondo del Dock. El texto y los controles se adaptan a él.",
+    "Improved floating Music Player and small issue fixes.": "Se mejoró el reproductor de música flotante y se corrigieron problemas menores."
   },
   "pageOverrides": {
     "pricing/index.html": {

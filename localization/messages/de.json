@@ -4659,7 +4659,14 @@
     "Revenue and transactions.": "Umsatz und Transaktionen.",
     "Track MRR, active paying subscriptions and new paid subscriptions from RevenueCat charts.": "Verfolge MRR, aktive kostenpflichtige und neue kostenpflichtige Abonnements anhand der RevenueCat-Diagramme.",
     "Trial activity.": "Aktivität der Testzeiträume.",
-    "Track active trials and new trials from RevenueCat charts.": "Verfolge aktive und neue Testzeiträume anhand der RevenueCat-Diagramme."
+    "Track active trials and new trials from RevenueCat charts.": "Verfolge aktive und neue Testzeiträume anhand der RevenueCat-Diagramme.",
+    "December 7, 2026": "7. Dezember 2026",
+    "Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.": "Zahlungsmitteilungen in der Notch: Neue Verkäufe, Verlängerungen und Rückerstattungen deiner verbundenen Zahlungsdienste (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) erscheinen jetzt als Mitteilungen in der Notch. Ähnliche Ereignisse werden gruppiert.",
+    "Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.": "Kostenlose Testphasen im Blick: Business-Widgets zeigen jetzt neue und aktive Testphasen sowie die Konversionsrate an. Die Notch meldet, wenn eine Testphase startet, in ein Abo übergeht oder gekündigt wird. Mitteilungen zu gekündigten Testphasen lassen sich separat ein- und ausschalten.",
+    "RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.": "RevenueCat-Mitteilungen: Käufe, Rückerstattungen und Testphasen werden anhand von Änderungen in den RevenueCat-Diagrammen erkannt.",
+    "\"Sales & Refunds\" toggle in Notch notification settings. It is on by default and is disabled when the LaunchMe Notch is turned off.": "Schalter „Verkäufe & Rückerstattungen“ in den Mitteilungseinstellungen der Notch. Er ist standardmäßig aktiviert und wird deaktiviert, wenn die LaunchMe-Notch ausgeschaltet ist.",
+    "Business widgets now match the Dock's background, with text and controls that adapt to it.": "Business-Widgets passen jetzt zum Dock-Hintergrund. Text und Bedienelemente passen sich daran an.",
+    "Improved floating Music Player and small issue fixes.": "Schwebenden Musikplayer verbessert und kleinere Probleme behoben."
   },
   "pageOverrides": {
     "pricing/index.html": {

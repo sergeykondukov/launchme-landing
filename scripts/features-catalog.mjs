@@ -77,11 +77,6 @@ export const categories = [
       ['system-icons', 'System icon appearance', 'appearance'],
       ['clear-icons', 'Clear Colored Icons', 'appearance'],
     ].map(([id, title, topic, plan = 'PRO'], index) => ({ id, title, index, plan, href: help(index === 13 ? 'music' : 'launcher', topic) })),
-    // Existing carousel cards also expose the free launcher essentials.
-    extraCards: [
-      { id: 'hot-corners', title: 'Hot Corners', plan: 'Free', image: '/images/Carusel%202/carusel-hotcorners.jpg', description: 'Open your launcher from a screen corner.', href: help('launcher', 'shortcuts-and-gestures') },
-      { id: 'app-folders', title: 'App folders', plan: 'Free', image: '/images/Carusel%202/carusel-folders.jpg', description: 'Drag apps together to create a folder.', href: help('launcher', 'folders') },
-    ],
   },
   {
     id: 'music', title: 'Music', source: 'music/index.html',
