@@ -3,14 +3,28 @@ import { createBusinessPages } from './business-feature-pages.mjs';
 export const featurePages = [
   {
     slug: 'paddle-widget', title: 'Paddle Widget for Mac', plan: 'PRO', trial: '7-day free trial',
-    metaTitle: 'Paddle Widget for Mac — Revenue & MRR | LaunchMe',
-    metaDescription: 'Track Paddle revenue, sales, MRR and subscriptions in your LaunchMe Dock. Choose your metrics, explore charts and enable sales notifications on Mac.',
-    description: 'LaunchMe’s Paddle widget puts revenue, sales and subscription metrics in your Dock on macOS. Built for founders and developers who sell through Paddle and want to check their business while they work.',
+    metaTitle: 'Paddle Revenue Tracker for Mac & Sales Alerts | LaunchMe',
+    metaDescription: 'Track Paddle Billing revenue, sales and MRR in your Mac Dock without opening the Paddle dashboard. Get sales, renewal and refund alerts in your MacBook’s notch.',
+    description: 'Track Paddle Billing revenue, sales and monthly recurring revenue (MRR) in your Mac Dock without opening the Paddle dashboard. Get alerts for new sales, renewals and refunds in your MacBook’s notch.',
     video: '/images/features-own-page/paddle-widget/features-mb-paddle.mp4',
     poster: null,
     posterAlt: 'Paddle revenue dashboard with a chart and metric cards above Paddle Info and Trend widgets in the LaunchMe Dock',
     debugScreen: false,
     sections: [
+      {
+        title: 'Check today’s Paddle sales without opening your browser',
+        paragraphs: [
+          'LaunchMe’s Paddle widget puts revenue, sales and subscription metrics in your Dock on macOS. Built for founders and developers who sell through Paddle and want to check their business while they work.',
+          'LaunchMe works as a Paddle revenue tracker for Mac that stays beside your apps. Select Today to see the day’s revenue and orders at a glance, or keep MRR and active subscriptions in view to follow your Paddle Billing subscriptions. Open the expanded dashboard when you need charts for all 12 metrics.',
+        ],
+      },
+      {
+        title: 'Get Paddle sales notifications on your Mac',
+        paragraphs: [
+          'LaunchMe can let you know when a Paddle payment comes in. With LaunchMe Notch enabled, alerts for new sales, subscription renewals and refunds appear in Notch & Dynamic Island, so you can see a sale without switching to the browser. Trial notifications cover trials that start or convert to paid subscriptions; canceled-trial alerts have a separate switch and are off by default.',
+          'LaunchMe checks Paddle for new events every 2 minutes by default. Choose 1, 2, 5, 10 or 15 minutes in the API connection panel and combine several sales from one check into a single notification. Events from before notifications were enabled are not replayed as new alerts.',
+        ],
+      },
       {
         title: 'Choose the Paddle metrics you want in your Dock',
         paragraphs: [
@@ -68,6 +82,8 @@ export const featurePages = [
       'Hover over the widget and open its settings to choose the period and metrics. For notifications, enable LaunchMe Notch in Settings → Notch, then use Notify in Notch & Dynamic Island in the API connection panel.',
     ],
     faqs: [
+      { question: 'How can I check Paddle sales on my Mac without opening the Paddle dashboard?', answer: 'Create a Paddle Billing API key with read permissions, add Paddle Info or Paddle Trend to your LaunchMe Dock and paste the key into the widget. Your selected metrics, such as today’s revenue, orders and MRR, then stay in the Dock. Optionally, enable LaunchMe Notch to get sales notifications; LaunchMe checks for new events every 2 minutes by default.' },
+      { question: 'Can I get Paddle subscription renewal alerts on my Mac?', answer: 'Yes. Renewals appear alongside new sales and refunds in LaunchMe’s Notch & Dynamic Island once LaunchMe Notch is enabled. When combining is on, several sales and renewals found in one check are shown as one notification.' },
       { question: 'Is Paddle Widget a Free or PRO feature?', answer: 'Paddle Widget is part of LaunchMe PRO. LaunchMe offers a 7-day free trial so you can try PRO features.' },
       { question: 'Does it work with Paddle Billing or Paddle Classic?', answer: 'The widget connects to the Paddle Billing API at api.paddle.com. Paddle Classic is not supported by this connection.' },
       { question: 'Why might the numbers differ from my Paddle dashboard?', answer: 'Days are counted in UTC. Revenue means completed sales after checkout discounts, before taxes, fees, refunds or chargebacks, counted when payment was collected. Amounts are displayed automatically in the currency set in Paddle. MRR and active subscriptions use Paddle Metrics API data when available. If those metrics are unavailable, LaunchMe estimates them from subscriptions, so they can differ. Check that the key includes metrics.read, then sync again.' },
