@@ -3237,18 +3237,26 @@ a.space-card__download:focus-visible {
 .faq--cards .section-title { margin-bottom: 48px; color: #000; }
 .faq--cards .accordion { max-width: 900px; display: grid; gap: 10px; }
 .faq--cards .accordion-item { background: #f7f7f7; border: 0; border-radius: 18px; overflow: hidden; }
-.faq--cards .accordion-trigger { position: relative; justify-content: flex-start; min-height: 60px; padding: 17px 24px 17px 56px; font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.45; color: #505052; }
-.faq--cards .accordion-trigger::after { content: ''; position: absolute; left: 24px; top: 50%; width: 18px; height: 18px; background: linear-gradient(#505052, #505052) center / 2px 100% no-repeat, linear-gradient(#505052, #505052) center / 100% 2px no-repeat; transform: translateY(-50%); transition: transform .2s ease; }
+/* Vertical padding makes one line fill min-height exactly, so the first line's
+   centre sits at min-height / 2 for every question; the icon is pinned there
+   rather than to the middle of the button, so multi-line rows match. */
+.faq--cards .accordion-trigger { position: relative; justify-content: flex-start; min-height: 60px; padding: calc((60px - 1.45em) / 2) 24px calc((60px - 1.45em) / 2) 56px; font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.45; color: #505052; }
+.faq--cards .accordion-trigger::after { content: ''; position: absolute; left: 24px; top: 30px; width: 18px; height: 18px; background: linear-gradient(#505052, #505052) center / 2px 100% no-repeat, linear-gradient(#505052, #505052) center / 100% 2px no-repeat; transform: translateY(-50%); transition: transform .2s ease; }
 .faq--cards .accordion-trigger[aria-expanded="true"]::after { content: ''; transform: translateY(-50%) rotate(45deg); }
 .faq--cards .accordion-panel { padding: 0 24px 20px 56px; font-size: 16px; font-weight: 500; line-height: 1.5; color: #77777c; }
 .faq--cards .accordion-panel p { margin: 0; }
-.faq--cards .accordion-trigger:focus-visible { outline: 3px solid var(--brand); outline-offset: -4px; border-radius: 18px; }
+/* No tap flash on touch screens: opening/closing the row is the feedback.
+   The extra .faq raises specificity above page-wide focus rings (feature
+   pages use a 4px offset), so the keyboard ring stays inside the rounded row. */
+.faq--cards .accordion-trigger { -webkit-tap-highlight-color: transparent; }
+.faq.faq--cards .accordion-trigger:focus-visible { outline: 3px solid var(--brand); outline-offset: -4px; border-radius: inherit; }
+.faq--cards .accordion-trigger:focus:not(:focus-visible) { outline: none; }
 @media (max-width: 767px) {
  .faq--cards .section-title { margin-bottom: 30px; font-size: 44px; }
  .faq--cards .accordion { gap: 8px; }
  .faq--cards .accordion-item { border-radius: 16px; }
- .faq--cards .accordion-trigger { min-height: 58px; padding: 16px 18px 16px 48px; font-size: 15px; }
- .faq--cards .accordion-trigger::after { left: 18px; width: 16px; height: 16px; }
+ .faq--cards .accordion-trigger { min-height: 58px; padding: calc((58px - 1.45em) / 2) 18px calc((58px - 1.45em) / 2) 48px; font-size: 15px; }
+ .faq--cards .accordion-trigger::after { left: 18px; top: 29px; width: 16px; height: 16px; }
  .faq--cards .accordion-panel { padding: 0 18px 18px 48px; font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .faq--cards .accordion-trigger::after { transition: none; } }
