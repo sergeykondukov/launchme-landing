@@ -14,6 +14,11 @@ and a one-line count between
 Static HTML (not JS) so search engines and AI crawlers can read it.
 
 Usage: python3 scripts/build-comparison-table.py macos-apps
+
+Translations: feature rows, section stripes and table words are translated once
+for every locale in docs/comparisons/i18n/<locale>.json. After adding features,
+run scripts/localization/comparison_i18n.py export / missing / merge / apply.
+Only the article's prose and its competitor notes need translating per article.
 """
 import html
 import json

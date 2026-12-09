@@ -1,0 +1,1364 @@
+{
+ "_about": "Translations of the LaunchMe comparison table. Built by scripts/localization/comparison_i18n.py; edit here or merge new strings, then run `apply`. Feature ids match docs/launchme-features.md.",
+ "locale": "id",
+ "ui": {
+  "Feature": "Fitur",
+  "Free": "Gratis",
+  "Pro": "Pro",
+  "Yes": "Ya",
+  "No": "Tidak",
+  "Partly": "Sebagian",
+  "Not confirmed": "Belum dikonfirmasi"
+ },
+ "notes": {
+  "In Apps": "Di Apps",
+  "In Spotlight": "Di Spotlight",
+  "In system Dock": "Di Dock sistem"
+ },
+ "sections": {
+  "Launcher": "Peluncur",
+  "Dock": "Dock",
+  "Notch and Dynamic Island": "Notch dan Dynamic Island",
+  "Music player": "Pemutar musik",
+  "Business widgets": "Widget bisnis",
+  "Platform": "Platform"
+ },
+ "features": {
+  "A1": {
+   "label": "Kisi aplikasi layar penuh",
+   "desc": "Kisi bergaya Launchpad yang memenuhi layar"
+  },
+  "A2": {
+   "label": "Halaman",
+   "desc": "Geser atau gulir antarhalaman aplikasi"
+  },
+  "A3": {
+   "label": "Tata letak bebas",
+   "desc": "Tempatkan aplikasi, folder, dan widget di sel mana pun"
+  },
+  "A6": {
+   "label": "Halaman kategori",
+   "desc": "Aplikasi dikelompokkan ke Baru dibuka, Utilitas, Alat Pengembang, Game, Tersembunyi, dan lainnya"
+  },
+  "A9": {
+   "label": "Sumber aplikasi tambahan",
+   "desc": "Tambahkan folder tempat LaunchMe mencari aplikasi"
+  },
+  "A10": {
+   "label": "Terbuka di layar aktif",
+   "desc": "Muncul di layar tempat penunjuk berada"
+  },
+  "A11": {
+   "label": "Tampilkan di atas aplikasi layar penuh",
+   "desc": "Buka peluncur di atas aplikasi layar penuh"
+  },
+  "A12": {
+   "label": "Siap untuk Stage Manager",
+   "desc": "Mode kompatibilitas untuk Stage Manager"
+  },
+  "A13": {
+   "label": "Selalu Aktif",
+   "desc": "Biarkan peluncur tetap terbuka, misalnya di monitor kedua"
+  },
+  "A14": {
+   "label": "Tombol tutup",
+   "desc": "Tombol sembunyikan di pojok kiri atas"
+  },
+  "A15": {
+   "label": "Tampilkan ikon aplikasi di Dock",
+   "desc": "Tampilkan atau sembunyikan ikon peluncur di Dock"
+  },
+  "A17": {
+   "label": "Urutkan A–Z",
+   "desc": "Urutkan seluruh kisi menurut nama dengan satu klik"
+  },
+  "A18": {
+   "label": "Grup otomatis",
+   "desc": "Masukkan aplikasi ke folder menurut kategori secara otomatis"
+  },
+  "A19": {
+   "label": "Pulihkan tata letak Launchpad",
+   "desc": "Impor halaman dan folder Launchpad lama Anda"
+  },
+  "A20": {
+   "label": "Simpan tata letak",
+   "desc": "Simpan, terapkan, dan hapus tata letak"
+  },
+  "A22": {
+   "label": "Pilih banyak",
+   "desc": "Pilih beberapa aplikasi dengan Shift"
+  },
+  "A24": {
+   "label": "Membuat folder",
+   "desc": "Jatuhkan satu aplikasi ke aplikasi lain untuk membuat folder"
+  },
+  "A26": {
+   "label": "File & folder di dalam folder",
+   "desc": "Masukkan file dan folder Finder ke folder peluncur"
+  },
+  "A27": {
+   "label": "Kisi aplikasi folder",
+   "desc": "Kisi folder dari 3×5 hingga 5×8"
+  },
+  "A28": {
+   "label": "Urutkan A–Z di dalam folder",
+   "desc": "Urutkan aplikasi di dalam folder menurut nama"
+  },
+  "A30": {
+   "label": "Ikon kustom folder sistem",
+   "desc": "Ganti ikon folder sistem"
+  },
+  "A31": {
+   "label": "Latar panel folder",
+   "desc": "Latar Standar atau Bening untuk folder yang terbuka"
+  },
+  "A33": {
+   "label": "Ganti nama aplikasi",
+   "desc": "Beri aplikasi nama Anda sendiri, temukan dengan nama itu, atur ulang kapan saja"
+  },
+  "A34": {
+   "label": "Hapus aplikasi beserta sisa filenya",
+   "desc": "Memindahkan aplikasi, cache, dan preferensi ke Tempat Sampah serta menampilkan ruang yang dikosongkan"
+  },
+  "A35": {
+   "label": "Sembunyikan aplikasi",
+   "desc": "Sembunyikan aplikasi dari kisi dan pencarian, tampilkan lagi kapan saja"
+  },
+  "A36": {
+   "label": "Ikon aplikasi kustom",
+   "desc": "Tetapkan ikon Anda sendiri untuk aplikasi apa pun"
+  },
+  "A39": {
+   "label": "Tambahkan ke Dock",
+   "desc": "Sematkan aplikasi ke LaunchMe Dock dari menunya"
+  },
+  "A39a": {
+   "label": "Tambahkan ke Notch",
+   "desc": "Sematkan aplikasi ke Notch dari menunya"
+  },
+  "A40": {
+   "label": "Gerakan cubit trackpad",
+   "desc": "Cubit dengan 3, 4, atau 5 jari untuk membuka"
+  },
+  "A41": {
+   "label": "Rentangkan untuk menutup",
+   "desc": "Rentangkan jari di trackpad untuk menyembunyikan LaunchMe"
+  },
+  "A42": {
+   "label": "Sudut aktif",
+   "desc": "Buka dari salah satu dari 4 sudut layar"
+  },
+  "A43": {
+   "label": "Pintasan kustom",
+   "desc": "Pintasan Anda sendiri, default ⌘4"
+  },
+  "A44": {
+   "label": "Pintasan Notch Search",
+   "desc": "Pintasan sendiri untuk Notch Search"
+  },
+  "A44a": {
+   "label": "Pintasan pemutar layar penuh",
+   "desc": "Pintasan sendiri untuk pemutar musik"
+  },
+  "A45": {
+   "label": "Pencarian aplikasi",
+   "desc": "Temukan aplikasi menurut nama, termasuk yang sudah diganti nama"
+  },
+  "A46": {
+   "label": "Pencarian file",
+   "desc": "Temukan file dan folder langsung dari peluncur"
+  },
+  "A47": {
+   "label": "Menu tindakan file",
+   "desc": "Klik kanan file yang ditemukan untuk tindakan"
+  },
+  "A47a": {
+   "label": "Tindakan file: Tampilkan di Finder",
+   "desc": "Tampilkan file di Finder"
+  },
+  "A47b": {
+   "label": "Tindakan file: Lihat Cepat",
+   "desc": "Pratinjau tanpa membuka"
+  },
+  "A47c": {
+   "label": "Tindakan file: Salin File",
+   "desc": "Salin file untuk ditempel di Finder atau obrolan"
+  },
+  "A47d": {
+   "label": "Tindakan file: Salin Nama",
+   "desc": "Salin nama file"
+  },
+  "A47e": {
+   "label": "Tindakan file: Salin Jalur",
+   "desc": "Salin jalur lengkap"
+  },
+  "A47f": {
+   "label": "Tindakan file: Pindahkan ke Tempat Sampah",
+   "desc": "Hapus file langsung dari pencarian"
+  },
+  "A47g": {
+   "label": "Pilih folder pencarian",
+   "desc": "Pilih folder dan disk yang dicari"
+  },
+  "A48": {
+   "label": "Posisi pencarian",
+   "desc": "Kolom pencarian di tengah atau di kanan"
+  },
+  "A49": {
+   "label": "Riwayat pencarian",
+   "desc": "Pencarian terbaru dengan tombol hapus"
+  },
+  "A50": {
+   "label": "Kalkulator",
+   "desc": "Kalkulator di kolom pencarian, termasuk persentase"
+  },
+  "A51": {
+   "label": "Emoji dan simbol",
+   "desc": "Cari emoji dan simbol"
+  },
+  "A52": {
+   "label": "Emoji yang disematkan dan terbaru",
+   "desc": "Emoji yang disematkan dan baru dipakai"
+  },
+  "A53": {
+   "label": "Riwayat papan klip",
+   "desc": "Riwayat papan klip di kolom pencarian"
+  },
+  "A54": {
+   "label": "Kategori papan klip",
+   "desc": "Gambar, Warna, Teks, Tautan, File, Kode, Tangkapan Layar, Favorit"
+  },
+  "A55": {
+   "label": "Favorit papan klip",
+   "desc": "Simpan cuplikan penting di Favorit"
+  },
+  "A56": {
+   "label": "Tangkapan layar di papan klip",
+   "desc": "Tangkapan layar masuk ke riwayat papan klip"
+  },
+  "A57": {
+   "label": "Kode di papan klip",
+   "desc": "Kategori Kode dengan pratinjau"
+  },
+  "A58": {
+   "label": "Tema Terang / Gelap",
+   "desc": "Terang, Gelap, atau Sistem, terpisah dari macOS"
+  },
+  "A59": {
+   "label": "Liquid Glass",
+   "desc": "Tampilan Liquid Glass, aktif atau nonaktif"
+  },
+  "A60": {
+   "label": "Material kaca",
+   "desc": "Kaca Berwarna atau Bening"
+  },
+  "A61": {
+   "label": "Warna rona kaca",
+   "desc": "Warna kaca Anda sendiri"
+  },
+  "A62": {
+   "label": "Intensitas rona",
+   "desc": "Seberapa kuat ronanya"
+  },
+  "A63": {
+   "label": "Kaca di halaman kategori",
+   "desc": "Kaca di kartu kategori"
+  },
+  "A64": {
+   "label": "Gaya ikon",
+   "desc": "Gelap, Terang, Berwarna, atau otomatis"
+  },
+  "A65": {
+   "label": "Ikon warna transparan",
+   "desc": "Gaya kaca yang seragam untuk semua ikon"
+  },
+  "A66": {
+   "label": "Sembunyikan nama aplikasi",
+   "desc": "Ikon tanpa label"
+  },
+  "A68": {
+   "label": "Ukuran ikon",
+   "desc": "Perbesar atau perkecil ikon"
+  },
+  "A68a": {
+   "label": "Ukuran kisi",
+   "desc": "Jumlah kolom dan baris"
+  },
+  "A73": {
+   "label": "Wallpaper gambar kustom",
+   "desc": "PNG atau JPG Anda sendiri di belakang aplikasi"
+  },
+  "A74": {
+   "label": "Buram latar",
+   "desc": "Buramkan latar"
+  },
+  "A75": {
+   "label": "Wallpaper dinamis",
+   "desc": "Wallpaper HEIC yang mengikuti mode Gelap dan Terang"
+  },
+  "A76": {
+   "label": "Wallpaper video langsung",
+   "desc": "Video MP4, MOV, AVI, atau MKV sebagai latar"
+  },
+  "A77": {
+   "label": "Wallpaper matahari",
+   "desc": "Langit dari matahari terbit hingga malam, otomatis atau manual"
+  },
+  "A78": {
+   "label": "Wallpaper cuaca",
+   "desc": "Cuaca langsung di kota pilihan sebagai latar"
+  },
+  "A79": {
+   "label": "Preset cuaca",
+   "desc": "Cerah, Berawan, Hujan, Badai, Salju, kapan pun"
+  },
+  "A80": {
+   "label": "Music Wallpaper",
+   "desc": "Sampul lagu yang diputar menjadi latar"
+  },
+  "A81": {
+   "label": "Wallpaper LaunchMe sebagai latar peluncur",
+   "desc": "Wallpaper dinamis LaunchMe di belakang aplikasi Anda"
+  },
+  "A82": {
+   "label": "Ukuran widget di kisi",
+   "desc": "Widget 2×2, 3×2, 2×3, dan 3×3"
+  },
+  "A83": {
+   "label": "Latar widget di kisi",
+   "desc": "Kaca, warna, gradien, Fluid, gambar, atau grain di belakang widget"
+  },
+  "A84": {
+   "label": "Widget musik di kisi",
+   "desc": "Spotify dan Apple Music"
+  },
+  "A85": {
+   "label": "Gaya musik",
+   "desc": "Gaya Full Cover, Half Cover, Minimal, Vinyl, dan Art Color"
+  },
+  "A86": {
+   "label": "Sampul animasi",
+   "desc": "Sampul animasi Apple Music dan Spotify"
+  },
+  "A87": {
+   "label": "Foto vinyl kustom",
+   "desc": "Foto Anda sendiri di piringan vinyl"
+  },
+  "A88": {
+   "label": "Warna aksen musik",
+   "desc": "Warna aksen widget musik"
+  },
+  "A89": {
+   "label": "Widget cuaca di kisi",
+   "desc": "Kota mana pun, °C atau °F"
+  },
+  "A90": {
+   "label": "Gaya cuaca",
+   "desc": "9 gaya: Minimal, Compact, Detailed, Forecast, Panel, Almanac, Horizon, Bold, Story"
+  },
+  "A91": {
+   "label": "Opsi cuaca",
+   "desc": "Warna aksen, ikon terisi, latar Horizon"
+  },
+  "A92": {
+   "label": "Widget jam di kisi",
+   "desc": "Warna muka jam dan detik"
+  },
+  "A93": {
+   "label": "Gaya jam",
+   "desc": "Flip, Classic, Dots, Modern, Lens, Mist, Ring, Disc, Orbit, Matrix, dan lainnya"
+  },
+  "A94": {
+   "label": "Widget kalender di kisi",
+   "desc": "Font dan warna teks"
+  },
+  "A95": {
+   "label": "Gaya kalender",
+   "desc": "Date, Month, Classic, Modern, Minimal, Duo, Dots"
+  },
+  "A96": {
+   "label": "Navigasi kalender",
+   "desc": "Berpindah hari dan buka acara di Kalender"
+  },
+  "A97": {
+   "label": "Widget Pomodoro di kisi",
+   "desc": "Timer fokus di peluncur"
+  },
+  "A98": {
+   "label": "Widget gambar di kisi",
+   "desc": "Gambar apa pun dengan ukuran dan zoom"
+  },
+  "A99": {
+   "label": "Widget GIF di kisi",
+   "desc": "GIF Anda sendiri"
+  },
+  "A100": {
+   "label": "Widget Photo Shape di kisi",
+   "desc": "Foto di dalam masker bentuk"
+  },
+  "A101": {
+   "label": "Widget animasi di kisi",
+   "desc": "Animasi Kucing, Anjing, Pohon, dan Natal"
+  },
+  "A105": {
+   "label": "Widget afirmasi di kisi",
+   "desc": "Teks, font, perataan, dan warna Anda sendiri"
+  },
+  "A107": {
+   "label": "Pemutar musik layar penuh",
+   "desc": "Pemutar musik yang memenuhi layar"
+  },
+  "A107a": {
+   "label": "Animated Song Art",
+   "desc": "Sampul animasi Spotify dan Apple Music di semua widget musik, pemutar mengambang, dan layar penuh"
+  },
+  "A108": {
+   "label": "Mode sampul",
+   "desc": "Sampul album, Auto, Vinyl, atau Particles"
+  },
+  "A109": {
+   "label": "Gaya vinyl",
+   "desc": "Vinyl Standar, Berwarna, dan Waves"
+  },
+  "A110": {
+   "label": "Particles",
+   "desc": "Partikel yang bergerak mengikuti musik"
+  },
+  "A111": {
+   "label": "Glowing Beats",
+   "desc": "Cahaya yang berdenyut mengikuti ketukan, warnanya dari sampul"
+  },
+  "A112": {
+   "label": "Mode cahaya",
+   "desc": "Mati, Animasi, Penuh, Reaktif terhadap musik"
+  },
+  "A113": {
+   "label": "Gaya pemutar vertikal",
+   "desc": "Tata letak vertikal untuk pemutar"
+  },
+  "A114": {
+   "label": "Lirik tersinkron",
+   "desc": "Lirik mengikuti lagu, ketuk baris untuk melompat"
+  },
+  "A115": {
+   "label": "Pemutar desktop mengambang",
+   "desc": "Pemutar mini yang mengambang di desktop"
+  },
+  "A116": {
+   "label": "Tata letak pemutar mengambang",
+   "desc": "Compact, Squared, Vertical, dan semua gaya widget"
+  },
+  "A117": {
+   "label": "Latar pemutar mengambang",
+   "desc": "Kaca, Bening, Berwarna, dan latar lainnya"
+  },
+  "A118": {
+   "label": "Di atas semua jendela",
+   "desc": "Biarkan pemutar di atas semua jendela"
+  },
+  "A119": {
+   "label": "Dukungan Now Playing",
+   "desc": "Berfungsi dengan sumber Now Playing apa pun"
+  },
+  "A120": {
+   "label": "Spaces",
+   "desc": "Susunan terpisah: tata letak, widget, wallpaper, ikon, folder, Notch"
+  },
+  "A121": {
+   "label": "Ikon dan warna Space",
+   "desc": "Ikon emoji dan warna untuk setiap Space"
+  },
+  "A122": {
+   "label": "Pintasan Space",
+   "desc": "Pintasan untuk beralih ke Space"
+  },
+  "A123": {
+   "label": "Peralihan otomatis Spaces",
+   "desc": "Ganti Spaces menurut waktu dan hari dalam seminggu"
+  },
+  "A124": {
+   "label": "Buat dari saat ini atau default",
+   "desc": "Mulai dengan pengaturan saat ini atau dari nol"
+  },
+  "A125": {
+   "label": "Ekspor Spaces Themes",
+   "desc": "Ekspor Space sebagai tema dan bagikan"
+  },
+  "A126": {
+   "label": "Impor Spaces Themes",
+   "desc": "Impor tema dari file"
+  },
+  "A127": {
+   "label": "Katalog Spaces Themes",
+   "desc": "Instal tema siap pakai dengan satu klik"
+  },
+  "A128": {
+   "label": "Workflows",
+   "desc": "Buka sekumpulan aplikasi dengan satu klik"
+  },
+  "A129": {
+   "label": "Folder dalam Workflow",
+   "desc": "Buka folder Finder bersama aplikasi"
+  },
+  "A130": {
+   "label": "Jeda peluncuran Workflow",
+   "desc": "Jeda antarpembukaan aplikasi"
+  },
+  "A131": {
+   "label": "Ikon Workflow",
+   "desc": "Ikon emoji atau gambar dengan warna latar"
+  },
+  "A132": {
+   "label": "18 bahasa",
+   "desc": "Pilih bahasa aplikasi"
+  },
+  "A133": {
+   "label": "Bersihkan cache",
+   "desc": "Hapus cache app"
+  },
+  "A134": {
+   "label": "Diagnostik",
+   "desc": "Buat laporan diagnostik"
+  },
+  "A135": {
+   "label": "Pusat bantuan",
+   "desc": "Bantuan dari Pengaturan"
+  },
+  "A136": {
+   "label": "Yang Baru",
+   "desc": "Layar fitur baru setelah pembaruan"
+  },
+  "B1": {
+   "label": "Pengganti Dock",
+   "desc": "Dock baru sebagai pengganti Dock macOS"
+  },
+  "B3": {
+   "label": "Salin aplikasi dari Dock macOS",
+   "desc": "Bawa aplikasi Anda dari Dock macOS"
+  },
+  "B4": {
+   "label": "Tambah aplikasi",
+   "desc": "Sematkan aplikasi apa pun"
+  },
+  "B5": {
+   "label": "Tambah folder Finder",
+   "desc": "Folder Finder sebagai tumpukan"
+  },
+  "B6": {
+   "label": "Tambah folder LaunchMe",
+   "desc": "Tambah folder dari peluncur"
+  },
+  "B7": {
+   "label": "Folder aplikasi di Dock",
+   "desc": "Kelompokkan aplikasi ke folder di Dock"
+  },
+  "B8": {
+   "label": "Jatuhkan file ke folder aplikasi",
+   "desc": "Jatuhkan file ke folder untuk membukanya dengan aplikasi yang tepat"
+  },
+  "B9": {
+   "label": "Pemisah",
+   "desc": "Jarak antargrup"
+  },
+  "B10": {
+   "label": "Ikon Finder",
+   "desc": "Tampilkan atau sembunyikan Finder, Tampilkan Semua Jendela, Sembunyikan"
+  },
+  "B11": {
+   "label": "Unduhan",
+   "desc": "Folder Unduhan bergeser naik dari Dock"
+  },
+  "B12": {
+   "label": "Lihat Cepat di folder",
+   "desc": "Pratinjau dan seret file dari folder Dock"
+  },
+  "B13": {
+   "label": "Tong Sampah",
+   "desc": "Jatuhkan file, Kembalikan, hapus, kosongkan"
+  },
+  "B14": {
+   "label": "folder aplikasi aktif",
+   "desc": "Folder aplikasi yang berjalan"
+  },
+  "B15": {
+   "label": "Aplikasi aktif di Dock",
+   "desc": "Aplikasi yang berjalan langsung di Dock"
+  },
+  "B16": {
+   "label": "Tutup semua aplikasi",
+   "desc": "Keluar dari semua aplikasi sekaligus"
+  },
+  "B17": {
+   "label": "Jendela yang diminimalkan",
+   "desc": "Jendela yang diminimalkan di Dock"
+  },
+  "B17a": {
+   "label": "Pratinjau jendela saat hover",
+   "desc": "Lihat jendela aplikasi yang terbuka saat mengarahkan penunjuk ke ikonnya"
+  },
+  "B19": {
+   "label": "Tindakan cepat Safari",
+   "desc": "Jendela Baru dan Jendela Pribadi Baru"
+  },
+  "B20": {
+   "label": "Pilih banyak",
+   "desc": "Pilih beberapa item dengan Shift"
+  },
+  "B21": {
+   "label": "Nama aplikasi dan file",
+   "desc": "Nama untuk aplikasi, dan terpisah untuk file dan folder"
+  },
+  "B22": {
+   "label": "Pengaturan Dock → Tampilan",
+   "desc": "Skala Dock"
+  },
+  "B23": {
+   "label": "Panjang maksimum",
+   "desc": "0,25× hingga 1,25×"
+  },
+  "B24": {
+   "label": "membatasi seberapa lebar layar yang dapat ditempati Dock, dari 20% hingga 100%.",
+   "desc": "Tinggi menyesuaikan isi"
+  },
+  "B25": {
+   "label": "memperkecil baris agar muat dalam batas panjang.",
+   "desc": "Jarak dari tepi bawah layar"
+  },
+  "B26": {
+   "label": "Pengguliran",
+   "desc": "Gulir item yang tidak muat"
+  },
+  "B27": {
+   "label": "Tampilkan dari tepi bawah",
+   "desc": "Sembunyikan otomatis dan tampilkan dari tepi layar"
+  },
+  "B28": {
+   "label": "Dengan",
+   "desc": "Letakkan Dock di mana saja, per layar"
+  },
+  "B29": {
+   "label": "Muncul bersama Dock sistem",
+   "desc": "Dock mengambang muncul bersama Dock sistem"
+  },
+  "B30": {
+   "label": "Atur ulang posisi",
+   "desc": "Kembalikan Dock ke tempatnya"
+  },
+  "B32": {
+   "label": "Sembunyikan otomatis Dock sistem",
+   "desc": "Sembunyikan Dock macOS secara otomatis"
+  },
+  "B33": {
+   "label": "Biarkan Dock sistem tersembunyi",
+   "desc": "Biarkan Dock macOS tersembunyi"
+  },
+  "B34": {
+   "label": "Jendela dimaksimalkan: sembunyikan Dock",
+   "desc": "Sembunyikan Dock saat jendela dimaksimalkan"
+  },
+  "B35": {
+   "label": "Jendela dimaksimalkan: batasi tinggi",
+   "desc": "Biarkan jendela yang dimaksimalkan di atas Dock"
+  },
+  "B36": {
+   "label": "Pilihan layar",
+   "desc": "Utama, layar terpilih, atau semua"
+  },
+  "B37": {
+   "label": "Dock macOS di layar utama",
+   "desc": "Dock macOS di layar utama, LaunchMe Dock di layar lain"
+  },
+  "B38": {
+   "label": "Dock Space per layar",
+   "desc": "Dock Space berbeda di setiap layar"
+  },
+  "B39": {
+   "label": "Gaya kaca",
+   "desc": "Kaca Bening, Berwarna, atau Sistem"
+  },
+  "B40": {
+   "label": "Rona kaca",
+   "desc": "Otomatis, Gelap, atau Terang"
+  },
+  "B41": {
+   "label": "Sinkronisasi mode Gelap/Terang",
+   "desc": "Mengikuti macOS atau pengaturan LaunchMe"
+  },
+  "B42": {
+   "label": "Mode latar Dock",
+   "desc": "Liquid Glass, warna, atau gambar"
+  },
+  "B43": {
+   "label": "Warna latar Dock",
+   "desc": "Warna Dock apa pun"
+  },
+  "B44": {
+   "label": "Gambar latar Dock",
+   "desc": "Gambar Dock Anda sendiri"
+  },
+  "B45": {
+   "label": "Mode latar widget",
+   "desc": "Latar terpisah untuk widget"
+  },
+  "B46": {
+   "label": "Warna latar widget",
+   "desc": "Warna widget apa pun"
+  },
+  "B47": {
+   "label": "Gambar latar widget",
+   "desc": "Gambar widget Anda sendiri"
+  },
+  "B48": {
+   "label": "Palet warna",
+   "desc": "20 palet warna siap pakai"
+  },
+  "B49": {
+   "label": "Palet dari referensi",
+   "desc": "Palet dari foto Anda"
+  },
+  "B50": {
+   "label": "Palet dari wallpaper saat ini",
+   "desc": "Warna yang serasi dengan wallpaper desktop"
+  },
+  "B51": {
+   "label": "Varian palet",
+   "desc": "Seimbang, Gelap, dan Lembut dengan pratinjau langsung"
+  },
+  "B52": {
+   "label": "Ikon warna transparan",
+   "desc": "Gaya kaca yang seragam untuk ikon Dock"
+  },
+  "B53": {
+   "label": "Ikon kustom",
+   "desc": "Ikon Anda sendiri untuk aplikasi apa pun di Dock"
+  },
+  "B54": {
+   "label": "Sinkronisasi ikon kustom",
+   "desc": "Ikon kustom yang sama di Dock dan peluncur"
+  },
+  "B55": {
+   "label": "Musik ringkas saat diam",
+   "desc": "Ciutkan widget musik saat tidak ada yang diputar"
+  },
+  "B56": {
+   "label": "Dock Spaces",
+   "desc": "Beberapa Dock untuk dialihkan"
+  },
+  "B57": {
+   "label": "Buat Dock Space",
+   "desc": "Mulai susunan Dock baru"
+  },
+  "B57a": {
+   "label": "Duplikat Dock Space",
+   "desc": "Salin susunan Dock yang ada"
+  },
+  "B58": {
+   "label": "Mengurutkan ulang Spaces",
+   "desc": "Seret untuk mengurutkan ulang"
+  },
+  "B59": {
+   "label": "Beralih dengan ⌘← / ⌘→",
+   "desc": "Beralih dengan keyboard saat hover"
+  },
+  "B60": {
+   "label": "Geser dua jari",
+   "desc": "Beralih dengan menggeser trackpad"
+  },
+  "B62": {
+   "label": "UI Spaces saat hover",
+   "desc": "Pemilih Space saat hover"
+  },
+  "B63": {
+   "label": "Tetapkan Space ke layar",
+   "desc": "Sematkan Space ke satu layar"
+  },
+  "B64": {
+   "label": "Galeri preset",
+   "desc": "30 desain Dock siap pakai"
+  },
+  "B65": {
+   "label": "Workflows di Dock",
+   "desc": "Buat dan jalankan Workflows dari Dock"
+  },
+  "B66": {
+   "label": "Galeri widget",
+   "desc": "Jelajahi widget dengan pencarian dan pratinjau"
+  },
+  "B67": {
+   "label": "Editor widget",
+   "desc": "Editor untuk setiap widget"
+  },
+  "B68": {
+   "label": "Widget musik",
+   "desc": "Spotify, Apple Music, dan aplikasi Now Playing apa pun"
+  },
+  "B69": {
+   "label": "Gaya widget musik",
+   "desc": "Compact, Full, Cover, Wide Cover, Vinyl, dan lainnya"
+  },
+  "B70": {
+   "label": "Buka pemutar mengambang",
+   "desc": "Dari widget musik di Dock"
+  },
+  "B70a": {
+   "label": "Buka pemutar layar penuh",
+   "desc": "Dari widget musik di Dock"
+  },
+  "B71": {
+   "label": "Widget jam",
+   "desc": "Format 24 jam, tanggal, zona waktu"
+  },
+  "B72": {
+   "label": "Varian jam",
+   "desc": "Flip, Classic, Dots, Modern, Analog, Lens, Mist, Ring, Disc, dan lainnya"
+  },
+  "B73": {
+   "label": "Jam dunia",
+   "desc": "Beberapa jam di zona waktu berbeda"
+  },
+  "B74": {
+   "label": "Widget cuaca",
+   "desc": "Beberapa kota"
+  },
+  "B75": {
+   "label": "Varian cuaca",
+   "desc": "Suhu, Langit, Kelembapan, Angin, Prakiraan, Horizon, dan lainnya"
+  },
+  "B76": {
+   "label": "Detail cuaca dalam popover",
+   "desc": "Detail saat hover"
+  },
+  "B77": {
+   "label": "Widget kalender",
+   "desc": "Filter kalender bersama Notch"
+  },
+  "B78": {
+   "label": "Varian kalender",
+   "desc": "Month Grid, Events, Agenda, Today, Split, Dots"
+  },
+  "B79": {
+   "label": "Monitor sistem",
+   "desc": "CPU, RAM, jaringan, suhu, disk"
+  },
+  "B80": {
+   "label": "Grafik sistem",
+   "desc": "Grafik CPU, RAM, jaringan, dan suhu"
+  },
+  "B81": {
+   "label": "Aplikasi teratas menurut CPU / RAM",
+   "desc": "Tiga aplikasi terberat saat hover"
+  },
+  "B82": {
+   "label": "widget Pomodoro",
+   "desc": "Timer fokus yang tersinkron dengan Notch"
+  },
+  "B83": {
+   "label": "Pengaturan Pomodoro",
+   "desc": "Durasi fokus dan istirahat, sesi, mulai otomatis"
+  },
+  "B84": {
+   "label": "Widget istirahat",
+   "desc": "Pengingat istirahat dalam 3 ukuran"
+  },
+  "B85": {
+   "label": "Jadwal istirahat",
+   "desc": "Jam kerja, makan siang, hari kerja"
+  },
+  "B86": {
+   "label": "Penundaan istirahat cerdas",
+   "desc": "Menunggu selama panggilan, perekaman, video, dan aplikasi layar penuh"
+  },
+  "B87": {
+   "label": "Statistik istirahat",
+   "desc": "Break Rhythm Score, waktu layar, istirahat yang diambil"
+  },
+  "B88": {
+   "label": "Sinkronisasi istirahat + Pomodoro",
+   "desc": "Istirahat mengikuti Pomodoro Anda"
+  },
+  "B89": {
+   "label": "Suara latar",
+   "desc": "16 suara: derau, laut, hujan, sungai, api, kereta, dan lainnya"
+  },
+  "B90": {
+   "label": "Widget wallpaper: Dinamis",
+   "desc": "Light, Abstract (17 gaya), dan Rings"
+  },
+  "B92": {
+   "label": ". Tekan putar lagi saat Anda ingin pembaruan berdasarkan waktu.",
+   "desc": "Wallpaper cincin dari gambar Anda"
+  },
+  "B93": {
+   "label": "Widget GIF",
+   "desc": "GIF Persegi, Lebar, atau Panorama"
+  },
+  "B94": {
+   "label": "Animasi: kucing",
+   "desc": "6 kucing dalam 3 versi"
+  },
+  "B96": {
+   "label": "Tool Bar (beta)",
+   "desc": "Kontrol bergaya Touch Bar di Dock"
+  },
+  "B97": {
+   "label": "Kontrol aplikasi Tool Bar",
+   "desc": "Perintah untuk aplikasi aktif: Finder, Safari, Figma, dan lainnya"
+  },
+  "B98": {
+   "label": "Kontrol sistem Tool Bar",
+   "desc": "Kecerahan, volume, lampu keyboard, Mode Gelap, Fokus"
+  },
+  "B99": {
+   "label": "Media Tool Bar",
+   "desc": "Kontrol pemutaran"
+  },
+  "B100": {
+   "label": "Emoji Tool Bar",
+   "desc": "Sisipkan emoji ke kolom aktif"
+  },
+  "B101": {
+   "label": "Warna Tool Bar",
+   "desc": "Kontrol warna, rona Figma"
+  },
+  "B102": {
+   "label": "Widget bisnis",
+   "desc": "Pendapatan dari Paddle, Stripe, Polar, Dodo Payments, dan RevenueCat di Dock"
+  },
+  "C1": {
+   "label": "Dynamic Notch",
+   "desc": "Notch MacBook menjadi panel langsung"
+  },
+  "C2": {
+   "label": "Dynamic Island tanpa notch",
+   "desc": "Dynamic Island di Mac dan layar tanpa notch"
+  },
+  "C3": {
+   "label": "Tampilkan di",
+   "desc": "Otomatis atau layar terpilih"
+  },
+  "C4": {
+   "label": "Utama dan eksternal sekaligus",
+   "desc": "Di layar bawaan dan eksternal sekaligus"
+  },
+  "C5": {
+   "label": "Jarak atas per layar",
+   "desc": "Jarak dari tepi atas untuk setiap layar"
+  },
+  "C6": {
+   "label": "Siap untuk layar sentuh",
+   "desc": "Siap untuk MacBook Pro M5 layar sentuh"
+  },
+  "C7": {
+   "label": "Latar: Hitam",
+   "desc": "Notch hitam klasik"
+  },
+  "C8": {
+   "label": "Latar: Kaca",
+   "desc": "Kaca Bening atau Hitam"
+  },
+  "C9": {
+   "label": "Latar: Gambar",
+   "desc": "Gambar Anda sendiri"
+  },
+  "C10": {
+   "label": "Island transparan",
+   "desc": "Island semi-transparan"
+  },
+  "C11": {
+   "label": "Tinggi ringkas",
+   "desc": "Tinggi notch saat tertutup"
+  },
+  "C12": {
+   "label": "Lebar ringkas",
+   "desc": "Lebar notch saat tertutup"
+  },
+  "C14": {
+   "label": "Perluas saat hover / klik",
+   "desc": "Terbuka saat hover atau klik"
+  },
+  "C15": {
+   "label": "Umpan balik haptik",
+   "desc": "Umpan balik haptik trackpad"
+  },
+  "C16": {
+   "label": "Selalu tampilkan notch ringkas",
+   "desc": "Notch mini dengan sampul dan indikator"
+  },
+  "C17": {
+   "label": "Sembunyikan saat bermain game",
+   "desc": "Sembunyikan saat game layar penuh"
+  },
+  "C18": {
+   "label": "Sembunyikan dari tangkapan layar",
+   "desc": "Jangan sertakan notch di tangkapan dan rekaman layar"
+  },
+  "C19": {
+   "label": "Diam: Sedang Diputar",
+   "desc": "Sampul dan ekualiser saat musik diputar"
+  },
+  "C20": {
+   "label": "Diam: Cuaca",
+   "desc": "Cuaca di kota pilihan"
+  },
+  "C21": {
+   "label": "Diam: Tanggal & Waktu",
+   "desc": "Waktu dengan AM/PM dan hari"
+  },
+  "C22": {
+   "label": "Diam: Duo",
+   "desc": "Dua indikator sekaligus"
+  },
+  "C23": {
+   "label": "Dua aktivitas sekaligus",
+   "desc": "Misalnya musik dan timer bersamaan"
+  },
+  "C24": {
+   "label": "Widget Notch",
+   "desc": "Widget yang sama seperti di Dock dan peluncur"
+  },
+  "C25": {
+   "label": "Ukuran widget",
+   "desc": "Ringkas atau Besar"
+  },
+  "C26": {
+   "label": "Aplikasi di Notch",
+   "desc": "Sematkan aplikasi ke notch"
+  },
+  "C27": {
+   "label": "Folder di Notch",
+   "desc": "Sematkan folder ke notch"
+  },
+  "C28": {
+   "label": "Workflows di Notch",
+   "desc": "Jalankan Workflows dari notch"
+  },
+  "C29": {
+   "label": "Urutkan ulang blok",
+   "desc": "Urutkan ulang blok notch"
+  },
+  "C30": {
+   "label": "Notch per Space",
+   "desc": "Notch berbeda untuk setiap Space, atau satu untuk semua"
+  },
+  "C31": {
+   "label": "Widget musik di Notch",
+   "desc": "Pemutar dengan warna dari sampul"
+  },
+  "C32": {
+   "label": "Tarik musik keluar dari Notch",
+   "desc": "Seret pemutar ke desktop"
+  },
+  "C33": {
+   "label": "Lirik di Notch",
+   "desc": "Lirik tersinkron di notch"
+  },
+  "C34": {
+   "label": "Pengatur waktu",
+   "desc": "Preset, cincin progres, jeda, batal"
+  },
+  "C36": {
+   "label": "Pomodoro",
+   "desc": "Fase fokus, lewati, mulai ulang, atur ulang"
+  },
+  "C37": {
+   "label": "Pomodoro tersinkron dengan Dock",
+   "desc": "Satu sesi di Dock dan notch"
+  },
+  "C38": {
+   "label": "Notch Search",
+   "desc": "Pencarian di atas jendela apa pun, default ⌘F"
+  },
+  "C39": {
+   "label": "Notch Search: aplikasi",
+   "desc": "Temukan dan buka aplikasi"
+  },
+  "C40": {
+   "label": "Notch Search: file",
+   "desc": "Temukan file, dengan halaman"
+  },
+  "C41": {
+   "label": "Notch Search: Apple Notes",
+   "desc": "Cari judul dan isi catatan dengan cuplikan, kecuali catatan terkunci"
+  },
+  "C42": {
+   "label": "Notch Search: kalkulator",
+   "desc": "Hitung dan salin hasilnya"
+  },
+  "C43": {
+   "label": "Notch Search: aplikasi terbaru",
+   "desc": "Aplikasi terbaru sebelum Anda mengetik"
+  },
+  "C44": {
+   "label": "Notch Search: navigasi keyboard",
+   "desc": "Gunakan tombol panah dan Return"
+  },
+  "C45": {
+   "label": "Notch Search: menu tindakan",
+   "desc": "Klik kanan hasil untuk tindakan"
+  },
+  "C45a": {
+   "label": "Tindakan Notch Search: Buka",
+   "desc": "Buka aplikasi, file, atau catatan"
+  },
+  "C45b": {
+   "label": "Tindakan Notch Search: Buka di Catatan",
+   "desc": "Buka catatan di Apple Notes"
+  },
+  "C45c": {
+   "label": "Tindakan Notch Search: Salin",
+   "desc": "Salin hasilnya"
+  },
+  "C45d": {
+   "label": "Tindakan Notch Search: Salin jalur",
+   "desc": "Salin jalur file"
+  },
+  "C45e": {
+   "label": "Tindakan Notch Search: Tampilkan di Finder",
+   "desc": "Tampilkan file di Finder"
+  },
+  "C45f": {
+   "label": "Notch Search: hasil berkelompok",
+   "desc": "Kalkulator, Aplikasi, Catatan, File"
+  },
+  "C46": {
+   "label": "Notch Search: pengecualian",
+   "desc": "Jangan pernah tampilkan item lagi di pencarian"
+  },
+  "C47": {
+   "label": "Notch Clipboard",
+   "desc": "Riwayat papan klip dengan kartu pratinjau"
+  },
+  "C48": {
+   "label": "Kategori Notch Clipboard",
+   "desc": "Gambar, Warna, Tautan, Teks, File, Kode, Tangkapan Layar, Favorit"
+  },
+  "C49": {
+   "label": "Urutkan ulang kategori",
+   "desc": "Seret kategori untuk mengurutkan ulang"
+  },
+  "C50": {
+   "label": "Pratinjau kode",
+   "desc": "Pratinjau cuplikan kode"
+  },
+  "C52": {
+   "label": "Pocket",
+   "desc": "Rak sementara untuk file"
+  },
+  "C53": {
+   "label": "Pilih banyak file",
+   "desc": "Pilih dengan Shift dan ⌘, seret bersama"
+  },
+  "C54": {
+   "label": "Hapus latar",
+   "desc": "Buat PNG transparan"
+  },
+  "C55": {
+   "label": "Konversi gambar",
+   "desc": "Konversi massal, misalnya HEIC ke JPEG"
+  },
+  "C56": {
+   "label": "Gambar → PDF",
+   "desc": "Gabungkan gambar menjadi satu PDF"
+  },
+  "C57": {
+   "label": "Gambar → GIF",
+   "desc": "Buat GIF dengan waktu bingkai"
+  },
+  "C58": {
+   "label": "Kompresi PNG",
+   "desc": "Kompres PNG dan bandingkan ukuran"
+  },
+  "C59": {
+   "label": "AirDrop",
+   "desc": "Kirim file lewat AirDrop dari notch"
+  },
+  "C60": {
+   "label": "Arsipkan",
+   "desc": "ZIP file dan folder"
+  },
+  "C61": {
+   "label": "Notifikasi iMessage dan SMS",
+   "desc": "Pesan masuk di notch"
+  },
+  "C62": {
+   "label": "Balas dengan teks",
+   "desc": "Balas dengan teks dan emoji"
+  },
+  "C63": {
+   "label": "Pesan suara",
+   "desc": "Dengarkan, rekam, dan tinjau pesan suara"
+  },
+  "C64": {
+   "label": "Pesan video",
+   "desc": "Rekam pesan video bulat"
+  },
+  "C65": {
+   "label": "Foto dan video",
+   "desc": "Buka media yang diterima"
+  },
+  "C66": {
+   "label": "Kirim file",
+   "desc": "Lampirkan file"
+  },
+  "C68": {
+   "label": "HUD volume",
+   "desc": "Volume dan bisukan"
+  },
+  "C69": {
+   "label": "HUD kecerahan",
+   "desc": "Kecerahan layar"
+  },
+  "C70": {
+   "label": "HUD lampu keyboard",
+   "desc": "Lampu latar keyboard"
+  },
+  "C71": {
+   "label": "Baterai dan pengisian daya",
+   "desc": "Pengisi daya terhubung, terisi penuh"
+  },
+  "C72": {
+   "label": "Peringatan baterai lemah",
+   "desc": "Ambang kustom, peringatan Mode Daya Rendah"
+  },
+  "C73": {
+   "label": "Tampilan baterai",
+   "desc": "Sembunyikan label atau persentase"
+  },
+  "C74": {
+   "label": "AirPods dan Bluetooth",
+   "desc": "Koneksi dengan animasi dan level baterai"
+  },
+  "C75": {
+   "label": "Wi-Fi dan jaringan",
+   "desc": "Perubahan jaringan dan koneksi terputus"
+  },
+  "C76": {
+   "label": "Unduhan",
+   "desc": "Progres dan selesainya unduhan"
+  },
+  "C77": {
+   "label": "Fokus",
+   "desc": "Nama, ikon, dan warna Fokus"
+  },
+  "C78": {
+   "label": "Fokus di notch ringkas",
+   "desc": "Ikon bulan di notch ringkas"
+  },
+  "C79": {
+   "label": "Acara kalender",
+   "desc": "Acara dalam 2 jam ke depan"
+  },
+  "C80": {
+   "label": "Filter kalender",
+   "desc": "Pilih kalender"
+  },
+  "C81": {
+   "label": "Aplikasi dicopot",
+   "desc": "Ikon aplikasi dan ruang yang dikosongkan"
+  },
+  "C82": {
+   "label": "Timer dan Pomodoro selesai",
+   "desc": "Peringatan saat timer selesai"
+  },
+  "C83": {
+   "label": "Penjualan & Pengembalian Dana",
+   "desc": "Peringatan pembayaran dari bagian Bisnis"
+  },
+  "C84": {
+   "label": "Sakelar per notifikasi",
+   "desc": "Aktifkan atau nonaktifkan setiap jenis notifikasi dengan pratinjau"
+  },
+  "D1": {
+   "label": "Paddle",
+   "desc": "Semua metrik, termasuk pendapatan setelah pajak dan biaya"
+  },
+  "D2": {
+   "label": "Stripe",
+   "desc": "Semua metrik"
+  },
+  "D3": {
+   "label": "Polar",
+   "desc": "Semua metrik"
+  },
+  "D4": {
+   "label": "Dodo Payments",
+   "desc": "Semua metrik kecuali Earnings"
+  },
+  "D5": {
+   "label": "RevenueCat",
+   "desc": "8 metrik, dari pendapatan hingga uji coba"
+  },
+  "D6": {
+   "label": "Kunci API hanya-baca",
+   "desc": "Kunci hanya-baca disimpan di Rantai Kunci macOS"
+  },
+  "D19": {
+   "label": "Widget bisnis: Info",
+   "desc": "Metrik utama per penyedia"
+  },
+  "D20": {
+   "label": "Widget bisnis: Trend",
+   "desc": "Grafik per penyedia"
+  },
+  "D21": {
+   "label": "Baris metrik kustom",
+   "desc": "Pilih metrik yang ditampilkan"
+  },
+  "D23": {
+   "label": "Dasbor analitik",
+   "desc": "Grafik utama dan kartu metrik"
+  },
+  "D24": {
+   "label": "Periode laporan",
+   "desc": "Hari ini, 7/28/30/90 hari, minggu, bulan, sepanjang waktu"
+  },
+  "D25": {
+   "label": "Perbandingan periode",
+   "desc": "Bandingkan dengan periode sebelumnya"
+  },
+  "D26": {
+   "label": "Notifikasi penjualan",
+   "desc": "Penjualan baru di notch"
+  },
+  "D27": {
+   "label": "Notifikasi perpanjangan",
+   "desc": "Perpanjangan langganan"
+  },
+  "D28": {
+   "label": "Notifikasi pengembalian dana",
+   "desc": "Pengembalian dana"
+  },
+  "D29": {
+   "label": "Notifikasi uji coba",
+   "desc": "Mulai, konversi, dan pembatalan uji coba"
+  },
+  "D30": {
+   "label": "Peristiwa berkelompok",
+   "desc": "Peristiwa serupa dikelompokkan"
+  },
+  "E1": {
+   "label": "macOS 26 Tahoe dan macOS 27",
+   "desc": "Versi yang didukung"
+  },
+  "E2": {
+   "label": "Apple Silicon dan MacBook Pro layar sentuh",
+   "desc": "Dioptimalkan untuk MacBook Pro M5 Pro dan M5 Max layar sentuh"
+  },
+  "E3": {
+   "label": "Hingga 3 Mac",
+   "desc": "Satu lisensi"
+  },
+  "E4": {
+   "label": "Uji coba gratis",
+   "desc": "7 hari pada paket tahunan"
+  },
+  "E5": {
+   "label": "Uang kembali dalam 14 hari",
+   "desc": "Pengembalian dana dalam 14 hari"
+  },
+  "E6": {
+   "label": "Data lokal",
+   "desc": "Data Anda diproses di Mac Anda"
+  }
+ }
+}

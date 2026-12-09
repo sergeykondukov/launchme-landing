@@ -1,0 +1,1364 @@
+{
+ "_about": "Translations of the LaunchMe comparison table. Built by scripts/localization/comparison_i18n.py; edit here or merge new strings, then run `apply`. Feature ids match docs/launchme-features.md.",
+ "locale": "pt-BR",
+ "ui": {
+  "Feature": "Recurso",
+  "Free": "Grátis",
+  "Pro": "Pro",
+  "Yes": "Sim",
+  "No": "Não",
+  "Partly": "Em parte",
+  "Not confirmed": "Não confirmado"
+ },
+ "notes": {
+  "In Apps": "No Apps",
+  "In Spotlight": "No Spotlight",
+  "In system Dock": "No Dock do sistema"
+ },
+ "sections": {
+  "Launcher": "Iniciador",
+  "Dock": "Dock",
+  "Notch and Dynamic Island": "Notch e Dynamic Island",
+  "Music player": "Player de música",
+  "Business widgets": "Widgets de negócios",
+  "Platform": "Plataforma"
+ },
+ "features": {
+  "A1": {
+   "label": "Grade de apps em tela cheia",
+   "desc": "Grade no estilo do Launchpad que ocupa a tela toda"
+  },
+  "A2": {
+   "label": "Páginas",
+   "desc": "Deslize ou role entre páginas de apps"
+  },
+  "A3": {
+   "label": "Layout livre",
+   "desc": "Coloque apps, pastas e widgets em qualquer célula"
+  },
+  "A6": {
+   "label": "Página de categorias",
+   "desc": "Apps agrupados em Abertos recentemente, Utilitários, Ferramentas de Desenvolvedor, Jogos, Ocultos e mais"
+  },
+  "A9": {
+   "label": "Fontes de apps adicionais",
+   "desc": "Adicione pastas onde o LaunchMe procura apps"
+  },
+  "A10": {
+   "label": "Abre na tela ativa",
+   "desc": "Aparece na tela onde está o ponteiro"
+  },
+  "A11": {
+   "label": "Mostrar sobre apps em tela cheia",
+   "desc": "Abra o iniciador por cima de um app em tela cheia"
+  },
+  "A12": {
+   "label": "Pronto para o Stage Manager",
+   "desc": "Modo de compatibilidade com o Stage Manager"
+  },
+  "A13": {
+   "label": "Sempre ativo",
+   "desc": "Mantenha o iniciador aberto, por exemplo em um segundo monitor"
+  },
+  "A14": {
+   "label": "Botão de fechar",
+   "desc": "Botão de ocultar no canto superior esquerdo"
+  },
+  "A15": {
+   "label": "Mostrar ícone do app no Dock",
+   "desc": "Mostre ou oculte o ícone do iniciador no Dock"
+  },
+  "A17": {
+   "label": "Ordenar de A a Z",
+   "desc": "Ordene a grade inteira por nome com um clique"
+  },
+  "A18": {
+   "label": "Agrupar automaticamente",
+   "desc": "Coloque apps em pastas por categoria automaticamente"
+  },
+  "A19": {
+   "label": "Restaurar layout do Launchpad",
+   "desc": "Importe suas antigas páginas e pastas do Launchpad"
+  },
+  "A20": {
+   "label": "Salvar disposições",
+   "desc": "Salve, aplique e apague layouts"
+  },
+  "A22": {
+   "label": "Seleção múltipla",
+   "desc": "Selecione vários apps com Shift"
+  },
+  "A24": {
+   "label": "Criar pastas",
+   "desc": "Solte um app sobre outro para criar uma pasta"
+  },
+  "A26": {
+   "label": "Arquivos e pastas dentro de pastas",
+   "desc": "Coloque arquivos e pastas do Finder dentro de pastas do iniciador"
+  },
+  "A27": {
+   "label": "Grade de apps da pasta",
+   "desc": "Grade de pasta de 3×5 a 5×8"
+  },
+  "A28": {
+   "label": "Ordenar A–Z dentro da pasta",
+   "desc": "Ordene os apps por nome dentro de uma pasta"
+  },
+  "A30": {
+   "label": "Ícones personalizados para pastas do sistema",
+   "desc": "Troque os ícones das pastas do sistema"
+  },
+  "A31": {
+   "label": "Fundo do painel de pasta",
+   "desc": "Fundo Padrão ou Transparente para pastas abertas"
+  },
+  "A33": {
+   "label": "Renomear apps",
+   "desc": "Dê a um app o seu próprio nome, encontre-o por esse nome e restaure quando quiser"
+  },
+  "A34": {
+   "label": "Apagar apps com os restos",
+   "desc": "Move o app, os caches e as preferências para o Lixo e mostra o espaço liberado"
+  },
+  "A35": {
+   "label": "Ocultar apps",
+   "desc": "Oculte um app da grade e da busca e volte a mostrá-lo quando quiser"
+  },
+  "A36": {
+   "label": "Ícone de app personalizado",
+   "desc": "Defina seu próprio ícone para qualquer app"
+  },
+  "A39": {
+   "label": "Adicionar ao Dock",
+   "desc": "Fixe um app no LaunchMe Dock pelo menu dele"
+  },
+  "A39a": {
+   "label": "Adicionar ao Notch",
+   "desc": "Fixe um app no Notch pelo menu dele"
+  },
+  "A40": {
+   "label": "Gesto de pinça no trackpad",
+   "desc": "Faça pinça com 3, 4 ou 5 dedos para abrir"
+  },
+  "A41": {
+   "label": "Afastar para fechar",
+   "desc": "Afaste os dedos no trackpad para ocultar o LaunchMe"
+  },
+  "A42": {
+   "label": "Cantos ativos",
+   "desc": "Abra por qualquer um dos 4 cantos da tela"
+  },
+  "A43": {
+   "label": "Atalho personalizado",
+   "desc": "Seu próprio atalho, ⌘4 por padrão"
+  },
+  "A44": {
+   "label": "Atalho do Notch Search",
+   "desc": "Seu próprio atalho para o Notch Search"
+  },
+  "A44a": {
+   "label": "Atalho do player em tela cheia",
+   "desc": "Seu próprio atalho para o player de música"
+  },
+  "A45": {
+   "label": "Busca de apps",
+   "desc": "Encontre apps pelo nome, inclusive os renomeados"
+  },
+  "A46": {
+   "label": "Busca de arquivos",
+   "desc": "Encontre arquivos e pastas pelo iniciador"
+  },
+  "A47": {
+   "label": "Menu de ações de arquivo",
+   "desc": "Clique com o botão direito em um arquivo encontrado para ver ações"
+  },
+  "A47a": {
+   "label": "Ação de arquivo: Mostrar no Finder",
+   "desc": "Mostra o arquivo no Finder"
+  },
+  "A47b": {
+   "label": "Ação de arquivo: Visualização Rápida",
+   "desc": "Pré-visualize sem abrir"
+  },
+  "A47c": {
+   "label": "Ação de arquivo: Copiar arquivo",
+   "desc": "Copie o arquivo para colar no Finder ou em um chat"
+  },
+  "A47d": {
+   "label": "Ação de arquivo: Copiar nome",
+   "desc": "Copie o nome do arquivo"
+  },
+  "A47e": {
+   "label": "Ação de arquivo: Copiar caminho",
+   "desc": "Copie o caminho completo"
+  },
+  "A47f": {
+   "label": "Ação de arquivo: Mover para o Lixo",
+   "desc": "Apague um arquivo direto da busca"
+  },
+  "A47g": {
+   "label": "Escolher pastas de busca",
+   "desc": "Escolha pastas e discos para buscar"
+  },
+  "A48": {
+   "label": "Posição da busca",
+   "desc": "Campo de busca no centro ou à direita"
+  },
+  "A49": {
+   "label": "Histórico de busca",
+   "desc": "Buscas recentes com botão de limpar"
+  },
+  "A50": {
+   "label": "Calculadora",
+   "desc": "Calculadora no campo de busca, com porcentagens"
+  },
+  "A51": {
+   "label": "Emoji e símbolos",
+   "desc": "Busque emoji e símbolos"
+  },
+  "A52": {
+   "label": "Emoji fixados e recentes",
+   "desc": "Emoji fixados e recentes"
+  },
+  "A53": {
+   "label": "Histórico da área de transferência",
+   "desc": "Histórico da área de transferência no campo de busca"
+  },
+  "A54": {
+   "label": "Categorias da área de transferência",
+   "desc": "Imagens, Cores, Texto, Links, Arquivos, Código, Capturas, Favoritos"
+  },
+  "A55": {
+   "label": "Favoritos da área de transferência",
+   "desc": "Guarde itens importantes nos Favoritos"
+  },
+  "A56": {
+   "label": "Capturas na área de transferência",
+   "desc": "Capturas de tela vão para o histórico da área de transferência"
+  },
+  "A57": {
+   "label": "Código na área de transferência",
+   "desc": "Categoria Código com pré-visualização"
+  },
+  "A58": {
+   "label": "Tema claro / escuro",
+   "desc": "Claro, Escuro ou Sistema, independente do macOS"
+  },
+  "A59": {
+   "label": "Liquid Glass",
+   "desc": "Visual Liquid Glass, ligado ou desligado"
+  },
+  "A60": {
+   "label": "Material do vidro",
+   "desc": "Vidro colorido ou transparente"
+  },
+  "A61": {
+   "label": "Cor do vidro",
+   "desc": "Sua própria cor de vidro"
+  },
+  "A62": {
+   "label": "Intensidade da tonalidade",
+   "desc": "Intensidade da cor"
+  },
+  "A63": {
+   "label": "Vidro na página de categorias",
+   "desc": "Vidro nos cartões de categoria"
+  },
+  "A64": {
+   "label": "Estilo dos ícones",
+   "desc": "Escuro, Claro, Colorido ou automático"
+  },
+  "A65": {
+   "label": "Ícones transparentes e coloridos",
+   "desc": "Estilo de vidro uniforme para todos os ícones"
+  },
+  "A66": {
+   "label": "Ocultar nomes dos apps",
+   "desc": "Ícones sem títulos"
+  },
+  "A68": {
+   "label": "Tamanho dos ícones",
+   "desc": "Deixe os ícones maiores ou menores"
+  },
+  "A68a": {
+   "label": "Tamanho da grade",
+   "desc": "Número de colunas e linhas"
+  },
+  "A73": {
+   "label": "Papel de parede com imagem própria",
+   "desc": "Seu próprio PNG ou JPG atrás dos apps"
+  },
+  "A74": {
+   "label": "Desfoque do fundo",
+   "desc": "Desfoque o fundo"
+  },
+  "A75": {
+   "label": "Papel de parede dinâmico",
+   "desc": "Papel de parede HEIC que segue os modos Escuro e Claro"
+  },
+  "A76": {
+   "label": "Papel de parede de vídeo ao vivo",
+   "desc": "Vídeo MP4, MOV, AVI ou MKV como fundo"
+  },
+  "A77": {
+   "label": "Papel de parede do sol",
+   "desc": "Céu do nascer do sol à noite, automático ou ajustado à mão"
+  },
+  "A78": {
+   "label": "Papel de parede do clima",
+   "desc": "O clima ao vivo de uma cidade escolhida como fundo"
+  },
+  "A79": {
+   "label": "Predefinições de clima",
+   "desc": "Limpo, Nublado, Chuva, Tempestade, Neve, em qualquer hora do dia"
+  },
+  "A80": {
+   "label": "Papel de parede musical",
+   "desc": "A capa da música que está tocando vira o fundo"
+  },
+  "A81": {
+   "label": "Papéis de parede do LaunchMe como fundo do iniciador",
+   "desc": "Papéis de parede dinâmicos do LaunchMe atrás dos seus apps"
+  },
+  "A82": {
+   "label": "Tamanhos de widget na grade",
+   "desc": "Widgets 2×2, 3×2, 2×3 e 3×3"
+  },
+  "A83": {
+   "label": "Fundo de widget na grade",
+   "desc": "Vidro, cor, gradiente, Fluid, imagem ou granulado atrás dos widgets"
+  },
+  "A84": {
+   "label": "Widget de música na grade",
+   "desc": "Spotify e Apple Music"
+  },
+  "A85": {
+   "label": "Estilos de música",
+   "desc": "Estilos Full Cover, Half Cover, Minimal, Vinyl e Art Color"
+  },
+  "A86": {
+   "label": "Capa animada",
+   "desc": "Capas animadas do Apple Music e do Spotify"
+  },
+  "A87": {
+   "label": "Foto de vinil personalizada",
+   "desc": "Sua própria foto no disco de vinil"
+  },
+  "A88": {
+   "label": "Cor de destaque da música",
+   "desc": "Cor de destaque do widget de música"
+  },
+  "A89": {
+   "label": "Widget de clima na grade",
+   "desc": "Qualquer cidade, °C ou °F"
+  },
+  "A90": {
+   "label": "Estilos de clima",
+   "desc": "9 estilos: Minimal, Compact, Detailed, Forecast, Panel, Almanac, Horizon, Bold, Story"
+  },
+  "A91": {
+   "label": "Opções de clima",
+   "desc": "Cor de destaque, ícones preenchidos, fundos Horizon"
+  },
+  "A92": {
+   "label": "Widget de relógio na grade",
+   "desc": "Cor do mostrador e segundos"
+  },
+  "A93": {
+   "label": "Estilos de relógio",
+   "desc": "Flip, Classic, Dots, Modern, Lens, Mist, Ring, Disc, Orbit, Matrix e mais"
+  },
+  "A94": {
+   "label": "Widget de calendário na grade",
+   "desc": "Fonte e cor do texto"
+  },
+  "A95": {
+   "label": "Estilos de calendário",
+   "desc": "Date, Month, Classic, Modern, Minimal, Duo, Dots"
+  },
+  "A96": {
+   "label": "Navegação do calendário",
+   "desc": "Navegue entre dias e abra eventos no Calendário"
+  },
+  "A97": {
+   "label": "Widget Pomodoro na grade",
+   "desc": "Timer de foco no iniciador"
+  },
+  "A98": {
+   "label": "Widget de imagem na grade",
+   "desc": "Qualquer imagem com tamanho e zoom"
+  },
+  "A99": {
+   "label": "Widget GIF na grade",
+   "desc": "Seu próprio GIF"
+  },
+  "A100": {
+   "label": "Widget Photo Shape na grade",
+   "desc": "Foto dentro de uma máscara com forma"
+  },
+  "A101": {
+   "label": "Widget de animações na grade",
+   "desc": "Animações de gato, cachorro, árvore e Natal"
+  },
+  "A105": {
+   "label": "Widget de afirmações na grade",
+   "desc": "Seu próprio texto, fonte, alinhamento e cor"
+  },
+  "A107": {
+   "label": "Player de música em tela cheia",
+   "desc": "Player de música que ocupa a tela toda"
+  },
+  "A107a": {
+   "label": "Animated Song Art",
+   "desc": "Capas animadas do Spotify e do Apple Music em todos os widgets de música, no player flutuante e no de tela cheia"
+  },
+  "A108": {
+   "label": "Modos de capa",
+   "desc": "Capa do álbum, Auto, Vinyl ou Particles"
+  },
+  "A109": {
+   "label": "Estilos de vinil",
+   "desc": "Vinil Padrão, Colorido e Waves"
+  },
+  "A110": {
+   "label": "Particles",
+   "desc": "Partículas que se movem com a música"
+  },
+  "A111": {
+   "label": "Glowing Beats",
+   "desc": "Brilho que pulsa com a batida, com cores da capa"
+  },
+  "A112": {
+   "label": "Modos de brilho",
+   "desc": "Desligado, Animado, Completo, Reativo à música"
+  },
+  "A113": {
+   "label": "Estilo vertical do player",
+   "desc": "Layout vertical do player"
+  },
+  "A114": {
+   "label": "Letras sincronizadas",
+   "desc": "Letras no ritmo da música; toque em uma linha para pular até ela"
+  },
+  "A115": {
+   "label": "Player flutuante na mesa",
+   "desc": "Miniplayer que flutua na mesa"
+  },
+  "A116": {
+   "label": "Layouts do player flutuante",
+   "desc": "Compact, Squared, Vertical e todos os estilos de widget"
+  },
+  "A117": {
+   "label": "Fundos do player flutuante",
+   "desc": "Vidro, Transparente, Colorido e outros fundos"
+  },
+  "A118": {
+   "label": "Acima de todas as janelas",
+   "desc": "Mantenha o player acima de todas as janelas"
+  },
+  "A119": {
+   "label": "Suporte a Now Playing",
+   "desc": "Funciona com qualquer fonte de Now Playing"
+  },
+  "A120": {
+   "label": "Spaces",
+   "desc": "Configurações separadas: layout, widgets, papel de parede, ícones, pastas, Notch"
+  },
+  "A121": {
+   "label": "Ícone e cor do Space",
+   "desc": "Ícone emoji e cor para cada Space"
+  },
+  "A122": {
+   "label": "Atalho do Space",
+   "desc": "Atalho para mudar para um Space"
+  },
+  "A123": {
+   "label": "Troca automática de Spaces",
+   "desc": "Troque de Space conforme a hora do dia e o dia da semana"
+  },
+  "A124": {
+   "label": "Criar a partir do atual ou do padrão",
+   "desc": "Comece com os ajustes atuais ou do zero"
+  },
+  "A125": {
+   "label": "Exportar Spaces Themes",
+   "desc": "Exporte um Space como tema e compartilhe"
+  },
+  "A126": {
+   "label": "Importar Spaces Themes",
+   "desc": "Importe um tema de um arquivo"
+  },
+  "A127": {
+   "label": "Catálogo de Spaces Themes",
+   "desc": "Instale temas prontos com um clique"
+  },
+  "A128": {
+   "label": "Workflows",
+   "desc": "Abra um conjunto de apps com um clique"
+  },
+  "A129": {
+   "label": "Pastas nos Workflows",
+   "desc": "Abra pastas do Finder junto com os apps"
+  },
+  "A130": {
+   "label": "Intervalo de abertura do Workflow",
+   "desc": "Pausa entre a abertura de cada app"
+  },
+  "A131": {
+   "label": "Ícone do Workflow",
+   "desc": "Ícone emoji ou imagem com cor de fundo"
+  },
+  "A132": {
+   "label": "18 idiomas",
+   "desc": "Escolha o idioma do app"
+  },
+  "A133": {
+   "label": "Limpar cache",
+   "desc": "Limpar o cache do app"
+  },
+  "A134": {
+   "label": "Diagnóstico",
+   "desc": "Criar um relatório de diagnóstico"
+  },
+  "A135": {
+   "label": "Central de ajuda",
+   "desc": "Ajuda nos Ajustes"
+  },
+  "A136": {
+   "label": "Novidades",
+   "desc": "Tela de novidades após atualizações"
+  },
+  "B1": {
+   "label": "Substituto do Dock",
+   "desc": "Um novo Dock no lugar do Dock do macOS"
+  },
+  "B3": {
+   "label": "Copiar apps do Dock do macOS",
+   "desc": "Traga seus apps do Dock do macOS"
+  },
+  "B4": {
+   "label": "Adicionar aplicativo",
+   "desc": "Fixe qualquer app"
+  },
+  "B5": {
+   "label": "Adicionar pasta do Finder",
+   "desc": "Pasta do Finder como pilha"
+  },
+  "B6": {
+   "label": "Adicionar pasta do LaunchMe",
+   "desc": "Adicione uma pasta do iniciador"
+  },
+  "B7": {
+   "label": "Pastas de apps no Dock",
+   "desc": "Agrupe apps em pastas no Dock"
+  },
+  "B8": {
+   "label": "Soltar arquivo em pasta de apps",
+   "desc": "Solte um arquivo em uma pasta para abri-lo com o app certo"
+  },
+  "B9": {
+   "label": "Separadores",
+   "desc": "Divisórias entre grupos"
+  },
+  "B10": {
+   "label": "Ícone do Finder",
+   "desc": "Mostrar ou ocultar o Finder, Mostrar Todas as Janelas, Ocultar"
+  },
+  "B11": {
+   "label": "Downloads",
+   "desc": "A pasta Downloads abre do Dock deslizando para cima"
+  },
+  "B12": {
+   "label": "Visualização Rápida em pastas",
+   "desc": "Pré-visualize e arraste arquivos de pastas do Dock"
+  },
+  "B13": {
+   "label": "Lixo",
+   "desc": "Solte arquivos, Pôr de Volta, apagar, esvaziar"
+  },
+  "B14": {
+   "label": "pasta de apps ativos",
+   "desc": "Pasta com apps abertos"
+  },
+  "B15": {
+   "label": "Apps ativos no Dock",
+   "desc": "Apps abertos direto no Dock"
+  },
+  "B16": {
+   "label": "Encerrar todos os apps",
+   "desc": "Encerre todos os apps de uma vez"
+  },
+  "B17": {
+   "label": "Janelas minimizadas",
+   "desc": "Janelas minimizadas no Dock"
+  },
+  "B17a": {
+   "label": "Pré-visualização de janelas ao passar o ponteiro",
+   "desc": "Veja as janelas abertas de um app ao passar o ponteiro sobre o ícone"
+  },
+  "B19": {
+   "label": "Ações rápidas do Safari",
+   "desc": "Nova Janela e Nova Janela Privada"
+  },
+  "B20": {
+   "label": "Seleção múltipla",
+   "desc": "Selecione vários itens com Shift"
+  },
+  "B21": {
+   "label": "Nomes de apps e arquivos",
+   "desc": "Nomes para apps e, separadamente, para arquivos e pastas"
+  },
+  "B22": {
+   "label": "Tamanho",
+   "desc": "Escala do Dock"
+  },
+  "B23": {
+   "label": "Comprimento máximo",
+   "desc": "Comprimento máximo do Dock"
+  },
+  "B24": {
+   "label": "Altura automática",
+   "desc": "A altura se ajusta ao conteúdo"
+  },
+  "B25": {
+   "label": "Distância da borda inferior",
+   "desc": "Distância da parte de baixo da tela"
+  },
+  "B26": {
+   "label": "Rolagem",
+   "desc": "Role os itens que não cabem"
+  },
+  "B27": {
+   "label": "Mostrar pela borda inferior",
+   "desc": "Ocultar automaticamente e mostrar pela borda da tela"
+  },
+  "B28": {
+   "label": "Posição flutuante",
+   "desc": "Coloque o Dock em qualquer lugar, por tela"
+  },
+  "B29": {
+   "label": "Aparecer com o Dock do sistema",
+   "desc": "O Dock flutuante aparece junto com o Dock do sistema"
+  },
+  "B30": {
+   "label": "Redefinir posição",
+   "desc": "Coloque o Dock de volta no lugar"
+  },
+  "B32": {
+   "label": "Ocultar automaticamente o Dock do sistema",
+   "desc": "Oculte o Dock do macOS automaticamente"
+  },
+  "B33": {
+   "label": "Manter o Dock do sistema oculto",
+   "desc": "Mantenha o Dock do macOS oculto"
+  },
+  "B34": {
+   "label": "Janelas maximizadas: ocultar o Dock",
+   "desc": "Oculte o Dock quando uma janela estiver maximizada"
+  },
+  "B35": {
+   "label": "Janelas maximizadas: limitar altura",
+   "desc": "Mantenha as janelas maximizadas acima do Dock"
+  },
+  "B36": {
+   "label": "Escolha da tela",
+   "desc": "Tela principal, uma escolhida ou todas"
+  },
+  "B37": {
+   "label": "Dock do macOS na tela principal",
+   "desc": "Dock do macOS na tela principal, LaunchMe Dock nas outras"
+  },
+  "B38": {
+   "label": "Dock Space separado por tela",
+   "desc": "Um Dock Space diferente em cada tela"
+  },
+  "B39": {
+   "label": "Estilo do vidro",
+   "desc": "Vidro Transparente, Colorido ou do Sistema"
+  },
+  "B40": {
+   "label": "Cor do vidro",
+   "desc": "Automático, Escuro ou Claro"
+  },
+  "B41": {
+   "label": "Sincronização do modo claro/escuro",
+   "desc": "Siga os ajustes do macOS ou do LaunchMe"
+  },
+  "B42": {
+   "label": "Modo de fundo do Dock",
+   "desc": "Liquid Glass, cor ou imagem"
+  },
+  "B43": {
+   "label": "Cor de fundo do Dock",
+   "desc": "Qualquer cor para o Dock"
+  },
+  "B44": {
+   "label": "Imagem de fundo do Dock",
+   "desc": "Sua própria imagem no Dock"
+  },
+  "B45": {
+   "label": "Modo de fundo dos widgets",
+   "desc": "Fundo separado para os widgets"
+  },
+  "B46": {
+   "label": "Cor de fundo dos widgets",
+   "desc": "Qualquer cor para os widgets"
+  },
+  "B47": {
+   "label": "Imagem de fundo dos widgets",
+   "desc": "Sua própria imagem nos widgets"
+  },
+  "B48": {
+   "label": "Paletas de cores",
+   "desc": "20 paletas de cores prontas"
+  },
+  "B49": {
+   "label": "Paleta por referência",
+   "desc": "Paleta a partir da sua própria foto"
+  },
+  "B50": {
+   "label": "Paleta a partir do papel de parede atual",
+   "desc": "Cores que combinam com o papel de parede da mesa"
+  },
+  "B51": {
+   "label": "Variações de paleta",
+   "desc": "Equilibrada, Escura e Suave com pré-visualização ao vivo"
+  },
+  "B52": {
+   "label": "Ícones transparentes e coloridos",
+   "desc": "Estilo de vidro uniforme para os ícones do Dock"
+  },
+  "B53": {
+   "label": "Ícones personalizados",
+   "desc": "Seu próprio ícone para qualquer app no Dock"
+  },
+  "B54": {
+   "label": "Sincronizar ícones personalizados",
+   "desc": "Os mesmos ícones personalizados no Dock e no iniciador"
+  },
+  "B55": {
+   "label": "Música compacta em repouso",
+   "desc": "Recolha o widget de música quando nada estiver tocando"
+  },
+  "B56": {
+   "label": "Dock Spaces",
+   "desc": "Vários Docks para alternar"
+  },
+  "B57": {
+   "label": "Criar Dock Space",
+   "desc": "Comece uma nova configuração do Dock"
+  },
+  "B57a": {
+   "label": "Duplicar Dock Space",
+   "desc": "Copie uma configuração do Dock existente"
+  },
+  "B58": {
+   "label": "Reordenar Spaces",
+   "desc": "Arraste para reorganizar"
+  },
+  "B59": {
+   "label": "Alterne com ⌘← / ⌘→",
+   "desc": "Alterne pelo teclado ao passar o ponteiro"
+  },
+  "B60": {
+   "label": "Deslizar com dois dedos",
+   "desc": "Alterne deslizando no trackpad"
+  },
+  "B62": {
+   "label": "Interface de Spaces ao passar o ponteiro",
+   "desc": "Seletor de Spaces ao passar o ponteiro"
+  },
+  "B63": {
+   "label": "Atribuir Space a uma tela",
+   "desc": "Fixe um Space em uma tela"
+  },
+  "B64": {
+   "label": "Galeria de predefinições",
+   "desc": "30 designs de Dock prontos"
+  },
+  "B65": {
+   "label": "Workflows no Dock",
+   "desc": "Crie e execute Workflows pelo Dock"
+  },
+  "B66": {
+   "label": "Galeria de widgets",
+   "desc": "Navegue pelos widgets com busca e pré-visualização"
+  },
+  "B67": {
+   "label": "Editor de widgets",
+   "desc": "Editor para cada widget"
+  },
+  "B68": {
+   "label": "Widget de música",
+   "desc": "Spotify, Apple Music e qualquer app de Now Playing"
+  },
+  "B69": {
+   "label": "Estilos do widget de música",
+   "desc": "Compact, Full, Cover, Wide Cover, Vinyl e mais"
+  },
+  "B70": {
+   "label": "Abrir o player flutuante",
+   "desc": "Pelo widget de música do Dock"
+  },
+  "B70a": {
+   "label": "Abrir o player em tela cheia",
+   "desc": "Pelo widget de música do Dock"
+  },
+  "B71": {
+   "label": "Widget de relógio",
+   "desc": "Formato de 24 horas, data, fuso horário"
+  },
+  "B72": {
+   "label": "Variações de relógio",
+   "desc": "Flip, Classic, Dots, Modern, Analog, Lens, Mist, Ring, Disc e mais"
+  },
+  "B73": {
+   "label": "Relógios mundiais",
+   "desc": "Vários relógios em fusos horários diferentes"
+  },
+  "B74": {
+   "label": "Widget de clima",
+   "desc": "Várias cidades"
+  },
+  "B75": {
+   "label": "Variações de clima",
+   "desc": "Temperatura, Céu, Umidade, Vento, Previsão, Horizon e mais"
+  },
+  "B76": {
+   "label": "Detalhes do clima em pop-up",
+   "desc": "Detalhes ao passar o ponteiro"
+  },
+  "B77": {
+   "label": "Widget de calendário",
+   "desc": "Filtros de calendário compartilhados com o Notch"
+  },
+  "B78": {
+   "label": "Variações de calendário",
+   "desc": "Month Grid, Events, Agenda, Today, Split, Dots"
+  },
+  "B79": {
+   "label": "Monitor do sistema",
+   "desc": "CPU, RAM, rede, temperatura, disco"
+  },
+  "B80": {
+   "label": "Gráficos do sistema",
+   "desc": "Gráficos de CPU, RAM, rede e temperatura"
+  },
+  "B81": {
+   "label": "Apps que mais usam CPU / RAM",
+   "desc": "Os três apps mais pesados ao passar o ponteiro"
+  },
+  "B82": {
+   "label": "widget Pomodoro",
+   "desc": "Timer de foco sincronizado com o Notch"
+  },
+  "B83": {
+   "label": "Ajustes do Pomodoro",
+   "desc": "Duração do foco e da pausa, sessões, início automático"
+  },
+  "B84": {
+   "label": "Widget de pausas",
+   "desc": "Lembretes de pausa em 3 tamanhos"
+  },
+  "B85": {
+   "label": "Agenda de pausas",
+   "desc": "Horário de trabalho, almoço, dias da semana"
+  },
+  "B86": {
+   "label": "Adiamento inteligente de pausas",
+   "desc": "Aguarda durante chamadas, gravações, vídeos e apps em tela cheia"
+  },
+  "B87": {
+   "label": "Estatísticas de pausas",
+   "desc": "Break Rhythm Score, tempo de tela, pausas feitas"
+  },
+  "B88": {
+   "label": "Sincronização Pausas + Pomodoro",
+   "desc": "As pausas seguem seu Pomodoro"
+  },
+  "B89": {
+   "label": "Sons de fundo",
+   "desc": "16 sons: ruído, oceano, chuva, riacho, fogo, trem e mais"
+  },
+  "B90": {
+   "label": "Widget de papel de parede: Dinâmico",
+   "desc": "Light, Abstract (17 estilos) e Rings"
+  },
+  "B92": {
+   "label": "Rings",
+   "desc": "Papéis de parede de anéis a partir da sua própria imagem"
+  },
+  "B93": {
+   "label": "Widget GIF",
+   "desc": "GIF quadrado, largo ou panorâmico"
+  },
+  "B94": {
+   "label": "Animações: gatos",
+   "desc": "6 gatos em 3 versões"
+  },
+  "B96": {
+   "label": "Tool Bar (beta)",
+   "desc": "Controles no estilo Touch Bar no Dock"
+  },
+  "B97": {
+   "label": "Controles de apps na Tool Bar",
+   "desc": "Comandos para o app ativo: Finder, Safari, Figma e mais"
+  },
+  "B98": {
+   "label": "Controles do sistema na Tool Bar",
+   "desc": "Brilho, volume, luz do teclado, Modo Escuro, Foco"
+  },
+  "B99": {
+   "label": "Mídia na Tool Bar",
+   "desc": "Controles de reprodução"
+  },
+  "B100": {
+   "label": "Emoji na Tool Bar",
+   "desc": "Insira emoji no campo ativo"
+  },
+  "B101": {
+   "label": "Cor na Tool Bar",
+   "desc": "Controles de cor, cor do Figma"
+  },
+  "B102": {
+   "label": "Widgets de negócios",
+   "desc": "Receita do Paddle, Stripe, Polar, Dodo Payments e RevenueCat no Dock"
+  },
+  "C1": {
+   "label": "Dynamic Notch",
+   "desc": "O notch do MacBook vira um painel ao vivo"
+  },
+  "C2": {
+   "label": "Dynamic Island sem notch",
+   "desc": "Dynamic Island em Macs e telas sem notch"
+  },
+  "C3": {
+   "label": "Exibir em",
+   "desc": "Automático ou uma tela escolhida"
+  },
+  "C4": {
+   "label": "Principal e externa ao mesmo tempo",
+   "desc": "Na tela embutida e na externa ao mesmo tempo"
+  },
+  "C5": {
+   "label": "Distância do topo por tela",
+   "desc": "Distância da borda superior em cada tela"
+  },
+  "C6": {
+   "label": "Pronto para telas sensíveis ao toque",
+   "desc": "Pronto para o MacBook Pro M5 com tela sensível ao toque"
+  },
+  "C7": {
+   "label": "Fundo: Preto",
+   "desc": "Notch preto clássico"
+  },
+  "C8": {
+   "label": "Fundo: Vidro",
+   "desc": "Vidro transparente ou preto"
+  },
+  "C9": {
+   "label": "Fundo: Imagem",
+   "desc": "Sua própria imagem"
+  },
+  "C10": {
+   "label": "Ilha transparente",
+   "desc": "Ilha translúcida"
+  },
+  "C11": {
+   "label": "Altura compacta",
+   "desc": "Altura do notch fechado"
+  },
+  "C12": {
+   "label": "Largura compacta",
+   "desc": "Largura do notch fechado"
+  },
+  "C14": {
+   "label": "Expandir ao passar o ponteiro / clicar",
+   "desc": "Abre ao passar o ponteiro ou ao clicar"
+  },
+  "C15": {
+   "label": "Resposta tátil",
+   "desc": "Resposta tátil no trackpad"
+  },
+  "C16": {
+   "label": "Sempre mostrar o notch compacto",
+   "desc": "Mini notch com capa e indicador"
+  },
+  "C17": {
+   "label": "Ocultar durante jogos",
+   "desc": "Ocultar durante jogos em tela cheia"
+  },
+  "C18": {
+   "label": "Ocultar da captura de tela",
+   "desc": "Deixe o notch fora de capturas e gravações"
+  },
+  "C19": {
+   "label": "Repouso: Tocando",
+   "desc": "Capa e equalizador enquanto a música toca"
+  },
+  "C20": {
+   "label": "Repouso: Clima",
+   "desc": "Clima de uma cidade escolhida"
+  },
+  "C21": {
+   "label": "Repouso: Data e hora",
+   "desc": "Hora com AM/PM e dia da semana"
+  },
+  "C22": {
+   "label": "Repouso: Duo",
+   "desc": "Dois indicadores ao mesmo tempo"
+  },
+  "C23": {
+   "label": "Duas atividades ao mesmo tempo",
+   "desc": "Por exemplo, música e um timer juntos"
+  },
+  "C24": {
+   "label": "Widgets do Notch",
+   "desc": "Os mesmos widgets do Dock e do iniciador"
+  },
+  "C25": {
+   "label": "Tamanho do widget",
+   "desc": "Compacto ou Grande"
+  },
+  "C26": {
+   "label": "Apps no Notch",
+   "desc": "Fixe apps no notch"
+  },
+  "C27": {
+   "label": "Pastas no Notch",
+   "desc": "Fixe pastas no notch"
+  },
+  "C28": {
+   "label": "Workflows no Notch",
+   "desc": "Execute Workflows pelo notch"
+  },
+  "C29": {
+   "label": "Reorganizar blocos",
+   "desc": "Reorganize os blocos do notch"
+  },
+  "C30": {
+   "label": "Notch por Space",
+   "desc": "Um notch diferente para cada Space ou um para todos"
+  },
+  "C31": {
+   "label": "Widget de música no Notch",
+   "desc": "Player com cores da capa"
+  },
+  "C32": {
+   "label": "Arrastar a música para fora do Notch",
+   "desc": "Arraste o player para a mesa"
+  },
+  "C33": {
+   "label": "Letras no Notch",
+   "desc": "Letras sincronizadas no notch"
+  },
+  "C34": {
+   "label": "Temporizador",
+   "desc": "Predefinições, anel de progresso, pausar, cancelar"
+  },
+  "C36": {
+   "label": "Pomodoro",
+   "desc": "Etapas de foco, pular, reiniciar, redefinir"
+  },
+  "C37": {
+   "label": "Pomodoro sincronizado com o Dock",
+   "desc": "Uma sessão no Dock e no notch"
+  },
+  "C38": {
+   "label": "Notch Search",
+   "desc": "Busca sobre qualquer janela, ⌘F por padrão"
+  },
+  "C39": {
+   "label": "Notch Search: apps",
+   "desc": "Encontre e abra apps"
+  },
+  "C40": {
+   "label": "Notch Search: arquivos",
+   "desc": "Encontre arquivos, com paginação"
+  },
+  "C41": {
+   "label": "Notch Search: Apple Notes",
+   "desc": "Busque títulos e texto de notas com trechos, exceto notas bloqueadas"
+  },
+  "C42": {
+   "label": "Notch Search: calculadora",
+   "desc": "Calcule e copie o resultado"
+  },
+  "C43": {
+   "label": "Notch Search: apps recentes",
+   "desc": "Apps recentes antes de digitar"
+  },
+  "C44": {
+   "label": "Notch Search: navegação pelo teclado",
+   "desc": "Use as setas e Return"
+  },
+  "C45": {
+   "label": "Notch Search: menu de ações",
+   "desc": "Clique com o botão direito em um resultado para ver ações"
+  },
+  "C45a": {
+   "label": "Ação do Notch Search: Abrir",
+   "desc": "Abra um app, arquivo ou nota"
+  },
+  "C45b": {
+   "label": "Ação do Notch Search: Abrir no Notas",
+   "desc": "Abra a nota no Apple Notes"
+  },
+  "C45c": {
+   "label": "Ação do Notch Search: Copiar",
+   "desc": "Copie o resultado"
+  },
+  "C45d": {
+   "label": "Ação do Notch Search: Copiar caminho",
+   "desc": "Copie o caminho do arquivo"
+  },
+  "C45e": {
+   "label": "Ação do Notch Search: Mostrar no Finder",
+   "desc": "Mostra o arquivo no Finder"
+  },
+  "C45f": {
+   "label": "Notch Search: resultados agrupados",
+   "desc": "Calculadora, Aplicativos, Notas, Arquivos"
+  },
+  "C46": {
+   "label": "Notch Search: exclusões",
+   "desc": "Nunca mais mostre um item na busca"
+  },
+  "C47": {
+   "label": "Notch Clipboard",
+   "desc": "Histórico da área de transferência com cartões de pré-visualização"
+  },
+  "C48": {
+   "label": "Categorias do Notch Clipboard",
+   "desc": "Imagens, Cores, Links, Texto, Arquivos, Código, Capturas, Favoritos"
+  },
+  "C49": {
+   "label": "Reorganizar categorias",
+   "desc": "Arraste para reorganizar as categorias"
+  },
+  "C50": {
+   "label": "Pré-visualização de código",
+   "desc": "Pré-visualize trechos de código"
+  },
+  "C52": {
+   "label": "Pocket",
+   "desc": "Prateleira temporária para arquivos"
+  },
+  "C53": {
+   "label": "Seleção de vários arquivos",
+   "desc": "Selecione com Shift e ⌘ e arraste juntos"
+  },
+  "C54": {
+   "label": "Remover fundo",
+   "desc": "Crie um PNG transparente"
+  },
+  "C55": {
+   "label": "Converter imagens",
+   "desc": "Conversão em lote, por exemplo de HEIC para JPEG"
+  },
+  "C56": {
+   "label": "Imagens → PDF",
+   "desc": "Junte imagens em um PDF"
+  },
+  "C57": {
+   "label": "Imagens → GIF",
+   "desc": "Crie um GIF com tempo por quadro"
+  },
+  "C58": {
+   "label": "Compressão de PNG",
+   "desc": "Comprima PNGs e compare os tamanhos"
+  },
+  "C59": {
+   "label": "AirDrop",
+   "desc": "Envie arquivos por AirDrop pelo notch"
+  },
+  "C60": {
+   "label": "Compactar",
+   "desc": "Compacte arquivos e pastas em ZIP"
+  },
+  "C61": {
+   "label": "Notificações de iMessage e SMS",
+   "desc": "Mensagens recebidas no notch"
+  },
+  "C62": {
+   "label": "Resposta em texto",
+   "desc": "Responda com texto e emoji"
+  },
+  "C63": {
+   "label": "Mensagens de voz",
+   "desc": "Ouça, grave e revise mensagens de voz"
+  },
+  "C64": {
+   "label": "Mensagens de vídeo",
+   "desc": "Grave mensagens de vídeo redondas"
+  },
+  "C65": {
+   "label": "Fotos e vídeos",
+   "desc": "Abra as mídias recebidas"
+  },
+  "C66": {
+   "label": "Enviar arquivos",
+   "desc": "Anexe um arquivo"
+  },
+  "C68": {
+   "label": "HUD de volume",
+   "desc": "Volume e mudo"
+  },
+  "C69": {
+   "label": "HUD de brilho",
+   "desc": "Brilho da tela"
+  },
+  "C70": {
+   "label": "HUD da luz do teclado",
+   "desc": "Luz do teclado"
+  },
+  "C71": {
+   "label": "Bateria e carregamento",
+   "desc": "Carregador conectado, carga completa"
+  },
+  "C72": {
+   "label": "Aviso de bateria fraca",
+   "desc": "Limite personalizado, alerta do Modo de Pouca Energia"
+  },
+  "C73": {
+   "label": "Exibição da bateria",
+   "desc": "Oculte o rótulo ou a porcentagem"
+  },
+  "C74": {
+   "label": "AirPods e Bluetooth",
+   "desc": "Conexão com animação e nível de bateria"
+  },
+  "C75": {
+   "label": "Wi-Fi e rede",
+   "desc": "Mudanças de rede e perda de conexão"
+  },
+  "C76": {
+   "label": "Downloads",
+   "desc": "Progresso e conclusão de downloads"
+  },
+  "C77": {
+   "label": "Foco",
+   "desc": "Nome, ícone e cor do Foco"
+  },
+  "C78": {
+   "label": "Foco no notch compacto",
+   "desc": "Ícone de lua no notch compacto"
+  },
+  "C79": {
+   "label": "Eventos do calendário",
+   "desc": "Eventos das próximas 2 horas"
+  },
+  "C80": {
+   "label": "Filtros de calendário",
+   "desc": "Escolha os calendários"
+  },
+  "C81": {
+   "label": "App desinstalado",
+   "desc": "Ícone do app e espaço liberado"
+  },
+  "C82": {
+   "label": "Fim do timer e do Pomodoro",
+   "desc": "Alerta quando um timer termina"
+  },
+  "C83": {
+   "label": "Vendas e reembolsos",
+   "desc": "Alertas de pagamento da seção Negócios"
+  },
+  "C84": {
+   "label": "Ajustes por notificação",
+   "desc": "Ative ou desative cada tipo de notificação com pré-visualização"
+  },
+  "D1": {
+   "label": "Paddle",
+   "desc": "Todas as métricas, incluindo ganhos depois de impostos e taxas"
+  },
+  "D2": {
+   "label": "Stripe",
+   "desc": "Todas as métricas"
+  },
+  "D3": {
+   "label": "Polar",
+   "desc": "Todas as métricas"
+  },
+  "D4": {
+   "label": "Dodo Payments",
+   "desc": "Todas as métricas exceto Earnings"
+  },
+  "D5": {
+   "label": "RevenueCat",
+   "desc": "8 métricas, da receita aos testes"
+  },
+  "D6": {
+   "label": "Chaves de API somente leitura",
+   "desc": "Chaves somente leitura guardadas nas Chaves do macOS"
+  },
+  "D19": {
+   "label": "Widget de negócios: Info",
+   "desc": "Métricas principais de cada provedor"
+  },
+  "D20": {
+   "label": "Widget de negócios: Trend",
+   "desc": "Gráfico para cada provedor"
+  },
+  "D21": {
+   "label": "Linhas de métricas personalizadas",
+   "desc": "Escolha quais métricas mostrar"
+  },
+  "D23": {
+   "label": "Painel de análise",
+   "desc": "Gráfico principal e cartões de métricas"
+  },
+  "D24": {
+   "label": "Períodos de relatório",
+   "desc": "Hoje, 7/28/30/90 dias, semanas, meses, todo o período"
+  },
+  "D25": {
+   "label": "Comparação de períodos",
+   "desc": "Compare com o período anterior"
+  },
+  "D26": {
+   "label": "Notificações de vendas",
+   "desc": "Novas vendas no notch"
+  },
+  "D27": {
+   "label": "Notificações de renovação",
+   "desc": "Renovações de assinatura"
+  },
+  "D28": {
+   "label": "Notificações de reembolso",
+   "desc": "Reembolsos"
+  },
+  "D29": {
+   "label": "Notificações de teste",
+   "desc": "Início, conversão e cancelamento do teste"
+  },
+  "D30": {
+   "label": "Eventos agrupados",
+   "desc": "Eventos parecidos são agrupados"
+  },
+  "E1": {
+   "label": "macOS 26 Tahoe e macOS 27",
+   "desc": "Versões compatíveis"
+  },
+  "E2": {
+   "label": "Apple Silicon e MacBook Pro com tela sensível ao toque",
+   "desc": "Otimizado para MacBook Pro M5 Pro e M5 Max com tela sensível ao toque"
+  },
+  "E3": {
+   "label": "Até 3 Macs",
+   "desc": "Uma licença"
+  },
+  "E4": {
+   "label": "Teste grátis",
+   "desc": "7 dias no plano anual"
+  },
+  "E5": {
+   "label": "Reembolso em 14 dias",
+   "desc": "Reembolso em até 14 dias"
+  },
+  "E6": {
+   "label": "Dados locais",
+   "desc": "Seus dados são processados no seu Mac"
+  }
+ }
+}

@@ -1,0 +1,1364 @@
+{
+ "_about": "Translations of the LaunchMe comparison table. Built by scripts/localization/comparison_i18n.py; edit here or merge new strings, then run `apply`. Feature ids match docs/launchme-features.md.",
+ "locale": "fil",
+ "ui": {
+  "Feature": "Feature",
+  "Free": "Libre",
+  "Pro": "Pro",
+  "Yes": "Oo",
+  "No": "Wala",
+  "Partly": "Bahagya",
+  "Not confirmed": "Hindi pa kumpirmado"
+ },
+ "notes": {
+  "In Apps": "Sa Apps",
+  "In Spotlight": "Sa Spotlight",
+  "In system Dock": "Sa system Dock"
+ },
+ "sections": {
+  "Launcher": "Launcher",
+  "Dock": "Dock",
+  "Notch and Dynamic Island": "Notch at Dynamic Island",
+  "Music player": "Music player",
+  "Business widgets": "Mga business widget",
+  "Platform": "Platform"
+ },
+ "features": {
+  "A1": {
+   "label": "Full-screen na app grid",
+   "desc": "Launchpad-style na grid na pumupuno sa screen"
+  },
+  "A2": {
+   "label": "Mga page",
+   "desc": "Mag-swipe o mag-scroll sa mga page ng app"
+  },
+  "A3": {
+   "label": "Malayang layout",
+   "desc": "Ilagay ang mga app, folder at widget sa kahit anong cell"
+  },
+  "A6": {
+   "label": "Page ng mga kategorya",
+   "desc": "Mga app na naka-grupo sa Recently opened, Utilities, Developer Tools, Games, Hidden at iba pa"
+  },
+  "A9": {
+   "label": "Karagdagang pinagmumulan ng app",
+   "desc": "Magdagdag ng folder kung saan naghahanap ng app ang LaunchMe"
+  },
+  "A10": {
+   "label": "Bumubukas sa aktibong display",
+   "desc": "Lumalabas sa screen kung nasaan ang pointer"
+  },
+  "A11": {
+   "label": "Ipakita sa ibabaw ng mga full-screen app",
+   "desc": "Buksan ang launcher sa ibabaw ng full-screen app"
+  },
+  "A12": {
+   "label": "Handa para sa Stage Manager",
+   "desc": "Compatibility mode para sa Stage Manager"
+  },
+  "A13": {
+   "label": "Always On",
+   "desc": "Panatilihing bukas ang launcher, halimbawa sa pangalawang monitor"
+  },
+  "A14": {
+   "label": "Close button",
+   "desc": "Hide button sa kaliwang itaas na sulok"
+  },
+  "A15": {
+   "label": "Ipakita ang app icon sa Dock",
+   "desc": "Ipakita o itago ang icon ng launcher sa Dock"
+  },
+  "A17": {
+   "label": "Sort A–Z",
+   "desc": "I-sort ang buong grid ayon sa pangalan sa isang click"
+  },
+  "A18": {
+   "label": "Auto group",
+   "desc": "Awtomatikong ilagay ang mga app sa folder ayon sa kategorya"
+  },
+  "A19": {
+   "label": "Restore Launchpad layout",
+   "desc": "I-import ang dati mong mga page at folder ng Launchpad"
+  },
+  "A20": {
+   "label": "Mag-save ng mga layout",
+   "desc": "I-save, i-apply at i-delete ang mga layout"
+  },
+  "A22": {
+   "label": "Multi-select",
+   "desc": "Pumili ng ilang app gamit ang Shift"
+  },
+  "A24": {
+   "label": "Gumawa ng mga folder",
+   "desc": "Ihulog ang isang app sa isa pa para gumawa ng folder"
+  },
+  "A26": {
+   "label": "Mga file at folder sa loob ng folder",
+   "desc": "Ilagay ang mga Finder file at folder sa mga folder ng launcher"
+  },
+  "A27": {
+   "label": "Folder apps grid",
+   "desc": "Folder grid mula 3×5 hanggang 5×8"
+  },
+  "A28": {
+   "label": "A–Z na sort sa loob ng folder",
+   "desc": "I-sort ang mga app sa folder ayon sa pangalan"
+  },
+  "A30": {
+   "label": "Custom na icon ng system folder",
+   "desc": "Palitan ang mga icon ng system folder"
+  },
+  "A31": {
+   "label": "Background ng folder panel",
+   "desc": "Standard o Clear na background para sa mga bukas na folder"
+  },
+  "A33": {
+   "label": "Palitan ang pangalan ng mga app",
+   "desc": "Bigyan ang app ng sarili mong pangalan, hanapin ito sa pangalang iyon, i-reset anumang oras"
+  },
+  "A34": {
+   "label": "I-delete ang app kasama ang mga natira",
+   "desc": "Inililipat ang app, cache at preferences sa Trash at ipinapakita ang nabakanteng space"
+  },
+  "A35": {
+   "label": "Itago ang mga app",
+   "desc": "Itago ang app sa grid at search, ipakita ulit anumang oras"
+  },
+  "A36": {
+   "label": "Custom na app icon",
+   "desc": "Bigyan ng sarili mong icon ang kahit anong app"
+  },
+  "A39": {
+   "label": "Add to Dock",
+   "desc": "I-pin ang app sa LaunchMe Dock mula sa menu nito"
+  },
+  "A39a": {
+   "label": "Add to Notch",
+   "desc": "I-pin ang app sa Notch mula sa menu nito"
+  },
+  "A40": {
+   "label": "Pinch gesture sa trackpad",
+   "desc": "I-pinch gamit ang 3, 4 o 5 daliri para buksan"
+  },
+  "A41": {
+   "label": "I-spread para isara",
+   "desc": "I-spread ang mga daliri sa trackpad para itago ang LaunchMe"
+  },
+  "A42": {
+   "label": "Hot Corners",
+   "desc": "Buksan mula sa alinman sa 4 na sulok ng screen"
+  },
+  "A43": {
+   "label": "Custom na shortcut",
+   "desc": "Sarili mong shortcut, default ⌘4"
+  },
+  "A44": {
+   "label": "Shortcut ng Notch Search",
+   "desc": "Sarili mong shortcut para sa Notch Search"
+  },
+  "A44a": {
+   "label": "Shortcut ng full-screen player",
+   "desc": "Sarili mong shortcut para sa music player"
+  },
+  "A45": {
+   "label": "Paghahanap ng app",
+   "desc": "Hanapin ang app ayon sa pangalan, kasama ang mga na-rename"
+  },
+  "A46": {
+   "label": "Paghahanap ng file",
+   "desc": "Hanapin ang mga file at folder mismo sa launcher"
+  },
+  "A47": {
+   "label": "Menu ng file action",
+   "desc": "I-right-click ang nahanap na file para sa mga action"
+  },
+  "A47a": {
+   "label": "File action: Show in Finder",
+   "desc": "Ipakita ang file sa Finder"
+  },
+  "A47b": {
+   "label": "File action: Quick Look",
+   "desc": "I-preview nang hindi binubuksan"
+  },
+  "A47c": {
+   "label": "File action: Copy File",
+   "desc": "Kopyahin ang file para i-paste sa Finder o sa chat"
+  },
+  "A47d": {
+   "label": "File action: Copy Name",
+   "desc": "Kopyahin ang pangalan ng file"
+  },
+  "A47e": {
+   "label": "File action: Copy Path",
+   "desc": "Kopyahin ang buong path"
+  },
+  "A47f": {
+   "label": "File action: Move to Trash",
+   "desc": "I-delete ang file mismo sa search"
+  },
+  "A47g": {
+   "label": "Pumili ng search folder",
+   "desc": "Piliin ang mga folder at disk na hahanapin"
+  },
+  "A48": {
+   "label": "Posisyon ng search",
+   "desc": "Search field sa gitna o sa kanan"
+  },
+  "A49": {
+   "label": "Search history",
+   "desc": "Mga kamakailang search na may clear button"
+  },
+  "A50": {
+   "label": "Calculator",
+   "desc": "Calculator sa search field, kasama ang porsiyento"
+  },
+  "A51": {
+   "label": "Emoji at mga simbolo",
+   "desc": "Maghanap ng emoji at simbolo"
+  },
+  "A52": {
+   "label": "Naka-pin at kamakailang emoji",
+   "desc": "Naka-pin at kamakailang ginamit na emoji"
+  },
+  "A53": {
+   "label": "Clipboard history",
+   "desc": "Clipboard history sa search field"
+  },
+  "A54": {
+   "label": "Mga kategorya ng clipboard",
+   "desc": "Images, Colors, Text, Links, Files, Code, Screenshots, Favorites"
+  },
+  "A55": {
+   "label": "Mga favorite sa clipboard",
+   "desc": "Itabi sa Favorites ang mahahalagang snippet"
+  },
+  "A56": {
+   "label": "Mga screenshot sa clipboard",
+   "desc": "Napupunta ang mga screenshot sa clipboard history"
+  },
+  "A57": {
+   "label": "Code sa clipboard",
+   "desc": "Kategoryang Code na may preview"
+  },
+  "A58": {
+   "label": "Light / Dark na tema",
+   "desc": "Light, Dark o System, hiwalay sa macOS"
+  },
+  "A59": {
+   "label": "Liquid Glass",
+   "desc": "Itsurang Liquid Glass, on o off"
+  },
+  "A60": {
+   "label": "Glass material",
+   "desc": "Tinted o Clear na glass"
+  },
+  "A61": {
+   "label": "Kulay ng glass tint",
+   "desc": "Sarili mong kulay ng glass"
+  },
+  "A62": {
+   "label": "Tint intensity",
+   "desc": "Gaano katindi ang tint"
+  },
+  "A63": {
+   "label": "Glass sa page ng mga kategorya",
+   "desc": "Glass sa mga category card"
+  },
+  "A64": {
+   "label": "Estilo ng icon",
+   "desc": "Dark, Light, Tinted o awtomatiko"
+  },
+  "A65": {
+   "label": "Mga transparent na may-kulay na icon",
+   "desc": "Iisang glass style para sa lahat ng icon"
+  },
+  "A66": {
+   "label": "Itago ang pangalan ng mga app",
+   "desc": "Mga icon na walang label"
+  },
+  "A68": {
+   "label": "Laki ng icon",
+   "desc": "Palakihin o paliitin ang mga icon"
+  },
+  "A68a": {
+   "label": "Grid size",
+   "desc": "Bilang ng column at row"
+  },
+  "A73": {
+   "label": "Custom na image wallpaper",
+   "desc": "Sarili mong PNG o JPG sa likod ng mga app"
+  },
+  "A74": {
+   "label": "Background blur",
+   "desc": "I-blur ang background"
+  },
+  "A75": {
+   "label": "Dynamic wallpaper",
+   "desc": "HEIC wallpaper na sumusunod sa Dark at Light mode"
+  },
+  "A76": {
+   "label": "Live na video wallpaper",
+   "desc": "MP4, MOV, AVI o MKV na video bilang background"
+  },
+  "A77": {
+   "label": "Sun wallpaper",
+   "desc": "Langit mula pagsikat ng araw hanggang gabi, awtomatiko o manual"
+  },
+  "A78": {
+   "label": "Weather wallpaper",
+   "desc": "Live na weather sa napiling lungsod bilang background"
+  },
+  "A79": {
+   "label": "Mga weather preset",
+   "desc": "Clear, Cloudy, Rain, Storm, Snow, sa kahit anong oras"
+  },
+  "A80": {
+   "label": "Music Wallpaper",
+   "desc": "Nagiging background ang artwork ng tumutugtog na kanta"
+  },
+  "A81": {
+   "label": "Mga wallpaper ng LaunchMe bilang background ng launcher",
+   "desc": "Mga dynamic wallpaper ng LaunchMe sa likod ng mga app mo"
+  },
+  "A82": {
+   "label": "Laki ng widget sa grid",
+   "desc": "2×2, 3×2, 2×3 at 3×3 na widget"
+  },
+  "A83": {
+   "label": "Background ng widget sa grid",
+   "desc": "Glass, kulay, gradient, Fluid, larawan o grain sa likod ng widget"
+  },
+  "A84": {
+   "label": "Music widget sa grid",
+   "desc": "Spotify at Apple Music"
+  },
+  "A85": {
+   "label": "Mga music style",
+   "desc": "Full Cover, Half Cover, Minimal, Vinyl at Art Color na style"
+  },
+  "A86": {
+   "label": "Animated na cover",
+   "desc": "Animated na cover ng Apple Music at Spotify"
+  },
+  "A87": {
+   "label": "Custom vinyl photo",
+   "desc": "Sarili mong litrato sa vinyl record"
+  },
+  "A88": {
+   "label": "Accent color ng music",
+   "desc": "Accent color para sa music widget"
+  },
+  "A89": {
+   "label": "Weather widget sa grid",
+   "desc": "Kahit anong lungsod, °C o °F"
+  },
+  "A90": {
+   "label": "Mga weather style",
+   "desc": "9 na style: Minimal, Compact, Detailed, Forecast, Panel, Almanac, Horizon, Bold, Story"
+  },
+  "A91": {
+   "label": "Mga option sa weather",
+   "desc": "Accent color, filled icon, Horizon na background"
+  },
+  "A92": {
+   "label": "Clock widget sa grid",
+   "desc": "Kulay ng dial at segundo"
+  },
+  "A93": {
+   "label": "Mga clock style",
+   "desc": "Flip, Classic, Dots, Modern, Lens, Mist, Ring, Disc, Orbit, Matrix at iba pa"
+  },
+  "A94": {
+   "label": "Calendar widget sa grid",
+   "desc": "Font at kulay ng text"
+  },
+  "A95": {
+   "label": "Mga calendar style",
+   "desc": "Date, Month, Classic, Modern, Minimal, Duo, Dots"
+  },
+  "A96": {
+   "label": "Navigation sa calendar",
+   "desc": "Lumipat ng araw at buksan ang event sa Calendar"
+  },
+  "A97": {
+   "label": "Pomodoro widget sa grid",
+   "desc": "Focus timer sa launcher"
+  },
+  "A98": {
+   "label": "Image widget sa grid",
+   "desc": "Kahit anong larawan na may laki at zoom"
+  },
+  "A99": {
+   "label": "GIF widget sa grid",
+   "desc": "Sarili mong GIF"
+  },
+  "A100": {
+   "label": "Photo Shape widget sa grid",
+   "desc": "Litrato sa loob ng shape mask"
+  },
+  "A101": {
+   "label": "Animation widget sa grid",
+   "desc": "Animation ng Pusa, Aso, Puno at Pasko"
+  },
+  "A105": {
+   "label": "Affirmation widget sa grid",
+   "desc": "Sarili mong text, font, alignment at kulay"
+  },
+  "A107": {
+   "label": "Full-screen music player",
+   "desc": "Music player na pumupuno sa screen"
+  },
+  "A107a": {
+   "label": "Animated Song Art",
+   "desc": "Animated na cover ng Spotify at Apple Music sa lahat ng music widget, floating at full-screen player"
+  },
+  "A108": {
+   "label": "Mga cover mode",
+   "desc": "Album art, Auto, Vinyl o Particles"
+  },
+  "A109": {
+   "label": "Mga vinyl style",
+   "desc": "Standard, Colored at Waves na vinyl"
+  },
+  "A110": {
+   "label": "Particles",
+   "desc": "Mga particle na gumagalaw kasabay ng musika"
+  },
+  "A111": {
+   "label": "Glowing Beats",
+   "desc": "Glow na pumipintig sa beat, kulay mula sa artwork"
+  },
+  "A112": {
+   "label": "Mga glow mode",
+   "desc": "Off, Animated, Full, Music-reactive"
+  },
+  "A113": {
+   "label": "Vertical na style ng player",
+   "desc": "Vertical na layout para sa player"
+  },
+  "A114": {
+   "label": "Naka-sync na lyrics",
+   "desc": "Lyrics na sumasabay sa kanta, i-tap ang linya para tumalon doon"
+  },
+  "A115": {
+   "label": "Lumulutang na player sa desktop",
+   "desc": "Mini player na lumulutang sa desktop"
+  },
+  "A116": {
+   "label": "Mga layout ng floating player",
+   "desc": "Compact, Squared, Vertical at lahat ng widget style"
+  },
+  "A117": {
+   "label": "Mga background ng floating player",
+   "desc": "Glass, Clear, Tinted at iba pang background"
+  },
+  "A118": {
+   "label": "Nasa ibabaw ng lahat ng window",
+   "desc": "Panatilihin ang player sa ibabaw ng lahat ng window"
+  },
+  "A119": {
+   "label": "Suporta sa Now Playing",
+   "desc": "Gumagana sa kahit anong Now Playing source"
+  },
+  "A120": {
+   "label": "Spaces",
+   "desc": "Hiwalay na setup: layout, widget, wallpaper, icon, folder, Notch"
+  },
+  "A121": {
+   "label": "Icon at kulay ng Space",
+   "desc": "Emoji icon at kulay para sa bawat Space"
+  },
+  "A122": {
+   "label": "Shortcut ng Space",
+   "desc": "Shortcut para lumipat sa isang Space"
+  },
+  "A123": {
+   "label": "Auto-switch ng Spaces",
+   "desc": "Magpalit ng Spaces ayon sa oras at araw ng linggo"
+  },
+  "A124": {
+   "label": "Gumawa mula sa kasalukuyan o default",
+   "desc": "Magsimula sa kasalukuyang setting o mula sa simula"
+  },
+  "A125": {
+   "label": "Export ng Spaces Themes",
+   "desc": "I-export ang Space bilang theme at i-share"
+  },
+  "A126": {
+   "label": "Import ng Spaces Themes",
+   "desc": "Mag-import ng theme mula sa file"
+  },
+  "A127": {
+   "label": "Catalog ng Spaces Themes",
+   "desc": "Mag-install ng handang theme sa isang click"
+  },
+  "A128": {
+   "label": "Workflows",
+   "desc": "Magbukas ng set ng mga app sa isang click"
+  },
+  "A129": {
+   "label": "Mga folder sa Workflow",
+   "desc": "Buksan ang mga Finder folder kasama ng mga app"
+  },
+  "A130": {
+   "label": "Pagitan ng pag-launch sa Workflow",
+   "desc": "Delay sa pagitan ng pagbukas ng mga app"
+  },
+  "A131": {
+   "label": "Icon ng Workflow",
+   "desc": "Emoji o image icon na may background color"
+  },
+  "A132": {
+   "label": "18 wika",
+   "desc": "Piliin ang wika ng app"
+  },
+  "A133": {
+   "label": "Linisin ang cache",
+   "desc": "Burahin ang cache ng app"
+  },
+  "A134": {
+   "label": "Diagnostics",
+   "desc": "Gumawa ng diagnostics report"
+  },
+  "A135": {
+   "label": "Help center",
+   "desc": "Tulong mula sa Settings"
+  },
+  "A136": {
+   "label": "Ano ang Bago",
+   "desc": "Screen ng mga bagong feature pagkatapos ng update"
+  },
+  "B1": {
+   "label": "Kapalit ng Dock",
+   "desc": "Bagong Dock kapalit ng macOS Dock"
+  },
+  "B3": {
+   "label": "Kopyahin ang mga app mula sa macOS Dock",
+   "desc": "Dalhin ang mga app mo mula sa macOS Dock"
+  },
+  "B4": {
+   "label": "Magdagdag ng app",
+   "desc": "I-pin ang kahit anong app"
+  },
+  "B5": {
+   "label": "Magdagdag ng Finder folder",
+   "desc": "Finder folder bilang stack"
+  },
+  "B6": {
+   "label": "Add LaunchMe folder",
+   "desc": "Magdagdag ng folder mula sa launcher"
+  },
+  "B7": {
+   "label": "Mga app folder sa Dock",
+   "desc": "I-grupo ang mga app sa folder sa Dock"
+  },
+  "B8": {
+   "label": "Ihulog ang file sa app folder",
+   "desc": "Ihulog ang file sa folder para buksan ito sa tamang app"
+  },
+  "B9": {
+   "label": "Mga separator",
+   "desc": "Mga puwang sa pagitan ng grupo"
+  },
+  "B10": {
+   "label": "Icon ng Finder",
+   "desc": "Ipakita o itago ang Finder, Show All Windows, Hide"
+  },
+  "B11": {
+   "label": "Mga download",
+   "desc": "Umaangat mula sa Dock ang Downloads folder"
+  },
+  "B12": {
+   "label": "Quick Look sa mga folder",
+   "desc": "I-preview at i-drag ang mga file mula sa Dock folder"
+  },
+  "B13": {
+   "label": "Basurahan",
+   "desc": "Maghulog ng file, Put Back, mag-delete, mag-empty"
+  },
+  "B14": {
+   "label": "Active apps folder",
+   "desc": "Folder ng mga tumatakbong app"
+  },
+  "B15": {
+   "label": "Mga aktibong app sa Dock",
+   "desc": "Mga tumatakbong app mismo sa Dock"
+  },
+  "B16": {
+   "label": "Quit all apps",
+   "desc": "I-quit ang lahat ng app nang sabay"
+  },
+  "B17": {
+   "label": "Mga naka-minimize na window",
+   "desc": "Mga naka-minimize na window sa Dock"
+  },
+  "B17a": {
+   "label": "Preview ng window kapag naka-hover",
+   "desc": "Tingnan ang mga bukas na window ng app kapag nag-hover sa icon nito"
+  },
+  "B19": {
+   "label": "Mga quick action ng Safari",
+   "desc": "New Window at New Private Window"
+  },
+  "B20": {
+   "label": "Multi-select",
+   "desc": "Pumili ng ilang item gamit ang Shift"
+  },
+  "B21": {
+   "label": "Pangalan ng app at file",
+   "desc": "Pangalan para sa mga app, at hiwalay para sa mga file at folder"
+  },
+  "B22": {
+   "label": "Size",
+   "desc": "Scale ng Dock"
+  },
+  "B23": {
+   "label": "Pinakamahabang haba",
+   "desc": "Maximum Dock length"
+  },
+  "B24": {
+   "label": "Auto height",
+   "desc": "Nag-a-adjust ang taas ayon sa laman"
+  },
+  "B25": {
+   "label": "Bottom distance",
+   "desc": "Distansya mula sa ibaba ng screen"
+  },
+  "B26": {
+   "label": "Scrolling",
+   "desc": "I-scroll ang mga item na hindi kasya"
+  },
+  "B27": {
+   "label": "Ipakita mula sa ibabang gilid",
+   "desc": "Auto-hide at ipakita mula sa gilid ng screen"
+  },
+  "B28": {
+   "label": "Floating position",
+   "desc": "Ilagay ang Dock kahit saan, bawat display"
+  },
+  "B29": {
+   "label": "Lumabas kasama ng system Dock",
+   "desc": "Lumalabas ang floating Dock kasama ng system Dock"
+  },
+  "B30": {
+   "label": "I-reset ang posisyon",
+   "desc": "Ibalik ang Dock sa puwesto nito"
+  },
+  "B32": {
+   "label": "Auto-hide ng system Dock",
+   "desc": "Awtomatikong itago ang macOS Dock"
+  },
+  "B33": {
+   "label": "Panatilihing nakatago ang system Dock",
+   "desc": "Panatilihing nakatago ang macOS Dock"
+  },
+  "B34": {
+   "label": "Naka-maximize na window: itago ang Dock",
+   "desc": "Itago ang Dock kapag naka-maximize ang window"
+  },
+  "B35": {
+   "label": "Naka-maximize na window: limitahan ang taas",
+   "desc": "Panatilihin sa ibabaw ng Dock ang mga naka-maximize na window"
+  },
+  "B36": {
+   "label": "Pagpili ng display",
+   "desc": "Main, napiling display o lahat"
+  },
+  "B37": {
+   "label": "macOS Dock sa main display",
+   "desc": "macOS Dock sa main display, LaunchMe Dock sa iba pa"
+  },
+  "B38": {
+   "label": "Dock Space bawat display",
+   "desc": "Ibang Dock Space sa bawat display"
+  },
+  "B39": {
+   "label": "Glass style",
+   "desc": "Clear, Tinted o System na glass"
+  },
+  "B40": {
+   "label": "Glass tint",
+   "desc": "Auto, Dark o Light"
+  },
+  "B41": {
+   "label": "Dark/Light mode sync",
+   "desc": "Sumunod sa macOS o sa settings ng LaunchMe"
+  },
+  "B42": {
+   "label": "Background mode ng Dock",
+   "desc": "Liquid Glass, kulay o larawan"
+  },
+  "B43": {
+   "label": "Background color ng Dock",
+   "desc": "Kahit anong kulay ng Dock"
+  },
+  "B44": {
+   "label": "Background image ng Dock",
+   "desc": "Sarili mong larawan para sa Dock"
+  },
+  "B45": {
+   "label": "Background mode ng widget",
+   "desc": "Hiwalay na background para sa mga widget"
+  },
+  "B46": {
+   "label": "Background color ng widget",
+   "desc": "Kahit anong kulay ng widget"
+  },
+  "B47": {
+   "label": "Background image ng widget",
+   "desc": "Sarili mong larawan para sa widget"
+  },
+  "B48": {
+   "label": "Mga color palette",
+   "desc": "20 handang color palette"
+  },
+  "B49": {
+   "label": "Palette by reference",
+   "desc": "Palette mula sa litrato mo"
+  },
+  "B50": {
+   "label": "Palette mula sa kasalukuyang wallpaper",
+   "desc": "Mga kulay na tugma sa desktop wallpaper mo"
+  },
+  "B51": {
+   "label": "Mga variant ng palette",
+   "desc": "Balanced, Dark at Soft na may live preview"
+  },
+  "B52": {
+   "label": "Mga transparent na may-kulay na icon",
+   "desc": "Iisang glass style para sa mga icon sa Dock"
+  },
+  "B53": {
+   "label": "Mga custom icon",
+   "desc": "Sarili mong icon para sa kahit anong app sa Dock"
+  },
+  "B54": {
+   "label": "Sync ng custom icon",
+   "desc": "Parehong custom icon sa Dock at launcher"
+  },
+  "B55": {
+   "label": "Compact na music kapag idle",
+   "desc": "I-collapse ang music widget kapag walang tumutugtog"
+  },
+  "B56": {
+   "label": "Dock Spaces",
+   "desc": "Ilang Dock na mapagpapalitan"
+  },
+  "B57": {
+   "label": "Gumawa ng Dock Space",
+   "desc": "Magsimula ng bagong Dock setup"
+  },
+  "B57a": {
+   "label": "I-duplicate ang Dock Space",
+   "desc": "Kopyahin ang kasalukuyang Dock setup"
+  },
+  "B58": {
+   "label": "Ayusin muli ang Spaces",
+   "desc": "I-drag para ayusin ulit"
+  },
+  "B59": {
+   "label": "Lumipat gamit ang ⌘← / ⌘→",
+   "desc": "Lumipat gamit ang keyboard habang naka-hover"
+  },
+  "B60": {
+   "label": "Two-finger swipe",
+   "desc": "Lumipat sa pamamagitan ng swipe sa trackpad"
+  },
+  "B62": {
+   "label": "Spaces UI kapag naka-hover",
+   "desc": "Space picker kapag naka-hover"
+  },
+  "B63": {
+   "label": "I-assign ang Space sa display",
+   "desc": "I-pin ang Space sa isang display"
+  },
+  "B64": {
+   "label": "Preset gallery",
+   "desc": "30 handang disenyo ng Dock"
+  },
+  "B65": {
+   "label": "Workflows sa Dock",
+   "desc": "Gumawa at magpatakbo ng Workflows mula sa Dock"
+  },
+  "B66": {
+   "label": "Widget gallery",
+   "desc": "Mag-browse ng widget gamit ang search at preview"
+  },
+  "B67": {
+   "label": "Widget editor",
+   "desc": "Editor para sa bawat widget"
+  },
+  "B68": {
+   "label": "Music widget",
+   "desc": "Spotify, Apple Music at kahit anong Now Playing app"
+  },
+  "B69": {
+   "label": "Mga style ng music widget",
+   "desc": "Compact, Full, Cover, Wide Cover, Vinyl at iba pa"
+  },
+  "B70": {
+   "label": "Buksan ang floating player",
+   "desc": "Mula sa music widget sa Dock"
+  },
+  "B70a": {
+   "label": "Buksan ang full-screen player",
+   "desc": "Mula sa music widget sa Dock"
+  },
+  "B71": {
+   "label": "Clock widget",
+   "desc": "24-oras na format, petsa, time zone"
+  },
+  "B72": {
+   "label": "Mga variant ng clock",
+   "desc": "Flip, Classic, Dots, Modern, Analog, Lens, Mist, Ring, Disc at iba pa"
+  },
+  "B73": {
+   "label": "Mga world clock",
+   "desc": "Ilang orasan sa iba't ibang time zone"
+  },
+  "B74": {
+   "label": "Weather widget",
+   "desc": "Ilang lungsod"
+  },
+  "B75": {
+   "label": "Mga variant ng weather",
+   "desc": "Temperatura, Langit, Halumigmig, Hangin, Forecast, Horizon at iba pa"
+  },
+  "B76": {
+   "label": "Detalye ng weather sa popover",
+   "desc": "Detalye kapag naka-hover"
+  },
+  "B77": {
+   "label": "Calendar widget",
+   "desc": "Mga calendar filter na kahati ng Notch"
+  },
+  "B78": {
+   "label": "Mga variant ng calendar",
+   "desc": "Month Grid, Events, Agenda, Today, Split, Dots"
+  },
+  "B79": {
+   "label": "System monitor",
+   "desc": "CPU, RAM, network, temperatura, disk"
+  },
+  "B80": {
+   "label": "Mga system graph",
+   "desc": "Mga graph ng CPU, RAM, network at temperatura"
+  },
+  "B81": {
+   "label": "Mga nangungunang app ayon sa CPU / RAM",
+   "desc": "Tatlong pinakamabigat na app kapag naka-hover"
+  },
+  "B82": {
+   "label": "Pomodoro widget",
+   "desc": "Focus timer na naka-sync sa Notch"
+  },
+  "B83": {
+   "label": "Pomodoro settings",
+   "desc": "Haba ng focus at break, mga session, auto-start"
+  },
+  "B84": {
+   "label": "Break widget",
+   "desc": "Mga paalala sa break sa 3 laki"
+  },
+  "B85": {
+   "label": "Iskedyul ng break",
+   "desc": "Oras ng trabaho, tanghalian, mga araw ng linggo"
+  },
+  "B86": {
+   "label": "Matalinong pagpapaliban ng break",
+   "desc": "Naghihintay habang may tawag, recording, video at full-screen app"
+  },
+  "B87": {
+   "label": "Stats ng break",
+   "desc": "Break Rhythm Score, screen time, mga break na nakuha"
+  },
+  "B88": {
+   "label": "Sync ng Break + Pomodoro",
+   "desc": "Sumusunod ang mga break sa Pomodoro mo"
+  },
+  "B89": {
+   "label": "Mga background sound",
+   "desc": "16 na tunog: noise, dagat, ulan, sapa, apoy, tren at iba pa"
+  },
+  "B90": {
+   "label": "Wallpaper widget: Dynamic",
+   "desc": "Light, Abstract (17 style) at Rings"
+  },
+  "B92": {
+   "label": "Rings",
+   "desc": "Ring wallpaper mula sa sarili mong larawan"
+  },
+  "B93": {
+   "label": "GIF widget",
+   "desc": "Square, Wide o Panorama na GIF"
+  },
+  "B94": {
+   "label": "Animation: mga pusa",
+   "desc": "6 na pusa sa 3 bersyon"
+  },
+  "B96": {
+   "label": "Tool Bar (beta)",
+   "desc": "Mga control na parang Touch Bar sa Dock"
+  },
+  "B97": {
+   "label": "Mga app control sa Tool Bar",
+   "desc": "Mga command para sa aktibong app: Finder, Safari, Figma at iba pa"
+  },
+  "B98": {
+   "label": "Mga system control sa Tool Bar",
+   "desc": "Brightness, volume, keyboard light, Dark Mode, Focus"
+  },
+  "B99": {
+   "label": "Media sa Tool Bar",
+   "desc": "Mga kontrol sa pag-play"
+  },
+  "B100": {
+   "label": "Emoji sa Tool Bar",
+   "desc": "Magsingit ng emoji sa aktibong field"
+  },
+  "B101": {
+   "label": "Kulay sa Tool Bar",
+   "desc": "Mga color control, Figma tint"
+  },
+  "B102": {
+   "label": "Mga business widget",
+   "desc": "Kita mula sa Paddle, Stripe, Polar, Dodo Payments at RevenueCat sa Dock"
+  },
+  "C1": {
+   "label": "Dynamic Notch",
+   "desc": "Nagiging live panel ang notch ng MacBook"
+  },
+  "C2": {
+   "label": "Dynamic Island nang walang notch",
+   "desc": "Dynamic Island sa mga Mac at display na walang notch"
+  },
+  "C3": {
+   "label": "Ipakita sa",
+   "desc": "Awtomatiko o napiling display"
+  },
+  "C4": {
+   "label": "Main at external nang sabay",
+   "desc": "Sa built-in at external na display nang sabay"
+  },
+  "C5": {
+   "label": "Top offset bawat display",
+   "desc": "Distansya mula sa itaas na gilid ng bawat display"
+  },
+  "C6": {
+   "label": "Handa sa touchscreen",
+   "desc": "Handa para sa touchscreen na MacBook Pro M5"
+  },
+  "C7": {
+   "label": "Background: Itim",
+   "desc": "Klasikong itim na notch"
+  },
+  "C8": {
+   "label": "Background: Glass",
+   "desc": "Clear o Black na glass"
+  },
+  "C9": {
+   "label": "Background: Larawan",
+   "desc": "Sarili mong larawan"
+  },
+  "C10": {
+   "label": "Transparent na Island",
+   "desc": "Semi-transparent na Island"
+  },
+  "C11": {
+   "label": "Compact na taas",
+   "desc": "Taas ng nakasarang notch"
+  },
+  "C12": {
+   "label": "Compact na lapad",
+   "desc": "Lapad ng nakasarang notch"
+  },
+  "C14": {
+   "label": "I-expand kapag hover / click",
+   "desc": "Bumubukas kapag nag-hover o nag-click"
+  },
+  "C15": {
+   "label": "Haptic feedback",
+   "desc": "Haptic feedback sa trackpad"
+  },
+  "C16": {
+   "label": "Always show compact notch",
+   "desc": "Mini notch na may artwork at indicator"
+  },
+  "C17": {
+   "label": "Hide while gaming",
+   "desc": "Itago sa mga full-screen na laro"
+  },
+  "C18": {
+   "label": "Hide from screen capture",
+   "desc": "Huwag isama ang notch sa screenshot at recording"
+  },
+  "C19": {
+   "label": "Idle: Now Playing",
+   "desc": "Artwork at equalizer habang tumutugtog ang musika"
+  },
+  "C20": {
+   "label": "Idle: Weather",
+   "desc": "Weather sa napiling lungsod"
+  },
+  "C21": {
+   "label": "Idle: Petsa at Oras",
+   "desc": "Oras na may AM/PM at araw ng linggo"
+  },
+  "C22": {
+   "label": "Idle: Duo",
+   "desc": "Dalawang indicator nang sabay"
+  },
+  "C23": {
+   "label": "Dalawang activity nang sabay",
+   "desc": "Halimbawa, musika at timer nang magkasama"
+  },
+  "C24": {
+   "label": "Mga widget sa Notch",
+   "desc": "Parehong widget gaya ng sa Dock at launcher"
+  },
+  "C25": {
+   "label": "Laki ng widget",
+   "desc": "Compact o Malaki"
+  },
+  "C26": {
+   "label": "Mga app sa Notch",
+   "desc": "I-pin ang mga app sa notch"
+  },
+  "C27": {
+   "label": "Mga folder sa Notch",
+   "desc": "I-pin ang mga folder sa notch"
+  },
+  "C28": {
+   "label": "Workflows sa Notch",
+   "desc": "Patakbuhin ang Workflows mula sa notch"
+  },
+  "C29": {
+   "label": "Ayusin ulit ang mga block",
+   "desc": "Ayusin ulit ang mga block ng notch"
+  },
+  "C30": {
+   "label": "Notch bawat Space",
+   "desc": "Ibang notch sa bawat Space, o iisa para sa lahat"
+  },
+  "C31": {
+   "label": "Music widget sa Notch",
+   "desc": "Player na may kulay mula sa artwork"
+  },
+  "C32": {
+   "label": "Hilahin ang musika palabas ng Notch",
+   "desc": "I-drag ang player sa desktop"
+  },
+  "C33": {
+   "label": "Lyrics sa Notch",
+   "desc": "Naka-sync na lyrics sa notch"
+  },
+  "C34": {
+   "label": "Timer",
+   "desc": "Mga preset, progress ring, pause, cancel"
+  },
+  "C36": {
+   "label": "Pomodoro",
+   "desc": "Mga focus phase, skip, restart, reset"
+  },
+  "C37": {
+   "label": "Pomodoro na naka-sync sa Dock",
+   "desc": "Iisang session sa Dock at notch"
+  },
+  "C38": {
+   "label": "Notch Search",
+   "desc": "Search sa ibabaw ng kahit anong window, default ⌘F"
+  },
+  "C39": {
+   "label": "Notch Search: mga app",
+   "desc": "Hanapin at buksan ang mga app"
+  },
+  "C40": {
+   "label": "Notch Search: mga file",
+   "desc": "Maghanap ng file, may paging"
+  },
+  "C41": {
+   "label": "Notch Search: Apple Notes",
+   "desc": "Maghanap sa titulo at text ng note na may snippet, maliban sa mga naka-lock na note"
+  },
+  "C42": {
+   "label": "Notch Search: calculator",
+   "desc": "Mag-compute at kopyahin ang resulta"
+  },
+  "C43": {
+   "label": "Notch Search: mga kamakailang app",
+   "desc": "Mga kamakailang app bago ka mag-type"
+  },
+  "C44": {
+   "label": "Notch Search: keyboard navigation",
+   "desc": "Gamitin ang arrow key at Return"
+  },
+  "C45": {
+   "label": "Notch Search: action menu",
+   "desc": "I-right-click ang resulta para sa mga action"
+  },
+  "C45a": {
+   "label": "Notch Search action: Open",
+   "desc": "Magbukas ng app, file o note"
+  },
+  "C45b": {
+   "label": "Notch Search action: Open in Notes",
+   "desc": "Buksan ang note sa Apple Notes"
+  },
+  "C45c": {
+   "label": "Notch Search action: Copy",
+   "desc": "Kopyahin ang resulta"
+  },
+  "C45d": {
+   "label": "Notch Search action: Copy path",
+   "desc": "Kopyahin ang path ng file"
+  },
+  "C45e": {
+   "label": "Notch Search action: Show in Finder",
+   "desc": "Ipakita ang file sa Finder"
+  },
+  "C45f": {
+   "label": "Notch Search: naka-grupong resulta",
+   "desc": "Calculator, Applications, Notes, Files"
+  },
+  "C46": {
+   "label": "Notch Search: mga exclusion",
+   "desc": "Huwag nang ipakita ulit ang isang item sa search"
+  },
+  "C47": {
+   "label": "Notch Clipboard",
+   "desc": "Clipboard history na may preview card"
+  },
+  "C48": {
+   "label": "Mga kategorya ng Notch Clipboard",
+   "desc": "Images, Colors, Links, Text, Files, Code, Screenshots, Favorites"
+  },
+  "C49": {
+   "label": "Ayusin ulit ang mga kategorya",
+   "desc": "I-drag ang mga kategorya para ayusin ulit"
+  },
+  "C50": {
+   "label": "Code preview",
+   "desc": "I-preview ang mga code snippet"
+  },
+  "C52": {
+   "label": "Pocket",
+   "desc": "Pansamantalang shelf para sa mga file"
+  },
+  "C53": {
+   "label": "Pagpili ng maraming file",
+   "desc": "Pumili gamit ang Shift at ⌘, i-drag nang magkasama"
+  },
+  "C54": {
+   "label": "Alisin ang background",
+   "desc": "Gumawa ng transparent na PNG"
+  },
+  "C55": {
+   "label": "Pag-convert ng mga larawan",
+   "desc": "Batch convert, halimbawa HEIC papuntang JPEG"
+  },
+  "C56": {
+   "label": "Images → PDF",
+   "desc": "Pagsamahin ang mga larawan sa isang PDF"
+  },
+  "C57": {
+   "label": "Images → GIF",
+   "desc": "Gumawa ng GIF na may frame timing"
+  },
+  "C58": {
+   "label": "PNG compression",
+   "desc": "I-compress ang PNG at ikumpara ang laki"
+  },
+  "C59": {
+   "label": "AirDrop",
+   "desc": "Magpadala ng file sa AirDrop mula sa notch"
+  },
+  "C60": {
+   "label": "I-archive",
+   "desc": "I-ZIP ang mga file at folder"
+  },
+  "C61": {
+   "label": "Mga notification ng iMessage at SMS",
+   "desc": "Mga papasok na mensahe sa notch"
+  },
+  "C62": {
+   "label": "Text reply",
+   "desc": "Sumagot gamit ang text at emoji"
+  },
+  "C63": {
+   "label": "Mga voice message",
+   "desc": "Makinig, mag-record at i-review ang voice message"
+  },
+  "C64": {
+   "label": "Mga video message",
+   "desc": "Mag-record ng bilog na video message"
+  },
+  "C65": {
+   "label": "Mga litrato at video",
+   "desc": "Buksan ang natanggap na media"
+  },
+  "C66": {
+   "label": "Magpadala ng file",
+   "desc": "Mag-attach ng file"
+  },
+  "C68": {
+   "label": "Volume HUD",
+   "desc": "Volume at mute"
+  },
+  "C69": {
+   "label": "Brightness HUD",
+   "desc": "Brightness ng screen"
+  },
+  "C70": {
+   "label": "Keyboard light HUD",
+   "desc": "Backlight ng keyboard"
+  },
+  "C71": {
+   "label": "Baterya at pag-charge",
+   "desc": "Nakakabit ang charger, puno na"
+  },
+  "C72": {
+   "label": "Babala sa mahinang baterya",
+   "desc": "Custom na threshold, alerto sa Low Power Mode"
+  },
+  "C73": {
+   "label": "Display ng baterya",
+   "desc": "Itago ang label o porsiyento"
+  },
+  "C74": {
+   "label": "AirPods at Bluetooth",
+   "desc": "Koneksyon na may animation at level ng baterya"
+  },
+  "C75": {
+   "label": "Wi-Fi at network",
+   "desc": "Pagbabago ng network at nawalang koneksyon"
+  },
+  "C76": {
+   "label": "Mga download",
+   "desc": "Progreso at pagtatapos ng download"
+  },
+  "C77": {
+   "label": "Focus",
+   "desc": "Pangalan, icon at kulay ng Focus"
+  },
+  "C78": {
+   "label": "Focus sa compact na notch",
+   "desc": "Icon ng buwan sa compact na notch"
+  },
+  "C79": {
+   "label": "Mga event sa kalendaryo",
+   "desc": "Mga event sa susunod na 2 oras"
+  },
+  "C80": {
+   "label": "Mga calendar filter",
+   "desc": "Piliin ang mga calendar"
+  },
+  "C81": {
+   "label": "Na-uninstall ang app",
+   "desc": "Icon ng app at nabakanteng space"
+  },
+  "C82": {
+   "label": "Pagtatapos ng timer at Pomodoro",
+   "desc": "Alerto kapag tapos na ang timer"
+  },
+  "C83": {
+   "label": "Sales at Refunds",
+   "desc": "Mga alerto sa bayad mula sa Business section"
+  },
+  "C84": {
+   "label": "Switch bawat notification",
+   "desc": "I-on o i-off ang bawat uri ng notification na may preview"
+  },
+  "D1": {
+   "label": "Paddle",
+   "desc": "Lahat ng metric, kasama ang kita pagkatapos ng buwis at fee"
+  },
+  "D2": {
+   "label": "Stripe",
+   "desc": "Lahat ng metric"
+  },
+  "D3": {
+   "label": "Polar",
+   "desc": "Lahat ng metric"
+  },
+  "D4": {
+   "label": "Dodo Payments",
+   "desc": "Lahat ng metric maliban sa Earnings"
+  },
+  "D5": {
+   "label": "RevenueCat",
+   "desc": "8 metric, mula revenue hanggang trial"
+  },
+  "D6": {
+   "label": "Read-only na API key",
+   "desc": "Naka-store sa macOS Keychain ang mga read-only key"
+  },
+  "D19": {
+   "label": "Business widget: Info",
+   "desc": "Mahahalagang metric bawat provider"
+  },
+  "D20": {
+   "label": "Business widget: Trend",
+   "desc": "Chart bawat provider"
+  },
+  "D21": {
+   "label": "Custom na metric row",
+   "desc": "Piliin kung aling metric ang ipapakita"
+  },
+  "D23": {
+   "label": "Analytics dashboard",
+   "desc": "Pangunahing chart at metric card"
+  },
+  "D24": {
+   "label": "Mga reporting period",
+   "desc": "Ngayon, 7/28/30/90 araw, linggo, buwan, lahat ng panahon"
+  },
+  "D25": {
+   "label": "Paghahambing ng period",
+   "desc": "Ikumpara sa naunang period"
+  },
+  "D26": {
+   "label": "Mga notification ng benta",
+   "desc": "Bagong benta sa notch"
+  },
+  "D27": {
+   "label": "Mga notification ng renewal",
+   "desc": "Mga subscription renewal"
+  },
+  "D28": {
+   "label": "Mga notification ng refund",
+   "desc": "Refund"
+  },
+  "D29": {
+   "label": "Mga notification ng trial",
+   "desc": "Simula, conversion at pag-cancel ng trial"
+  },
+  "D30": {
+   "label": "Naka-grupong event",
+   "desc": "Pinagsasama ang magkakatulad na event"
+  },
+  "E1": {
+   "label": "macOS 26 Tahoe at macOS 27",
+   "desc": "Mga suportadong bersyon"
+  },
+  "E2": {
+   "label": "Apple Silicon at touch MacBook Pro",
+   "desc": "Optimized para sa touch-screen MacBook Pro M5 Pro at M5 Max"
+  },
+  "E3": {
+   "label": "Hanggang 3 Mac",
+   "desc": "Isang license"
+  },
+  "E4": {
+   "label": "Libreng trial",
+   "desc": "7 araw sa taunang plan"
+  },
+  "E5": {
+   "label": "Ibabalik ang pera sa loob ng 14 na araw",
+   "desc": "Refund sa loob ng 14 na araw"
+  },
+  "E6": {
+   "label": "Lokal na data",
+   "desc": "Pinoproseso ang data mo sa Mac mo"
+  }
+ }
+}
