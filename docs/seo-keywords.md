@@ -178,7 +178,42 @@
 
 **Не каннибализировать:** у статьи `how-to-get-launchpad-back-on-macos-26-tahoe.html` основная фраза «get Launchpad back». В этой статье упоминаем её один раз и ставим на неё ссылку.
 
-### 3.2. Шаблон для следующих статей
+### 3.2. LaunchMe vs macOS Dock — `launchme-vs-macos-dock.html`
+
+**Основная фраза:** how to customize the Dock on Mac / macOS Dock vs LaunchMe Dock
+
+**Поисковое намерение:** пользователь хочет настроить системный Dock: добавить или убрать приложение, сделать папки и разделители, поменять иконки, спрятать Dock. В каждом how-to сначала даём шаги для macOS, потом показываем, что LaunchMe Dock делает это лучше.
+
+**Дополнительные фразы**
+
+| Фраза | Где в статье |
+|---|---|
+| customize dock mac | H2 с шагами + Short answer |
+| how to add app to dock mac | H2 с шагами |
+| how to remove app from dock mac | H2 с шагами |
+| add folder to dock mac / dock app groups | H2 с шагами |
+| add space between apps in dock mac / dock spacer | H2 с шагами |
+| change app icons in dock mac | H2 с шагами |
+| hide dock mac / dock disappeared | H2 с шагами |
+| remove recent apps from dock | H2 с шагами |
+| dock on multiple monitors / second monitor | H2 с шагами |
+| dock widgets mac / dock themes | H2 «Widgets, presets and Dock Spaces» |
+| reset dock mac | H2 с шагами |
+| taskbar for mac / dock replacement | «What is LaunchMe Dock?», Verdict |
+
+**Вопросы для FAQ**
+- How do I customize the Dock on Mac?
+- How do I add / remove an app from the Dock on Mac?
+- How do I hide the Dock on Mac?
+- Can I change app icons in the Mac Dock?
+- Can I put folders of apps in the Mac Dock?
+- How do I add a space between apps in the Dock?
+- Can I add widgets to the Mac Dock?
+- Is LaunchMe Dock free?
+
+**Не каннибализировать:** `launchme-update-3-0-dock.html` — анонс Dock; на него не ставим основную фразу. Удаление приложений с Mac — основная тема `launchme-vs-macos-apps.html`, здесь только одна строка со ссылкой на Delete from Mac.
+
+### 3.3. Шаблон для следующих статей
 
 Скопировать блок 3.1 и заполнить:
 - основная фраза;

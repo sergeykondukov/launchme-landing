@@ -1,0 +1,375 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-macos-dock.html. Any LaunchMe feature not listed in 'values' is shown as a red No. Launcher features macOS offers through Apps or Spotlight are marked with 'where' and counted apart from the Dock itself. Every yes/partial must have a source in 'sources'. Build: python3 scripts/build-comparison-table.py macos-dock",
+  "name": "macOS Dock",
+  "column": "macOS Dock",
+  "article": "blog/launchme-vs-macos-dock.html",
+  "sources": {
+    "apple-use-dock": "https://support.apple.com/guide/mac-help/use-the-dock-on-mac-mh35859/mac",
+    "apple-dock-settings": "https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/mac",
+    "apple-dock-folders": "https://support.apple.com/guide/mac-help/use-folders-in-the-dock-mchl231f08fb/mac",
+    "apple-shortcuts": "https://support.apple.com/en-us/102650",
+    "apple-custom-icons": "https://support.apple.com/guide/mac-help/customize-folders-files-mac-mchlp2313/mac",
+    "apple-spotlight": "https://support.apple.com/guide/mac-help/open-apps-in-spotlight-mh35840/mac",
+    "9to5mac": "https://9to5mac.com/2025/09/15/launchpad-macos-tahoe-26-alternative/",
+    "macrumors-261": "https://www.macrumors.com/2025/11/03/apple-releases-macos-tahoe-26-1/",
+    "macrumors-spacers": "https://www.macrumors.com/how-to/group-app-icons-macos-dock/",
+    "tested": "Checked by the LaunchMe team on macOS 26 Tahoe, Dec 2026"
+  },
+  "sections": [
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "B1",
+    "B3",
+    "B29",
+    "B32",
+    "B33",
+    "B37",
+    "B54"
+  ],
+  "values": {
+    "A1": {
+      "state": "no"
+    },
+    "A6": {
+      "state": "partial",
+      "text": "Apps: Category filters",
+      "source": "apple-spotlight",
+      "where": "Apps"
+    },
+    "A11": {
+      "state": "yes",
+      "source": "tested",
+      "where": "Apps",
+      "text": "In Apps"
+    },
+    "A10": {
+      "state": "yes",
+      "source": "tested",
+      "where": "Apps",
+      "text": "In Apps"
+    },
+    "A15": {
+      "state": "yes",
+      "source": "apple-spotlight",
+      "where": "Apps",
+      "text": "In Apps"
+    },
+    "A17": {
+      "state": "partial",
+      "text": "Apps: Always A–Z, fixed",
+      "source": "9to5mac",
+      "where": "Apps"
+    },
+    "A18": {
+      "state": "partial",
+      "text": "Apps: Fixed categories",
+      "source": "9to5mac",
+      "where": "Apps"
+    },
+    "A39": {
+      "state": "partial",
+      "text": "Apps: Drag to Dock",
+      "source": "apple-spotlight",
+      "where": "Apps"
+    },
+    "A40": {
+      "state": "partial",
+      "text": "Apps: 4-finger pinch only",
+      "source": "9to5mac",
+      "where": "Apps"
+    },
+    "A41": {
+      "state": "yes",
+      "source": "tested",
+      "where": "Apps",
+      "text": "In Apps"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "tested",
+      "where": "Apps",
+      "text": "In Apps"
+    },
+    "A43": {
+      "state": "partial",
+      "text": "Apps: ⌘Space, then ⌘1",
+      "source": "apple-spotlight",
+      "where": "Apps"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "apple-spotlight",
+      "where": "Apps",
+      "text": "In Apps"
+    },
+    "A46": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A53": {
+      "state": "yes",
+      "text": "Simple list",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A58": {
+      "state": "partial",
+      "text": "Apps: Follows macOS",
+      "where": "Apps",
+      "source": "tested"
+    },
+    "A59": {
+      "state": "partial",
+      "text": "Apps: System look only",
+      "where": "Apps",
+      "source": "tested"
+    },
+    "A64": {
+      "state": "yes",
+      "source": "tested",
+      "where": "Apps",
+      "text": "In Apps"
+    },
+    "A132": {
+      "state": "yes",
+      "where": "Apps",
+      "text": "In Apps",
+      "source": "tested"
+    },
+    "A47": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A47b": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A47c": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A50": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "E1": {
+      "state": "yes"
+    },
+    "B4": {
+      "state": "yes",
+      "source": "apple-use-dock"
+    },
+    "B5": {
+      "state": "yes",
+      "source": "apple-dock-folders"
+    },
+    "B9": {
+      "state": "partial",
+      "text": "Terminal command only",
+      "source": "macrumors-spacers"
+    },
+    "B10": {
+      "state": "partial",
+      "text": "Always shown",
+      "source": "apple-use-dock"
+    },
+    "B11": {
+      "state": "yes",
+      "source": "apple-dock-folders"
+    },
+    "B12": {
+      "state": "partial",
+      "text": "Fan, grid or list view",
+      "source": "apple-dock-folders"
+    },
+    "B13": {
+      "state": "yes",
+      "source": "apple-use-dock"
+    },
+    "B15": {
+      "state": "yes",
+      "source": "apple-dock-settings"
+    },
+    "B17": {
+      "state": "yes",
+      "source": "apple-dock-settings"
+    },
+    "B19": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "B21": {
+      "state": "partial",
+      "text": "Names on hover",
+      "source": "tested"
+    },
+    "B22": {
+      "state": "yes",
+      "source": "apple-dock-settings"
+    },
+    "B23": {
+      "state": "yes",
+      "text": "Fits the screen",
+      "source": "tested"
+    },
+    "B24": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "B26": {
+      "state": "no",
+      "text": "Icons shrink instead"
+    },
+    "B27": {
+      "state": "yes",
+      "source": "apple-dock-settings"
+    },
+    "B28": {
+      "state": "partial",
+      "text": "Left, bottom or right edge",
+      "source": "apple-dock-settings"
+    },
+    "B34": {
+      "state": "partial",
+      "text": "Only for full-screen apps",
+      "source": "tested"
+    },
+    "B35": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "B36": {
+      "state": "partial",
+      "text": "Main display or all",
+      "source": "apple-dock-settings"
+    },
+    "B39": {
+      "state": "partial",
+      "text": "Clear or Tinted, system-wide",
+      "source": "macrumors-261"
+    },
+    "B40": {
+      "state": "partial",
+      "text": "Follows macOS",
+      "source": "macrumors-261"
+    },
+    "B41": {
+      "state": "partial",
+      "text": "Follows macOS",
+      "source": "macrumors-261"
+    },
+    "B52": {
+      "state": "partial",
+      "text": "System icon style",
+      "source": "macrumors-261"
+    },
+    "B53": {
+      "state": "partial",
+      "text": "Get Info in Finder, some apps",
+      "source": "apple-custom-icons"
+    }
+  },
+  "extra": {
+    "group": "Only in the macOS Dock",
+    "rows": [
+      {
+        "label": "Magnification",
+        "desc": "Icons grow when the pointer moves over them",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "apple-dock-settings"
+      }
+    ]
+  },
+  "elsewhere": {
+    "Apps": "Apps",
+    "Spotlight": "Spotlight"
+  }
+}

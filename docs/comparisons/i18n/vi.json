@@ -1,0 +1,1364 @@
+{
+ "_about": "Translations of the LaunchMe comparison table. Built by scripts/localization/comparison_i18n.py; edit here or merge new strings, then run `apply`. Feature ids match docs/launchme-features.md.",
+ "locale": "vi",
+ "ui": {
+  "Feature": "Tính năng",
+  "Free": "Miễn phí",
+  "Pro": "Pro",
+  "Yes": "Có",
+  "No": "Không",
+  "Partly": "Một phần",
+  "Not confirmed": "Chưa xác nhận"
+ },
+ "notes": {
+  "In Apps": "Trong Apps",
+  "In Spotlight": "Trong Spotlight",
+  "In system Dock": "Trong Dock hệ thống"
+ },
+ "sections": {
+  "Launcher": "Trình khởi chạy",
+  "Dock": "Dock",
+  "Notch and Dynamic Island": "Notch và Dynamic Island",
+  "Music player": "Trình phát nhạc",
+  "Business widgets": "Tiện ích kinh doanh",
+  "Platform": "Nền tảng"
+ },
+ "features": {
+  "A1": {
+   "label": "Lưới ứng dụng toàn màn hình",
+   "desc": "Lưới kiểu Launchpad phủ kín màn hình"
+  },
+  "A2": {
+   "label": "Trang",
+   "desc": "Vuốt hoặc cuộn giữa các trang ứng dụng"
+  },
+  "A3": {
+   "label": "Bố cục tự do",
+   "desc": "Đặt ứng dụng, thư mục và tiện ích vào bất kỳ ô nào"
+  },
+  "A6": {
+   "label": "Trang danh mục",
+   "desc": "Ứng dụng được nhóm theo Mở gần đây, Tiện ích, Công cụ dành cho nhà phát triển, Trò chơi, Đã ẩn và hơn nữa"
+  },
+  "A9": {
+   "label": "Nguồn ứng dụng bổ sung",
+   "desc": "Thêm thư mục để LaunchMe tìm ứng dụng"
+  },
+  "A10": {
+   "label": "Mở trên màn hình đang hoạt động",
+   "desc": "Xuất hiện trên màn hình có con trỏ"
+  },
+  "A11": {
+   "label": "Hiển thị trên ứng dụng toàn màn hình",
+   "desc": "Mở trình khởi chạy trên ứng dụng toàn màn hình"
+  },
+  "A12": {
+   "label": "Sẵn sàng cho Stage Manager",
+   "desc": "Chế độ tương thích với Stage Manager"
+  },
+  "A13": {
+   "label": "Luôn bật",
+   "desc": "Giữ trình khởi chạy mở, ví dụ trên màn hình thứ hai"
+  },
+  "A14": {
+   "label": "Nút đóng",
+   "desc": "Nút ẩn ở góc trên bên trái"
+  },
+  "A15": {
+   "label": "Hiển thị biểu tượng ứng dụng trên Dock",
+   "desc": "Hiện hoặc ẩn biểu tượng trình khởi chạy trên Dock"
+  },
+  "A17": {
+   "label": "Sắp xếp A–Z",
+   "desc": "Sắp xếp toàn bộ lưới theo tên bằng một lần bấm"
+  },
+  "A18": {
+   "label": "Tự động nhóm",
+   "desc": "Tự động xếp ứng dụng vào thư mục theo danh mục"
+  },
+  "A19": {
+   "label": "Khôi phục bố cục Launchpad",
+   "desc": "Nhập các trang và thư mục Launchpad cũ"
+  },
+  "A20": {
+   "label": "Lưu bố cục",
+   "desc": "Lưu, áp dụng và xóa bố cục"
+  },
+  "A22": {
+   "label": "Chọn nhiều",
+   "desc": "Chọn nhiều ứng dụng bằng Shift"
+  },
+  "A24": {
+   "label": "Tạo thư mục",
+   "desc": "Thả một ứng dụng lên ứng dụng khác để tạo thư mục"
+  },
+  "A26": {
+   "label": "Tệp và thư mục bên trong thư mục",
+   "desc": "Đặt tệp và thư mục Finder vào thư mục của trình khởi chạy"
+  },
+  "A27": {
+   "label": "Lưới ứng dụng trong thư mục",
+   "desc": "Lưới thư mục từ 3×5 đến 5×8"
+  },
+  "A28": {
+   "label": "Sắp xếp A–Z trong thư mục",
+   "desc": "Sắp xếp ứng dụng trong thư mục theo tên"
+  },
+  "A30": {
+   "label": "Biểu tượng tùy chỉnh cho thư mục hệ thống",
+   "desc": "Thay biểu tượng của thư mục hệ thống"
+  },
+  "A31": {
+   "label": "Nền bảng thư mục",
+   "desc": "Nền Chuẩn hoặc Trong suốt cho thư mục đang mở"
+  },
+  "A33": {
+   "label": "Đổi tên ứng dụng",
+   "desc": "Đặt tên riêng cho ứng dụng, tìm bằng tên đó, đặt lại bất cứ lúc nào"
+  },
+  "A34": {
+   "label": "Xóa ứng dụng cùng tệp sót lại",
+   "desc": "Chuyển ứng dụng, bộ nhớ đệm và tùy chọn vào Thùng rác và hiển thị dung lượng được giải phóng"
+  },
+  "A35": {
+   "label": "Ẩn ứng dụng",
+   "desc": "Ẩn ứng dụng khỏi lưới và tìm kiếm, hiện lại bất cứ lúc nào"
+  },
+  "A36": {
+   "label": "Biểu tượng ứng dụng tùy chỉnh",
+   "desc": "Đặt biểu tượng riêng cho bất kỳ ứng dụng nào"
+  },
+  "A39": {
+   "label": "Thêm vào Dock",
+   "desc": "Ghim ứng dụng vào LaunchMe Dock từ menu của nó"
+  },
+  "A39a": {
+   "label": "Thêm vào Notch",
+   "desc": "Ghim ứng dụng vào Notch từ menu của nó"
+  },
+  "A40": {
+   "label": "Cử chỉ chụm trên bàn di chuột",
+   "desc": "Chụm 3, 4 hoặc 5 ngón tay để mở"
+  },
+  "A41": {
+   "label": "Xòe để đóng",
+   "desc": "Xòe ngón tay trên bàn di chuột để ẩn LaunchMe"
+  },
+  "A42": {
+   "label": "Góc nóng",
+   "desc": "Mở từ bất kỳ góc nào trong 4 góc màn hình"
+  },
+  "A43": {
+   "label": "Phím tắt tùy chỉnh",
+   "desc": "Phím tắt của riêng bạn, mặc định ⌘4"
+  },
+  "A44": {
+   "label": "Phím tắt Notch Search",
+   "desc": "Phím tắt riêng cho Notch Search"
+  },
+  "A44a": {
+   "label": "Phím tắt trình phát toàn màn hình",
+   "desc": "Phím tắt riêng cho trình phát nhạc"
+  },
+  "A45": {
+   "label": "Tìm ứng dụng",
+   "desc": "Tìm ứng dụng theo tên, kể cả ứng dụng đã đổi tên"
+  },
+  "A46": {
+   "label": "Tìm tệp",
+   "desc": "Tìm tệp và thư mục ngay từ trình khởi chạy"
+  },
+  "A47": {
+   "label": "Menu thao tác tệp",
+   "desc": "Nhấp chuột phải vào tệp tìm được để thao tác"
+  },
+  "A47a": {
+   "label": "Thao tác tệp: Hiển thị trong Finder",
+   "desc": "Hiển thị tệp trong Finder"
+  },
+  "A47b": {
+   "label": "Thao tác tệp: Xem nhanh",
+   "desc": "Xem trước mà không cần mở"
+  },
+  "A47c": {
+   "label": "Thao tác tệp: Sao chép tệp",
+   "desc": "Sao chép tệp để dán vào Finder hoặc cuộc trò chuyện"
+  },
+  "A47d": {
+   "label": "Thao tác tệp: Sao chép tên",
+   "desc": "Sao chép tên tệp"
+  },
+  "A47e": {
+   "label": "Thao tác tệp: Sao chép đường dẫn",
+   "desc": "Sao chép đường dẫn đầy đủ"
+  },
+  "A47f": {
+   "label": "Thao tác tệp: Chuyển vào Thùng rác",
+   "desc": "Xóa tệp ngay từ tìm kiếm"
+  },
+  "A47g": {
+   "label": "Chọn thư mục tìm kiếm",
+   "desc": "Chọn thư mục và ổ đĩa để tìm"
+  },
+  "A48": {
+   "label": "Vị trí tìm kiếm",
+   "desc": "Ô tìm kiếm ở giữa hoặc bên phải"
+  },
+  "A49": {
+   "label": "Lịch sử tìm kiếm",
+   "desc": "Tìm kiếm gần đây kèm nút xóa"
+  },
+  "A50": {
+   "label": "Máy tính",
+   "desc": "Máy tính trong ô tìm kiếm, kể cả phần trăm"
+  },
+  "A51": {
+   "label": "Biểu tượng cảm xúc và ký hiệu",
+   "desc": "Tìm emoji và ký hiệu"
+  },
+  "A52": {
+   "label": "Emoji đã ghim và gần đây",
+   "desc": "Emoji đã ghim và dùng gần đây"
+  },
+  "A53": {
+   "label": "Lịch sử bảng nhớ tạm",
+   "desc": "Lịch sử bảng nhớ tạm trong ô tìm kiếm"
+  },
+  "A54": {
+   "label": "Danh mục bảng nhớ tạm",
+   "desc": "Hình ảnh, Màu, Văn bản, Liên kết, Tệp, Mã, Ảnh màn hình, Mục ưa thích"
+  },
+  "A55": {
+   "label": "Mục ưa thích trong bảng nhớ tạm",
+   "desc": "Giữ các đoạn quan trọng trong Mục ưa thích"
+  },
+  "A56": {
+   "label": "Ảnh màn hình trong bảng nhớ tạm",
+   "desc": "Ảnh màn hình được đưa vào lịch sử bảng nhớ tạm"
+  },
+  "A57": {
+   "label": "Mã trong bảng nhớ tạm",
+   "desc": "Danh mục Mã có xem trước"
+  },
+  "A58": {
+   "label": "Chủ đề Sáng / Tối",
+   "desc": "Sáng, Tối hoặc Hệ thống, độc lập với macOS"
+  },
+  "A59": {
+   "label": "Liquid Glass",
+   "desc": "Giao diện Liquid Glass, bật hoặc tắt"
+  },
+  "A60": {
+   "label": "Chất liệu kính",
+   "desc": "Kính Phủ màu hoặc Trong suốt"
+  },
+  "A61": {
+   "label": "Màu phủ kính",
+   "desc": "Màu kính của riêng bạn"
+  },
+  "A62": {
+   "label": "Cường độ màu phủ",
+   "desc": "Độ đậm của màu phủ"
+  },
+  "A63": {
+   "label": "Kính trên trang danh mục",
+   "desc": "Kính trên thẻ danh mục"
+  },
+  "A64": {
+   "label": "Kiểu biểu tượng",
+   "desc": "Tối, Sáng, Phủ màu hoặc tự động"
+  },
+  "A65": {
+   "label": "Biểu tượng màu trong suốt",
+   "desc": "Kiểu kính đồng nhất cho mọi biểu tượng"
+  },
+  "A66": {
+   "label": "Ẩn tên ứng dụng",
+   "desc": "Biểu tượng không có nhãn"
+  },
+  "A68": {
+   "label": "Kích thước biểu tượng",
+   "desc": "Phóng to hoặc thu nhỏ biểu tượng"
+  },
+  "A68a": {
+   "label": "Kích thước lưới",
+   "desc": "Số cột và hàng"
+  },
+  "A73": {
+   "label": "Hình nền ảnh tùy chỉnh",
+   "desc": "PNG hoặc JPG của riêng bạn phía sau ứng dụng"
+  },
+  "A74": {
+   "label": "Làm mờ nền",
+   "desc": "Làm mờ nền"
+  },
+  "A75": {
+   "label": "Hình nền động",
+   "desc": "Hình nền HEIC thay đổi theo chế độ Tối và Sáng"
+  },
+  "A76": {
+   "label": "Hình nền video trực tiếp",
+   "desc": "Video MP4, MOV, AVI hoặc MKV làm nền"
+  },
+  "A77": {
+   "label": "Hình nền mặt trời",
+   "desc": "Bầu trời từ bình minh đến đêm, tự động hoặc thủ công"
+  },
+  "A78": {
+   "label": "Hình nền thời tiết",
+   "desc": "Thời tiết trực tiếp của thành phố đã chọn làm nền"
+  },
+  "A79": {
+   "label": "Thiết lập sẵn thời tiết",
+   "desc": "Quang đãng, Nhiều mây, Mưa, Bão, Tuyết, vào bất kỳ thời điểm nào trong ngày"
+  },
+  "A80": {
+   "label": "Hình nền nhạc",
+   "desc": "Ảnh bìa bài hát đang phát trở thành nền"
+  },
+  "A81": {
+   "label": "Hình nền LaunchMe làm nền trình khởi chạy",
+   "desc": "Hình nền động LaunchMe phía sau ứng dụng"
+  },
+  "A82": {
+   "label": "Kích thước tiện ích trong lưới",
+   "desc": "Tiện ích 2×2, 3×2, 2×3 và 3×3"
+  },
+  "A83": {
+   "label": "Nền tiện ích trong lưới",
+   "desc": "Kính, màu, chuyển sắc, Fluid, hình ảnh hoặc hạt nhiễu phía sau tiện ích"
+  },
+  "A84": {
+   "label": "Tiện ích nhạc trong lưới",
+   "desc": "Spotify và Apple Music"
+  },
+  "A85": {
+   "label": "Kiểu nhạc",
+   "desc": "Các kiểu Full Cover, Half Cover, Minimal, Vinyl và Art Color"
+  },
+  "A86": {
+   "label": "Ảnh bìa động",
+   "desc": "Ảnh bìa động Apple Music và Spotify"
+  },
+  "A87": {
+   "label": "Ảnh vinyl tùy chỉnh",
+   "desc": "Ảnh của riêng bạn trên đĩa vinyl"
+  },
+  "A88": {
+   "label": "Màu nhấn nhạc",
+   "desc": "Màu nhấn cho tiện ích nhạc"
+  },
+  "A89": {
+   "label": "Tiện ích thời tiết trong lưới",
+   "desc": "Bất kỳ thành phố nào, °C hoặc °F"
+  },
+  "A90": {
+   "label": "Kiểu thời tiết",
+   "desc": "9 kiểu: Minimal, Compact, Detailed, Forecast, Panel, Almanac, Horizon, Bold, Story"
+  },
+  "A91": {
+   "label": "Tùy chọn thời tiết",
+   "desc": "Màu nhấn, biểu tượng tô đầy, nền Horizon"
+  },
+  "A92": {
+   "label": "Tiện ích đồng hồ trong lưới",
+   "desc": "Màu mặt số và kim giây"
+  },
+  "A93": {
+   "label": "Kiểu đồng hồ",
+   "desc": "Flip, Classic, Dots, Modern, Lens, Mist, Ring, Disc, Orbit, Matrix và hơn nữa"
+  },
+  "A94": {
+   "label": "Tiện ích lịch trong lưới",
+   "desc": "Phông chữ và màu chữ"
+  },
+  "A95": {
+   "label": "Kiểu lịch",
+   "desc": "Date, Month, Classic, Modern, Minimal, Duo, Dots"
+  },
+  "A96": {
+   "label": "Điều hướng lịch",
+   "desc": "Chuyển ngày và mở sự kiện trong Lịch"
+  },
+  "A97": {
+   "label": "Tiện ích Pomodoro trong lưới",
+   "desc": "Hẹn giờ tập trung trong trình khởi chạy"
+  },
+  "A98": {
+   "label": "Tiện ích hình ảnh trong lưới",
+   "desc": "Bất kỳ hình ảnh nào với kích thước và thu phóng"
+  },
+  "A99": {
+   "label": "Tiện ích GIF trong lưới",
+   "desc": "GIF của riêng bạn"
+  },
+  "A100": {
+   "label": "Tiện ích Photo Shape trong lưới",
+   "desc": "Ảnh bên trong mặt nạ hình khối"
+  },
+  "A101": {
+   "label": "Tiện ích hoạt ảnh trong lưới",
+   "desc": "Hoạt ảnh Mèo, Chó, Cây và Giáng sinh"
+  },
+  "A105": {
+   "label": "Tiện ích lời khẳng định trong lưới",
+   "desc": "Văn bản, phông chữ, căn lề và màu của riêng bạn"
+  },
+  "A107": {
+   "label": "Trình phát nhạc toàn màn hình",
+   "desc": "Trình phát nhạc phủ kín màn hình"
+  },
+  "A107a": {
+   "label": "Animated Song Art",
+   "desc": "Ảnh bìa động Spotify và Apple Music trong mọi tiện ích nhạc, trình phát nổi và toàn màn hình"
+  },
+  "A108": {
+   "label": "Chế độ ảnh bìa",
+   "desc": "Ảnh bìa album, Auto, Vinyl hoặc Particles"
+  },
+  "A109": {
+   "label": "Kiểu vinyl",
+   "desc": "Vinyl Chuẩn, Màu và Waves"
+  },
+  "A110": {
+   "label": "Particles",
+   "desc": "Hạt chuyển động theo nhạc"
+  },
+  "A111": {
+   "label": "Glowing Beats",
+   "desc": "Vầng sáng nhấp nháy theo nhịp, màu lấy từ ảnh bìa"
+  },
+  "A112": {
+   "label": "Chế độ vầng sáng",
+   "desc": "Tắt, Hoạt ảnh, Đầy đủ, Phản ứng theo nhạc"
+  },
+  "A113": {
+   "label": "Kiểu trình phát dọc",
+   "desc": "Bố cục dọc cho trình phát"
+  },
+  "A114": {
+   "label": "Lời bài hát đồng bộ",
+   "desc": "Lời bài hát chạy theo nhạc, chạm vào một dòng để nhảy tới"
+  },
+  "A115": {
+   "label": "Trình phát nổi trên màn hình nền",
+   "desc": "Trình phát mini nổi trên màn hình nền"
+  },
+  "A116": {
+   "label": "Bố cục trình phát nổi",
+   "desc": "Compact, Squared, Vertical và mọi kiểu tiện ích"
+  },
+  "A117": {
+   "label": "Nền trình phát nổi",
+   "desc": "Kính, Trong suốt, Phủ màu và các nền khác"
+  },
+  "A118": {
+   "label": "Trên mọi cửa sổ",
+   "desc": "Giữ trình phát trên mọi cửa sổ"
+  },
+  "A119": {
+   "label": "Hỗ trợ Now Playing",
+   "desc": "Hoạt động với mọi nguồn Now Playing"
+  },
+  "A120": {
+   "label": "Spaces",
+   "desc": "Các thiết lập riêng: bố cục, tiện ích, hình nền, biểu tượng, thư mục, Notch"
+  },
+  "A121": {
+   "label": "Biểu tượng và màu Space",
+   "desc": "Biểu tượng emoji và màu cho mỗi Space"
+  },
+  "A122": {
+   "label": "Phím tắt Space",
+   "desc": "Phím tắt để chuyển sang một Space"
+  },
+  "A123": {
+   "label": "Tự động chuyển Spaces",
+   "desc": "Đổi Spaces theo giờ trong ngày và ngày trong tuần"
+  },
+  "A124": {
+   "label": "Tạo từ hiện tại hoặc mặc định",
+   "desc": "Bắt đầu với cài đặt hiện tại hoặc từ đầu"
+  },
+  "A125": {
+   "label": "Xuất Spaces Themes",
+   "desc": "Xuất một Space thành chủ đề và chia sẻ"
+  },
+  "A126": {
+   "label": "Nhập Spaces Themes",
+   "desc": "Nhập chủ đề từ tệp"
+  },
+  "A127": {
+   "label": "Danh mục Spaces Themes",
+   "desc": "Cài đặt chủ đề có sẵn bằng một lần bấm"
+  },
+  "A128": {
+   "label": "Workflows",
+   "desc": "Mở một nhóm ứng dụng bằng một lần bấm"
+  },
+  "A129": {
+   "label": "Thư mục trong Workflow",
+   "desc": "Mở thư mục Finder cùng với ứng dụng"
+  },
+  "A130": {
+   "label": "Khoảng cách khởi chạy Workflow",
+   "desc": "Độ trễ giữa các lần mở ứng dụng"
+  },
+  "A131": {
+   "label": "Biểu tượng Workflow",
+   "desc": "Biểu tượng emoji hoặc hình ảnh với màu nền"
+  },
+  "A132": {
+   "label": "18 ngôn ngữ",
+   "desc": "Chọn ngôn ngữ ứng dụng"
+  },
+  "A133": {
+   "label": "Dọn bộ nhớ đệm",
+   "desc": "Xóa bộ nhớ đệm của ứng dụng"
+  },
+  "A134": {
+   "label": "Chẩn đoán",
+   "desc": "Tạo báo cáo chẩn đoán"
+  },
+  "A135": {
+   "label": "Trung tâm trợ giúp",
+   "desc": "Trợ giúp từ Cài đặt"
+  },
+  "A136": {
+   "label": "Có gì mới",
+   "desc": "Màn hình tính năng mới sau khi cập nhật"
+  },
+  "B1": {
+   "label": "Thay thế Dock",
+   "desc": "Dock mới thay cho Dock macOS"
+  },
+  "B3": {
+   "label": "Sao chép ứng dụng từ Dock macOS",
+   "desc": "Đưa ứng dụng của bạn từ Dock macOS sang"
+  },
+  "B4": {
+   "label": "Thêm ứng dụng",
+   "desc": "Ghim bất kỳ ứng dụng nào"
+  },
+  "B5": {
+   "label": "Thêm thư mục Finder",
+   "desc": "Thư mục Finder dạng chồng"
+  },
+  "B6": {
+   "label": "Thêm thư mục LaunchMe",
+   "desc": "Thêm thư mục từ trình khởi chạy"
+  },
+  "B7": {
+   "label": "Thư mục ứng dụng trên Dock",
+   "desc": "Nhóm ứng dụng vào thư mục trên Dock"
+  },
+  "B8": {
+   "label": "Thả tệp lên thư mục ứng dụng",
+   "desc": "Thả tệp lên thư mục để mở bằng ứng dụng phù hợp"
+  },
+  "B9": {
+   "label": "Dấu phân cách",
+   "desc": "Khoảng cách giữa các nhóm"
+  },
+  "B10": {
+   "label": "Biểu tượng Finder",
+   "desc": "Hiện hoặc ẩn Finder, Hiển thị tất cả cửa sổ, Ẩn"
+  },
+  "B11": {
+   "label": "Tải về",
+   "desc": "Thư mục Tải về trượt lên từ Dock"
+  },
+  "B12": {
+   "label": "Xem nhanh trong thư mục",
+   "desc": "Xem trước và kéo tệp từ thư mục trên Dock"
+  },
+  "B13": {
+   "label": "Thùng rác",
+   "desc": "Thả tệp, Đặt lại, xóa, dọn sạch"
+  },
+  "B14": {
+   "label": "thư mục Ứng dụng đang chạy",
+   "desc": "Thư mục ứng dụng đang chạy"
+  },
+  "B15": {
+   "label": "Ứng dụng đang hoạt động trên Dock",
+   "desc": "Ứng dụng đang chạy ngay trên Dock"
+  },
+  "B16": {
+   "label": "Thoát tất cả ứng dụng",
+   "desc": "Thoát tất cả ứng dụng cùng lúc"
+  },
+  "B17": {
+   "label": "Cửa sổ thu nhỏ",
+   "desc": "Cửa sổ thu nhỏ trên Dock"
+  },
+  "B17a": {
+   "label": "Xem trước cửa sổ khi di chuột",
+   "desc": "Xem các cửa sổ đang mở của ứng dụng khi di chuột lên biểu tượng"
+  },
+  "B19": {
+   "label": "Tác vụ nhanh Safari",
+   "desc": "Cửa sổ mới và Cửa sổ riêng tư mới"
+  },
+  "B20": {
+   "label": "Chọn nhiều",
+   "desc": "Chọn nhiều mục bằng Shift"
+  },
+  "B21": {
+   "label": "Tên ứng dụng và tệp",
+   "desc": "Tên cho ứng dụng, và riêng cho tệp và thư mục"
+  },
+  "B22": {
+   "label": "Kích thước",
+   "desc": "Tỷ lệ Dock"
+  },
+  "B23": {
+   "label": "Độ dài tối đa",
+   "desc": "Độ dài Dock tối đa"
+  },
+  "B24": {
+   "label": "Chiều cao tự động",
+   "desc": "Chiều cao tự điều chỉnh theo nội dung"
+  },
+  "B25": {
+   "label": "Khoảng cách đáy",
+   "desc": "Khoảng cách với cạnh dưới màn hình"
+  },
+  "B26": {
+   "label": "Cuộn",
+   "desc": "Cuộn các mục không vừa"
+  },
+  "B27": {
+   "label": "Hiện từ cạnh dưới",
+   "desc": "Tự động ẩn và hiện từ cạnh màn hình"
+  },
+  "B28": {
+   "label": "Vị trí nổi",
+   "desc": "Đặt Dock ở bất kỳ đâu, cho từng màn hình"
+  },
+  "B29": {
+   "label": "Xuất hiện cùng Dock hệ thống",
+   "desc": "Dock nổi xuất hiện cùng Dock hệ thống"
+  },
+  "B30": {
+   "label": "Đặt lại vị trí",
+   "desc": "Đưa Dock về vị trí cũ"
+  },
+  "B32": {
+   "label": "Tự động ẩn Dock hệ thống",
+   "desc": "Tự động ẩn Dock macOS"
+  },
+  "B33": {
+   "label": "Giữ Dock hệ thống luôn ẩn",
+   "desc": "Giữ Dock macOS luôn ẩn"
+  },
+  "B34": {
+   "label": "Cửa sổ phóng to: ẩn Dock",
+   "desc": "Ẩn Dock khi cửa sổ được phóng to"
+  },
+  "B35": {
+   "label": "Cửa sổ phóng to: giới hạn chiều cao",
+   "desc": "Giữ cửa sổ phóng to nằm trên Dock"
+  },
+  "B36": {
+   "label": "Chọn màn hình",
+   "desc": "Màn hình chính, màn hình đã chọn hoặc tất cả"
+  },
+  "B37": {
+   "label": "Dock macOS trên màn hình chính",
+   "desc": "Dock macOS trên màn hình chính, LaunchMe Dock trên các màn hình khác"
+  },
+  "B38": {
+   "label": "Dock Space cho từng màn hình",
+   "desc": "Mỗi màn hình một Dock Space khác nhau"
+  },
+  "B39": {
+   "label": "Kiểu kính",
+   "desc": "Kính Trong suốt, Phủ màu hoặc Hệ thống"
+  },
+  "B40": {
+   "label": "Màu phủ kính",
+   "desc": "Tự động, Tối hoặc Sáng"
+  },
+  "B41": {
+   "label": "Đồng bộ chế độ Tối/Sáng",
+   "desc": "Theo macOS hoặc cài đặt LaunchMe"
+  },
+  "B42": {
+   "label": "Chế độ nền Dock",
+   "desc": "Liquid Glass, màu hoặc hình ảnh"
+  },
+  "B43": {
+   "label": "Màu nền Dock",
+   "desc": "Bất kỳ màu Dock nào"
+  },
+  "B44": {
+   "label": "Hình nền Dock",
+   "desc": "Hình ảnh Dock của riêng bạn"
+  },
+  "B45": {
+   "label": "Chế độ nền tiện ích",
+   "desc": "Nền riêng cho tiện ích"
+  },
+  "B46": {
+   "label": "Màu nền tiện ích",
+   "desc": "Bất kỳ màu tiện ích nào"
+  },
+  "B47": {
+   "label": "Hình nền tiện ích",
+   "desc": "Hình ảnh tiện ích của riêng bạn"
+  },
+  "B48": {
+   "label": "Bảng màu",
+   "desc": "20 bảng màu có sẵn"
+  },
+  "B49": {
+   "label": "Bảng màu theo ảnh mẫu",
+   "desc": "Bảng màu từ ảnh của bạn"
+  },
+  "B50": {
+   "label": "Bảng màu từ hình nền hiện tại",
+   "desc": "Màu phù hợp với hình nền màn hình"
+  },
+  "B51": {
+   "label": "Biến thể bảng màu",
+   "desc": "Cân bằng, Tối và Dịu, có xem trước trực tiếp"
+  },
+  "B52": {
+   "label": "Biểu tượng màu trong suốt",
+   "desc": "Kiểu kính đồng nhất cho biểu tượng Dock"
+  },
+  "B53": {
+   "label": "Biểu tượng tùy chỉnh",
+   "desc": "Biểu tượng riêng cho bất kỳ ứng dụng nào trên Dock"
+  },
+  "B54": {
+   "label": "Đồng bộ biểu tượng tùy chỉnh",
+   "desc": "Cùng biểu tượng tùy chỉnh trên Dock và trình khởi chạy"
+  },
+  "B55": {
+   "label": "Nhạc thu gọn khi không phát",
+   "desc": "Thu gọn tiện ích nhạc khi không có gì đang phát"
+  },
+  "B56": {
+   "label": "Dock Spaces",
+   "desc": "Nhiều Dock để chuyển đổi"
+  },
+  "B57": {
+   "label": "Tạo Dock Space",
+   "desc": "Bắt đầu một thiết lập Dock mới"
+  },
+  "B57a": {
+   "label": "Nhân bản Dock Space",
+   "desc": "Sao chép một thiết lập Dock có sẵn"
+  },
+  "B58": {
+   "label": "Sắp xếp lại Spaces",
+   "desc": "Kéo để sắp xếp lại"
+  },
+  "B59": {
+   "label": "Chuyển bằng ⌘← / ⌘→",
+   "desc": "Chuyển bằng bàn phím khi di chuột"
+  },
+  "B60": {
+   "label": "Vuốt hai ngón",
+   "desc": "Chuyển bằng cách vuốt trên bàn di chuột"
+  },
+  "B62": {
+   "label": "Giao diện Spaces khi di chuột",
+   "desc": "Bộ chọn Space khi di chuột"
+  },
+  "B63": {
+   "label": "Gán Space cho màn hình",
+   "desc": "Ghim một Space vào một màn hình"
+  },
+  "B64": {
+   "label": "Thư viện thiết lập sẵn",
+   "desc": "30 thiết kế Dock có sẵn"
+  },
+  "B65": {
+   "label": "Workflows trên Dock",
+   "desc": "Tạo và chạy Workflows từ Dock"
+  },
+  "B66": {
+   "label": "Thư viện tiện ích",
+   "desc": "Duyệt tiện ích với tìm kiếm và xem trước"
+  },
+  "B67": {
+   "label": "Trình chỉnh sửa tiện ích",
+   "desc": "Trình chỉnh sửa cho từng tiện ích"
+  },
+  "B68": {
+   "label": "Tiện ích âm nhạc",
+   "desc": "Spotify, Apple Music và mọi ứng dụng Now Playing"
+  },
+  "B69": {
+   "label": "Kiểu tiện ích nhạc",
+   "desc": "Compact, Full, Cover, Wide Cover, Vinyl và hơn nữa"
+  },
+  "B70": {
+   "label": "Mở trình phát nổi",
+   "desc": "Từ tiện ích nhạc trên Dock"
+  },
+  "B70a": {
+   "label": "Mở trình phát toàn màn hình",
+   "desc": "Từ tiện ích nhạc trên Dock"
+  },
+  "B71": {
+   "label": "Tiện ích đồng hồ",
+   "desc": "Định dạng 24 giờ, ngày, múi giờ"
+  },
+  "B72": {
+   "label": "Biến thể đồng hồ",
+   "desc": "Flip, Classic, Dots, Modern, Analog, Lens, Mist, Ring, Disc và hơn nữa"
+  },
+  "B73": {
+   "label": "Đồng hồ thế giới",
+   "desc": "Nhiều đồng hồ ở các múi giờ khác nhau"
+  },
+  "B74": {
+   "label": "Tiện ích thời tiết",
+   "desc": "Nhiều thành phố"
+  },
+  "B75": {
+   "label": "Biến thể thời tiết",
+   "desc": "Nhiệt độ, Bầu trời, Độ ẩm, Gió, Dự báo, Horizon và hơn nữa"
+  },
+  "B76": {
+   "label": "Chi tiết thời tiết trong cửa sổ bật lên",
+   "desc": "Chi tiết khi di chuột"
+  },
+  "B77": {
+   "label": "Tiện ích lịch",
+   "desc": "Bộ lọc lịch dùng chung với Notch"
+  },
+  "B78": {
+   "label": "Biến thể lịch",
+   "desc": "Month Grid, Events, Agenda, Today, Split, Dots"
+  },
+  "B79": {
+   "label": "Giám sát hệ thống",
+   "desc": "CPU, RAM, mạng, nhiệt độ, ổ đĩa"
+  },
+  "B80": {
+   "label": "Biểu đồ hệ thống",
+   "desc": "Biểu đồ CPU, RAM, mạng và nhiệt độ"
+  },
+  "B81": {
+   "label": "Ứng dụng dùng nhiều CPU / RAM nhất",
+   "desc": "Ba ứng dụng nặng nhất khi di chuột"
+  },
+  "B82": {
+   "label": "Tiện ích Pomodoro",
+   "desc": "Hẹn giờ tập trung đồng bộ với Notch"
+  },
+  "B83": {
+   "label": "Cài đặt Pomodoro",
+   "desc": "Thời lượng tập trung và nghỉ, phiên, tự khởi động"
+  },
+  "B84": {
+   "label": "Tiện ích nghỉ giải lao",
+   "desc": "Nhắc nghỉ giải lao với 3 kích thước"
+  },
+  "B85": {
+   "label": "Lịch nghỉ giải lao",
+   "desc": "Giờ làm việc, giờ ăn trưa, ngày trong tuần"
+  },
+  "B86": {
+   "label": "Hoãn nghỉ thông minh",
+   "desc": "Chờ trong lúc gọi, ghi hình, xem video và dùng ứng dụng toàn màn hình"
+  },
+  "B87": {
+   "label": "Thống kê nghỉ giải lao",
+   "desc": "Break Rhythm Score, thời gian sử dụng, số lần đã nghỉ"
+  },
+  "B88": {
+   "label": "Đồng bộ nghỉ giải lao + Pomodoro",
+   "desc": "Giờ nghỉ khớp với Pomodoro của bạn"
+  },
+  "B89": {
+   "label": "Âm thanh nền",
+   "desc": "16 âm thanh: tiếng ồn, biển, mưa, suối, lửa, tàu hỏa và hơn nữa"
+  },
+  "B90": {
+   "label": "Tiện ích hình nền: Động",
+   "desc": "Light, Abstract (17 kiểu) và Rings"
+  },
+  "B92": {
+   "label": "Rings",
+   "desc": "Hình nền vòng tròn từ ảnh của bạn"
+  },
+  "B93": {
+   "label": "Tiện ích GIF",
+   "desc": "GIF Vuông, Rộng hoặc Toàn cảnh"
+  },
+  "B94": {
+   "label": "Hoạt ảnh: mèo",
+   "desc": "6 chú mèo trong 3 phiên bản"
+  },
+  "B96": {
+   "label": "Tool Bar (beta)",
+   "desc": "Điều khiển kiểu Touch Bar trên Dock"
+  },
+  "B97": {
+   "label": "Điều khiển ứng dụng trong Tool Bar",
+   "desc": "Lệnh cho ứng dụng đang hoạt động: Finder, Safari, Figma và hơn nữa"
+  },
+  "B98": {
+   "label": "Điều khiển hệ thống trong Tool Bar",
+   "desc": "Độ sáng, âm lượng, đèn bàn phím, Chế độ tối, Tập trung"
+  },
+  "B99": {
+   "label": "Phương tiện trong Tool Bar",
+   "desc": "Điều khiển phát lại"
+  },
+  "B100": {
+   "label": "Emoji trong Tool Bar",
+   "desc": "Chèn emoji vào trường đang hoạt động"
+  },
+  "B101": {
+   "label": "Màu trong Tool Bar",
+   "desc": "Điều khiển màu, phủ màu Figma"
+  },
+  "B102": {
+   "label": "Tiện ích kinh doanh",
+   "desc": "Doanh thu từ Paddle, Stripe, Polar, Dodo Payments và RevenueCat trên Dock"
+  },
+  "C1": {
+   "label": "Dynamic Notch",
+   "desc": "Tai thỏ MacBook trở thành bảng điều khiển trực tiếp"
+  },
+  "C2": {
+   "label": "Dynamic Island không cần tai thỏ",
+   "desc": "Dynamic Island trên Mac và màn hình không có tai thỏ"
+  },
+  "C3": {
+   "label": "Hiển thị trên",
+   "desc": "Tự động hoặc màn hình đã chọn"
+  },
+  "C4": {
+   "label": "Màn hình chính và ngoài cùng lúc",
+   "desc": "Trên màn hình tích hợp và màn hình ngoài cùng lúc"
+  },
+  "C5": {
+   "label": "Khoảng cách trên cho từng màn hình",
+   "desc": "Khoảng cách từ cạnh trên cho từng màn hình"
+  },
+  "C6": {
+   "label": "Sẵn sàng cho màn hình cảm ứng",
+   "desc": "Sẵn sàng cho MacBook Pro M5 màn hình cảm ứng"
+  },
+  "C7": {
+   "label": "Nền: Đen",
+   "desc": "Tai thỏ đen cổ điển"
+  },
+  "C8": {
+   "label": "Nền: Kính",
+   "desc": "Kính Trong suốt hoặc Đen"
+  },
+  "C9": {
+   "label": "Nền: Hình ảnh",
+   "desc": "Hình ảnh của riêng bạn"
+  },
+  "C10": {
+   "label": "Island trong suốt",
+   "desc": "Island bán trong suốt"
+  },
+  "C11": {
+   "label": "Chiều cao thu gọn",
+   "desc": "Chiều cao của tai thỏ khi đóng"
+  },
+  "C12": {
+   "label": "Chiều rộng thu gọn",
+   "desc": "Chiều rộng của tai thỏ khi đóng"
+  },
+  "C14": {
+   "label": "Mở rộng khi di chuột / bấm",
+   "desc": "Mở khi di chuột hoặc bấm"
+  },
+  "C15": {
+   "label": "Phản hồi xúc giác",
+   "desc": "Phản hồi xúc giác trên bàn di chuột"
+  },
+  "C16": {
+   "label": "Luôn hiện notch gọn",
+   "desc": "Tai thỏ mini với ảnh bìa và chỉ báo"
+  },
+  "C17": {
+   "label": "Ẩn khi chơi game",
+   "desc": "Ẩn khi chơi trò chơi toàn màn hình"
+  },
+  "C18": {
+   "label": "Ẩn khỏi ảnh chụp màn hình",
+   "desc": "Không đưa tai thỏ vào ảnh và bản ghi màn hình"
+  },
+  "C19": {
+   "label": "Chờ: Đang phát",
+   "desc": "Ảnh bìa và bộ cân bằng âm khi đang phát nhạc"
+  },
+  "C20": {
+   "label": "Chờ: Thời tiết",
+   "desc": "Thời tiết ở thành phố đã chọn"
+  },
+  "C21": {
+   "label": "Chờ: Ngày & Giờ",
+   "desc": "Giờ kèm SA/CH và ngày trong tuần"
+  },
+  "C22": {
+   "label": "Chờ: Duo",
+   "desc": "Hai chỉ báo cùng lúc"
+  },
+  "C23": {
+   "label": "Hai hoạt động cùng lúc",
+   "desc": "Ví dụ nhạc và hẹn giờ cùng nhau"
+  },
+  "C24": {
+   "label": "Tiện ích Notch",
+   "desc": "Cùng tiện ích như trên Dock và trình khởi chạy"
+  },
+  "C25": {
+   "label": "Kích thước tiện ích",
+   "desc": "Thu gọn hoặc Lớn"
+  },
+  "C26": {
+   "label": "Ứng dụng trong Notch",
+   "desc": "Ghim ứng dụng vào tai thỏ"
+  },
+  "C27": {
+   "label": "Thư mục trong Notch",
+   "desc": "Ghim thư mục vào tai thỏ"
+  },
+  "C28": {
+   "label": "Workflows trong Notch",
+   "desc": "Chạy Workflows từ tai thỏ"
+  },
+  "C29": {
+   "label": "Sắp xếp lại khối",
+   "desc": "Sắp xếp lại các khối của tai thỏ"
+  },
+  "C30": {
+   "label": "Notch cho từng Space",
+   "desc": "Mỗi Space một tai thỏ khác nhau, hoặc dùng chung"
+  },
+  "C31": {
+   "label": "Tiện ích nhạc trong Notch",
+   "desc": "Trình phát với màu từ ảnh bìa"
+  },
+  "C32": {
+   "label": "Kéo nhạc ra khỏi Notch",
+   "desc": "Kéo trình phát ra màn hình nền"
+  },
+  "C33": {
+   "label": "Lời bài hát trong Notch",
+   "desc": "Lời bài hát đồng bộ trong tai thỏ"
+  },
+  "C34": {
+   "label": "Hẹn giờ",
+   "desc": "Thiết lập sẵn, vòng tiến độ, tạm dừng, hủy"
+  },
+  "C36": {
+   "label": "Pomodoro",
+   "desc": "Giai đoạn tập trung, bỏ qua, bắt đầu lại, đặt lại"
+  },
+  "C37": {
+   "label": "Pomodoro đồng bộ với Dock",
+   "desc": "Một phiên chung trên Dock và tai thỏ"
+  },
+  "C38": {
+   "label": "Notch Search",
+   "desc": "Tìm kiếm trên mọi cửa sổ, mặc định ⌘F"
+  },
+  "C39": {
+   "label": "Notch Search: ứng dụng",
+   "desc": "Tìm và mở ứng dụng"
+  },
+  "C40": {
+   "label": "Notch Search: tệp",
+   "desc": "Tìm tệp, có phân trang"
+  },
+  "C41": {
+   "label": "Notch Search: Apple Notes",
+   "desc": "Tìm trong tiêu đề và nội dung ghi chú kèm đoạn trích, trừ ghi chú bị khóa"
+  },
+  "C42": {
+   "label": "Notch Search: máy tính",
+   "desc": "Tính toán và sao chép kết quả"
+  },
+  "C43": {
+   "label": "Notch Search: ứng dụng gần đây",
+   "desc": "Ứng dụng gần đây trước khi bạn gõ"
+  },
+  "C44": {
+   "label": "Notch Search: điều hướng bằng bàn phím",
+   "desc": "Dùng phím mũi tên và Return"
+  },
+  "C45": {
+   "label": "Notch Search: menu thao tác",
+   "desc": "Nhấp chuột phải vào kết quả để thao tác"
+  },
+  "C45a": {
+   "label": "Thao tác Notch Search: Mở",
+   "desc": "Mở ứng dụng, tệp hoặc ghi chú"
+  },
+  "C45b": {
+   "label": "Thao tác Notch Search: Mở trong Ghi chú",
+   "desc": "Mở ghi chú trong Apple Notes"
+  },
+  "C45c": {
+   "label": "Thao tác Notch Search: Sao chép",
+   "desc": "Sao chép kết quả"
+  },
+  "C45d": {
+   "label": "Thao tác Notch Search: Sao chép đường dẫn",
+   "desc": "Sao chép đường dẫn tệp"
+  },
+  "C45e": {
+   "label": "Thao tác Notch Search: Hiển thị trong Finder",
+   "desc": "Hiển thị tệp trong Finder"
+  },
+  "C45f": {
+   "label": "Notch Search: kết quả theo nhóm",
+   "desc": "Máy tính, Ứng dụng, Ghi chú, Tệp"
+  },
+  "C46": {
+   "label": "Notch Search: loại trừ",
+   "desc": "Không bao giờ hiện lại một mục trong tìm kiếm"
+  },
+  "C47": {
+   "label": "Notch Clipboard",
+   "desc": "Lịch sử bảng nhớ tạm với thẻ xem trước"
+  },
+  "C48": {
+   "label": "Danh mục Notch Clipboard",
+   "desc": "Hình ảnh, Màu, Liên kết, Văn bản, Tệp, Mã, Ảnh màn hình, Mục ưa thích"
+  },
+  "C49": {
+   "label": "Sắp xếp lại danh mục",
+   "desc": "Kéo để sắp xếp lại danh mục"
+  },
+  "C50": {
+   "label": "Xem trước mã",
+   "desc": "Xem trước đoạn mã"
+  },
+  "C52": {
+   "label": "Pocket",
+   "desc": "Kệ tạm cho tệp"
+  },
+  "C53": {
+   "label": "Chọn nhiều tệp",
+   "desc": "Chọn bằng Shift và ⌘, kéo cùng lúc"
+  },
+  "C54": {
+   "label": "Xóa nền",
+   "desc": "Tạo PNG trong suốt"
+  },
+  "C55": {
+   "label": "Chuyển đổi ảnh",
+   "desc": "Chuyển đổi hàng loạt, ví dụ HEIC sang JPEG"
+  },
+  "C56": {
+   "label": "Hình ảnh → PDF",
+   "desc": "Gộp hình ảnh thành một PDF"
+  },
+  "C57": {
+   "label": "Hình ảnh → GIF",
+   "desc": "Tạo GIF với thời lượng khung hình"
+  },
+  "C58": {
+   "label": "Nén PNG",
+   "desc": "Nén PNG và so sánh kích thước"
+  },
+  "C59": {
+   "label": "AirDrop",
+   "desc": "Gửi tệp qua AirDrop từ tai thỏ"
+  },
+  "C60": {
+   "label": "Nén",
+   "desc": "Nén tệp và thư mục thành ZIP"
+  },
+  "C61": {
+   "label": "Thông báo iMessage và SMS",
+   "desc": "Tin nhắn đến trong tai thỏ"
+  },
+  "C62": {
+   "label": "Trả lời bằng văn bản",
+   "desc": "Trả lời bằng văn bản và emoji"
+  },
+  "C63": {
+   "label": "Tin nhắn thoại",
+   "desc": "Nghe, ghi âm và xem lại tin nhắn thoại"
+  },
+  "C64": {
+   "label": "Tin nhắn video",
+   "desc": "Quay tin nhắn video hình tròn"
+  },
+  "C65": {
+   "label": "Ảnh và video",
+   "desc": "Mở phương tiện đã nhận"
+  },
+  "C66": {
+   "label": "Gửi tệp",
+   "desc": "Đính kèm tệp"
+  },
+  "C68": {
+   "label": "HUD âm lượng",
+   "desc": "Âm lượng và tắt tiếng"
+  },
+  "C69": {
+   "label": "HUD độ sáng",
+   "desc": "Độ sáng màn hình"
+  },
+  "C70": {
+   "label": "HUD đèn bàn phím",
+   "desc": "Đèn nền bàn phím"
+  },
+  "C71": {
+   "label": "Pin và sạc",
+   "desc": "Đã cắm sạc, đã sạc đầy"
+  },
+  "C72": {
+   "label": "Cảnh báo pin yếu",
+   "desc": "Ngưỡng tùy chỉnh, cảnh báo Chế độ nguồn điện thấp"
+  },
+  "C73": {
+   "label": "Hiển thị pin",
+   "desc": "Ẩn nhãn hoặc phần trăm"
+  },
+  "C74": {
+   "label": "AirPods và Bluetooth",
+   "desc": "Kết nối với hoạt ảnh và mức pin"
+  },
+  "C75": {
+   "label": "Wi-Fi và mạng",
+   "desc": "Thay đổi mạng và mất kết nối"
+  },
+  "C76": {
+   "label": "Tải về",
+   "desc": "Tiến trình và hoàn tất tải về"
+  },
+  "C77": {
+   "label": "Tập trung",
+   "desc": "Tên, biểu tượng và màu của chế độ Tập trung"
+  },
+  "C78": {
+   "label": "Tập trung trong tai thỏ thu gọn",
+   "desc": "Biểu tượng mặt trăng trong tai thỏ thu gọn"
+  },
+  "C79": {
+   "label": "Sự kiện lịch",
+   "desc": "Sự kiện trong 2 giờ tới"
+  },
+  "C80": {
+   "label": "Bộ lọc lịch",
+   "desc": "Chọn lịch"
+  },
+  "C81": {
+   "label": "Đã gỡ cài đặt ứng dụng",
+   "desc": "Biểu tượng ứng dụng và dung lượng được giải phóng"
+  },
+  "C82": {
+   "label": "Kết thúc hẹn giờ và Pomodoro",
+   "desc": "Cảnh báo khi hẹn giờ kết thúc"
+  },
+  "C83": {
+   "label": "Bán hàng & Hoàn tiền",
+   "desc": "Cảnh báo thanh toán từ phần Kinh doanh"
+  },
+  "C84": {
+   "label": "Công tắc cho từng thông báo",
+   "desc": "Bật hoặc tắt từng loại thông báo, có xem trước"
+  },
+  "D1": {
+   "label": "Paddle",
+   "desc": "Mọi chỉ số, kể cả thu nhập sau thuế và phí"
+  },
+  "D2": {
+   "label": "Stripe",
+   "desc": "Mọi chỉ số"
+  },
+  "D3": {
+   "label": "Polar",
+   "desc": "Mọi chỉ số"
+  },
+  "D4": {
+   "label": "Dodo Payments",
+   "desc": "Mọi chỉ số trừ Earnings"
+  },
+  "D5": {
+   "label": "RevenueCat",
+   "desc": "8 chỉ số, từ doanh thu đến dùng thử"
+  },
+  "D6": {
+   "label": "Khóa API chỉ đọc",
+   "desc": "Khóa chỉ đọc được lưu trong Chuỗi khóa macOS"
+  },
+  "D19": {
+   "label": "Tiện ích kinh doanh: Info",
+   "desc": "Chỉ số chính theo từng nhà cung cấp"
+  },
+  "D20": {
+   "label": "Tiện ích kinh doanh: Trend",
+   "desc": "Biểu đồ cho từng nhà cung cấp"
+  },
+  "D21": {
+   "label": "Hàng chỉ số tùy chỉnh",
+   "desc": "Chọn chỉ số sẽ hiển thị"
+  },
+  "D23": {
+   "label": "Bảng phân tích",
+   "desc": "Biểu đồ chính và thẻ chỉ số"
+  },
+  "D24": {
+   "label": "Kỳ báo cáo",
+   "desc": "Hôm nay, 7/28/30/90 ngày, tuần, tháng, toàn thời gian"
+  },
+  "D25": {
+   "label": "So sánh kỳ",
+   "desc": "So với kỳ trước"
+  },
+  "D26": {
+   "label": "Thông báo bán hàng",
+   "desc": "Đơn bán mới trong tai thỏ"
+  },
+  "D27": {
+   "label": "Thông báo gia hạn",
+   "desc": "Gia hạn đăng ký"
+  },
+  "D28": {
+   "label": "Thông báo hoàn tiền",
+   "desc": "Hoàn tiền"
+  },
+  "D29": {
+   "label": "Thông báo dùng thử",
+   "desc": "Bắt đầu, chuyển đổi, hủy dùng thử"
+  },
+  "D30": {
+   "label": "Gộp sự kiện",
+   "desc": "Các sự kiện tương tự được gộp lại"
+  },
+  "E1": {
+   "label": "macOS 26 Tahoe và macOS 27",
+   "desc": "Phiên bản được hỗ trợ"
+  },
+  "E2": {
+   "label": "Apple Silicon và MacBook Pro cảm ứng",
+   "desc": "Tối ưu cho MacBook Pro M5 Pro và M5 Max màn hình cảm ứng"
+  },
+  "E3": {
+   "label": "Tối đa 3 máy Mac",
+   "desc": "Một giấy phép"
+  },
+  "E4": {
+   "label": "Dùng thử miễn phí",
+   "desc": "7 ngày với gói năm"
+  },
+  "E5": {
+   "label": "Hoàn tiền trong 14 ngày",
+   "desc": "Hoàn tiền trong vòng 14 ngày"
+  },
+  "E6": {
+   "label": "Dữ liệu cục bộ",
+   "desc": "Dữ liệu của bạn được xử lý trên máy Mac"
+  }
+ }
+}

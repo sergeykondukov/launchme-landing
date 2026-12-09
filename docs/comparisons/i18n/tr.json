@@ -1,0 +1,1364 @@
+{
+ "_about": "Translations of the LaunchMe comparison table. Built by scripts/localization/comparison_i18n.py; edit here or merge new strings, then run `apply`. Feature ids match docs/launchme-features.md.",
+ "locale": "tr",
+ "ui": {
+  "Feature": "Özellik",
+  "Free": "Ücretsiz",
+  "Pro": "Pro",
+  "Yes": "Evet",
+  "No": "Hayır",
+  "Partly": "Kısmen",
+  "Not confirmed": "Doğrulanmadı"
+ },
+ "notes": {
+  "In Apps": "Apps’te",
+  "In Spotlight": "Spotlight’ta",
+  "In system Dock": "Sistem Dock’unda"
+ },
+ "sections": {
+  "Launcher": "Başlatıcı",
+  "Dock": "Dock",
+  "Notch and Dynamic Island": "Notch ve Dynamic Island",
+  "Music player": "Müzik oynatıcı",
+  "Business widgets": "İş widget’ları",
+  "Platform": "Platform"
+ },
+ "features": {
+  "A1": {
+   "label": "Tam ekran uygulama ızgarası",
+   "desc": "Ekranı dolduran Launchpad tarzı ızgara"
+  },
+  "A2": {
+   "label": "Sayfalar",
+   "desc": "Uygulama sayfaları arasında kaydırın"
+  },
+  "A3": {
+   "label": "Serbest düzen",
+   "desc": "Uygulamaları, klasörleri ve widget’ları istediğiniz hücreye koyun"
+  },
+  "A6": {
+   "label": "Kategoriler sayfası",
+   "desc": "Son açılanlar, İzlenceler, Geliştirici Araçları, Oyunlar, Gizli ve daha fazlasına göre gruplanmış uygulamalar"
+  },
+  "A9": {
+   "label": "Ek uygulama kaynakları",
+   "desc": "LaunchMe’nin uygulama aradığı klasörleri ekleyin"
+  },
+  "A10": {
+   "label": "Etkin ekranda açılır",
+   "desc": "İmlecin bulunduğu ekranda görünür"
+  },
+  "A11": {
+   "label": "Tam ekran uygulamaların üzerinde göster",
+   "desc": "Başlatıcıyı tam ekran bir uygulamanın üzerinde açın"
+  },
+  "A12": {
+   "label": "Stage Manager’a hazır",
+   "desc": "Stage Manager için uyumluluk modu"
+  },
+  "A13": {
+   "label": "Her Zaman Açık",
+   "desc": "Başlatıcıyı açık tutun, örneğin ikinci bir monitörde"
+  },
+  "A14": {
+   "label": "Kapatma düğmesi",
+   "desc": "Sol üst köşede gizleme düğmesi"
+  },
+  "A15": {
+   "label": "Uygulama simgesini Dock’ta göster",
+   "desc": "Başlatıcının Dock simgesini gösterin veya gizleyin"
+  },
+  "A17": {
+   "label": "A–Z sırala",
+   "desc": "Tüm ızgarayı tek tıkla ada göre sıralayın"
+  },
+  "A18": {
+   "label": "Otomatik grupla",
+   "desc": "Uygulamaları kategoriye göre otomatik olarak klasörlere yerleştirin"
+  },
+  "A19": {
+   "label": "Launchpad düzenini geri yükle",
+   "desc": "Eski Launchpad sayfalarınızı ve klasörlerinizi içe aktarın"
+  },
+  "A20": {
+   "label": "Yerleşimleri kaydetme",
+   "desc": "Düzenleri kaydedin, uygulayın ve silin"
+  },
+  "A22": {
+   "label": "Çoklu seçim",
+   "desc": "Shift ile birden fazla uygulama seçin"
+  },
+  "A24": {
+   "label": "Klasör oluşturma",
+   "desc": "Klasör oluşturmak için bir uygulamayı diğerinin üzerine bırakın"
+  },
+  "A26": {
+   "label": "Klasörlerin içinde dosya ve klasörler",
+   "desc": "Finder dosyalarını ve klasörlerini başlatıcı klasörlerine koyun"
+  },
+  "A27": {
+   "label": "Klasör uygulama ızgarası",
+   "desc": "3×5’ten 5×8’e klasör ızgarası"
+  },
+  "A28": {
+   "label": "Klasör içinde A–Z sıralama",
+   "desc": "Bir klasördeki uygulamaları ada göre sıralayın"
+  },
+  "A30": {
+   "label": "Özel sistem klasörü simgeleri",
+   "desc": "Sistem klasörlerinin simgelerini değiştirin"
+  },
+  "A31": {
+   "label": "Klasör paneli arka planı",
+   "desc": "Açık klasörler için Standart veya Saydam arka plan"
+  },
+  "A33": {
+   "label": "Uygulamaları yeniden adlandırma",
+   "desc": "Bir uygulamaya kendi adınızı verin, o adla bulun, istediğiniz zaman sıfırlayın"
+  },
+  "A34": {
+   "label": "Uygulamaları artıklarıyla silme",
+   "desc": "Uygulamayı, önbellekleri ve tercihleri Çöp Sepeti’ne taşır, açılan alanı gösterir"
+  },
+  "A35": {
+   "label": "Uygulamaları gizleme",
+   "desc": "Bir uygulamayı ızgaradan ve aramadan gizleyin, istediğiniz zaman geri getirin"
+  },
+  "A36": {
+   "label": "Özel uygulama simgesi",
+   "desc": "Herhangi bir uygulamaya kendi simgenizi verin"
+  },
+  "A39": {
+   "label": "Dock’a ekle",
+   "desc": "Bir uygulamayı menüsünden LaunchMe Dock’a sabitleyin"
+  },
+  "A39a": {
+   "label": "Notch’a ekle",
+   "desc": "Bir uygulamayı menüsünden Notch’a sabitleyin"
+  },
+  "A40": {
+   "label": "İzleme dörtgeninde kıstırma hareketi",
+   "desc": "Açmak için 3, 4 veya 5 parmakla kıstırın"
+  },
+  "A41": {
+   "label": "Kapatmak için açma",
+   "desc": "LaunchMe’yi gizlemek için parmaklarınızı açın"
+  },
+  "A42": {
+   "label": "Etkin köşeler",
+   "desc": "Ekranın 4 köşesinden herhangi birinden açın"
+  },
+  "A43": {
+   "label": "Özel kısayol",
+   "desc": "Kendi kısayolunuz, varsayılan ⌘4"
+  },
+  "A44": {
+   "label": "Notch Search kısayolu",
+   "desc": "Notch Search için kendi kısayolunuz"
+  },
+  "A44a": {
+   "label": "Tam ekran oynatıcı kısayolu",
+   "desc": "Müzik oynatıcı için kendi kısayolunuz"
+  },
+  "A45": {
+   "label": "Uygulama araması",
+   "desc": "Uygulamaları adıyla bulun, yeniden adlandırılanlar dahil"
+  },
+  "A46": {
+   "label": "Dosya araması",
+   "desc": "Dosyaları ve klasörleri doğrudan başlatıcıdan bulun"
+  },
+  "A47": {
+   "label": "Dosya eylemleri menüsü",
+   "desc": "Eylemler için bulunan dosyaya sağ tıklayın"
+  },
+  "A47a": {
+   "label": "Dosya eylemi: Finder’da Göster",
+   "desc": "Dosyayı Finder’da gösterin"
+  },
+  "A47b": {
+   "label": "Dosya eylemi: Hızlı Bakış",
+   "desc": "Açmadan önizleyin"
+  },
+  "A47c": {
+   "label": "Dosya eylemi: Dosyayı Kopyala",
+   "desc": "Dosyayı Finder’a veya bir sohbete yapıştırmak için kopyalayın"
+  },
+  "A47d": {
+   "label": "Dosya eylemi: Adı Kopyala",
+   "desc": "Dosya adını kopyalayın"
+  },
+  "A47e": {
+   "label": "Dosya eylemi: Yolu Kopyala",
+   "desc": "Tam yolu kopyalayın"
+  },
+  "A47f": {
+   "label": "Dosya eylemi: Çöp Sepeti’ne Taşı",
+   "desc": "Bir dosyayı doğrudan aramadan silin"
+  },
+  "A47g": {
+   "label": "Arama klasörlerini seçme",
+   "desc": "Aranacak klasörleri ve diskleri seçin"
+  },
+  "A48": {
+   "label": "Arama konumu",
+   "desc": "Arama alanı ortada veya sağda"
+  },
+  "A49": {
+   "label": "Arama geçmişi",
+   "desc": "Temizle düğmeli son aramalar"
+  },
+  "A50": {
+   "label": "Hesap makinesi",
+   "desc": "Arama alanında hesap makinesi, yüzdeler dahil"
+  },
+  "A51": {
+   "label": "Emoji ve semboller",
+   "desc": "Emoji ve sembol arayın"
+  },
+  "A52": {
+   "label": "Sabitlenmiş ve son emojiler",
+   "desc": "Sabitlenmiş ve son kullanılan emojiler"
+  },
+  "A53": {
+   "label": "Pano geçmişi",
+   "desc": "Arama alanında pano geçmişi"
+  },
+  "A54": {
+   "label": "Pano kategorileri",
+   "desc": "Görseller, Renkler, Metin, Bağlantılar, Dosyalar, Kod, Ekran Görüntüleri, Favoriler"
+  },
+  "A55": {
+   "label": "Pano favorileri",
+   "desc": "Önemli öğeleri Favoriler’de tutun"
+  },
+  "A56": {
+   "label": "Panoda ekran görüntüleri",
+   "desc": "Ekran görüntüleri pano geçmişine gider"
+  },
+  "A57": {
+   "label": "Panoda kod",
+   "desc": "Önizlemeli Kod kategorisi"
+  },
+  "A58": {
+   "label": "Açık / Koyu tema",
+   "desc": "Açık, Koyu veya Sistem; macOS’tan bağımsız"
+  },
+  "A59": {
+   "label": "Liquid Glass",
+   "desc": "Liquid Glass görünümü, açık veya kapalı"
+  },
+  "A60": {
+   "label": "Cam malzemesi",
+   "desc": "Renkli veya Saydam cam"
+  },
+  "A61": {
+   "label": "Cam rengi",
+   "desc": "Kendi cam renginiz"
+  },
+  "A62": {
+   "label": "Renk tonu yoğunluğu",
+   "desc": "Rengin yoğunluğu"
+  },
+  "A63": {
+   "label": "Kategoriler sayfasında cam",
+   "desc": "Kategori kartlarında cam"
+  },
+  "A64": {
+   "label": "Simge stili",
+   "desc": "Koyu, Açık, Renkli veya otomatik"
+  },
+  "A65": {
+   "label": "Şeffaf renkli simgeler",
+   "desc": "Tüm simgeler için uyumlu cam stili"
+  },
+  "A66": {
+   "label": "Uygulama adlarını gizle",
+   "desc": "Başlıksız simgeler"
+  },
+  "A68": {
+   "label": "Simge boyutu",
+   "desc": "Simgeleri büyütün veya küçültün"
+  },
+  "A68a": {
+   "label": "Izgara boyutu",
+   "desc": "Sütun ve satır sayısı"
+  },
+  "A73": {
+   "label": "Özel görsel duvar kâğıdı",
+   "desc": "Uygulamaların arkasında kendi PNG veya JPG dosyanız"
+  },
+  "A74": {
+   "label": "Arka plan bulanıklığı",
+   "desc": "Arka planı bulanıklaştırın"
+  },
+  "A75": {
+   "label": "Dinamik duvar kâğıdı",
+   "desc": "Koyu ve Açık modu izleyen HEIC duvar kâğıdı"
+  },
+  "A76": {
+   "label": "Canlı video duvar kâğıdı",
+   "desc": "Arka plan olarak MP4, MOV, AVI veya MKV video"
+  },
+  "A77": {
+   "label": "Güneş duvar kâğıdı",
+   "desc": "Gün doğumundan geceye gökyüzü, otomatik veya elle"
+  },
+  "A78": {
+   "label": "Hava durumu duvar kâğıdı",
+   "desc": "Seçilen şehrin canlı hava durumu arka plan olarak"
+  },
+  "A79": {
+   "label": "Hava durumu ön ayarları",
+   "desc": "Açık, Bulutlu, Yağmur, Fırtına, Kar; günün her saati"
+  },
+  "A80": {
+   "label": "Müzik duvar kâğıdı",
+   "desc": "Çalan şarkının kapağı arka plan olur"
+  },
+  "A81": {
+   "label": "Başlatıcı arka planı olarak LaunchMe duvar kâğıtları",
+   "desc": "Uygulamalarınızın arkasında LaunchMe dinamik duvar kâğıtları"
+  },
+  "A82": {
+   "label": "Izgarada widget boyutları",
+   "desc": "2×2, 3×2, 2×3 ve 3×3 widget’lar"
+  },
+  "A83": {
+   "label": "Izgarada widget arka planı",
+   "desc": "Widget’ların arkasında cam, renk, gradyan, Fluid, görsel veya gren"
+  },
+  "A84": {
+   "label": "Izgarada müzik widget’ı",
+   "desc": "Spotify ve Apple Music"
+  },
+  "A85": {
+   "label": "Müzik stilleri",
+   "desc": "Full Cover, Half Cover, Minimal, Vinyl ve Art Color stilleri"
+  },
+  "A86": {
+   "label": "Animasyonlu kapak",
+   "desc": "Animasyonlu Apple Music ve Spotify kapakları"
+  },
+  "A87": {
+   "label": "Özel vinil fotoğrafı",
+   "desc": "Plağın üzerinde kendi fotoğrafınız"
+  },
+  "A88": {
+   "label": "Müzik vurgu rengi",
+   "desc": "Müzik widget’ı için vurgu rengi"
+  },
+  "A89": {
+   "label": "Izgarada hava durumu widget’ı",
+   "desc": "Herhangi bir şehir, °C veya °F"
+  },
+  "A90": {
+   "label": "Hava durumu stilleri",
+   "desc": "9 stil: Minimal, Compact, Detailed, Forecast, Panel, Almanac, Horizon, Bold, Story"
+  },
+  "A91": {
+   "label": "Hava durumu seçenekleri",
+   "desc": "Vurgu rengi, dolgulu simgeler, Horizon arka planları"
+  },
+  "A92": {
+   "label": "Izgarada saat widget’ı",
+   "desc": "Kadran rengi ve saniyeler"
+  },
+  "A93": {
+   "label": "Saat stilleri",
+   "desc": "Flip, Classic, Dots, Modern, Lens, Mist, Ring, Disc, Orbit, Matrix ve dahası"
+  },
+  "A94": {
+   "label": "Izgarada takvim widget’ı",
+   "desc": "Yazı tipi ve metin rengi"
+  },
+  "A95": {
+   "label": "Takvim stilleri",
+   "desc": "Date, Month, Classic, Modern, Minimal, Duo, Dots"
+  },
+  "A96": {
+   "label": "Takvimde gezinme",
+   "desc": "Günler arasında geçin ve etkinlikleri Takvim’de açın"
+  },
+  "A97": {
+   "label": "Izgarada Pomodoro widget’ı",
+   "desc": "Başlatıcıda odak zamanlayıcısı"
+  },
+  "A98": {
+   "label": "Izgarada görsel widget’ı",
+   "desc": "Boyut ve yakınlaştırmayla herhangi bir görsel"
+  },
+  "A99": {
+   "label": "Izgarada GIF widget’ı",
+   "desc": "Kendi GIF’iniz"
+  },
+  "A100": {
+   "label": "Izgarada Photo Shape widget’ı",
+   "desc": "Şekil maskesi içinde fotoğraf"
+  },
+  "A101": {
+   "label": "Izgarada animasyon widget’ı",
+   "desc": "Kedi, Köpek, Ağaç ve Yılbaşı animasyonları"
+  },
+  "A105": {
+   "label": "Izgarada olumlama widget’ı",
+   "desc": "Kendi metniniz, yazı tipi, hizalama ve renk"
+  },
+  "A107": {
+   "label": "Tam ekran müzik çalar",
+   "desc": "Ekranı dolduran müzik oynatıcı"
+  },
+  "A107a": {
+   "label": "Animated Song Art",
+   "desc": "Tüm müzik widget’larında, yüzen ve tam ekran oynatıcıda animasyonlu Spotify ve Apple Music kapakları"
+  },
+  "A108": {
+   "label": "Kapak modları",
+   "desc": "Albüm kapağı, Auto, Vinyl veya Particles"
+  },
+  "A109": {
+   "label": "Plak stilleri",
+   "desc": "Standart, Renkli ve Waves plak"
+  },
+  "A110": {
+   "label": "Particles",
+   "desc": "Müzikle hareket eden parçacıklar"
+  },
+  "A111": {
+   "label": "Glowing Beats",
+   "desc": "Ritimle titreşen, renkleri kapaktan alan parıltı"
+  },
+  "A112": {
+   "label": "Parıltı modları",
+   "desc": "Kapalı, Animasyonlu, Tam, Müziğe duyarlı"
+  },
+  "A113": {
+   "label": "Dikey oynatıcı stili",
+   "desc": "Oynatıcı için dikey düzen"
+  },
+  "A114": {
+   "label": "Senkronize şarkı sözleri",
+   "desc": "Şarkıyla eşzamanlı sözler, bir satıra dokunup oraya atlayın"
+  },
+  "A115": {
+   "label": "Yüzen masaüstü oynatıcısı",
+   "desc": "Masaüstünde yüzen mini oynatıcı"
+  },
+  "A116": {
+   "label": "Yüzen oynatıcı düzenleri",
+   "desc": "Compact, Squared, Vertical ve tüm widget stilleri"
+  },
+  "A117": {
+   "label": "Yüzen oynatıcı arka planları",
+   "desc": "Cam, Saydam, Renkli ve diğer arka planlar"
+  },
+  "A118": {
+   "label": "Tüm pencerelerin üstünde",
+   "desc": "Oynatıcıyı tüm pencerelerin üstünde tutun"
+  },
+  "A119": {
+   "label": "Now Playing desteği",
+   "desc": "Herhangi bir Now Playing kaynağıyla çalışır"
+  },
+  "A120": {
+   "label": "Spaces",
+   "desc": "Ayrı kurulumlar: düzen, widget’lar, duvar kâğıdı, simgeler, klasörler, Notch"
+  },
+  "A121": {
+   "label": "Space simgesi ve rengi",
+   "desc": "Her Space için emoji simgesi ve renk"
+  },
+  "A122": {
+   "label": "Space kısayolu",
+   "desc": "Bir Space’e geçme kısayolu"
+  },
+  "A123": {
+   "label": "Spaces otomatik geçiş",
+   "desc": "Spaces’i günün saatine ve haftanın gününe göre değiştirin"
+  },
+  "A124": {
+   "label": "Mevcuttan veya varsayılandan oluştur",
+   "desc": "Mevcut ayarlarla ya da sıfırdan başlayın"
+  },
+  "A125": {
+   "label": "Spaces Themes dışa aktarma",
+   "desc": "Bir Space’i tema olarak dışa aktarıp paylaşın"
+  },
+  "A126": {
+   "label": "Spaces Themes içe aktarma",
+   "desc": "Bir temayı dosyadan içe aktarın"
+  },
+  "A127": {
+   "label": "Spaces Themes kataloğu",
+   "desc": "Hazır temaları tek tıkla yükleyin"
+  },
+  "A128": {
+   "label": "Workflows",
+   "desc": "Bir uygulama grubunu tek tıkla açın"
+  },
+  "A129": {
+   "label": "Workflow klasörleri",
+   "desc": "Finder klasörlerini uygulamalarla birlikte açın"
+  },
+  "A130": {
+   "label": "Workflow başlatma aralığı",
+   "desc": "Uygulama açılışları arasındaki gecikme"
+  },
+  "A131": {
+   "label": "Workflow simgesi",
+   "desc": "Arka plan rengiyle emoji veya görsel simge"
+  },
+  "A132": {
+   "label": "18 dil",
+   "desc": "Uygulama dilini seçin"
+  },
+  "A133": {
+   "label": "Önbelleği temizle",
+   "desc": "Uygulama önbelleğini temizler"
+  },
+  "A134": {
+   "label": "Tanılama",
+   "desc": "Tanılama raporu oluşturur"
+  },
+  "A135": {
+   "label": "Yardım merkezi",
+   "desc": "Ayarlardan yardım"
+  },
+  "A136": {
+   "label": "Yenilikler",
+   "desc": "Güncellemelerden sonra yenilikler ekranı"
+  },
+  "B1": {
+   "label": "Dock alternatifi",
+   "desc": "macOS Dock’u yerine yeni bir Dock"
+  },
+  "B3": {
+   "label": "Uygulamaları macOS Dock’undan kopyala",
+   "desc": "Uygulamalarınızı macOS Dock’undan getirin"
+  },
+  "B4": {
+   "label": "Uygulama ekle",
+   "desc": "Herhangi bir uygulamayı sabitleyin"
+  },
+  "B5": {
+   "label": "Finder klasörü ekle",
+   "desc": "Yığın olarak Finder klasörü"
+  },
+  "B6": {
+   "label": "LaunchMe klasörü ekle",
+   "desc": "Başlatıcıdan klasör ekleyin"
+  },
+  "B7": {
+   "label": "Dock’ta uygulama klasörleri",
+   "desc": "Uygulamaları Dock’ta klasörlerde gruplayın"
+  },
+  "B8": {
+   "label": "Dosyayı uygulama klasörüne bırakma",
+   "desc": "Doğru uygulamayla açmak için dosyayı bir klasöre bırakın"
+  },
+  "B9": {
+   "label": "Ayırıcılar",
+   "desc": "Gruplar arasında ayırıcılar"
+  },
+  "B10": {
+   "label": "Finder simgesi",
+   "desc": "Finder’ı göster veya gizle, Tüm Pencereleri Göster, Gizle"
+  },
+  "B11": {
+   "label": "İndirilenler",
+   "desc": "İndirilenler klasörü Dock’tan yukarı kayarak açılır"
+  },
+  "B12": {
+   "label": "Klasörlerde Hızlı Bakış",
+   "desc": "Dock klasörlerinden dosyaları önizleyin ve sürükleyin"
+  },
+  "B13": {
+   "label": "Çöp Sepeti",
+   "desc": "Dosya bırakma, Geri Koy, silme, boşaltma"
+  },
+  "B14": {
+   "label": "Etkin uygulamalar klasörü",
+   "desc": "Çalışan uygulamalar klasörü"
+  },
+  "B15": {
+   "label": "Dock’ta etkin uygulamalar",
+   "desc": "Çalışan uygulamalar doğrudan Dock’ta"
+  },
+  "B16": {
+   "label": "Tüm uygulamalardan çık",
+   "desc": "Tüm uygulamalardan tek seferde çıkın"
+  },
+  "B17": {
+   "label": "Küçültülmüş pencereler",
+   "desc": "Dock’ta küçültülmüş pencereler"
+  },
+  "B17a": {
+   "label": "Üzerine gelince pencere önizlemeleri",
+   "desc": "Simgesinin üzerine gelince uygulamanın açık pencerelerini görün"
+  },
+  "B19": {
+   "label": "Safari hızlı eylemleri",
+   "desc": "Yeni Pencere ve Yeni Özel Pencere"
+  },
+  "B20": {
+   "label": "Çoklu seçim",
+   "desc": "Shift ile birden fazla öğe seçin"
+  },
+  "B21": {
+   "label": "Uygulama ve dosya adları",
+   "desc": "Uygulamalar için ve ayrıca dosya ve klasörler için adlar"
+  },
+  "B22": {
+   "label": "Boyut",
+   "desc": "Dock ölçeği"
+  },
+  "B23": {
+   "label": "Azami uzunluk",
+   "desc": "Maksimum Dock uzunluğu"
+  },
+  "B24": {
+   "label": "Otomatik yükseklik",
+   "desc": "Yükseklik içeriğe göre ayarlanır"
+  },
+  "B25": {
+   "label": "Alt mesafe",
+   "desc": "Ekranın altından mesafe"
+  },
+  "B26": {
+   "label": "Kaydırma",
+   "desc": "Sığmayan öğeleri kaydırın"
+  },
+  "B27": {
+   "label": "Alt kenardan gösterme",
+   "desc": "Otomatik gizleme ve ekran kenarından gösterme"
+  },
+  "B28": {
+   "label": "Yüzen konum",
+   "desc": "Dock’u her ekran için istediğiniz yere koyun"
+  },
+  "B29": {
+   "label": "Sistem Dock’uyla birlikte görün",
+   "desc": "Yüzen Dock, sistem Dock’uyla birlikte görünür"
+  },
+  "B30": {
+   "label": "Konumu sıfırla",
+   "desc": "Dock’u yerine geri koyun"
+  },
+  "B32": {
+   "label": "Sistem Dock’unu otomatik gizle",
+   "desc": "macOS Dock’unu otomatik olarak gizleyin"
+  },
+  "B33": {
+   "label": "Sistem Dock’unu gizli tut",
+   "desc": "macOS Dock’unu gizli tutun"
+  },
+  "B34": {
+   "label": "Büyütülmüş pencereler: Dock’u gizle",
+   "desc": "Bir pencere büyütüldüğünde Dock’u gizleyin"
+  },
+  "B35": {
+   "label": "Büyütülmüş pencereler: yüksekliği sınırla",
+   "desc": "Büyütülmüş pencereleri Dock’un üstünde tutun"
+  },
+  "B36": {
+   "label": "Ekran seçimi",
+   "desc": "Ana ekran, seçilen bir ekran veya tümü"
+  },
+  "B37": {
+   "label": "Ana ekranda macOS Dock’u",
+   "desc": "Ana ekranda macOS Dock’u, diğerlerinde LaunchMe Dock"
+  },
+  "B38": {
+   "label": "Her ekran için ayrı Dock Space",
+   "desc": "Her ekranda farklı Dock Space"
+  },
+  "B39": {
+   "label": "Cam stili",
+   "desc": "Saydam, Renkli veya Sistem cam"
+  },
+  "B40": {
+   "label": "Cam rengi",
+   "desc": "Otomatik, Koyu veya Açık"
+  },
+  "B41": {
+   "label": "Koyu/açık mod eşitleme",
+   "desc": "macOS’u veya LaunchMe ayarlarını izleyin"
+  },
+  "B42": {
+   "label": "Dock arka plan modu",
+   "desc": "Liquid Glass, renk veya görsel"
+  },
+  "B43": {
+   "label": "Dock arka plan rengi",
+   "desc": "İstediğiniz Dock rengi"
+  },
+  "B44": {
+   "label": "Dock arka plan görseli",
+   "desc": "Kendi Dock görseliniz"
+  },
+  "B45": {
+   "label": "Widget arka plan modu",
+   "desc": "Widget’lar için ayrı arka plan"
+  },
+  "B46": {
+   "label": "Widget arka plan rengi",
+   "desc": "İstediğiniz widget rengi"
+  },
+  "B47": {
+   "label": "Widget arka plan görseli",
+   "desc": "Kendi widget görseliniz"
+  },
+  "B48": {
+   "label": "Renk paletleri",
+   "desc": "20 hazır renk paleti"
+  },
+  "B49": {
+   "label": "Referansa göre palet",
+   "desc": "Kendi fotoğrafınızdan palet"
+  },
+  "B50": {
+   "label": "Geçerli duvar kâğıdından palet",
+   "desc": "Masaüstü duvar kâğıdınıza uyan renkler"
+  },
+  "B51": {
+   "label": "Palet varyantları",
+   "desc": "Dengeli, Koyu ve Yumuşak, canlı önizlemeyle"
+  },
+  "B52": {
+   "label": "Şeffaf renkli simgeler",
+   "desc": "Dock simgeleri için uyumlu cam stili"
+  },
+  "B53": {
+   "label": "Özel simgeler",
+   "desc": "Dock’taki herhangi bir uygulama için kendi simgeniz"
+  },
+  "B54": {
+   "label": "Özel simge eşitleme",
+   "desc": "Dock’ta ve başlatıcıda aynı özel simgeler"
+  },
+  "B55": {
+   "label": "Boştayken kompakt müzik",
+   "desc": "Hiçbir şey çalmazken müzik widget’ını daraltın"
+  },
+  "B56": {
+   "label": "Dock Spaces",
+   "desc": "Aralarında geçiş yapılacak birkaç Dock"
+  },
+  "B57": {
+   "label": "Dock Space oluştur",
+   "desc": "Yeni bir Dock kurulumu başlatın"
+  },
+  "B57a": {
+   "label": "Dock Space çoğalt",
+   "desc": "Mevcut bir Dock kurulumunu kopyalayın"
+  },
+  "B58": {
+   "label": "Spaces’i yeniden sıralama",
+   "desc": "Yeniden sıralamak için sürükleyin"
+  },
+  "B59": {
+   "label": "⌘← / ⌘→ ile geçiş",
+   "desc": "Üzerine gelince klavyeyle geçiş"
+  },
+  "B60": {
+   "label": "İki parmakla kaydırma",
+   "desc": "İzleme dörtgeninde kaydırarak geçiş"
+  },
+  "B62": {
+   "label": "Üzerine gelince Spaces arayüzü",
+   "desc": "Üzerine gelince Space seçici"
+  },
+  "B63": {
+   "label": "Space’i ekrana atama",
+   "desc": "Bir Space’i bir ekrana sabitleyin"
+  },
+  "B64": {
+   "label": "Ön ayar galerisi",
+   "desc": "30 hazır Dock tasarımı"
+  },
+  "B65": {
+   "label": "Dock’ta Workflows",
+   "desc": "Dock’tan Workflow oluşturun ve çalıştırın"
+  },
+  "B66": {
+   "label": "Widget galerisi",
+   "desc": "Arama ve önizlemeyle widget’lara göz atın"
+  },
+  "B67": {
+   "label": "Widget düzenleyici",
+   "desc": "Her widget için düzenleyici"
+  },
+  "B68": {
+   "label": "Müzik araç takımı",
+   "desc": "Spotify, Apple Music ve herhangi bir Now Playing uygulaması"
+  },
+  "B69": {
+   "label": "Müzik widget’ı stilleri",
+   "desc": "Compact, Full, Cover, Wide Cover, Vinyl ve dahası"
+  },
+  "B70": {
+   "label": "Yüzen oynatıcıyı aç",
+   "desc": "Dock’taki müzik widget’ından"
+  },
+  "B70a": {
+   "label": "Tam ekran oynatıcıyı aç",
+   "desc": "Dock’taki müzik widget’ından"
+  },
+  "B71": {
+   "label": "Saat widget’ı",
+   "desc": "24 saat biçimi, tarih, saat dilimi"
+  },
+  "B72": {
+   "label": "Saat varyantları",
+   "desc": "Flip, Classic, Dots, Modern, Analog, Lens, Mist, Ring, Disc ve dahası"
+  },
+  "B73": {
+   "label": "Dünya saatleri",
+   "desc": "Farklı saat dilimlerinde birkaç saat"
+  },
+  "B74": {
+   "label": "Hava durumu widget’ı",
+   "desc": "Birkaç şehir"
+  },
+  "B75": {
+   "label": "Hava durumu varyantları",
+   "desc": "Sıcaklık, Gökyüzü, Nem, Rüzgâr, Tahmin, Horizon ve dahası"
+  },
+  "B76": {
+   "label": "Açılır pencerede hava durumu ayrıntıları",
+   "desc": "Üzerine gelince ayrıntılar"
+  },
+  "B77": {
+   "label": "Takvim widget’ı",
+   "desc": "Notch ile ortak takvim filtreleri"
+  },
+  "B78": {
+   "label": "Takvim varyantları",
+   "desc": "Month Grid, Events, Agenda, Today, Split, Dots"
+  },
+  "B79": {
+   "label": "Sistem izleyici",
+   "desc": "CPU, RAM, ağ, sıcaklık, disk"
+  },
+  "B80": {
+   "label": "Sistem grafikleri",
+   "desc": "CPU, RAM, ağ ve sıcaklık grafikleri"
+  },
+  "B81": {
+   "label": "CPU / RAM’e göre en çok kullanan uygulamalar",
+   "desc": "Üzerine gelince en ağır üç uygulama"
+  },
+  "B82": {
+   "label": "Pomodoro widget'ı",
+   "desc": "Notch ile eşitlenen odak zamanlayıcısı"
+  },
+  "B83": {
+   "label": "Pomodoro ayarları",
+   "desc": "Odak ve mola süresi, oturumlar, otomatik başlatma"
+  },
+  "B84": {
+   "label": "Mola widget’ı",
+   "desc": "3 boyutta mola hatırlatıcıları"
+  },
+  "B85": {
+   "label": "Mola programı",
+   "desc": "Çalışma saatleri, öğle arası, hafta günleri"
+  },
+  "B86": {
+   "label": "Akıllı mola erteleme",
+   "desc": "Aramalar, kayıtlar, videolar ve tam ekran uygulamalar sırasında bekler"
+  },
+  "B87": {
+   "label": "Mola istatistikleri",
+   "desc": "Break Rhythm Score, ekran süresi, verilen molalar"
+  },
+  "B88": {
+   "label": "Mola + Pomodoro eşitleme",
+   "desc": "Molalar Pomodoro’nuza uyar"
+  },
+  "B89": {
+   "label": "Arka plan sesleri",
+   "desc": "16 ses: gürültü, okyanus, yağmur, dere, ateş, tren ve dahası"
+  },
+  "B90": {
+   "label": "Duvar kâğıdı widget’ı: Dinamik",
+   "desc": "Light, Abstract (17 stil) ve Rings"
+  },
+  "B92": {
+   "label": "Halkalar",
+   "desc": "Kendi görselinizden halka duvar kâğıtları"
+  },
+  "B93": {
+   "label": "GIF widget’ı",
+   "desc": "Kare, Geniş veya Panorama GIF"
+  },
+  "B94": {
+   "label": "Animasyonlar: kediler",
+   "desc": "3 sürümde 6 kedi"
+  },
+  "B96": {
+   "label": "Tool Bar (beta)",
+   "desc": "Dock’ta Touch Bar tarzı denetimler"
+  },
+  "B97": {
+   "label": "Tool Bar uygulama denetimleri",
+   "desc": "Etkin uygulama için komutlar: Finder, Safari, Figma ve dahası"
+  },
+  "B98": {
+   "label": "Tool Bar sistem denetimleri",
+   "desc": "Parlaklık, ses, klavye ışığı, Karanlık Mod, Odak"
+  },
+  "B99": {
+   "label": "Tool Bar medya",
+   "desc": "Oynatma denetimleri"
+  },
+  "B100": {
+   "label": "Tool Bar emoji",
+   "desc": "Etkin alana emoji ekleyin"
+  },
+  "B101": {
+   "label": "Tool Bar renk",
+   "desc": "Renk denetimleri, Figma rengi"
+  },
+  "B102": {
+   "label": "İş widget’ları",
+   "desc": "Paddle, Stripe, Polar, Dodo Payments ve RevenueCat gelirleri Dock’ta"
+  },
+  "C1": {
+   "label": "Dynamic Notch",
+   "desc": "MacBook çentiği canlı bir panele dönüşür"
+  },
+  "C2": {
+   "label": "Çentiksiz Dynamic Island",
+   "desc": "Çentiği olmayan Mac’lerde ve ekranlarda Dynamic Island"
+  },
+  "C3": {
+   "label": "Gösterileceği ekran",
+   "desc": "Otomatik veya seçilen bir ekran"
+  },
+  "C4": {
+   "label": "Ana ve harici aynı anda",
+   "desc": "Dahili ve harici ekranda aynı anda"
+  },
+  "C5": {
+   "label": "Ekran başına üst boşluk",
+   "desc": "Her ekran için üst kenardan mesafe"
+  },
+  "C6": {
+   "label": "Dokunmatik ekrana hazır",
+   "desc": "Dokunmatik ekranlı MacBook Pro M5’e hazır"
+  },
+  "C7": {
+   "label": "Arka plan: Siyah",
+   "desc": "Klasik siyah çentik"
+  },
+  "C8": {
+   "label": "Arka plan: Cam",
+   "desc": "Saydam veya Siyah cam"
+  },
+  "C9": {
+   "label": "Arka plan: Görsel",
+   "desc": "Kendi görseliniz"
+  },
+  "C10": {
+   "label": "Saydam Island",
+   "desc": "Yarı saydam Island"
+  },
+  "C11": {
+   "label": "Kompakt yükseklik",
+   "desc": "Kapalı çentiğin yüksekliği"
+  },
+  "C12": {
+   "label": "Kompakt genişlik",
+   "desc": "Kapalı çentiğin genişliği"
+  },
+  "C14": {
+   "label": "Üzerine gelince / tıklayınca genişlet",
+   "desc": "Üzerine gelince veya tıklayınca açılır"
+  },
+  "C15": {
+   "label": "Dokunsal geri bildirim",
+   "desc": "İzleme dörtgeninde dokunsal geri bildirim"
+  },
+  "C16": {
+   "label": "Kompakt Notch'u her zaman göster",
+   "desc": "Kapak ve göstergeyle mini çentik"
+  },
+  "C17": {
+   "label": "Oyun sırasında gizle",
+   "desc": "Tam ekran oyunlarda gizle"
+  },
+  "C18": {
+   "label": "Ekran yakalamadan gizle",
+   "desc": "Çentiği ekran görüntülerinin ve kayıtların dışında tutun"
+  },
+  "C19": {
+   "label": "Boşta: Çalıyor",
+   "desc": "Müzik çalarken kapak ve ekolayzer"
+  },
+  "C20": {
+   "label": "Boşta: Hava durumu",
+   "desc": "Seçilen şehirde hava durumu"
+  },
+  "C21": {
+   "label": "Boşta: Tarih ve Saat",
+   "desc": "ÖÖ/ÖS ve hafta günüyle saat"
+  },
+  "C22": {
+   "label": "Boşta: Duo",
+   "desc": "Aynı anda iki gösterge"
+  },
+  "C23": {
+   "label": "Aynı anda iki etkinlik",
+   "desc": "Örneğin müzik ve zamanlayıcı birlikte"
+  },
+  "C24": {
+   "label": "Notch widget’ları",
+   "desc": "Dock ve başlatıcıdaki widget’ların aynısı"
+  },
+  "C25": {
+   "label": "Widget boyutu",
+   "desc": "Kompakt veya Büyük"
+  },
+  "C26": {
+   "label": "Notch’ta uygulamalar",
+   "desc": "Uygulamaları çentiğe sabitleyin"
+  },
+  "C27": {
+   "label": "Notch’ta klasörler",
+   "desc": "Klasörleri çentiğe sabitleyin"
+  },
+  "C28": {
+   "label": "Notch’ta Workflows",
+   "desc": "Workflow’ları çentikten çalıştırın"
+  },
+  "C29": {
+   "label": "Blokları yeniden sırala",
+   "desc": "Çentik bloklarını yeniden sıralayın"
+  },
+  "C30": {
+   "label": "Space başına Notch",
+   "desc": "Her Space için farklı çentik ya da hepsi için bir tane"
+  },
+  "C31": {
+   "label": "Notch’ta müzik widget’ı",
+   "desc": "Kapaktaki renklerle oynatıcı"
+  },
+  "C32": {
+   "label": "Müziği Notch’tan sürükleme",
+   "desc": "Oynatıcıyı masaüstüne sürükleyin"
+  },
+  "C33": {
+   "label": "Notch’ta şarkı sözleri",
+   "desc": "Çentikte eşzamanlı şarkı sözleri"
+  },
+  "C34": {
+   "label": "Zamanlayıcı",
+   "desc": "Ön ayarlar, ilerleme halkası, duraklat, iptal"
+  },
+  "C36": {
+   "label": "Pomodoro",
+   "desc": "Odak aşamaları, atla, yeniden başlat, sıfırla"
+  },
+  "C37": {
+   "label": "Dock ile eşitlenen Pomodoro",
+   "desc": "Dock’ta ve çentikte tek oturum"
+  },
+  "C38": {
+   "label": "Notch Search",
+   "desc": "Her pencerenin üzerinde arama, varsayılan ⌘F"
+  },
+  "C39": {
+   "label": "Notch Search: uygulamalar",
+   "desc": "Uygulamaları bulun ve açın"
+  },
+  "C40": {
+   "label": "Notch Search: dosyalar",
+   "desc": "Sayfalamayla dosya bulun"
+  },
+  "C41": {
+   "label": "Notch Search: Apple Notes",
+   "desc": "Not başlıklarında ve metninde parçacıklarla arayın, kilitli notlar hariç"
+  },
+  "C42": {
+   "label": "Notch Search: hesap makinesi",
+   "desc": "Hesaplayın ve sonucu kopyalayın"
+  },
+  "C43": {
+   "label": "Notch Search: son uygulamalar",
+   "desc": "Yazmadan önce son uygulamalar"
+  },
+  "C44": {
+   "label": "Notch Search: klavyeyle gezinme",
+   "desc": "Ok tuşlarını ve Return’ü kullanın"
+  },
+  "C45": {
+   "label": "Notch Search: eylem menüsü",
+   "desc": "Eylemler için bir sonuca sağ tıklayın"
+  },
+  "C45a": {
+   "label": "Notch Search eylemi: Aç",
+   "desc": "Bir uygulama, dosya veya not açın"
+  },
+  "C45b": {
+   "label": "Notch Search eylemi: Notlar’da Aç",
+   "desc": "Notu Apple Notes’ta açın"
+  },
+  "C45c": {
+   "label": "Notch Search eylemi: Kopyala",
+   "desc": "Sonucu kopyalayın"
+  },
+  "C45d": {
+   "label": "Notch Search eylemi: Yolu kopyala",
+   "desc": "Dosya yolunu kopyalayın"
+  },
+  "C45e": {
+   "label": "Notch Search eylemi: Finder’da Göster",
+   "desc": "Dosyayı Finder’da gösterin"
+  },
+  "C45f": {
+   "label": "Notch Search: gruplanmış sonuçlar",
+   "desc": "Hesap Makinesi, Uygulamalar, Notlar, Dosyalar"
+  },
+  "C46": {
+   "label": "Notch Search: hariç tutulanlar",
+   "desc": "Bir öğeyi aramada bir daha asla göstermeyin"
+  },
+  "C47": {
+   "label": "Notch Clipboard",
+   "desc": "Önizleme kartlarıyla pano geçmişi"
+  },
+  "C48": {
+   "label": "Notch Clipboard kategorileri",
+   "desc": "Görseller, Renkler, Bağlantılar, Metin, Dosyalar, Kod, Ekran Görüntüleri, Favoriler"
+  },
+  "C49": {
+   "label": "Kategorileri yeniden sırala",
+   "desc": "Kategorileri sürükleyerek yeniden sıralayın"
+  },
+  "C50": {
+   "label": "Kod önizlemesi",
+   "desc": "Kod parçacıklarını önizleyin"
+  },
+  "C52": {
+   "label": "Pocket",
+   "desc": "Dosyalar için geçici raf"
+  },
+  "C53": {
+   "label": "Çoklu dosya seçimi",
+   "desc": "Shift ve ⌘ ile seçin, birlikte sürükleyin"
+  },
+  "C54": {
+   "label": "Arka planı kaldır",
+   "desc": "Saydam PNG oluşturun"
+  },
+  "C55": {
+   "label": "Görselleri dönüştürme",
+   "desc": "Toplu dönüştürme, örneğin HEIC’ten JPEG’e"
+  },
+  "C56": {
+   "label": "Görseller → PDF",
+   "desc": "Görselleri tek bir PDF’te birleştirin"
+  },
+  "C57": {
+   "label": "Görseller → GIF",
+   "desc": "Kare zamanlamalı GIF oluşturun"
+  },
+  "C58": {
+   "label": "PNG sıkıştırma",
+   "desc": "PNG’leri sıkıştırın ve boyutları karşılaştırın"
+  },
+  "C59": {
+   "label": "AirDrop",
+   "desc": "Çentikten AirDrop ile dosya gönderin"
+  },
+  "C60": {
+   "label": "Arşivle",
+   "desc": "Dosyaları ve klasörleri ZIP’leyin"
+  },
+  "C61": {
+   "label": "iMessage ve SMS bildirimleri",
+   "desc": "Çentikte gelen mesajlar"
+  },
+  "C62": {
+   "label": "Metinle yanıt",
+   "desc": "Metin ve emojiyle yanıtlayın"
+  },
+  "C63": {
+   "label": "Sesli mesajlar",
+   "desc": "Sesli mesajları dinleyin, kaydedin ve gözden geçirin"
+  },
+  "C64": {
+   "label": "Görüntülü mesajlar",
+   "desc": "Yuvarlak görüntülü mesajlar kaydedin"
+  },
+  "C65": {
+   "label": "Fotoğraflar ve videolar",
+   "desc": "Gelen medyayı açın"
+  },
+  "C66": {
+   "label": "Dosya gönderme",
+   "desc": "Dosya ekleyin"
+  },
+  "C68": {
+   "label": "Ses HUD’u",
+   "desc": "Ses ve sessiz"
+  },
+  "C69": {
+   "label": "Parlaklık HUD’u",
+   "desc": "Ekran parlaklığı"
+  },
+  "C70": {
+   "label": "Klavye ışığı HUD’u",
+   "desc": "Klavye arka ışığı"
+  },
+  "C71": {
+   "label": "Pil ve şarj",
+   "desc": "Şarj aleti bağlandı, tam dolu"
+  },
+  "C72": {
+   "label": "Düşük pil uyarısı",
+   "desc": "Özel eşik, Düşük Güç Modu uyarısı"
+  },
+  "C73": {
+   "label": "Pil gösterimi",
+   "desc": "Etiketi veya yüzdeyi gizleyin"
+  },
+  "C74": {
+   "label": "AirPods ve Bluetooth",
+   "desc": "Animasyon ve pil düzeyiyle bağlantı"
+  },
+  "C75": {
+   "label": "Wi-Fi ve ağ",
+   "desc": "Ağ değişiklikleri ve kopan bağlantı"
+  },
+  "C76": {
+   "label": "İndirilenler",
+   "desc": "İndirme ilerlemesi ve tamamlanması"
+  },
+  "C77": {
+   "label": "Odak",
+   "desc": "Odak adı, simgesi ve rengi"
+  },
+  "C78": {
+   "label": "Kompakt çentikte Odak",
+   "desc": "Kompakt çentikte ay simgesi"
+  },
+  "C79": {
+   "label": "Takvim etkinlikleri",
+   "desc": "Sonraki 2 saatteki etkinlikler"
+  },
+  "C80": {
+   "label": "Takvim filtreleri",
+   "desc": "Takvimleri seçin"
+  },
+  "C81": {
+   "label": "Uygulama kaldırıldı",
+   "desc": "Uygulama simgesi ve açılan alan"
+  },
+  "C82": {
+   "label": "Zamanlayıcı ve Pomodoro sonu",
+   "desc": "Zamanlayıcı bitince uyarı"
+  },
+  "C83": {
+   "label": "Satışlar ve İadeler",
+   "desc": "İş bölümünden ödeme uyarıları"
+  },
+  "C84": {
+   "label": "Bildirim başına anahtarlar",
+   "desc": "Her bildirim türünü önizlemeyle açın veya kapatın"
+  },
+  "D1": {
+   "label": "Paddle",
+   "desc": "Vergi ve ücretler sonrası kazanç dahil tüm metrikler"
+  },
+  "D2": {
+   "label": "Stripe",
+   "desc": "Tüm metrikler"
+  },
+  "D3": {
+   "label": "Polar",
+   "desc": "Tüm metrikler"
+  },
+  "D4": {
+   "label": "Dodo Payments",
+   "desc": "Earnings hariç tüm metrikler"
+  },
+  "D5": {
+   "label": "RevenueCat",
+   "desc": "Gelirden denemelere 8 metrik"
+  },
+  "D6": {
+   "label": "Salt okunur API anahtarları",
+   "desc": "macOS Anahtar Zinciri’nde saklanan salt okunur anahtarlar"
+  },
+  "D19": {
+   "label": "İş widget’ı: Info",
+   "desc": "Her sağlayıcı için temel metrikler"
+  },
+  "D20": {
+   "label": "İş widget’ı: Trend",
+   "desc": "Her sağlayıcı için grafik"
+  },
+  "D21": {
+   "label": "Özel metrik satırları",
+   "desc": "Hangi metriklerin gösterileceğini seçin"
+  },
+  "D23": {
+   "label": "Analiz panosu",
+   "desc": "Ana grafik ve metrik kartları"
+  },
+  "D24": {
+   "label": "Raporlama dönemleri",
+   "desc": "Bugün, 7/28/30/90 gün, haftalar, aylar, tüm zamanlar"
+  },
+  "D25": {
+   "label": "Dönem karşılaştırma",
+   "desc": "Önceki dönemle karşılaştırın"
+  },
+  "D26": {
+   "label": "Satış bildirimleri",
+   "desc": "Çentikte yeni satışlar"
+  },
+  "D27": {
+   "label": "Yenileme bildirimleri",
+   "desc": "Abonelik yenilemeleri"
+  },
+  "D28": {
+   "label": "İade bildirimleri",
+   "desc": "İadeler"
+  },
+  "D29": {
+   "label": "Deneme bildirimleri",
+   "desc": "Deneme başlangıcı, dönüşüm, iptal"
+  },
+  "D30": {
+   "label": "Gruplanmış olaylar",
+   "desc": "Benzer olaylar gruplanır"
+  },
+  "E1": {
+   "label": "macOS 26 Tahoe ve macOS 27",
+   "desc": "Desteklenen sürümler"
+  },
+  "E2": {
+   "label": "Apple Silicon ve dokunmatik MacBook Pro",
+   "desc": "Dokunmatik ekranlı MacBook Pro M5 Pro ve M5 Max için optimize edildi"
+  },
+  "E3": {
+   "label": "En fazla 3 Mac",
+   "desc": "Tek lisans"
+  },
+  "E4": {
+   "label": "Ücretsiz deneme",
+   "desc": "Yıllık planda 7 gün"
+  },
+  "E5": {
+   "label": "14 gün içinde para iadesi",
+   "desc": "14 gün içinde iade"
+  },
+  "E6": {
+   "label": "Yerel veriler",
+   "desc": "Verileriniz Mac’inizde işlenir"
+  }
+ }
+}

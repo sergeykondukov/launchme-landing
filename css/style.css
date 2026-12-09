@@ -3497,3 +3497,15 @@ a.space-card__download:focus-visible {
   .launch-badges__badge { transition: none; }
   .launch-badges__badge--indie:hover::after { animation: none; }
 }
+
+/* Two images side by side inside a blog article (e.g. widget cards). */
+.blog-figure-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+.blog-figure-grid .help-image-placeholder { margin: 0; }
+@media (max-width: 520px) {
+  .blog-figure-grid { grid-template-columns: 1fr; }
+}
