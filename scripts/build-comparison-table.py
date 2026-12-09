@@ -140,7 +140,8 @@ def sync_faq_schema(page):
 def build(slug):
     comp = json.loads((ROOT / "docs" / "comparisons" / f"{slug}.json").read_text(encoding="utf-8"))
     en = json.loads(FEATURES_EN.read_text(encoding="utf-8"))
-    exclude = set(comp.get("exclude", []))
+    # "hide" in features-en.json drops rows from every article, "exclude" only from this one.
+    exclude = set(comp.get("exclude", [])) | set(en.get("hide", []))
     values = comp.get("values", {})
 
     groups = dict(parse_features())
@@ -154,6 +155,9 @@ def build(slug):
         return f'<tbody>\n<tr class="cmp-section"><th colspan="3" scope="colgroup">{html.escape(title)}</th></tr>'
 
     out, total, free, comp_has, missing_en = [], 0, 0, 0, []
+    # Features the competitor gets from somewhere else (e.g. Spotlight or the
+    # system Dock for Apps) are counted apart, so the summary stays honest.
+    elsewhere = {}
     for sec in sections:
         rows = [r for g in sec["groups"] for r in groups.get(g, []) if r[0] not in exclude]
         if not rows:
@@ -169,7 +173,11 @@ def build(slug):
             value = values.get(fid, {"state": "no"})
             total += 1
             free += plan_label == "Free"
-            comp_has += value.get("state") in ("yes", "partial")
+            if value.get("state") in ("yes", "partial"):
+                if value.get("where"):
+                    elsewhere[value["where"]] = elsewhere.get(value["where"], 0) + 1
+                else:
+                    comp_has += 1
             out.append(f'<tr id="f-{fid.lower()}">{feature_th(label, info.get("desc", ""))}'
                        f'{competitor_cell(value)}{plan_cell(plan_label, plan_title)}</tr>')
         out.append("</tbody>")
@@ -190,7 +198,13 @@ def build(slug):
         + "\n".join(out) + "\n</table>\n</div>"
     )
     summary = (f"The table lists <strong>{total} LaunchMe features</strong>, and <strong>{free} of them are free</strong>. "
-               f"{html.escape(name)} has <strong>{comp_has}</strong> of them, fully or in part.")
+               f"{html.escape(name)} itself has <strong>{comp_has}</strong> of them, fully or in part.")
+    if elsewhere:
+        names = comp.get("elsewhere", {})
+        parts = [f"{n} in {html.escape(names.get(w, w))}" for w, n in elsewhere.items()]
+        joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+        summary += f" Another {sum(elsewhere.values())} are built into other parts of macOS: {joined}."
+        
 
     article = ROOT / comp["article"]
     page = article.read_text(encoding="utf-8")
@@ -202,7 +216,7 @@ def build(slug):
     page = sync_faq_schema(page)
     article.write_text(page, encoding="utf-8")
 
-    print(f"{article.relative_to(ROOT)}: {total} features, {free} free, {name} has {comp_has}")
+    print(f"{article.relative_to(ROOT)}: {total} features, {free} free, {name} has {comp_has}, elsewhere {elsewhere}")
     if missing_en:
         print("No English text in features-en.json for:", ", ".join(missing_en))
 

@@ -165,7 +165,7 @@
       "desc": "Pinch with 3, 4 or 5 fingers to open"
     },
     "A41": {
-      "desc": "Spread fingers to close"
+      "desc": "Spread fingers on the trackpad to hide LaunchMe"
     },
     "A42": {
       "desc": "Open from any of the 4 screen corners"
@@ -324,16 +324,20 @@
       "desc": "The playing song's artwork becomes the background"
     },
     "A81": {
-      "desc": "Use the Dock's glowing wallpaper in the launcher"
+      "label": "LaunchMe wallpaper presets as launcher background",
+      "desc": "Dynamic wallpapers from LaunchMe behind your apps"
     },
     "A82": {
-      "desc": "2×2, 3×2, 2×3 and 3×3 widgets"
+      "desc": "2×2, 3×2, 2×3 and 3×3 widgets",
+      "label": "Widget sizes in app grid"
     },
     "A83": {
-      "desc": "Glass, color, gradient, Fluid, image or grain behind widgets"
+      "desc": "Glass, color, gradient, Fluid, image or grain behind widgets",
+      "label": "Widget background in app grid"
     },
     "A84": {
-      "desc": "Spotify and Apple Music"
+      "desc": "Spotify and Apple Music",
+      "label": "Music widget in app grid"
     },
     "A85": {
       "desc": "Full Cover, Half Cover, Minimal, Vinyl and Art Color styles"
@@ -348,7 +352,8 @@
       "desc": "Accent color for the music widget"
     },
     "A89": {
-      "desc": "Any city, °C or °F"
+      "desc": "Any city, °C or °F",
+      "label": "Weather widget in app grid"
     },
     "A90": {
       "desc": "9 styles: Minimal, Compact, Detailed, Forecast, Panel, Almanac, Horizon, Bold, Story"
@@ -357,13 +362,15 @@
       "desc": "Accent color, filled icons, Horizon backgrounds"
     },
     "A92": {
-      "desc": "Dial color and seconds"
+      "desc": "Dial color and seconds",
+      "label": "Clock widget in app grid"
     },
     "A93": {
       "desc": "Flip, Classic, Dots, Modern, Lens, Mist, Ring, Disc, Orbit, Matrix and more"
     },
     "A94": {
-      "desc": "Font and text color"
+      "desc": "Font and text color",
+      "label": "Calendar widget in app grid"
     },
     "A95": {
       "desc": "Date, Month, Classic, Modern, Minimal, Duo, Dots"
@@ -372,19 +379,24 @@
       "desc": "Move between days and open events in Calendar"
     },
     "A97": {
-      "desc": "Focus timer on the launcher"
+      "desc": "Focus timer on the launcher",
+      "label": "Pomodoro widget in app grid"
     },
     "A98": {
-      "desc": "Any picture with size and zoom"
+      "desc": "Any picture with size and zoom",
+      "label": "Image widget in app grid"
     },
     "A99": {
-      "desc": "Your own GIF"
+      "desc": "Your own GIF",
+      "label": "GIF widget in app grid"
     },
     "A100": {
-      "desc": "Photo inside a shape mask"
+      "desc": "Photo inside a shape mask",
+      "label": "Photo Shape widget in app grid"
     },
     "A101": {
-      "desc": "Cat, Dog, Tree and Christmas animations"
+      "desc": "Cat, Dog, Tree and Christmas animations",
+      "label": "Animations widget in app grid"
     },
     "A102": {
       "desc": "25 holiday animations"
@@ -396,7 +408,8 @@
       "desc": "Sunset, Rose, Violet, Ocean, Emerald, Ember"
     },
     "A105": {
-      "desc": "Your own text, font, alignment and color"
+      "desc": "Your own text, font, alignment and color",
+      "label": "Affirmation widget in app grid"
     },
     "A106": {
       "desc": "Blank widget with a background"
@@ -523,7 +536,7 @@
       "desc": "Show or hide Finder, Show All Windows, Hide"
     },
     "B11": {
-      "desc": "Downloads folder"
+      "desc": "Downloads folder opens from the Dock with a slide-up"
     },
     "B12": {
       "desc": "Preview and drag files from Dock folders"
@@ -701,6 +714,7 @@
       "desc": "Spotify, Apple Music and any Now Playing app"
     },
     "B69": {
+      "label": "Music Widget Styles",
       "desc": "Compact, Full, Cover, Wide Cover, Vinyl and more"
     },
     "B70": {
@@ -765,7 +779,8 @@
       "desc": "16 sounds: noise, ocean, rain, stream, fire, train and more"
     },
     "B90": {
-      "desc": "Glowing desktop wallpapers, hourly or by hand"
+      "label": "Wallpaper widget: Dynamic",
+      "desc": "Light, Abstract (17 styles) and Rings"
     },
     "B91": {
       "desc": "Light, Abstract (17 styles) and Rings"
@@ -873,7 +888,7 @@
       "desc": "For example music and a timer together"
     },
     "C24": {
-      "desc": "Launcher widgets inside the notch"
+      "desc": "The same widgets as in the Dock and launcher"
     },
     "C25": {
       "desc": "Compact or Large"
@@ -1235,6 +1250,47 @@
     "B70a": {
       "label": "Open full-screen player",
       "desc": "From the Dock music widget"
+    },
+    "A107a": {
+      "label": "Animated Song Art",
+      "desc": "Animated Spotify and Apple Music covers in all music widgets, the floating and the full-screen player"
     }
-  }
+  },
+  "_hide_about": "Ids in 'hide' stay in docs/launchme-features.md (the full inventory) but are left out of every comparison table in articles.",
+  "hide": [
+    "A4",
+    "A5",
+    "A7",
+    "A8",
+    "A16",
+    "A21",
+    "A23",
+    "A25",
+    "A29",
+    "A32",
+    "A37",
+    "A38",
+    "A44b",
+    "A67",
+    "A69",
+    "A70",
+    "A71",
+    "A72",
+    "A102",
+    "A103",
+    "A104",
+    "A106",
+    "B2",
+    "B18",
+    "B31",
+    "B61",
+    "B91",
+    "B95",
+    "C13",
+    "C35",
+    "C51",
+    "C67",
+    "C85",
+    "D22"
+  ]
 }

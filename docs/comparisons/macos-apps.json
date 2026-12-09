@@ -82,12 +82,16 @@
       "source": "apple-spotlight"
     },
     "A46": {
-      "state": "no",
-      "text": "No, Spotlight only"
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
     },
     "A53": {
-      "state": "no",
-      "text": "No, Spotlight only"
+      "state": "yes",
+      "text": "Simple list",
+      "source": "tested",
+      "where": "Spotlight"
     },
     "A58": {
       "state": "partial",
@@ -98,14 +102,122 @@
       "text": "System look only"
     },
     "A64": {
-      "state": "partial",
-      "text": "Follows macOS"
+      "state": "yes",
+      "source": "tested"
     },
     "A132": {
       "state": "yes"
     },
     "E1": {
       "state": "yes"
+    },
+    "A47": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A47b": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A47c": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A50": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "B19": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B22": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B23": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B24": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B27": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B32": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B33": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B17": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B4": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B5": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B11": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B13": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B10": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B15": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
     }
   },
   "extra": {
@@ -148,5 +260,9 @@
         "source": "apple-spotlight"
       }
     ]
+  },
+  "elsewhere": {
+    "Spotlight": "Spotlight",
+    "system Dock": "the system Dock"
   }
 }

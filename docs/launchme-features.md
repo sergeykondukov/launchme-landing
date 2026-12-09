@@ -97,7 +97,7 @@
 | # | Feature (EN) | Что это | Plan |
 |---|---|---|---|
 | A40 | Trackpad pinch gesture | Щипок 3, 4 или 5 пальцами | Free |
-| A41 | Spread to close | Разведение пальцев закрывает | Free |
+| A41 | Spread to close | Разведение пальцев на тачпаде скрывает LaunchMe | Free |
 | A42 | Hot corners | Любой из 4 углов экрана | Free |
 | A43 | Hot key | Своё сочетание, можно отключить | Free |
 | A44 | Notch Search shortcut | Свой шорткат для Notch Search | Pro |
@@ -162,7 +162,7 @@
 | A78 | Weather wallpaper | Реальная погода в выбранном городе | Pro |
 | A79 | Weather presets | Clear, Cloudy, Rain, Thunderstorm, Snow, время суток вручную | Pro |
 | A80 | Music Wallpaper | Обложка трека становится фоном | Pro |
-| A81 | Glowing wallpaper as background | Фон из Dock-виджета Wallpaper в основном окне | Pro |
+| A81 | LaunchMe wallpaper presets as launcher background | Обои LaunchMe (Dynamic: Light, Abstract, Rings) как фон основного окна | Pro |
 
 ## A9. Виджеты лаунчера (все Pro)
 
@@ -199,6 +199,7 @@
 | # | Feature (EN) | Что это | Plan |
 |---|---|---|---|
 | A107 | Full-screen music player | Полноэкранный плеер, вход из виджета или по шорткату | Pro |
+| A107a | Animated Song Art | Анимированные обложки Spotify и Apple Music во всех музыкальных виджетах, плавающем и полноэкранном плеере | Pro |
 | A108 | Artwork modes | Album cover, Auto, Vinyl, Particles | Pro |
 | A109 | Vinyl styles | Standard Vinyl, Colored Vinyl, Waves | Pro |
 | A110 | Particles | Частицы в такт музыке, светлый или тёмный фон | Pro |
@@ -257,7 +258,7 @@
 | B8 | Drop file on app folder | Папка раскрывается, файл открывается нужным приложением | Free |
 | B9 | Separators | Разделители | Free |
 | B10 | Finder icon | Показать или скрыть, Show All Windows, Hide | Free |
-| B11 | Downloads | Папка загрузок | Free |
+| B11 | Downloads | Папка загрузок раскрывается из Dock снизу вверх | Free |
 | B12 | Quick Look in folders | Предпросмотр и перетаскивание файлов | Free |
 | B13 | Trash | Корзина: перетащить файл, Put Back, удалить навсегда, очистить | Free |
 | B14 | Active apps folder | Папка запущенных приложений | Free |
@@ -347,7 +348,7 @@
 | B66 | Widget gallery | Галерея с поиском и предпросмотром | Pro |
 | B67 | Widget editor | Отдельный редактор у каждого виджета | Pro |
 | B68 | Music widget | Spotify, Apple Music, любой Now Playing | Pro |
-| B69 | Music variants | Compact, Full, с кнопками по наведению, Cover, Wide Cover, Album cover, Vinyl Adaptive (3 размера), Vinyl Customizable (3 размера) | Pro |
+| B69 | Music Widget Styles | Compact, Full, с кнопками по наведению, Cover, Wide Cover, Album cover, Vinyl Adaptive (3 размера), Vinyl Customizable (3 размера) | Pro |
 | B70 | Open floating player | Плавающий плеер из виджета Dock | Pro |
 | B70a | Open full-screen player | Полноэкранный плеер из виджета Dock | Pro |
 | B71 | Clock widget | 24-часовой формат, дата, часовой пояс | Pro |
@@ -369,7 +370,7 @@
 | B87 | Breaks statistics | Break Rhythm Score, время за компьютером, число и длительность перерывов, пропущенные; день, неделя, месяц, год; экспорт | Pro |
 | B88 | Breaks + Pomodoro sync | Синхронизация с Pomodoro | Pro |
 | B89 | Background sounds | 16 звуков: шумы, Ocean, Rain, Stream, Fire, Night, Train, Rain on Roof и другие, громкость | Pro |
-| B90 | Wallpaper widget: Glowing | Светящиеся обои рабочего стола, Auto каждый час или вручную, яркость, интенсивность | Pro |
+| B90 | Wallpaper widget: Dynamic | Обои рабочего стола Light, Abstract (17 стилей) и Rings, Auto каждый час или вручную, яркость, интенсивность | Pro |
 | B91 | Glowing collections | Light, Abstract (17 стилей), Rings | Pro |
 | B92 | Rings | Обои-кольца из своей картинки, размер кольца | Pro |
 | B93 | GIF widget | Square, Wide, Panorama, позиционирование, фон | Pro |
@@ -434,7 +435,7 @@
 
 | # | Feature (EN) | Что это | Plan |
 |---|---|---|---|
-| C24 | Notch widgets | Виджеты лаунчера в нотче | Pro |
+| C24 | Notch widgets | Те же виджеты, что в Dock и лаунчере | Pro |
 | C25 | Widget size | Compact или Large | Pro |
 | C26 | Apps in Notch | Приложения | Pro |
 | C27 | Folders in Notch | Папки | Pro |
