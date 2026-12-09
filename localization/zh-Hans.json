@@ -16946,7 +16946,7 @@
     },
     "blog/launchme-vs-macos-dock.html": {
       "status": "published",
-      "sourceHash": "26b517a03fc4ab0ef3ee0b71f6f005b5e1f88c0d00c45af3bb7b8f1e3ddf2e1a",
+      "sourceHash": "130a983b58872db3d5f4e758daeb23ded20b8ef9d73bee68d5a8490084bfe4ec",
       "units": {
         "text:00000": "macOS 程序坞 vs LaunchMe Dock：如何在 Mac 上自定程序坞 | LaunchMe",
         "attribute:00001": "如何自定 macOS 程序坞：添加和移除 App、添加文件夹和空格、更改图标、隐藏程序坞。另附 LaunchMe Dock 每项功能与 macOS 程序坞的对比。",
@@ -19019,7 +19019,7 @@
     },
     "blog/macbook-pro-dynamic-island-vs-launchme.html": {
       "status": "published",
-      "sourceHash": "c4392f1cedaea61f1857902b9d2aca25d180ce08402afe10eba90bff5e277838",
+      "sourceHash": "6e978a7ea4f088f409207096f68b0fc21cade9bcfe1495b498b8c86c0942397f",
       "units": {
         "text:00000": "MacBook Pro 灵动岛 vs LaunchMe：新款 Mac 的灵动岛能做什么 | LaunchMe",
         "attribute:00001": "配备 PROLED XDR 显示屏的新款 MacBook Pro 有了灵动岛（Dynamic Island）。哪些 Mac 有它、它能做什么、不能做什么，以及 LaunchMe 如何为任何 Mac 带来带小组件、剪贴板和消息回复的灵动岛。",

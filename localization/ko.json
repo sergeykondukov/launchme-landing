@@ -16946,7 +16946,7 @@
     },
     "blog/launchme-vs-macos-dock.html": {
       "status": "published",
-      "sourceHash": "26b517a03fc4ab0ef3ee0b71f6f005b5e1f88c0d00c45af3bb7b8f1e3ddf2e1a",
+      "sourceHash": "130a983b58872db3d5f4e758daeb23ded20b8ef9d73bee68d5a8490084bfe4ec",
       "units": {
         "text:00000": "macOS Dock vs LaunchMe Dock: Mac에서 Dock 사용자화하는 방법 | LaunchMe",
         "attribute:00001": "macOS Dock 사용자화 방법: 앱 추가와 제거, 폴더와 공간 추가, 아이콘 변경, Dock 숨기기. 그리고 LaunchMe Dock의 모든 기능을 macOS Dock과 비교합니다.",
@@ -19019,7 +19019,7 @@
     },
     "blog/macbook-pro-dynamic-island-vs-launchme.html": {
       "status": "published",
-      "sourceHash": "c4392f1cedaea61f1857902b9d2aca25d180ce08402afe10eba90bff5e277838",
+      "sourceHash": "6e978a7ea4f088f409207096f68b0fc21cade9bcfe1495b498b8c86c0942397f",
       "units": {
         "text:00000": "MacBook Pro Dynamic Island vs LaunchMe: 새로운 Mac Dynamic Island로 할 수 있는 것 | LaunchMe",
         "attribute:00001": "PROLED XDR 디스플레이를 탑재한 새로운 MacBook Pro에는 Dynamic Island가 있습니다. 어떤 Mac에 있는지, 무엇을 할 수 있고 무엇을 할 수 없는지, 그리고 LaunchMe가 위젯, 클립보드, 메시지 답장을 갖춘 Dynamic Island를 모든 Mac에 제공하는 방법을 알아보세요.",
