@@ -1,13 +1,9 @@
 {
   "de": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -21,14 +17,10 @@
     }
   },
   "es": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -42,14 +34,10 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -63,14 +51,10 @@
     }
   },
   "tr": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -84,14 +68,10 @@
     }
   },
   "fr": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -105,14 +85,10 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -126,14 +102,10 @@
     }
   },
   "ko": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -147,14 +119,10 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -168,14 +136,10 @@
     }
   },
   "ja": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -189,14 +153,10 @@
     }
   },
   "hi": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -210,14 +170,10 @@
     }
   },
   "ru": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -231,14 +187,10 @@
     }
   },
   "it": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -252,14 +204,10 @@
     }
   },
   "vi": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -273,14 +221,10 @@
     }
   },
   "id": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -294,14 +238,10 @@
     }
   },
   "uk": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -315,14 +255,10 @@
     }
   },
   "fil": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
@@ -336,14 +272,10 @@
     }
   },
   "pl": {
-    "completeDraftPages": 98,
+    "completeDraftPages": 99,
     "missingPages": {
-      "blog/macbook-pro-dynamic-island-vs-launchme.html": {
-        "missingUnits": 263,
-        "totalUnits": 2000
-      },
       "privacy/index.html": {
-        "missingUnits": 134,
+        "missingUnits": 132,
         "totalUnits": 151
       },
       "refunds/index.html": {
