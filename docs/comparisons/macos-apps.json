@@ -1,0 +1,268 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-macos-apps.html. Any LaunchMe feature not listed in 'values' is shown as a red No. States: yes, partial (shown with text), no (red, optional text), unknown (grey). Every yes/partial must have a source in 'sources'. Build: python3 scripts/build-comparison-table.py macos-apps",
+  "name": "Apps",
+  "column": "Apps (macOS)",
+  "article": "blog/launchme-vs-macos-apps.html",
+  "sources": {
+    "apple-spotlight": "https://support.apple.com/guide/mac-help/open-apps-in-spotlight-mh35840/mac",
+    "apple-open": "https://support.apple.com/guide/mac-help/open-apps-mchlp1014/mac",
+    "9to5mac": "https://9to5mac.com/2025/09/15/launchpad-macos-tahoe-26-alternative/",
+    "tested": "Checked by the LaunchMe team on macOS 26 Tahoe, Dec 2026"
+  },
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "no",
+      "text": "No, a window in Spotlight"
+    },
+    "A6": {
+      "state": "partial",
+      "text": "Category filters",
+      "source": "apple-spotlight"
+    },
+    "A11": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "A10": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "A15": {
+      "state": "yes",
+      "source": "apple-spotlight"
+    },
+    "A17": {
+      "state": "partial",
+      "text": "Always A–Z, fixed",
+      "source": "9to5mac"
+    },
+    "A18": {
+      "state": "partial",
+      "text": "Fixed categories",
+      "source": "9to5mac"
+    },
+    "A39": {
+      "state": "partial",
+      "text": "Drag to Dock",
+      "source": "apple-spotlight"
+    },
+    "A40": {
+      "state": "partial",
+      "text": "4-finger pinch only",
+      "source": "9to5mac"
+    },
+    "A41": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "A43": {
+      "state": "partial",
+      "text": "⌘Space, then ⌘1",
+      "source": "apple-spotlight"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "apple-spotlight"
+    },
+    "A46": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A53": {
+      "state": "yes",
+      "text": "Simple list",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A58": {
+      "state": "partial",
+      "text": "Follows macOS"
+    },
+    "A59": {
+      "state": "partial",
+      "text": "System look only"
+    },
+    "A64": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "A132": {
+      "state": "yes"
+    },
+    "E1": {
+      "state": "yes"
+    },
+    "A47": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A47b": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A47c": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "A50": {
+      "state": "yes",
+      "text": "In Spotlight",
+      "source": "tested",
+      "where": "Spotlight"
+    },
+    "B19": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B22": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B23": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B24": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B27": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B32": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B33": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B17": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B4": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B5": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B11": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B13": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B10": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    },
+    "B15": {
+      "state": "yes",
+      "text": "In system Dock",
+      "source": "tested",
+      "where": "system Dock"
+    }
+  },
+  "extra": {
+    "group": "Only in Apps",
+    "rows": [
+      {
+        "label": "List view",
+        "desc": "Switch between grid and list",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "apple-spotlight"
+      },
+      {
+        "label": "iPhone apps",
+        "desc": "Show iPhone apps next to Mac apps",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "apple-spotlight"
+      },
+      {
+        "label": "App suggestions",
+        "desc": "Suggested apps based on usage",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "Recently opened category",
+        "source": "9to5mac"
+      },
+      {
+        "label": "Arcade games with a controller",
+        "desc": "Games from Apple Games in an Arcade category",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "apple-spotlight"
+      }
+    ]
+  },
+  "elsewhere": {
+    "Spotlight": "Spotlight",
+    "system Dock": "the system Dock"
+  }
+}

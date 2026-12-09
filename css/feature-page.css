@@ -61,6 +61,11 @@
   .feature-hero__description { font-size: 17px; margin-bottom: 28px; }
   .feature-hero__trial { font-size: 16px; }
   .feature-device { margin-top: 42px; padding: 0 12px; }
+  /* At phone widths the 3px backing bleed and the square screen corners poke
+     past the bezel's rounded top corners. Round the top corners to the frame's
+     aperture radius (~22px of the 923 × 597 screen) so they stay inside it. */
+  .feature-device__stage::before { left: calc(100% * 99 / 1120 - 1px); top: calc(100% * 14 / 676 - 1px); width: calc(100% * 923 / 1120 + 2px); height: calc(100% * 597 / 676 + 2px); }
+  .feature-device__stage::before, .feature-device__screen { border-radius: 2.4% 2.4% 0 0 / 3.7% 3.7% 0 0; }
   .feature-copy { padding-top: 56px; padding-bottom: 64px; }
   .feature-copy h2 { font-size: 18px; }
   .feature-copy p { font-size: 16px; }

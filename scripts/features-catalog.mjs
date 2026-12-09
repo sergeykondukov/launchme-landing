@@ -42,7 +42,7 @@ export const categories = [
       ['presets', 'Dock widgets and presets', 'appearance'],
       ['business', 'Paddle, Polar, Stripe, Dodo Payments and RevenueCat widgets', 'widgets'],
       ['business-stats', 'Revenue, sales, MRR and subscriptions', 'widgets'],
-    ].map(([id, title, topic], index) => ({ id, title, index, plan: 'PRO', href: id === 'business' ? '/features/paddle-widget/' : help('dock', topic) })),
+    ].map(([id, title, topic], index) => ({ id, title, index, plan: 'PRO', href: id.startsWith('business') ? '/features/paddle-widget/' : help('dock', topic) })),
     extraCards: [
       ['paddle-widget', 'Paddle', 'Revenue, orders, MRR, subscriptions and Notch notifications.'],
       ['polar-widget', 'Polar', 'Revenue, earnings, MRR, trials and Notch notifications.'],

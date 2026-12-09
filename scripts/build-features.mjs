@@ -31,7 +31,9 @@ let count = 0;
 
 function renderCard(card, category, original) {
   const id = `${category.id}-${card.id}`;
-  const hasOwnPage = card.href === `/features/${card.id}/`;
+  // Any card that points at a dedicated feature page is clickable, including
+  // overview cards (e.g. Dock business widgets) that lead to one service's page.
+  const hasOwnPage = card.href.startsWith('/features/');
   if (!fs.existsSync(path.join(root, card.href, 'index.html'))) throw new Error(`Missing feature destination: ${card.href}`);
   let markup = original || extraCardMarkup(card);
   if (!markup) throw new Error(`Missing source card: ${id}`);

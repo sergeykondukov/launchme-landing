@@ -65,9 +65,16 @@ html:has(.features-page) { scroll-behavior: smooth; }
 .features-empty .lp-btn { cursor: pointer; border: 0; }
 .features-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 .features-page [hidden] { display: none !important; }
+/* Touch screens: the whole card is the link (the overlay already covers it),
+   so no visible "Learn More" pill and no hover blur that sticks after a tap.
+   A light press scale gives tap feedback instead. */
 @media (hover: none) {
-  .features-card__link { place-items: start end; padding: 12px; }
-  .features-card__button { opacity: 1; transform: none; padding: 10px 18px; font-size: 14px; }
+  .features-card__button { display: none; }
+  .features-card--linked:is(:hover, :focus-within) .features-card__link { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  :is(.features-page, .feature-explore) .features-card--linked:is(:hover, :focus-within) { transform: none; box-shadow: none; }
+  :is(.features-page, .feature-explore) .features-card--linked:is(:hover, :focus-within) > .notch-messages__video { opacity: 1; }
+  :is(.features-page, .feature-explore) .features-card--linked:active { transform: scale(.98); }
+  .features-card__link { -webkit-tap-highlight-color: transparent; }
 }
 @media (max-width: 767px) {
   .features-back-to-top { right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); width: 46px; height: 46px; }
