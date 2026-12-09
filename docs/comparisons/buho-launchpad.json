@@ -1,0 +1,255 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-buho-launchpad.html. BuhoLaunchpad has no free plan: a 7-day trial, then a paid license, so every feature it has is marked Pro. Facts from drbuho.com/buholaunchpad, its FAQ and release notes (v2.2.0, Dec 4, 2026). Build: python3 scripts/build-comparison-table.py buho-launchpad",
+  "name": "BuhoLaunchpad",
+  "column": "BuhoLaunchpad",
+  "article": "blog/launchme-vs-buho-launchpad.html",
+  "sources": {
+    "site": "https://www.drbuho.com/buholaunchpad",
+    "faq": "https://www.drbuho.com/buholaunchpad/faq",
+    "release": "https://www.drbuho.com/buholaunchpad/release-notes"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A2": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A3": {
+      "state": "yes",
+      "source": "release",
+      "text": "Keeps empty spaces",
+      "plan": "Pro"
+    },
+    "A4": {
+      "state": "partial",
+      "source": "site",
+      "text": "Compact pages",
+      "plan": "Pro"
+    },
+    "A9": {
+      "state": "yes",
+      "source": "release",
+      "text": "External app paths",
+      "plan": "Pro"
+    },
+    "A10": {
+      "state": "yes",
+      "source": "release",
+      "plan": "Pro"
+    },
+    "A17": {
+      "state": "yes",
+      "source": "release",
+      "plan": "Pro"
+    },
+    "A19": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A20": {
+      "state": "partial",
+      "source": "site",
+      "text": "Backup and restore",
+      "plan": "Pro"
+    },
+    "A24": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A34": {
+      "state": "partial",
+      "source": "release",
+      "text": "Delete apps",
+      "plan": "Pro"
+    },
+    "A35": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A40": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A43": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "release",
+      "text": "Apps only",
+      "plan": "Pro"
+    },
+    "A58": {
+      "state": "partial",
+      "source": "release",
+      "text": "Label color",
+      "plan": "Pro"
+    },
+    "A59": {
+      "state": "yes",
+      "source": "release",
+      "plan": "Pro"
+    },
+    "A64": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A68": {
+      "state": "yes",
+      "source": "release",
+      "plan": "Pro"
+    },
+    "A68a": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A72": {
+      "state": "yes",
+      "source": "release",
+      "text": "Solid color",
+      "plan": "Pro"
+    },
+    "A73": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A74": {
+      "state": "yes",
+      "source": "release",
+      "plan": "Pro"
+    },
+    "A132": {
+      "state": "partial",
+      "source": "site",
+      "text": "9 languages",
+      "plan": "Pro"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "site"
+    }
+  },
+  "extra": {
+    "group": "Only in BuhoLaunchpad",
+    "rows": [
+      {
+        "label": "Every installed version",
+        "desc": "Shows all versions of an app side by side",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "No",
+        "source": "release"
+      },
+      {
+        "label": "Older macOS",
+        "desc": "Runs on macOS 15 Sequoia and later",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "macOS 26 and 27",
+        "source": "site"
+      }
+    ]
+  }
+}

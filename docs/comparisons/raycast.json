@@ -1,0 +1,219 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-raycast.html. Raycast is a keyboard command bar, not a Launchpad grid. Facts from raycast.com, its pricing page and core feature pages (Dec 2026). Build: python3 scripts/build-comparison-table.py raycast",
+  "name": "Raycast",
+  "column": "Raycast",
+  "article": "blog/launchme-vs-raycast.html",
+  "sources": {
+    "site": "https://www.raycast.com/",
+    "pricing": "https://www.raycast.com/pricing",
+    "files": "https://www.raycast.com/core-features/file-search",
+    "clipboard": "https://www.raycast.com/core-features/clipboard-history",
+    "calculator": "https://www.raycast.com/core-features/calculator",
+    "emoji": "https://www.raycast.com/core-features/emoji-picker",
+    "windows": "https://www.raycast.com/core-features/window-management",
+    "snippets": "https://www.raycast.com/core-features/snippets"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A43": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Free"
+    },
+    "A45": {
+      "state": "partial",
+      "source": "site",
+      "text": "Search bar, no grid",
+      "plan": "Free"
+    },
+    "A46": {
+      "state": "yes",
+      "source": "files",
+      "plan": "Free"
+    },
+    "A47": {
+      "state": "yes",
+      "source": "files",
+      "plan": "Free"
+    },
+    "A47a": {
+      "state": "yes",
+      "source": "files",
+      "plan": "Free"
+    },
+    "A47b": {
+      "state": "yes",
+      "source": "files",
+      "plan": "Free"
+    },
+    "A47c": {
+      "state": "yes",
+      "source": "files",
+      "plan": "Free"
+    },
+    "A47d": {
+      "state": "yes",
+      "source": "files",
+      "plan": "Free"
+    },
+    "A47e": {
+      "state": "yes",
+      "source": "files",
+      "plan": "Free"
+    },
+    "A47f": {
+      "state": "yes",
+      "source": "files",
+      "plan": "Free"
+    },
+    "A50": {
+      "state": "yes",
+      "source": "calculator",
+      "text": "Units, currency, time zones",
+      "plan": "Free"
+    },
+    "A51": {
+      "state": "yes",
+      "source": "emoji",
+      "plan": "Free"
+    },
+    "A53": {
+      "state": "yes",
+      "source": "clipboard",
+      "text": "3 months; unlimited in Pro",
+      "plan": "Free"
+    },
+    "A119": {
+      "state": "partial",
+      "source": "site",
+      "text": "Spotify extension"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "site"
+    }
+  },
+  "extra": {
+    "group": "Only in Raycast",
+    "rows": [
+      {
+        "label": "Extensions store",
+        "desc": "3,000+ extensions for Slack, GitHub, Notion and more",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "No",
+        "source": "pricing"
+      },
+      {
+        "label": "Window management",
+        "desc": "Move and resize windows with hotkeys",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "No",
+        "source": "windows"
+      },
+      {
+        "label": "Snippets and Quicklinks",
+        "desc": "Expand text and open links by keyword",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "No",
+        "source": "snippets"
+      },
+      {
+        "label": "Raycast AI",
+        "desc": "AI chat, AI commands and agents",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "No",
+        "source": "pricing"
+      }
+    ]
+  }
+}

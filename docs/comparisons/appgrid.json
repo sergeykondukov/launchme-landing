@@ -1,0 +1,249 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-appgrid.html. Compared with the Direct version of AppGrid, which has more features than its App Store version (hot corners, pinch, uninstall and AI rearrange are Direct only). Any LaunchMe feature not listed in 'values' is a red No. 'plan' Free/Pro adds a chip; no plan = tier not stated by the developer. Facts from appgridmac.com, its pricing page and the Mac App Store listing (version 1.31). Build: python3 scripts/build-comparison-table.py appgrid",
+  "name": "AppGrid",
+  "column": "AppGrid",
+  "article": "blog/launchme-vs-appgrid.html",
+  "sources": {
+    "site": "https://appgridmac.com/",
+    "pricing": "https://appgridmac.com/pricing/",
+    "appstore": "https://apps.apple.com/us/app/appgrid-launcher/id6748853585"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Free"
+    },
+    "A2": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Free"
+    },
+    "A3": {
+      "state": "partial",
+      "source": "site",
+      "text": "Drag to rearrange",
+      "plan": "Free"
+    },
+    "A9": {
+      "state": "partial",
+      "source": "site",
+      "text": "Add missing apps",
+      "plan": "Free"
+    },
+    "A10": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Shows on the active display"
+    },
+    "A17": {
+      "state": "partial",
+      "source": "pricing",
+      "text": "One page; all pages in Pro",
+      "plan": "Free"
+    },
+    "A19": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Free"
+    },
+    "A20": {
+      "state": "yes",
+      "source": "pricing",
+      "plan": "Pro"
+    },
+    "A22": {
+      "state": "yes",
+      "source": "pricing",
+      "plan": "Pro"
+    },
+    "A24": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Free"
+    },
+    "A33": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Free"
+    },
+    "A34": {
+      "state": "yes",
+      "source": "pricing",
+      "text": "Direct version only",
+      "plan": "Pro"
+    },
+    "A39": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Drag to the macOS Dock"
+    },
+    "A40": {
+      "state": "yes",
+      "source": "pricing",
+      "text": "Direct version only",
+      "plan": "Pro"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "pricing",
+      "text": "Direct version only",
+      "plan": "Pro"
+    },
+    "A43": {
+      "state": "yes",
+      "source": "site"
+    },
+    "A45": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Apps only"
+    },
+    "A59": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A72": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Colors and transparency"
+    },
+    "A73": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Custom background"
+    },
+    "A132": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "8 languages",
+      "plan": "Free"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "appstore"
+    }
+  },
+  "extra": {
+    "group": "Only in AppGrid",
+    "rows": [
+      {
+        "label": "AI rearrange",
+        "desc": "Describe a layout and AI arranges the grid",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Auto group (free)",
+        "source": "pricing"
+      },
+      {
+        "label": "Resizable window mode",
+        "desc": "Run the grid in a window instead of full screen",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "Full screen or compact grid",
+        "source": "appstore"
+      },
+      {
+        "label": "Reorder pages by drag and drop",
+        "desc": "Move whole pages around",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "No",
+        "source": "pricing"
+      },
+      {
+        "label": "Older macOS",
+        "desc": "Runs on macOS 14.6 Sonoma and later",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "macOS 26 and 27",
+        "source": "appstore"
+      }
+    ]
+  }
+}

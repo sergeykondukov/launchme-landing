@@ -1,0 +1,276 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-apphub.html. AppHub is a paid app ($2.99 once, 1 Mac) with a trial and no free plan, so every feature it has is marked Pro. Facts from bringbacklaunchpad.com/apphub.html and its documentation (v5.2.1). Build: python3 scripts/build-comparison-table.py apphub",
+  "name": "AppHub",
+  "column": "AppHub",
+  "article": "blog/launchme-vs-apphub.html",
+  "sources": {
+    "site": "https://bringbacklaunchpad.com/apphub.html",
+    "docs": "https://bringbacklaunchpad.com/docs.html"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A2": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A3": {
+      "state": "partial",
+      "source": "docs",
+      "text": "Drag to reorder",
+      "plan": "Pro"
+    },
+    "A4": {
+      "state": "partial",
+      "source": "docs",
+      "text": "Compact mode",
+      "plan": "Pro"
+    },
+    "A17": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A18": {
+      "state": "partial",
+      "source": "docs",
+      "text": "AI, with your own API key",
+      "plan": "Pro"
+    },
+    "A19": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A20": {
+      "state": "yes",
+      "source": "docs",
+      "text": "Export, import and auto backups",
+      "plan": "Pro"
+    },
+    "A22": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A23": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A24": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A33": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A34": {
+      "state": "partial",
+      "source": "docs",
+      "text": "Moves the app to the Trash",
+      "plan": "Pro"
+    },
+    "A35": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A39": {
+      "state": "partial",
+      "source": "docs",
+      "text": "Drag to the macOS Dock",
+      "plan": "Pro"
+    },
+    "A40": {
+      "state": "partial",
+      "source": "docs",
+      "text": "Needs a separate helper",
+      "plan": "Pro"
+    },
+    "A41": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A43": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "docs",
+      "text": "Apps only",
+      "plan": "Pro"
+    },
+    "A58": {
+      "state": "partial",
+      "source": "docs",
+      "text": "Label color follows the system",
+      "plan": "Pro"
+    },
+    "A59": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A68": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A68a": {
+      "state": "partial",
+      "source": "docs",
+      "text": "Rows 4 to 7",
+      "plan": "Pro"
+    },
+    "A73": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A74": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro"
+    },
+    "A132": {
+      "state": "partial",
+      "source": "docs",
+      "text": "7 languages",
+      "plan": "Pro"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "docs"
+    }
+  },
+  "extra": {
+    "group": "Only in AppHub",
+    "rows": [
+      {
+        "label": "Undo and redo",
+        "desc": "Undo the last 10 changes to the grid",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Save layouts (free)",
+        "source": "docs"
+      },
+      {
+        "label": "New app badge",
+        "desc": "A dot on recently installed or updated apps",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "No",
+        "source": "docs"
+      },
+      {
+        "label": "App Store install progress",
+        "desc": "Download progress on app icons",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "No",
+        "source": "docs"
+      }
+    ]
+  }
+}

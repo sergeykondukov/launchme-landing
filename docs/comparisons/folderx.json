@@ -1,0 +1,151 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-folderx.html. FolderX is a menu bar folder app that added a basic Launchpad view in 3.1.0. The developer doesn't say which features are free and which need Pro, so no plan chips. Facts from the Mac App Store listing (version 3.1.0) and swiftwave.cc. Build: python3 scripts/build-comparison-table.py folderx",
+  "name": "FolderX",
+  "column": "FolderX",
+  "article": "blog/launchme-vs-folderx.html",
+  "sources": {
+    "appstore": "https://apps.apple.com/us/app/folderx-menubar-launchpad/id6466177414",
+    "site": "https://www.swiftwave.cc"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "appstore",
+      "text": "Added in version 3.1.0"
+    },
+    "A26": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Files in menu bar folders"
+    },
+    "A46": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Inside chosen folders"
+    },
+    "A47": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Open, copy, drag, delete"
+    },
+    "A47b": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "appstore"
+    }
+  },
+  "extra": {
+    "group": "Only in FolderX",
+    "rows": [
+      {
+        "label": "Menu bar folders",
+        "desc": "Open any folder as a dropdown from the menu bar",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "Finder folders in LaunchMe Dock",
+        "source": "appstore"
+      },
+      {
+        "label": "LAN file sharing",
+        "desc": "Share files over the local network",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "appstore"
+      },
+      {
+        "label": "Finder right-click extras",
+        "desc": "New file types and hidden files from the Finder menu",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "appstore"
+      }
+    ]
+  }
+}
