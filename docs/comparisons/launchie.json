@@ -1,0 +1,256 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-launchie.html. Any LaunchMe feature not listed in 'values' is shown as a red No. States: yes, partial (shown with text), no (red, optional text), unknown (grey). 'plan': Free or Pro adds a plan chip next to a yes/partial icon. Every yes/partial must have a source in 'sources'. Facts from the Mac App Store page (version 1.6.4, Nov 4, 2026) and launchie.app. Build: python3 scripts/build-comparison-table.py launchie",
+  "name": "Launchie",
+  "column": "Launchie",
+  "article": "blog/launchme-vs-launchie.html",
+  "sources": {
+    "appstore": "https://apps.apple.com/us/app/launchie/id6752657468",
+    "site": "https://launchie.app/"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A2": {
+      "state": "partial",
+      "text": "Spaces as pages, two-finger swipe",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A3": {
+      "state": "partial",
+      "text": "Drag to reorder",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A6": {
+      "state": "partial",
+      "text": "Quick Access: recent, most used, newest",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A10": {
+      "state": "yes",
+      "text": "Per-display profiles in Pro",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A16": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A17": {
+      "state": "yes",
+      "text": "Sort order",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A19": {
+      "state": "yes",
+      "text": "Also from LaunchOS and LaunchNext",
+      "source": "site",
+      "plan": "Free"
+    },
+    "A20": {
+      "state": "partial",
+      "text": "Backup and restore",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A24": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A35": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Pro"
+    },
+    "A39": {
+      "state": "partial",
+      "text": "Drag to the macOS Dock",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Pro"
+    },
+    "A43": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A45": {
+      "state": "yes",
+      "text": "Apps and folders",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A58": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A59": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "A66": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Pro"
+    },
+    "A68": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Pro"
+    },
+    "A68a": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Columns only",
+      "plan": "Pro"
+    },
+    "A73": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Pro"
+    },
+    "A74": {
+      "state": "yes",
+      "source": "appstore",
+      "plan": "Pro"
+    },
+    "A132": {
+      "state": "partial",
+      "text": "10 languages",
+      "source": "appstore",
+      "plan": "Free"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "appstore"
+    }
+  },
+  "extra": {
+    "group": "Only in Launchie",
+    "rows": [
+      {
+        "label": "Window modes",
+        "desc": "Windowed, maximized or fullscreen launcher",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Full screen or compact grid",
+        "source": "appstore"
+      },
+      {
+        "label": "Launch All in a folder",
+        "desc": "Open every app in a folder at once",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Workflows (Pro)",
+        "source": "appstore"
+      },
+      {
+        "label": "Space badges on icons",
+        "desc": "See which Spaces an app belongs to",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "No",
+        "source": "appstore"
+      }
+    ]
+  }
+}
