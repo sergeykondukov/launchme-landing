@@ -103,14 +103,21 @@ def plan_cell(label, title=None):
 
 
 def competitor_cell(value):
+    """Competitor column: icon, an optional Free / Pro chip ("plan"), and a short note."""
     state = value.get("state", "no")
     text = value.get("text")
-    if state in ("partial", "unknown") and not text:
+    plan = value.get("plan")
+    if plan and plan not in ("Free", "Pro"):
+        raise SystemExit(f"plan must be Free or Pro, got {plan!r}")
+    head = icon(state) + (chip(plan) if plan and state in ("yes", "partial") else "")
+    if state in ("partial", "unknown") and not text and not value.get("paid"):
         text = ICON_TEXT[state]
     if not text:
-        return f'<td><span class="cmp-cell">{icon(state)}</span></td>'
+        return f'<td><span class="cmp-cell">{head}</span></td>'
+    if head != icon(state):
+        head = f'<span class="cmp-cell__head">{head}</span>'
     # Note goes under the icon so the icon stays centered like in other rows.
-    return (f'<td><span class="cmp-cell cmp-cell--stacked">{icon(state)}'
+    return (f'<td><span class="cmp-cell cmp-cell--stacked">{head}'
             f'<span class="cmp-note">{html.escape(text)}</span></span></td>')
 
 
@@ -176,6 +183,9 @@ def build(slug):
             label = info.get("label", name)
             plan_label, plan_title = launchme_plan(fid, plan)
             value = values.get(fid, {"state": "no"})
+            # Paid for them but free in LaunchMe: orange, not green.
+            if value.get("state") == "yes" and value.get("plan") == "Pro" and plan_label == "Free":
+                value = {**value, "state": "partial", "paid": True}
             total += 1
             free += plan_label == "Free"
             if value.get("state") in ("yes", "partial"):
