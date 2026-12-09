@@ -1,0 +1,1240 @@
+{
+  "_about": "English labels and one-line descriptions for the comparison tables. Keys are feature ids from docs/launchme-features.md. 'label' overrides the name from the .md, 'desc' is shown under it. Free/Pro always comes from the .md.",
+  "groups": {
+    "A1": "Launcher basics",
+    "A2": "Layout and sorting",
+    "A3": "Folders",
+    "A4": "App actions",
+    "A5": "Ways to open the launcher",
+    "A6": "Search, clipboard and tools",
+    "A7": "Launcher appearance",
+    "A8": "Launcher wallpapers",
+    "A9": "Launcher widgets",
+    "A10": "Music players",
+    "A11": "Spaces and Workflows",
+    "A12": "General",
+    "B1": "Dock basics",
+    "B2": "Dock position and size",
+    "B3": "System Dock and windows",
+    "B4": "Dock on multiple displays",
+    "B5": "Dock appearance",
+    "B6": "Dock Spaces and presets",
+    "B7": "Dock widgets",
+    "C1": "Notch and Dynamic Island",
+    "C2": "Notch appearance and size",
+    "C3": "Notch behavior",
+    "C4": "Compact (idle) notch",
+    "C5": "Notch widgets and shortcuts",
+    "C6": "Timer and Pomodoro",
+    "C7": "Notch Search",
+    "C8": "Notch Clipboard",
+    "C9": "Pocket: file shelf and file tools",
+    "C10": "Messages in the notch",
+    "C11": "Notch notifications and HUD",
+    "D1": "Business: payment providers",
+    "D2": "Business: metrics",
+    "D3": "Business: widgets, dashboard and alerts",
+    "E": "Platform"
+  },
+  "features": {
+    "A1": {
+      "label": "Full-screen app grid",
+      "desc": "Launchpad-style grid that fills the screen"
+    },
+    "A2": {
+      "desc": "Swipe or scroll between pages of apps"
+    },
+    "A3": {
+      "label": "Free layout",
+      "desc": "Place apps, folders and widgets in any cell"
+    },
+    "A4": {
+      "desc": "11-column grid with vertical scrolling"
+    },
+    "A5": {
+      "desc": "Classic Launchpad look"
+    },
+    "A6": {
+      "desc": "Apps grouped into Recently opened, Utilities, Developer Tools, Games, Hidden and more"
+    },
+    "A7": {
+      "desc": "Open straight to the categories page"
+    },
+    "A8": {
+      "desc": "Side panel with categories and All Apps"
+    },
+    "A9": {
+      "desc": "Add folders where LaunchMe looks for apps"
+    },
+    "A10": {
+      "label": "Opens on the active display",
+      "desc": "Appears on the screen where the pointer is"
+    },
+    "A11": {
+      "desc": "Open the launcher on top of a full-screen app"
+    },
+    "A12": {
+      "desc": "Compatibility mode for Stage Manager"
+    },
+    "A13": {
+      "desc": "Keep the launcher open, for example on a second monitor"
+    },
+    "A14": {
+      "label": "Close button",
+      "desc": "Hide button in the top-left corner"
+    },
+    "A15": {
+      "desc": "Show or hide the launcher's icon in the Dock"
+    },
+    "A16": {
+      "desc": "Quick menu: add widget, new folder, background, titles, blur, Liquid Glass"
+    },
+    "A17": {
+      "desc": "Sort the whole grid by name in one click"
+    },
+    "A18": {
+      "desc": "Put apps into folders by category automatically"
+    },
+    "A19": {
+      "desc": "Import your old Launchpad pages and folders"
+    },
+    "A20": {
+      "desc": "Save, apply and delete layouts"
+    },
+    "A21": {
+      "desc": "Start the layout over"
+    },
+    "A22": {
+      "desc": "Select several apps with Shift"
+    },
+    "A23": {
+      "desc": "Move an app to a folder from the right-click menu"
+    },
+    "A24": {
+      "label": "Create folders",
+      "desc": "Drop one app on another to make a folder"
+    },
+    "A25": {
+      "desc": "Build a folder from selected apps with search and categories"
+    },
+    "A26": {
+      "desc": "Put Finder files and folders inside launcher folders"
+    },
+    "A27": {
+      "desc": "Folder grid from 3×5 to 5×8"
+    },
+    "A28": {
+      "desc": "Sort apps by name inside a folder"
+    },
+    "A29": {
+      "desc": "Folder color (any HEX), emoji or cover image"
+    },
+    "A30": {
+      "desc": "Replace icons of system folders"
+    },
+    "A31": {
+      "desc": "Standard or Clear background for open folders"
+    },
+    "A32": {
+      "desc": "Workflow buttons inside folders"
+    },
+    "A33": {
+      "desc": "Give an app your own name, find it by that name, reset any time"
+    },
+    "A34": {
+      "label": "Delete apps with leftovers",
+      "desc": "Moves the app, caches and preferences to the Trash and shows the space freed"
+    },
+    "A35": {
+      "desc": "Hide an app from the grid and search, unhide any time"
+    },
+    "A36": {
+      "desc": "Set your own icon for any app"
+    },
+    "A37": {
+      "desc": "Clear glass style for a single app"
+    },
+    "A38": {
+      "desc": "Go back to the original icon"
+    },
+    "A39": {
+      "label": "Add to Dock",
+      "desc": "Pin an app to the LaunchMe Dock from its menu"
+    },
+    "A40": {
+      "desc": "Pinch with 3, 4 or 5 fingers to open"
+    },
+    "A41": {
+      "desc": "Spread fingers to close"
+    },
+    "A42": {
+      "desc": "Open from any of the 4 screen corners"
+    },
+    "A43": {
+      "label": "Custom hot key",
+      "desc": "Your own shortcut, ⌘4 by default"
+    },
+    "A44": {
+      "label": "Notch Search shortcut",
+      "desc": "Your own shortcut for Notch Search"
+    },
+    "A45": {
+      "desc": "Find apps by name, including renamed ones"
+    },
+    "A46": {
+      "label": "File search",
+      "desc": "Find files and folders from the launcher"
+    },
+    "A47": {
+      "label": "File actions menu",
+      "desc": "Right-click a found file for actions"
+    },
+    "A47a": {
+      "label": "File action: Show in Finder",
+      "desc": "Reveal the file in Finder"
+    },
+    "A47b": {
+      "label": "File action: Quick Look",
+      "desc": "Preview without opening"
+    },
+    "A47c": {
+      "label": "File action: Copy File",
+      "desc": "Copy the file to paste in Finder or a chat"
+    },
+    "A47d": {
+      "label": "File action: Copy Name",
+      "desc": "Copy the file name"
+    },
+    "A47e": {
+      "label": "File action: Copy Path",
+      "desc": "Copy the full path"
+    },
+    "A47f": {
+      "label": "File action: Move to Trash",
+      "desc": "Delete a file right from search"
+    },
+    "A47g": {
+      "label": "Choose search folders",
+      "desc": "Pick folders and disks to search"
+    },
+    "A48": {
+      "desc": "Search field in the center or on the right"
+    },
+    "A49": {
+      "desc": "Recent searches with a clear button"
+    },
+    "A50": {
+      "desc": "Calculator in the search field, percentages included"
+    },
+    "A51": {
+      "desc": "Search emoji and symbols"
+    },
+    "A52": {
+      "desc": "Pinned and recent emoji"
+    },
+    "A53": {
+      "desc": "Clipboard history in the search field"
+    },
+    "A54": {
+      "desc": "Images, Colors, Text, Links, Files, Code, Screenshots, Favorites"
+    },
+    "A55": {
+      "desc": "Keep important clips in Favorites"
+    },
+    "A56": {
+      "desc": "Screenshots go to clipboard history"
+    },
+    "A57": {
+      "desc": "Code category with preview"
+    },
+    "A58": {
+      "label": "Light / Dark theme",
+      "desc": "Light, Dark or System, separate from macOS"
+    },
+    "A59": {
+      "desc": "Liquid Glass look, on or off"
+    },
+    "A60": {
+      "desc": "Tinted or Clear glass"
+    },
+    "A61": {
+      "desc": "Your own glass color"
+    },
+    "A62": {
+      "desc": "How strong the tint is"
+    },
+    "A63": {
+      "desc": "Glass on category cards"
+    },
+    "A64": {
+      "label": "Icon style",
+      "desc": "Dark, Light, Tinted or automatic"
+    },
+    "A65": {
+      "desc": "Matching glass style for all icons"
+    },
+    "A66": {
+      "label": "Hide app names",
+      "desc": "Icons without titles"
+    },
+    "A67": {
+      "label": "App name color",
+      "desc": "Auto, Dark or Light"
+    },
+    "A68": {
+      "label": "Icon size",
+      "desc": "Make icons bigger or smaller"
+    },
+    "A69": {
+      "desc": "Background behind each icon"
+    },
+    "A70": {
+      "desc": "Simpler animations"
+    },
+    "A71": {
+      "desc": "Falling snow effect"
+    },
+    "A72": {
+      "label": "Solid color background",
+      "desc": "Fill the launcher with one color"
+    },
+    "A73": {
+      "desc": "Your own PNG or JPG behind the apps"
+    },
+    "A74": {
+      "desc": "Blur the background"
+    },
+    "A75": {
+      "desc": "HEIC wallpaper that follows Dark and Light mode"
+    },
+    "A76": {
+      "label": "Live video wallpaper",
+      "desc": "MP4, MOV, AVI or MKV video as background"
+    },
+    "A77": {
+      "desc": "Sky from sunrise to night, automatic or set by hand"
+    },
+    "A78": {
+      "desc": "Live weather of a chosen city as background"
+    },
+    "A79": {
+      "desc": "Clear, Cloudy, Rain, Thunderstorm, Snow, any time of day"
+    },
+    "A80": {
+      "desc": "The playing song's artwork becomes the background"
+    },
+    "A81": {
+      "desc": "Use the Dock's glowing wallpaper in the launcher"
+    },
+    "A82": {
+      "desc": "2×2, 3×2, 2×3 and 3×3 widgets"
+    },
+    "A83": {
+      "desc": "Glass, color, gradient, Fluid, image or grain behind widgets"
+    },
+    "A84": {
+      "desc": "Spotify and Apple Music"
+    },
+    "A85": {
+      "desc": "Full Cover, Half Cover, Minimal, Vinyl and Art Color styles"
+    },
+    "A86": {
+      "desc": "Animated Apple Music and Spotify covers"
+    },
+    "A87": {
+      "desc": "Your own photo on the vinyl record"
+    },
+    "A88": {
+      "desc": "Accent color for the music widget"
+    },
+    "A89": {
+      "desc": "Any city, °C or °F"
+    },
+    "A90": {
+      "desc": "9 styles: Minimal, Compact, Detailed, Forecast, Panel, Almanac, Horizon, Bold, Story"
+    },
+    "A91": {
+      "desc": "Accent color, filled icons, Horizon backgrounds"
+    },
+    "A92": {
+      "desc": "Dial color and seconds"
+    },
+    "A93": {
+      "desc": "Flip, Classic, Dots, Modern, Lens, Mist, Ring, Disc, Orbit, Matrix and more"
+    },
+    "A94": {
+      "desc": "Font and text color"
+    },
+    "A95": {
+      "desc": "Date, Month, Classic, Modern, Minimal, Duo, Dots"
+    },
+    "A96": {
+      "desc": "Move between days and open events in Calendar"
+    },
+    "A97": {
+      "desc": "Focus timer on the launcher"
+    },
+    "A98": {
+      "desc": "Any picture with size and zoom"
+    },
+    "A99": {
+      "desc": "Your own GIF"
+    },
+    "A100": {
+      "desc": "Photo inside a shape mask"
+    },
+    "A101": {
+      "desc": "Cat, Dog, Tree and Christmas animations"
+    },
+    "A102": {
+      "desc": "25 holiday animations"
+    },
+    "A103": {
+      "desc": "Fire, Round, Square, Halo, Lava and Aurora lamps"
+    },
+    "A104": {
+      "desc": "Sunset, Rose, Violet, Ocean, Emerald, Ember"
+    },
+    "A105": {
+      "desc": "Your own text, font, alignment and color"
+    },
+    "A106": {
+      "desc": "Blank widget with a background"
+    },
+    "A107": {
+      "desc": "Music player that fills the screen"
+    },
+    "A108": {
+      "desc": "Album cover, Auto, Vinyl or Particles"
+    },
+    "A109": {
+      "desc": "Standard, Colored and Waves vinyl"
+    },
+    "A110": {
+      "desc": "Particles that move to the music"
+    },
+    "A111": {
+      "desc": "Glow that pulses with the beat, colors from the artwork"
+    },
+    "A112": {
+      "desc": "Off, Animated, Full, Music reactive"
+    },
+    "A113": {
+      "desc": "Vertical layout for the player"
+    },
+    "A114": {
+      "desc": "Lyrics in time with the song, tap a line to jump"
+    },
+    "A115": {
+      "desc": "Mini player that floats on the desktop"
+    },
+    "A116": {
+      "desc": "Compact, Squared, Vertical and all widget styles"
+    },
+    "A117": {
+      "desc": "Glass, Clear, Tinted and other backgrounds"
+    },
+    "A118": {
+      "desc": "Keep the player above all windows"
+    },
+    "A119": {
+      "desc": "Works with any Now Playing source"
+    },
+    "A120": {
+      "desc": "Separate setups: layout, widgets, wallpaper, icons, folders, Notch"
+    },
+    "A121": {
+      "desc": "Emoji icon and color for each Space"
+    },
+    "A122": {
+      "desc": "Shortcut to switch to a Space"
+    },
+    "A123": {
+      "desc": "Switch Spaces by time of day and weekday"
+    },
+    "A124": {
+      "desc": "Start from current settings or from scratch"
+    },
+    "A125": {
+      "desc": "Export a Space as a theme and share it"
+    },
+    "A126": {
+      "desc": "Import a theme from a file"
+    },
+    "A127": {
+      "desc": "Install ready-made themes in one click"
+    },
+    "A128": {
+      "desc": "Open a set of apps with one click"
+    },
+    "A129": {
+      "desc": "Open Finder folders together with apps"
+    },
+    "A130": {
+      "desc": "Delay between app launches"
+    },
+    "A131": {
+      "desc": "Emoji or image icon with a background color"
+    },
+    "A132": {
+      "desc": "Choose the app language"
+    },
+    "A133": {
+      "desc": "Clear the app cache"
+    },
+    "A134": {
+      "desc": "Create a diagnostics report"
+    },
+    "A135": {
+      "desc": "Help from Settings"
+    },
+    "A136": {
+      "desc": "New features screen after updates"
+    },
+    "B1": {
+      "label": "Dock replacement",
+      "desc": "A new Dock instead of the macOS Dock"
+    },
+    "B2": {
+      "desc": "Show or hide the Dock with a shortcut"
+    },
+    "B3": {
+      "desc": "Bring your apps over from the macOS Dock"
+    },
+    "B4": {
+      "desc": "Pin any app"
+    },
+    "B5": {
+      "desc": "Finder folder as a stack"
+    },
+    "B6": {
+      "desc": "Add a folder from the launcher"
+    },
+    "B7": {
+      "desc": "Group apps into folders in the Dock"
+    },
+    "B8": {
+      "desc": "Drop a file on a folder to open it with the right app"
+    },
+    "B9": {
+      "desc": "Dividers between groups"
+    },
+    "B10": {
+      "desc": "Show or hide Finder, Show All Windows, Hide"
+    },
+    "B11": {
+      "desc": "Downloads folder"
+    },
+    "B12": {
+      "desc": "Preview and drag files from Dock folders"
+    },
+    "B13": {
+      "desc": "Drop files, Put Back, delete, empty"
+    },
+    "B14": {
+      "desc": "Folder with running apps"
+    },
+    "B15": {
+      "desc": "Running apps right in the Dock"
+    },
+    "B16": {
+      "desc": "Quit all apps at once"
+    },
+    "B17": {
+      "desc": "Minimized windows in the Dock"
+    },
+    "B17a": {
+      "desc": "See an app's open windows when you hover its icon"
+    },
+    "B18": {
+      "desc": "Continue from iPhone (experimental)"
+    },
+    "B19": {
+      "desc": "New Window and New Private Window"
+    },
+    "B20": {
+      "desc": "Select several items with Shift"
+    },
+    "B21": {
+      "desc": "Names for apps and, separately, files and folders"
+    },
+    "B22": {
+      "desc": "Dock scale"
+    },
+    "B23": {
+      "desc": "Maximum Dock length"
+    },
+    "B24": {
+      "desc": "Height adjusts to content"
+    },
+    "B25": {
+      "desc": "Gap from the bottom of the screen"
+    },
+    "B26": {
+      "desc": "Scroll items that don't fit"
+    },
+    "B27": {
+      "desc": "Auto-hide and reveal from the screen edge"
+    },
+    "B28": {
+      "desc": "Place the Dock anywhere, per display"
+    },
+    "B29": {
+      "desc": "Floating Dock appears with the system Dock"
+    },
+    "B30": {
+      "desc": "Put the Dock back in place"
+    },
+    "B31": {
+      "desc": "Rounded bottom screen corners, hidden in screenshots"
+    },
+    "B32": {
+      "desc": "Hide the macOS Dock automatically"
+    },
+    "B33": {
+      "desc": "Keep the macOS Dock hidden"
+    },
+    "B34": {
+      "desc": "Hide the Dock when a window is maximized"
+    },
+    "B35": {
+      "desc": "Keep maximized windows above the Dock"
+    },
+    "B36": {
+      "desc": "Main display, a chosen one or all"
+    },
+    "B37": {
+      "desc": "macOS Dock on the main display, LaunchMe Dock on others"
+    },
+    "B38": {
+      "desc": "Different Dock Space on each display"
+    },
+    "B39": {
+      "desc": "Clear, Tinted or System glass"
+    },
+    "B40": {
+      "desc": "Auto, Dark or Light"
+    },
+    "B41": {
+      "desc": "Follow macOS or LaunchMe settings"
+    },
+    "B42": {
+      "desc": "Liquid Glass, color or image"
+    },
+    "B43": {
+      "desc": "Any Dock color"
+    },
+    "B44": {
+      "desc": "Your own Dock image"
+    },
+    "B45": {
+      "desc": "Separate background for widgets"
+    },
+    "B46": {
+      "desc": "Any widget color"
+    },
+    "B47": {
+      "desc": "Your own widget image"
+    },
+    "B48": {
+      "desc": "20 ready color palettes"
+    },
+    "B49": {
+      "desc": "Palette from your own photo"
+    },
+    "B50": {
+      "desc": "Colors matched to your desktop wallpaper"
+    },
+    "B51": {
+      "desc": "Balanced, Dark and Soft with live preview"
+    },
+    "B52": {
+      "desc": "Matching glass style for Dock icons"
+    },
+    "B53": {
+      "desc": "Your own icon for any app in the Dock"
+    },
+    "B54": {
+      "desc": "Same custom icons in the Dock and launcher"
+    },
+    "B55": {
+      "desc": "Collapse the music widget when nothing plays"
+    },
+    "B56": {
+      "desc": "Several Docks to switch between"
+    },
+    "B57": {
+      "label": "Create Dock Space",
+      "desc": "Start a new Dock setup"
+    },
+    "B58": {
+      "desc": "Drag to reorder"
+    },
+    "B59": {
+      "desc": "Switch with the keyboard on hover"
+    },
+    "B60": {
+      "desc": "Switch with a trackpad swipe"
+    },
+    "B61": {
+      "desc": "Pull the Dock edge to switch"
+    },
+    "B62": {
+      "desc": "Space switcher on hover"
+    },
+    "B63": {
+      "desc": "Pin a Space to a display"
+    },
+    "B64": {
+      "desc": "30 ready Dock designs"
+    },
+    "B65": {
+      "desc": "Create and run Workflows from the Dock"
+    },
+    "B66": {
+      "desc": "Browse widgets with search and preview"
+    },
+    "B67": {
+      "desc": "Editor for every widget"
+    },
+    "B68": {
+      "desc": "Spotify, Apple Music and any Now Playing app"
+    },
+    "B69": {
+      "desc": "Compact, Full, Cover, Wide Cover, Vinyl and more"
+    },
+    "B70": {
+      "label": "Open floating player",
+      "desc": "From the Dock music widget"
+    },
+    "B71": {
+      "desc": "24-hour time, date, time zone"
+    },
+    "B72": {
+      "desc": "Flip, Classic, Dots, Modern, Analog, Lens, Mist, Ring, Disc and more"
+    },
+    "B73": {
+      "desc": "Several clocks in different time zones"
+    },
+    "B74": {
+      "desc": "Several cities"
+    },
+    "B75": {
+      "desc": "Temperature, Sky, Humidity, Wind, Forecast, Horizon and more"
+    },
+    "B76": {
+      "desc": "Details on hover"
+    },
+    "B77": {
+      "desc": "Calendar filters shared with the Notch"
+    },
+    "B78": {
+      "desc": "Month Grid, Events, Agenda, Today, Split, Dots"
+    },
+    "B79": {
+      "desc": "CPU, RAM, network, temperature, disk"
+    },
+    "B80": {
+      "desc": "Charts for CPU, RAM, network and temperature"
+    },
+    "B81": {
+      "desc": "Three heaviest apps on hover"
+    },
+    "B82": {
+      "desc": "Focus timer synced with the Notch"
+    },
+    "B83": {
+      "desc": "Focus and break length, sessions, auto start"
+    },
+    "B84": {
+      "desc": "Break reminders in 3 sizes"
+    },
+    "B85": {
+      "desc": "Work hours, lunch, weekdays"
+    },
+    "B86": {
+      "desc": "Waits during calls, recordings, video and full-screen apps"
+    },
+    "B87": {
+      "desc": "Break Rhythm Score, screen time, breaks taken"
+    },
+    "B88": {
+      "desc": "Breaks follow your Pomodoro"
+    },
+    "B89": {
+      "desc": "16 sounds: noise, ocean, rain, stream, fire, train and more"
+    },
+    "B90": {
+      "desc": "Glowing desktop wallpapers, hourly or by hand"
+    },
+    "B91": {
+      "desc": "Light, Abstract (17 styles) and Rings"
+    },
+    "B92": {
+      "desc": "Ring wallpapers from your own picture"
+    },
+    "B93": {
+      "desc": "Square, Wide or Panorama GIF"
+    },
+    "B94": {
+      "desc": "6 cats in 3 versions"
+    },
+    "B95": {
+      "desc": "25 holiday animations"
+    },
+    "B96": {
+      "desc": "Touch Bar-style controls in the Dock"
+    },
+    "B97": {
+      "desc": "Commands for the active app: Finder, Safari, Figma and more"
+    },
+    "B98": {
+      "desc": "Brightness, volume, keyboard light, Dark Mode, Focus"
+    },
+    "B99": {
+      "desc": "Playback controls"
+    },
+    "B100": {
+      "desc": "Insert emoji into the active field"
+    },
+    "B101": {
+      "desc": "Color controls, Figma tint"
+    },
+    "B102": {
+      "desc": "Revenue from Paddle, Stripe, Polar, Dodo Payments and RevenueCat in the Dock"
+    },
+    "C1": {
+      "desc": "The MacBook notch becomes a live panel"
+    },
+    "C2": {
+      "desc": "Dynamic Island on Macs and displays without a notch"
+    },
+    "C3": {
+      "desc": "Automatic or a chosen display"
+    },
+    "C4": {
+      "desc": "On the built-in and external display at once"
+    },
+    "C5": {
+      "desc": "Distance from the top edge per display"
+    },
+    "C6": {
+      "desc": "Ready for touch-screen MacBook Pro M5"
+    },
+    "C7": {
+      "desc": "Classic black notch"
+    },
+    "C8": {
+      "desc": "Clear or Black glass"
+    },
+    "C9": {
+      "desc": "Your own picture"
+    },
+    "C10": {
+      "desc": "See-through island"
+    },
+    "C11": {
+      "desc": "Height of the closed notch"
+    },
+    "C12": {
+      "desc": "Width of the closed notch"
+    },
+    "C13": {
+      "desc": "Go back to the default size"
+    },
+    "C14": {
+      "desc": "Open on hover or click"
+    },
+    "C15": {
+      "desc": "Haptic feedback on the trackpad"
+    },
+    "C16": {
+      "desc": "Mini notch with artwork and indicator"
+    },
+    "C17": {
+      "desc": "Hide during full-screen games"
+    },
+    "C18": {
+      "desc": "Keep the notch out of screenshots and recordings"
+    },
+    "C19": {
+      "desc": "Artwork and equalizer while music plays"
+    },
+    "C20": {
+      "desc": "Weather in a chosen city"
+    },
+    "C21": {
+      "desc": "Time with AM/PM and weekday"
+    },
+    "C22": {
+      "desc": "Two indicators at once"
+    },
+    "C23": {
+      "desc": "For example music and a timer together"
+    },
+    "C24": {
+      "desc": "Launcher widgets inside the notch"
+    },
+    "C25": {
+      "desc": "Compact or Large"
+    },
+    "C26": {
+      "desc": "Pin apps to the notch"
+    },
+    "C27": {
+      "desc": "Pin folders to the notch"
+    },
+    "C28": {
+      "desc": "Run Workflows from the notch"
+    },
+    "C29": {
+      "desc": "Reorder notch blocks"
+    },
+    "C30": {
+      "desc": "Different notch for each Space or one for all"
+    },
+    "C31": {
+      "desc": "Player with colors from the artwork"
+    },
+    "C32": {
+      "desc": "Drag the player out to the desktop"
+    },
+    "C33": {
+      "desc": "Synced lyrics in the notch"
+    },
+    "C34": {
+      "desc": "Presets, progress ring, pause, cancel"
+    },
+    "C35": {
+      "desc": "Pick and preview the sound"
+    },
+    "C36": {
+      "desc": "Focus stages, skip, restart, reset"
+    },
+    "C37": {
+      "desc": "One session in the Dock and notch"
+    },
+    "C38": {
+      "desc": "Search over any window, ⌘F by default"
+    },
+    "C39": {
+      "label": "Notch Search: apps",
+      "desc": "Find and open apps"
+    },
+    "C40": {
+      "label": "Notch Search: files",
+      "desc": "Find files, with paging"
+    },
+    "C41": {
+      "label": "Notch Search: Apple Notes",
+      "desc": "Search note titles and text with snippets, locked notes excluded"
+    },
+    "C42": {
+      "label": "Notch Search: calculator",
+      "desc": "Calculate and copy the result"
+    },
+    "C43": {
+      "label": "Notch Search: recent apps",
+      "desc": "Recent apps before you type"
+    },
+    "C44": {
+      "label": "Notch Search: keyboard navigation",
+      "desc": "Use the arrow keys and Return"
+    },
+    "C45": {
+      "label": "Notch Search: actions menu",
+      "desc": "Right-click a result for actions"
+    },
+    "C45a": {
+      "label": "Notch Search action: Open",
+      "desc": "Open an app, file or note"
+    },
+    "C45b": {
+      "label": "Notch Search action: Open in Notes",
+      "desc": "Open the note in Apple Notes"
+    },
+    "C45c": {
+      "label": "Notch Search action: Copy",
+      "desc": "Copy the result"
+    },
+    "C45d": {
+      "label": "Notch Search action: Copy path",
+      "desc": "Copy the file path"
+    },
+    "C45e": {
+      "label": "Notch Search action: Show in Finder",
+      "desc": "Reveal the file in Finder"
+    },
+    "C45f": {
+      "label": "Notch Search: grouped results",
+      "desc": "Calculator, Applications, Notes, Files"
+    },
+    "C46": {
+      "label": "Notch Search: exclusions",
+      "desc": "Never show an item in search again"
+    },
+    "C47": {
+      "desc": "Clipboard history with preview cards"
+    },
+    "C48": {
+      "label": "Notch Clipboard categories",
+      "desc": "Images, Colors, Links, Text, Files, Code, Screenshots, Favorites"
+    },
+    "C49": {
+      "desc": "Drag to reorder categories"
+    },
+    "C50": {
+      "desc": "Preview code snippets"
+    },
+    "C51": {
+      "desc": "Separate limits, colors included"
+    },
+    "C52": {
+      "desc": "Temporary shelf for files"
+    },
+    "C53": {
+      "desc": "Select with Shift and ⌘, drag together"
+    },
+    "C54": {
+      "desc": "Make a transparent PNG"
+    },
+    "C55": {
+      "desc": "Batch convert, for example HEIC to JPEG"
+    },
+    "C56": {
+      "desc": "Combine images into one PDF"
+    },
+    "C57": {
+      "desc": "Make a GIF with frame timing"
+    },
+    "C58": {
+      "desc": "Compress PNGs and compare sizes"
+    },
+    "C59": {
+      "desc": "Send files with AirDrop from the notch"
+    },
+    "C60": {
+      "desc": "ZIP files and folders"
+    },
+    "C61": {
+      "desc": "Incoming messages in the notch"
+    },
+    "C62": {
+      "desc": "Reply with text and emoji"
+    },
+    "C63": {
+      "desc": "Listen, record and review voice messages"
+    },
+    "C64": {
+      "desc": "Record round video messages"
+    },
+    "C65": {
+      "desc": "Open received media"
+    },
+    "C66": {
+      "desc": "Attach a file"
+    },
+    "C67": {
+      "desc": "Turn off the system Messages banners"
+    },
+    "C68": {
+      "desc": "Volume and mute"
+    },
+    "C69": {
+      "desc": "Screen brightness"
+    },
+    "C70": {
+      "desc": "Keyboard backlight"
+    },
+    "C71": {
+      "desc": "Charger connected, fully charged"
+    },
+    "C72": {
+      "desc": "Custom threshold, Low Power Mode alert"
+    },
+    "C73": {
+      "desc": "Hide the label or percentage"
+    },
+    "C74": {
+      "desc": "Connection with animation and battery level"
+    },
+    "C75": {
+      "desc": "Network changes and lost connection"
+    },
+    "C76": {
+      "desc": "Download progress and completion"
+    },
+    "C77": {
+      "desc": "Focus name, icon and color"
+    },
+    "C78": {
+      "desc": "Moon icon in the compact notch"
+    },
+    "C79": {
+      "desc": "Events in the next 2 hours"
+    },
+    "C80": {
+      "desc": "Choose calendars"
+    },
+    "C81": {
+      "desc": "App icon and space freed"
+    },
+    "C82": {
+      "desc": "Alert when a timer ends"
+    },
+    "C83": {
+      "desc": "Payment alerts from the Business section"
+    },
+    "C84": {
+      "desc": "Turn each notification type on or off with preview"
+    },
+    "C85": {
+      "desc": "Stay until you close them"
+    },
+    "D1": {
+      "desc": "All metrics, including earnings after taxes and fees"
+    },
+    "D2": {
+      "desc": "All metrics"
+    },
+    "D3": {
+      "desc": "All metrics"
+    },
+    "D4": {
+      "desc": "All metrics except Earnings"
+    },
+    "D5": {
+      "desc": "8 metrics, from revenue to trials"
+    },
+    "D6": {
+      "desc": "Read-only keys stored in the macOS Keychain"
+    },
+    "D7": {
+      "label": "Metric: Revenue",
+      "desc": ""
+    },
+    "D8": {
+      "label": "Metric: Orders",
+      "desc": ""
+    },
+    "D9": {
+      "label": "Metric: MRR",
+      "desc": ""
+    },
+    "D10": {
+      "label": "Metric: Active subscriptions",
+      "desc": ""
+    },
+    "D11": {
+      "label": "Metric: Average order",
+      "desc": ""
+    },
+    "D12": {
+      "label": "Metric: Earnings",
+      "desc": ""
+    },
+    "D13": {
+      "label": "Metric: Refunds",
+      "desc": ""
+    },
+    "D14": {
+      "label": "Metric: New subscriptions",
+      "desc": ""
+    },
+    "D15": {
+      "label": "Metric: Canceled subscriptions",
+      "desc": ""
+    },
+    "D16": {
+      "label": "Metric: Active trials",
+      "desc": ""
+    },
+    "D17": {
+      "label": "Metric: New trials",
+      "desc": ""
+    },
+    "D18": {
+      "label": "Metric: Trial conversion",
+      "desc": ""
+    },
+    "D19": {
+      "desc": "Key metrics for each provider"
+    },
+    "D20": {
+      "desc": "Chart for each provider"
+    },
+    "D21": {
+      "desc": "Choose which metrics to show"
+    },
+    "D22": {
+      "desc": "Pick the currency"
+    },
+    "D23": {
+      "desc": "Main chart and metric cards"
+    },
+    "D24": {
+      "desc": "Today, 7/28/30/90 days, weeks, months, all time"
+    },
+    "D25": {
+      "desc": "Compare with the previous period"
+    },
+    "D26": {
+      "desc": "New sales in the notch"
+    },
+    "D27": {
+      "desc": "Subscription renewals"
+    },
+    "D28": {
+      "desc": "Refunds"
+    },
+    "D29": {
+      "desc": "Trial start, conversion, cancel"
+    },
+    "D30": {
+      "desc": "Similar events are grouped"
+    },
+    "E1": {
+      "label": "macOS 26 Tahoe and macOS 27",
+      "desc": "Supported versions"
+    },
+    "E2": {
+      "desc": "Optimized for touch-screen MacBook Pro M5 Pro and M5 Max"
+    },
+    "E3": {
+      "desc": "One license"
+    },
+    "E4": {
+      "desc": "7 days on the yearly plan"
+    },
+    "E5": {
+      "desc": "Refund within 14 days"
+    },
+    "E6": {
+      "desc": "Your data is processed on your Mac"
+    },
+    "A39a": {
+      "label": "Add to Notch",
+      "desc": "Pin an app to the Notch from its menu"
+    },
+    "A44a": {
+      "label": "Full-screen player shortcut",
+      "desc": "Your own shortcut for the music player"
+    },
+    "A44b": {
+      "label": "Shortcut conflict check",
+      "desc": "Warns if a shortcut is already taken"
+    },
+    "A68a": {
+      "label": "Grid size",
+      "desc": "Number of columns and rows"
+    },
+    "B57a": {
+      "label": "Duplicate Dock Space",
+      "desc": "Copy an existing Dock setup"
+    },
+    "B70a": {
+      "label": "Open full-screen player",
+      "desc": "From the Dock music widget"
+    }
+  }
+}

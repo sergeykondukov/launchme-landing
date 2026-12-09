@@ -91,6 +91,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://launchmeapp.com/blog/launchme-vs-macos-apps.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://launchmeapp.com/blog/launchme-update-3-03.html</loc>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>

@@ -1530,11 +1530,10 @@ a:hover { color: #fff; }
   top: 80px;
 }
 
-.blog-nav,
-.blog-subscribe {
+.blog-nav {
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: 30px; /* matches the pill download button above it */
   padding: 22px;
   /* No drop shadow — stacked sidebar cards cast a dark band in the gap between them. */
   box-shadow: none;
@@ -1581,6 +1580,22 @@ a:hover { color: #fff; }
   margin-top: 0;
 }
 
+/* Sidebar download button: no gray card, button spans the width of the articles card. */
+.blog-subscribe .lp-btn {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* Blog sidebar article list: tighter rows, light hover, white pill for the open article.
+   Scoped to .blog-nav so the Help Center sidebar keeps its own look. */
+.blog-nav .help-nav-list { gap: 0; }
+.blog-nav .help-nav-list li { margin-bottom: 0; }
+.blog-nav .help-nav-link { padding: 8px 14px; border-radius: 10px; }
+.blog-nav .help-nav-link:hover { color: var(--text); background: rgba(255, 255, 255, 0.6); }
+.blog-nav .help-nav-link[aria-current="page"] { color: var(--text); background: #fff; font-weight: 600; }
+
 .blog-article {
   background: var(--card);
   border: 1px solid var(--border);
@@ -1623,10 +1638,10 @@ a:hover { color: #fff; }
   min-width: 320px;
   table-layout: fixed;
   border-collapse: collapse;
-  background: var(--bg-elev);
+  background: #f7f7f7; /* same light gray as the FAQ cards */
   border-radius: var(--radius);
   overflow: hidden;
-  border: 1px solid var(--border);
+  border: 0; /* with border-collapse the border ignores the radius and shows as a straight line */
 }
 
 .blog-comparison-table caption {
@@ -1634,15 +1649,13 @@ a:hover { color: #fff; }
   font-size: 18px;
   font-weight: 700;
   padding: 16px 18px;
-  background: rgba(255, 255, 255, 0.04);
   color: var(--text);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 /* Colored header row: darker blue, rounded top corners, no vertical borders */
 .blog-comparison-table thead th {
-  background: #1a2d42;
-  color: var(--text);
+  background: rgba(58, 110, 170, 0.16); /* light, see-through version of the old navy */
+  color: #1a2d42;
   font-weight: 600;
   padding: 14px 18px;
   text-align: left;
@@ -1685,7 +1698,7 @@ a:hover { color: #fff; }
 .blog-comparison-table tbody td {
   padding: 12px 18px;
   text-align: left;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid var(--border);
   color: var(--text);
   font-size: 15px;
 }
@@ -1698,6 +1711,136 @@ a:hover { color: #fff; }
 .blog-comparison-table tbody tr:last-child td {
   border-bottom: none;
 }
+
+/* Row headers (first column) in static comparison tables */
+.blog-comparison-table tbody th {
+  padding: 12px 18px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+.blog-comparison-table tbody tr:last-child th { border-bottom: none; }
+
+/* Full feature table (scripts/build-comparison-table.py) */
+.blog-comparison-table--full th:nth-child(1),
+.blog-comparison-table--full td:nth-child(1) { width: 52%; }
+.blog-comparison-table--full th:nth-child(2),
+.blog-comparison-table--full td:nth-child(2),
+.blog-comparison-table--full th:nth-child(3),
+.blog-comparison-table--full td:nth-child(3) { width: 24%; }
+.blog-comparison-table--full tbody th,
+.blog-comparison-table--full tbody td { padding: 10px 16px; vertical-align: middle; }
+.blog-comparison-table .cmp-section th {
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #1a2d42;
+  background: rgba(58, 110, 170, 0.09);
+  text-align: left;
+  border-bottom: none;
+}
+.cmp-feature { display: block; font-weight: 600; }
+.cmp-desc { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; line-height: 1.4; color: var(--muted); }
+/* Status icons: round, white glyph on color */
+.cmp-cell { display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.cmp-icon {
+  flex: none;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 12px 12px;
+}
+.cmp-icon--yes { background-color: #34c759; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+.cmp-icon--no { background-color: #ff3b30; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3.5 3.5l5 5M8.5 3.5l-5 5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E"); }
+.cmp-icon--partial { background-color: #ff9500; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 6h6' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E"); }
+.cmp-icon--unknown { background-color: #aeaeb2; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M4.4 4.4a1.7 1.7 0 1 1 2.4 1.5c-.5.3-.8.6-.8 1.2' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='9.2' r='.8' fill='%23fff'/%3E%3C/svg%3E"); }
+.cmp-icon--inline { width: 16px; height: 16px; background-size: 10px 10px; vertical-align: -3px; }
+.cmp-note { font-size: 13px; line-height: 1.3; color: var(--muted); }
+.cmp-cell--stacked { flex-direction: column; gap: 4px; }
+.cmp-cell--stacked .cmp-note { text-align: center; }
+
+/* Plan chips next to the LaunchMe check */
+.cmp-chip {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #fff;
+}
+.cmp-chip--pro { background: #7c5cff; }
+.cmp-chip--free { background: #32ade6; }
+@media (max-width: 640px) {
+  .blog-comparison-table--full tbody th,
+  .blog-comparison-table--full tbody td { padding: 8px 10px; font-size: 14px; }
+  .blog-comparison-table--full th:nth-child(1),
+  .blog-comparison-table--full td:nth-child(1) { width: 46%; }
+  .blog-comparison-table--full th:nth-child(2),
+  .blog-comparison-table--full td:nth-child(2),
+  .blog-comparison-table--full th:nth-child(3),
+  .blog-comparison-table--full td:nth-child(3) { width: 27%; }
+  .cmp-chip { padding: 1px 7px; font-size: 11px; }
+  .cmp-cell { gap: 4px; }
+}
+
+/* Comparison article template: short answer box (quoted by search and AI) */
+.blog-answer {
+  margin: 8px 0 28px;
+  padding: 20px 22px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--brand);
+  border-radius: var(--radius);
+}
+.blog-answer p { margin: 0 0 10px; }
+.blog-answer__title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+.blog-answer__list { margin: 0; padding-left: 20px; }
+.blog-answer__list li + li { margin-top: 4px; }
+
+/* On-this-page table of contents */
+.blog-toc {
+  margin: 0 0 32px;
+  padding: 16px 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.blog-toc__title { margin: 0 0 8px; font-weight: 700; }
+.blog-toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; }
+.blog-toc li { break-inside: avoid; margin: 2px 0; }
+.blog-toc a { color: var(--brand); }
+.blog-toc a:hover { text-decoration: underline; }
+@media (max-width: 640px) { .blog-toc ol { columns: 1; } }
+
+/* Visible FAQ (mirrors the FAQPage JSON-LD) */
+.blog-faq h3 { margin: 24px 0 6px; font-size: 18px; }
+.blog-faq p { margin: 0; }
+
+.blog-article kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 1px 6px;
+  font: 600 13px/1.5 -apple-system, BlinkMacSystemFont, sans-serif;
+  text-align: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+}
+
+.blog-article h2[id], .blog-article h3[id] { scroll-margin-top: 90px; }
 
 .blog-image {
   /* Gray placeholder style, similar to help-image-gray */
