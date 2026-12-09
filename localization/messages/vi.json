@@ -5874,7 +5874,12 @@
     "Apple: Mac keyboard shortcuts": "Apple: Phím tắt bàn phím Mac",
     "MacRumors: macOS Tahoe 26.1 adds a Liquid Glass setting": "MacRumors: macOS Tahoe 26.1 thêm cài đặt Liquid Glass",
     "MacRumors: How to group app icons in your Dock": "MacRumors: Cách nhóm biểu tượng ứng dụng trên Dock",
-    "LaunchMe Help: Dock": "Trợ giúp LaunchMe: Dock"
+    "LaunchMe Help: Dock": "Trợ giúp LaunchMe: Dock",
+    "Yes. The full-screen launcher, folders, layouts, Restore Launchpad layout, search, clipboard, calculator, renaming, app uninstall and the basic Dock are free. Pro adds wallpapers, widgets, hidden apps, custom icons, Spaces, Notch and more, from $2.99 per month.": "Có. Trình khởi chạy toàn màn hình, thư mục, bố cục, Khôi phục bố cục Launchpad, tìm kiếm, bảng nhớ tạm, máy tính, đổi tên, gỡ cài đặt ứng dụng và Dock cơ bản đều miễn phí. Pro bổ sung hình nền, tiện ích, ứng dụng ẩn, biểu tượng tùy chỉnh, Spaces, Notch và nhiều hơn nữa, từ 2,99 USD mỗi tháng.",
+    "MacBook Pro Dynamic Island vs LaunchMe": "Dynamic Island của MacBook Pro và LaunchMe",
+    "New MacBook Pro Dynamic Island vs LaunchMe Dynamic Island": "Dynamic Island của MacBook Pro mới và Dynamic Island của LaunchMe",
+    "LaunchMe Dynamic Island with widgets on a MacBook Pro": "Dynamic Island của LaunchMe với widget trên MacBook Pro",
+    "Which Macs have the Dynamic Island, what Apple's island does on the new MacBook Pro with PROLED XDR Display, what it can't do, and how to get a more useful Dynamic Island on any Mac and any display.": "Những máy Mac nào có Dynamic Island, đảo của Apple trên MacBook Pro mới với màn hình PROLED XDR làm được gì và không làm được gì, và cách có Dynamic Island hữu ích hơn trên mọi máy Mac và màn hình."
   },
   "pageOverrides": {
     "pricing/index.html": {

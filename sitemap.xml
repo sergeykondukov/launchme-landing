@@ -91,6 +91,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://launchmeapp.com/blog/macbook-pro-dynamic-island-vs-launchme.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-macos-dock.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>

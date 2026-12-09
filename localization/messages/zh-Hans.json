@@ -5873,7 +5873,12 @@
     "Apple: Mac keyboard shortcuts": "Apple：Mac 键盘快捷键",
     "MacRumors: macOS Tahoe 26.1 adds a Liquid Glass setting": "MacRumors：macOS Tahoe 26.1 新增 Liquid Glass 设置",
     "MacRumors: How to group app icons in your Dock": "MacRumors：如何在程序坞中给 App 图标分组",
-    "LaunchMe Help: Dock": "LaunchMe 帮助：Dock"
+    "LaunchMe Help: Dock": "LaunchMe 帮助：Dock",
+    "Yes. The full-screen launcher, folders, layouts, Restore Launchpad layout, search, clipboard, calculator, renaming, app uninstall and the basic Dock are free. Pro adds wallpapers, widgets, hidden apps, custom icons, Spaces, Notch and more, from $2.99 per month.": "是的。全屏启动器、文件夹、布局、“恢复 Launchpad 布局”、搜索、剪贴板、计算器、重命名、卸载应用和基础程序坞都是免费的。Pro 增加墙纸、小组件、隐藏应用、自定义图标、Spaces、Notch 等功能，每月 $2.99 起。",
+    "MacBook Pro Dynamic Island vs LaunchMe": "MacBook Pro 灵动岛 vs LaunchMe",
+    "New MacBook Pro Dynamic Island vs LaunchMe Dynamic Island": "新款 MacBook Pro 灵动岛 vs LaunchMe 灵动岛",
+    "LaunchMe Dynamic Island with widgets on a MacBook Pro": "MacBook Pro 上带小组件的 LaunchMe 灵动岛",
+    "Which Macs have the Dynamic Island, what Apple's island does on the new MacBook Pro with PROLED XDR Display, what it can't do, and how to get a more useful Dynamic Island on any Mac and any display.": "哪些 Mac 有灵动岛，配备 PROLED XDR 显示屏的新款 MacBook Pro 上 Apple 的灵动岛能做什么、不能做什么，以及如何在任何 Mac 和显示器上获得更实用的灵动岛。"
   },
   "pageOverrides": {
     "pricing/index.html": {

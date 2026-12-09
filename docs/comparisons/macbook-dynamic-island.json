@@ -1,0 +1,221 @@
+{
+  "_about": "Competitor column for blog/macbook-pro-dynamic-island-vs-launchme.html: Apple's Dynamic Island on the 14- and 16-inch MacBook Pro with PROLED XDR Display (M5 Pro / M5 Max, macOS 27). Any LaunchMe feature not listed in 'values' is shown as a red No. Search and clipboard that come from Spotlight are marked with 'where' and counted apart from the island itself. Every yes/partial must have a source in 'sources'. Build: python3 scripts/build-comparison-table.py macbook-dynamic-island",
+  "name": "Apple's Dynamic Island",
+  "column": "MacBook Pro Dynamic Island",
+  "article": "blog/macbook-pro-dynamic-island-vs-launchme.html",
+  "sources": {
+    "apple-newsroom": "https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
+    "macrumors-island": "https://www.macrumors.com/2026/10/28/apple-brings-dynamic-island-to-mac/",
+    "macrumors-hands-on": "https://www.macrumors.com/2026/11/06/oled-macbook-pro-hands-on/",
+    "macrumors-273": "https://www.macrumors.com/2026/11/04/macos-27-3-live-activities-in-menu-bar/",
+    "heise": "https://www.heise.de/en/news/New-OLED-MacBook-Pro-How-the-Dynamic-Island-works-11513324.html",
+    "9to5mac-273": "https://9to5mac.com/2026/11/27/macos-27-3-adds-three-new-features-to-your-mac-heres-whats-coming/",
+    "tested": "Checked by the LaunchMe team, Dec 2026"
+  },
+  "sections": [
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "C1": {
+      "state": "partial",
+      "text": "Only on the PROLED XDR MacBook Pro",
+      "source": "apple-newsroom"
+    },
+    "C6": {
+      "state": "yes",
+      "source": "apple-newsroom"
+    },
+    "C7": {
+      "state": "yes",
+      "source": "tested"
+    },
+    "C14": {
+      "state": "partial",
+      "text": "Tap on a running activity only",
+      "source": "tested"
+    },
+    "C19": {
+      "state": "partial",
+      "text": "Apple Music Live Activity",
+      "source": "macrumors-273"
+    },
+    "C31": {
+      "state": "partial",
+      "text": "Play and pause Apple Music",
+      "source": "apple-newsroom"
+    },
+    "C34": {
+      "state": "partial",
+      "text": "Clock timer Live Activity",
+      "source": "macrumors-273"
+    },
+    "C38": {
+      "state": "partial",
+      "text": "Swipe down for Spotlight with Siri AI",
+      "source": "heise"
+    },
+    "C39": {
+      "state": "yes",
+      "where": "Spotlight",
+      "text": "In Spotlight",
+      "source": "heise"
+    },
+    "C40": {
+      "state": "yes",
+      "where": "Spotlight",
+      "text": "In Spotlight",
+      "source": "heise"
+    },
+    "C42": {
+      "state": "yes",
+      "where": "Spotlight",
+      "text": "In Spotlight",
+      "source": "heise"
+    },
+    "C47": {
+      "state": "partial",
+      "where": "Spotlight",
+      "text": "Spotlight clipboard history",
+      "source": "tested"
+    },
+    "C71": {
+      "state": "partial",
+      "text": "Battery alerts",
+      "source": "heise"
+    },
+    "C72": {
+      "state": "partial",
+      "text": "Battery alerts",
+      "source": "heise"
+    },
+    "C74": {
+      "state": "partial",
+      "text": "Headphone battery",
+      "source": "heise"
+    },
+    "C77": {
+      "state": "yes",
+      "source": "heise"
+    }
+  },
+  "extra": {
+    "group": "Only in the MacBook Pro Dynamic Island",
+    "rows": [
+      {
+        "label": "Answer phone calls",
+        "desc": "Pick up an iPhone call from the island",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "Coming soon",
+        "source": "apple-newsroom"
+      },
+      {
+        "label": "Siri AI",
+        "desc": "Siri shows up in the island",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "apple-newsroom"
+      },
+      {
+        "label": "Live Activities from other apps",
+        "desc": "Voice Memos, screen recording and third-party apps (macOS 27.3)",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "macrumors-273"
+      },
+      {
+        "label": "Accept or decline AirDrop",
+        "desc": "Incoming AirDrop requests in the island",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "heise"
+      }
+    ]
+  },
+  "elsewhere": {
+    "Spotlight": "Spotlight"
+  }
+}

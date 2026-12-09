@@ -5873,7 +5873,12 @@
     "Apple: Mac keyboard shortcuts": "Apple: Atalhos de teclado do Mac",
     "MacRumors: macOS Tahoe 26.1 adds a Liquid Glass setting": "MacRumors: macOS Tahoe 26.1 adiciona um ajuste de Liquid Glass",
     "MacRumors: How to group app icons in your Dock": "MacRumors: Como agrupar ícones de apps no Dock",
-    "LaunchMe Help: Dock": "Ajuda do LaunchMe: Dock"
+    "LaunchMe Help: Dock": "Ajuda do LaunchMe: Dock",
+    "Yes. The full-screen launcher, folders, layouts, Restore Launchpad layout, search, clipboard, calculator, renaming, app uninstall and the basic Dock are free. Pro adds wallpapers, widgets, hidden apps, custom icons, Spaces, Notch and more, from $2.99 per month.": "Sim. O iniciador em tela cheia, pastas, layouts, Restaurar layout do Launchpad, busca, área de transferência, calculadora, renomear, desinstalar apps e o Dock básico são grátis. O Pro adiciona papéis de parede, widgets, apps ocultos, ícones personalizados, Spaces, Notch e mais, a partir de US$ 2,99 por mês.",
+    "MacBook Pro Dynamic Island vs LaunchMe": "Dynamic Island do MacBook Pro vs LaunchMe",
+    "New MacBook Pro Dynamic Island vs LaunchMe Dynamic Island": "Dynamic Island do novo MacBook Pro vs Dynamic Island do LaunchMe",
+    "LaunchMe Dynamic Island with widgets on a MacBook Pro": "Dynamic Island do LaunchMe com widgets em um MacBook Pro",
+    "Which Macs have the Dynamic Island, what Apple's island does on the new MacBook Pro with PROLED XDR Display, what it can't do, and how to get a more useful Dynamic Island on any Mac and any display.": "Quais Macs têm a Dynamic Island, o que a ilha da Apple faz no novo MacBook Pro com tela PROLED XDR, o que ela não faz e como ter uma Dynamic Island mais útil em qualquer Mac e qualquer tela."
   },
   "pageOverrides": {
     "pricing/index.html": {

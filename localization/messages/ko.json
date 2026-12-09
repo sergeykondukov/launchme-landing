@@ -5873,7 +5873,12 @@
     "Apple: Mac keyboard shortcuts": "Apple: Mac 키보드 단축키",
     "MacRumors: macOS Tahoe 26.1 adds a Liquid Glass setting": "MacRumors: macOS Tahoe 26.1에 Liquid Glass 설정 추가",
     "MacRumors: How to group app icons in your Dock": "MacRumors: Dock에서 앱 아이콘을 그룹으로 묶는 방법",
-    "LaunchMe Help: Dock": "LaunchMe 도움말: Dock"
+    "LaunchMe Help: Dock": "LaunchMe 도움말: Dock",
+    "Yes. The full-screen launcher, folders, layouts, Restore Launchpad layout, search, clipboard, calculator, renaming, app uninstall and the basic Dock are free. Pro adds wallpapers, widgets, hidden apps, custom icons, Spaces, Notch and more, from $2.99 per month.": "네. 전체 화면 런처, 폴더, 레이아웃, Launchpad 레이아웃 복원, 검색, 클립보드, 계산기, 이름 변경, 앱 제거, 기본 Dock은 무료입니다. Pro는 배경화면, 위젯, 숨긴 앱, 사용자 지정 아이콘, Spaces, Notch 등을 추가하며 월 $2.99부터입니다.",
+    "MacBook Pro Dynamic Island vs LaunchMe": "MacBook Pro Dynamic Island vs LaunchMe",
+    "New MacBook Pro Dynamic Island vs LaunchMe Dynamic Island": "새 MacBook Pro Dynamic Island vs LaunchMe Dynamic Island",
+    "LaunchMe Dynamic Island with widgets on a MacBook Pro": "MacBook Pro의 위젯이 있는 LaunchMe Dynamic Island",
+    "Which Macs have the Dynamic Island, what Apple's island does on the new MacBook Pro with PROLED XDR Display, what it can't do, and how to get a more useful Dynamic Island on any Mac and any display.": "어떤 Mac에 Dynamic Island가 있는지, PROLED XDR 디스플레이를 탑재한 새 MacBook Pro에서 Apple의 아일랜드가 할 수 있는 것과 없는 것, 그리고 어떤 Mac과 디스플레이에서든 더 유용한 Dynamic Island를 쓰는 방법."
   },
   "pageOverrides": {
     "pricing/index.html": {

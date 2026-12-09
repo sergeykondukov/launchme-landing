@@ -213,7 +213,38 @@
 
 **Не каннибализировать:** `launchme-update-3-0-dock.html` — анонс Dock; на него не ставим основную фразу. Удаление приложений с Mac — основная тема `launchme-vs-macos-apps.html`, здесь только одна строка со ссылкой на Delete from Mac.
 
-### 3.3. Шаблон для следующих статей
+### 3.3. MacBook Pro Dynamic Island vs LaunchMe — `macbook-pro-dynamic-island-vs-launchme.html`
+
+**Основная фраза:** MacBook Pro Dynamic Island / Dynamic Island on Mac
+
+**Поисковое намерение:** новый MacBook Pro с PROLED XDR (M5 Pro/Max, ноябрь 2026) — горячая тема. Люди ищут, какие Mac получили Dynamic Island, что он умеет, работает ли на внешнем мониторе и как получить его на своём MacBook. Сначала честно рассказываем про остров Apple, потом показываем, что LaunchMe Notch полезнее и работает на любом Mac и мониторе.
+
+**Дополнительные фразы**
+
+| Фраза | Где в статье |
+|---|---|
+| new MacBook Pro Dynamic Island / MacBook Pro OLED / PROLED XDR | H1, «The new MacBook Pro with Dynamic Island» |
+| which MacBook has Dynamic Island | H2 с таблицей моделей, FAQ |
+| what does Dynamic Island do on Mac | H2 «What Apple's Dynamic Island does» |
+| Dynamic Island external monitor / clamshell | «What it can't do», FAQ, «An island on every display» |
+| Dynamic Island MacBook Air / older MacBook | «How to get a Dynamic Island on any Mac», FAQ |
+| Live Activities Mac / macOS 27.3 | H2 «Live Activities on other Macs» |
+| Dynamic Island app for Mac / notch app | «What is LaunchMe Notch?», Verdict |
+| reply to iMessage from notch | «Use cases» |
+
+**Вопросы для FAQ**
+- Which MacBook has the Dynamic Island?
+- What does the Dynamic Island do on the MacBook Pro?
+- What happens if I click the MacBook Pro Dynamic Island?
+- Does the Dynamic Island work on an external display?
+- Can I get the Dynamic Island on an older MacBook or a MacBook Air?
+- Can I reply to messages from the Dynamic Island on Mac?
+- Does LaunchMe work on the new MacBook Pro with PROLED XDR Display?
+- Is LaunchMe Notch free?
+
+**Не каннибализировать:** `launchme-update-2-0-notch.html` — анонс Notch; основную фразу туда не ставим. Если появится отдельная статья «LaunchMe vs NotchNook» и т.п., у неё основная фраза — название конкурента.
+
+### 3.4. Шаблон для следующих статей
 
 Скопировать блок 3.1 и заполнить:
 - основная фраза;
