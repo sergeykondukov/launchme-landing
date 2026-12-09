@@ -197,8 +197,9 @@ def build(slug):
         f'<thead><tr><th scope="col">Feature</th><th scope="col">{html.escape(comp["column"])}</th><th scope="col">LaunchMe</th></tr></thead>\n'
         + "\n".join(out) + "\n</table>\n</div>"
     )
-    summary = (f"The table lists <strong>{total} LaunchMe features</strong>, and <strong>{free} of them are free</strong>. "
-               f"{html.escape(name)} itself has <strong>{comp_has}</strong> of them, fully or in part.")
+    # One plain sentence (no inline tags) so it translates as a single unit.
+    summary = (f"The table lists {total} LaunchMe features, and {free} of them are free. "
+               f"{html.escape(name)} itself has {comp_has} of them, fully or in part.")
     if elsewhere:
         names = comp.get("elsewhere", {})
         parts = [f"{n} in {html.escape(names.get(w, w))}" for w, n in elsewhere.items()]

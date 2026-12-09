@@ -1,289 +1,289 @@
 {
   "de": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "es": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "pt-BR": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "tr": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "fr": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "pt-PT": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "ko": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "ja": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "hi": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "ru": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "it": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "vi": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "id": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "uk": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "fil": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
   },
   "pl": {
-    "completeDraftPages": 96,
+    "completeDraftPages": 97,
     "missingPages": {
       "privacy/index.html": {
         "missingUnits": 135,
         "totalUnits": 151
       },
       "refunds/index.html": {
-        "missingUnits": 38,
+        "missingUnits": 37,
         "totalUnits": 50
       },
       "terms/index.html": {
-        "missingUnits": 85,
+        "missingUnits": 83,
         "totalUnits": 97
       }
     }
