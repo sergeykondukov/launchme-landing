@@ -4526,7 +4526,7 @@
     },
     "blog/launchme-vs-macos-dock.html": {
       "route": "/blog/launchme-vs-macos-dock.html",
-      "sourceHash": "26b517a03fc4ab0ef3ee0b71f6f005b5e1f88c0d00c45af3bb7b8f1e3ddf2e1a",
+      "sourceHash": "130a983b58872db3d5f4e758daeb23ded20b8ef9d73bee68d5a8490084bfe4ec",
       "units": {
         "text:00000": "macOS Dock vs LaunchMe Dock: How to Customize the Dock on Mac | LaunchMe",
         "attribute:00001": "How to customize the macOS Dock: add and remove apps, add folders and spaces, change icons, hide the Dock. Plus every LaunchMe Dock feature compared with the macOS Dock.",
@@ -6593,8 +6593,8 @@
       },
       "scriptsRequiringReview": [
         "inline:application/ld+json",
-        "/js/cookie-consent.js",
         "/js/video-playback.js",
+        "/js/cookie-consent.js",
         "/js/header-scroll.js",
         "/js/header-menu.js",
         "/js/interactive-footer.js",
@@ -6869,7 +6869,7 @@
     },
     "blog/macbook-pro-dynamic-island-vs-launchme.html": {
       "route": "/blog/macbook-pro-dynamic-island-vs-launchme.html",
-      "sourceHash": "c4392f1cedaea61f1857902b9d2aca25d180ce08402afe10eba90bff5e277838",
+      "sourceHash": "6e978a7ea4f088f409207096f68b0fc21cade9bcfe1495b498b8c86c0942397f",
       "units": {
         "text:00000": "MacBook Pro Dynamic Island vs LaunchMe: What the New Mac Dynamic Island Can Do | LaunchMe",
         "attribute:00001": "The new MacBook Pro with PROLED XDR Display has a Dynamic Island. Which Macs have it, what it does, what it can't do, and how LaunchMe brings a Dynamic Island with widgets, clipboard and replies to any Mac.",
@@ -8888,8 +8888,8 @@
       },
       "scriptsRequiringReview": [
         "inline:application/ld+json",
-        "/js/cookie-consent.js",
         "/js/video-playback.js",
+        "/js/cookie-consent.js",
         "/js/header-scroll.js",
         "/js/header-menu.js",
         "/js/interactive-footer.js",

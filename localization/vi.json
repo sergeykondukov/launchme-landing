@@ -16946,7 +16946,7 @@
     },
     "blog/launchme-vs-macos-dock.html": {
       "status": "published",
-      "sourceHash": "26b517a03fc4ab0ef3ee0b71f6f005b5e1f88c0d00c45af3bb7b8f1e3ddf2e1a",
+      "sourceHash": "130a983b58872db3d5f4e758daeb23ded20b8ef9d73bee68d5a8490084bfe4ec",
       "units": {
         "text:00000": "macOS Dock và LaunchMe Dock: cách tùy chỉnh Dock trên Mac | LaunchMe",
         "attribute:00001": "Cách tùy chỉnh macOS Dock: thêm và xóa ứng dụng, thêm thư mục và khoảng trống, đổi biểu tượng, ẩn Dock. Kèm so sánh từng tính năng của LaunchMe Dock với macOS Dock.",
@@ -19019,7 +19019,7 @@
     },
     "blog/macbook-pro-dynamic-island-vs-launchme.html": {
       "status": "published",
-      "sourceHash": "c4392f1cedaea61f1857902b9d2aca25d180ce08402afe10eba90bff5e277838",
+      "sourceHash": "6e978a7ea4f088f409207096f68b0fc21cade9bcfe1495b498b8c86c0942397f",
       "units": {
         "text:00000": "Dynamic Island của MacBook Pro và LaunchMe: Dynamic Island của Mac mới làm được gì | LaunchMe",
         "attribute:00001": "MacBook Pro mới với màn hình PROLED XDR có Dynamic Island. Những máy Mac nào có nó, nó làm gì, không làm được gì, và LaunchMe mang Dynamic Island với widget, bảng nhớ tạm và trả lời tin nhắn đến mọi máy Mac như thế nào.",

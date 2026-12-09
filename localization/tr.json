@@ -16946,7 +16946,7 @@
     },
     "blog/launchme-vs-macos-dock.html": {
       "status": "published",
-      "sourceHash": "26b517a03fc4ab0ef3ee0b71f6f005b5e1f88c0d00c45af3bb7b8f1e3ddf2e1a",
+      "sourceHash": "130a983b58872db3d5f4e758daeb23ded20b8ef9d73bee68d5a8490084bfe4ec",
       "units": {
         "text:00000": "macOS Dock ile LaunchMe Dock: Mac’te Dock nasıl özelleştirilir | LaunchMe",
         "attribute:00001": "macOS Dock nasıl özelleştirilir: uygulama ekleme ve kaldırma, klasör ve boşluk ekleme, ikonları değiştirme, Dock’u gizleme. Ayrıca LaunchMe Dock’un her özelliği macOS Dock ile karşılaştırmalı.",
@@ -19019,7 +19019,7 @@
     },
     "blog/macbook-pro-dynamic-island-vs-launchme.html": {
       "status": "published",
-      "sourceHash": "c4392f1cedaea61f1857902b9d2aca25d180ce08402afe10eba90bff5e277838",
+      "sourceHash": "6e978a7ea4f088f409207096f68b0fc21cade9bcfe1495b498b8c86c0942397f",
       "units": {
         "text:00000": "MacBook Pro Dynamic Island vs LaunchMe: Yeni Mac’in Dynamic Island’ı Neler Yapabilir | LaunchMe",
         "attribute:00001": "PROLED XDR ekranlı yeni MacBook Pro’da Dynamic Island var. Hangi Mac’lerde olduğu, ne yaptığı, neyi yapamadığı ve LaunchMe’nin widget’lar, pano ve mesaj yanıtlarıyla her Mac’e nasıl Dynamic Island getirdiği.",

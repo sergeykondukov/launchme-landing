@@ -16946,7 +16946,7 @@
     },
     "blog/launchme-vs-macos-dock.html": {
       "status": "published",
-      "sourceHash": "26b517a03fc4ab0ef3ee0b71f6f005b5e1f88c0d00c45af3bb7b8f1e3ddf2e1a",
+      "sourceHash": "130a983b58872db3d5f4e758daeb23ded20b8ef9d73bee68d5a8490084bfe4ec",
       "units": {
         "text:00000": "Dock de macOS vs LaunchMe Dock: cómo personalizar el Dock en Mac | LaunchMe",
         "attribute:00001": "Cómo personalizar el Dock de macOS: añadir y quitar apps, añadir carpetas y espacios, cambiar iconos y ocultar el Dock. Además, cada función de LaunchMe Dock comparada con el Dock de macOS.",
@@ -19019,7 +19019,7 @@
     },
     "blog/macbook-pro-dynamic-island-vs-launchme.html": {
       "status": "published",
-      "sourceHash": "c4392f1cedaea61f1857902b9d2aca25d180ce08402afe10eba90bff5e277838",
+      "sourceHash": "6e978a7ea4f088f409207096f68b0fc21cade9bcfe1495b498b8c86c0942397f",
       "units": {
         "text:00000": "Dynamic Island del MacBook Pro vs LaunchMe: qué puede hacer la nueva Dynamic Island del Mac | LaunchMe",
         "attribute:00001": "El nuevo MacBook Pro con pantalla PROLED XDR tiene Dynamic Island. Qué Mac la tienen, qué hace, qué no puede hacer y cómo LaunchMe lleva una Dynamic Island con widgets, portapapeles y respuestas a cualquier Mac.",

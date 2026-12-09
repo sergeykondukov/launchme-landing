@@ -16946,7 +16946,7 @@
     },
     "blog/launchme-vs-macos-dock.html": {
       "status": "published",
-      "sourceHash": "26b517a03fc4ab0ef3ee0b71f6f005b5e1f88c0d00c45af3bb7b8f1e3ddf2e1a",
+      "sourceHash": "130a983b58872db3d5f4e758daeb23ded20b8ef9d73bee68d5a8490084bfe4ec",
       "units": {
         "text:00000": "macOSのDock vs LaunchMe Dock：MacでDockをカスタマイズする方法 | LaunchMe",
         "attribute:00001": "macOSのDockをカスタマイズする方法：アプリの追加と削除、フォルダとスペースの追加、アイコンの変更、Dockを隠す方法。さらにLaunchMe Dockの全機能をmacOSのDockと比較します。",
@@ -19019,7 +19019,7 @@
     },
     "blog/macbook-pro-dynamic-island-vs-launchme.html": {
       "status": "published",
-      "sourceHash": "c4392f1cedaea61f1857902b9d2aca25d180ce08402afe10eba90bff5e277838",
+      "sourceHash": "6e978a7ea4f088f409207096f68b0fc21cade9bcfe1495b498b8c86c0942397f",
       "units": {
         "text:00000": "MacBook ProのDynamic Island vs LaunchMe：新しいMacのDynamic Islandでできること | LaunchMe",
         "attribute:00001": "PROLED XDRディスプレイ搭載の新しいMacBook ProにはDynamic Islandがあります。どのMacに搭載されているのか、何ができて何ができないのか、そしてLaunchMeがウィジェット、クリップボード、メッセージ返信付きのDynamic IslandをあらゆるMacにもたらす方法を解説します。",
