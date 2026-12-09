@@ -1,0 +1,159 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-hotlaunch.html. HotLaunch is a shortcut app switcher with a Launchpad view. Free with a $9.99 Lifetime in-app purchase; the listing doesn't say which features are paid, so no plan chips. Facts from the Mac App Store listing (version 2.6.2). Build: python3 scripts/build-comparison-table.py hotlaunch",
+  "name": "HotLaunch",
+  "column": "HotLaunch",
+  "article": "blog/launchme-vs-hotlaunch.html",
+  "sources": {
+    "appstore": "https://apps.apple.com/us/app/hotlaunch-app-launchpad/id1570656803"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A10": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A34": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A43": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A45": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Apps only"
+    },
+    "A68": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A68a": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "appstore"
+    }
+  },
+  "extra": {
+    "group": "Only in HotLaunch",
+    "rows": [
+      {
+        "label": "Modifier-key switcher",
+        "desc": "Hold Option, Control, Command or fn to switch apps",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "appstore"
+      },
+      {
+        "label": "Shortcuts for files and URLs",
+        "desc": "Open apps, folders, files and links with your own keys",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "appstore"
+      },
+      {
+        "label": "Older macOS",
+        "desc": "Runs on macOS 12 Monterey and later",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "macOS 26 and 27",
+        "source": "appstore"
+      }
+    ]
+  }
+}

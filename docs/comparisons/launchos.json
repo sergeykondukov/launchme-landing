@@ -1,0 +1,270 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-launchos.html. Pro labels are the ones shown on the LaunchOS homepage; no plan = not labeled by the developer. Facts from launchosapp.com, its features page and release notes (v2.5.1, Dec 2026). Build: python3 scripts/build-comparison-table.py launchos",
+  "name": "LaunchOS",
+  "column": "LaunchOS",
+  "article": "blog/launchme-vs-launchos.html",
+  "sources": {
+    "site": "https://launchosapp.com/",
+    "features": "https://launchosapp.com/features/",
+    "release": "https://launchosapp.com/release.en"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Free"
+    },
+    "A2": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Free"
+    },
+    "A3": {
+      "state": "partial",
+      "source": "features",
+      "text": "Drag to reorder",
+      "plan": "Free"
+    },
+    "A4": {
+      "state": "partial",
+      "source": "site",
+      "text": "Vertical scroll view",
+      "plan": "Pro"
+    },
+    "A9": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A10": {
+      "state": "yes",
+      "source": "features"
+    },
+    "A17": {
+      "state": "yes",
+      "source": "site",
+      "text": "Reorganize layout",
+      "plan": "Pro"
+    },
+    "A19": {
+      "state": "yes",
+      "source": "site"
+    },
+    "A20": {
+      "state": "partial",
+      "source": "release",
+      "text": "Layout backup"
+    },
+    "A22": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A23": {
+      "state": "partial",
+      "source": "features",
+      "text": "With multi-select",
+      "plan": "Pro"
+    },
+    "A24": {
+      "state": "yes",
+      "source": "features"
+    },
+    "A33": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A34": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A35": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A39": {
+      "state": "partial",
+      "source": "site",
+      "text": "Drag to the macOS Dock"
+    },
+    "A40": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A43": {
+      "state": "yes",
+      "source": "features",
+      "text": "F4 key in Pro",
+      "plan": "Free"
+    },
+    "A44b": {
+      "state": "yes",
+      "source": "features"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "features",
+      "text": "Apps only"
+    },
+    "A58": {
+      "state": "partial",
+      "source": "features",
+      "text": "Follows the system"
+    },
+    "A59": {
+      "state": "yes",
+      "source": "site"
+    },
+    "A64": {
+      "state": "yes",
+      "source": "features"
+    },
+    "A68": {
+      "state": "partial",
+      "source": "features",
+      "text": "Automatic only"
+    },
+    "A68a": {
+      "state": "yes",
+      "source": "site",
+      "text": "Up to 15 × 15",
+      "plan": "Pro"
+    },
+    "A74": {
+      "state": "yes",
+      "source": "features",
+      "text": "System wallpaper with blur"
+    },
+    "A132": {
+      "state": "yes",
+      "source": "site"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "site"
+    }
+  },
+  "extra": {
+    "group": "Only in LaunchOS",
+    "rows": [
+      {
+        "label": "Window browsing mode",
+        "desc": "Browse apps in a window instead of full screen",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Full screen or compact grid",
+        "source": "site"
+      },
+      {
+        "label": "Apps in the Dock icon menu",
+        "desc": "Right-click the Dock icon to open apps",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "LaunchMe Dock folders",
+        "source": "site"
+      },
+      {
+        "label": "Hot corners with modifier keys",
+        "desc": "Trigger a corner only while holding a key",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "No",
+        "source": "release"
+      }
+    ]
+  }
+}

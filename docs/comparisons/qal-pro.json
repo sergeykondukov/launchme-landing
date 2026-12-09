@@ -1,0 +1,165 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-qal-pro.html. Quick App Launcher (QAL) Pro is a windowed app launcher with tags; QAL Lite is its free version. No plan chips: the listings don't say which features are paid. Facts from the Mac App Store listings (Pro 1.7.2, Oct 20, 2025; Lite 1.4.9). Build: python3 scripts/build-comparison-table.py qal-pro",
+  "name": "QAL Pro",
+  "column": "QAL Pro",
+  "article": "blog/launchme-vs-qal-pro.html",
+  "sources": {
+    "appstore": "https://apps.apple.com/us/app/quick-app-launcher-qal-pro/id6740396517",
+    "lite": "https://apps.apple.com/us/app/quick-app-launcher-qal-lite/id6744547857"
+  },
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "A1": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Scrollable grid, full-screen window option"
+    },
+    "A9": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Safari web apps"
+    },
+    "A18": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "AI tags"
+    },
+    "A35": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A43": {
+      "state": "yes",
+      "source": "appstore"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "appstore",
+      "text": "Apps only, fuzzy matching"
+    },
+    "A58": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Dark mode"
+    },
+    "A73": {
+      "state": "partial",
+      "source": "appstore",
+      "text": "Custom background"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "appstore"
+    }
+  },
+  "extra": {
+    "group": "Only in QAL Pro",
+    "rows": [
+      {
+        "label": "Tags",
+        "desc": "Put one app in several tags and switch between them",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "Folders and Spaces",
+        "source": "appstore"
+      },
+      {
+        "label": "Launch with number keys",
+        "desc": "Type, then press 1 to 9 to open a result",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "No",
+        "source": "appstore"
+      },
+      {
+        "label": "Older macOS",
+        "desc": "Runs on macOS 13 Ventura and later",
+        "competitor": {
+          "state": "yes"
+        },
+        "launchme": "macOS 26 and 27",
+        "source": "appstore"
+      }
+    ]
+  }
+}
