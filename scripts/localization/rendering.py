@@ -45,8 +45,10 @@ class URLRenderer(HTMLParser):
             elif name in ('src', 'href', 'poster', 'action', 'data-src'):
                 url = urlsplit(urljoin(ORIGIN + self.route, decoded))
                 internal = url.scheme == 'https' and url.netloc == urlsplit(ORIGIN).netloc
-                if tag == 'a' and name == 'href' and internal and url.path in self.translated_routes:
-                    target = self.translated_routes[url.path] + ('?' + url.query if url.query else '') + ('#' + url.fragment if url.fragment else '')
+                # "/blog/index.html" and "/blog/" are the same page; routes use the directory form.
+                path = url.path[:-len('index.html')] if url.path.endswith('/index.html') else url.path
+                if tag == 'a' and name == 'href' and internal and path in self.translated_routes:
+                    target = self.translated_routes[path] +('?' + url.query if url.query else '') + ('#' + url.fragment if url.fragment else '')
                 elif decoded and not decoded.startswith(('/', '#', '?')) and not urlsplit(decoded).scheme:
                     # Root-relative assets avoid production-origin <base> and preserve local previews.
                     target = url.path + ('?' + url.query if url.query else '') + ('#' + url.fragment if url.fragment else '')
