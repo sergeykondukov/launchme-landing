@@ -128,6 +128,7 @@ const PAGE_HEADERS = {
   'blog/launchme-vs-appgrid.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-apphub.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-buho-launchpad.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-droppy.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-folderx.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-hotlaunch.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-launchie.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
