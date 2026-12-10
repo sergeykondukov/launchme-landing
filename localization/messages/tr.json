@@ -7170,7 +7170,27 @@
     "Droppy comparison page": "Droppy karşılaştırma sayfası",
     "LaunchMe Music": "LaunchMe Music",
     "LaunchMe vs Droppy comparison": "LaunchMe ve Droppy karşılaştırması",
-    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "MacBook üzerinde müzik, hava durumu ve takvim widget'larıyla LaunchMe Notch ve widget'lı LaunchMe Dock"
+    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "MacBook üzerinde müzik, hava durumu ve takvim widget'larıyla LaunchMe Notch ve widget'lı LaunchMe Dock",
+    "LaunchMe vs NotchNook": "LaunchMe vs NotchNook",
+    "LaunchMe vs Boring Notch": "LaunchMe vs Boring Notch",
+    "LaunchMe vs Alcove": "LaunchMe vs Alcove",
+    "LaunchMe vs DynamicLake": "LaunchMe vs DynamicLake",
+    "LaunchMe vs Atoll": "LaunchMe vs Atoll",
+    "LaunchMe vs uBar": "LaunchMe vs uBar",
+    "LaunchMe vs NotchNook: Notch App, Dock and Launcher for Mac": "LaunchMe vs NotchNook: Mac için çentik uygulaması, Dock ve başlatıcı",
+    "LaunchMe vs NotchNook compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "İkisi de çentiği Dynamic Island'a dönüştürüyor. Her LaunchMe özelliği NotchNook ile karşılaştırıldı; ayrıca yalnızca LaunchMe'nin eklediği şeyler: tam ekran başlatıcı, kendi Dock'u, widget'lar, canlı duvar kâğıtları ve tam ekran müzik çalar.",
+    "LaunchMe vs Boring Notch: Notch App, Dock and Launcher for Mac": "LaunchMe vs Boring Notch: Mac için çentik uygulaması, Dock ve başlatıcı",
+    "LaunchMe vs Boring Notch compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "İkisi de çentiği Dynamic Island'a dönüştürüyor. Her LaunchMe özelliği Boring Notch ile karşılaştırıldı; ayrıca yalnızca LaunchMe'nin eklediği şeyler: tam ekran başlatıcı, kendi Dock'u, widget'lar, canlı duvar kâğıtları ve tam ekran müzik çalar.",
+    "LaunchMe vs Alcove: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs Alcove: Mac için Dynamic Island, Dock ve başlatıcı",
+    "LaunchMe vs Alcove compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a file Pocket, clipboard, search, a full-screen launcher, its own Dock, widgets and a full-screen music player.": "İkisi de Dynamic Island'ı Mac'e getiriyor. Her LaunchMe özelliği Alcove ile karşılaştırıldı; ayrıca yalnızca LaunchMe'nin eklediği şeyler: dosyalar için Pocket, pano, arama, tam ekran başlatıcı, kendi Dock'u, widget'lar ve tam ekran müzik çalar.",
+    "LaunchMe vs DynamicLake: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs DynamicLake: Mac için Dynamic Island, Dock ve başlatıcı",
+    "LaunchMe vs DynamicLake compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "İkisi de Dynamic Island'ı Mac'e getiriyor. Her LaunchMe özelliği DynamicLake ile karşılaştırıldı; ayrıca yalnızca LaunchMe'nin eklediği şeyler: tam ekran başlatıcı, kendi Dock'u, widget'lar, canlı duvar kâğıtları ve tam ekran müzik çalar.",
+    "LaunchMe vs Atoll: Notch App, Dock and Launcher for Mac": "LaunchMe vs Atoll: Mac için çentik uygulaması, Dock ve başlatıcı",
+    "LaunchMe vs Atoll compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "İkisi de çentiği Dynamic Island'a dönüştürüyor. Her LaunchMe özelliği Atoll ile karşılaştırıldı; ayrıca yalnızca LaunchMe'nin eklediği şeyler: tam ekran başlatıcı, kendi Dock'u, widget'lar, canlı duvar kâğıtları ve tam ekran müzik çalar.",
+    "LaunchMe vs uBar: Dock Replacement and Launcher for Mac": "LaunchMe vs uBar: Mac için Dock alternatifi ve başlatıcı",
+    "LaunchMe vs uBar compared feature by feature. Both replace the macOS Dock, but only LaunchMe adds widgets in the Dock, a full-screen launcher, a Dynamic Island and a full-screen music player.": "İkisi de macOS Dock'un yerini alıyor. Her LaunchMe özelliği uBar ile karşılaştırıldı; ayrıca yalnızca LaunchMe'nin eklediği şeyler: Dock'ta widget'lar, tam ekran başlatıcı, Dynamic Island ve tam ekran müzik çalar.",
+    "Dec 10, 2026 · 11 min read": "10 Ara 2026 · 11 dk okuma",
+    "Dec 10, 2026 · 10 min read": "10 Ara 2026 · 10 dk okuma"
   },
   "pageOverrides": {
     "pricing/index.html": {

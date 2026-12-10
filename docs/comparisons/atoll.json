@@ -1,0 +1,337 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-atoll.html: Atoll 3.1.0 by Atoll Labs, a free open-source app (GPL-3.0) built on Boring Notch, as described in its GitHub README and release notes on 2026-12-10. Atoll is free, so its features get a Free chip. Any LaunchMe feature not listed in 'values' is shown as a red No. Build: python3 scripts/build-comparison-table.py atoll",
+  "name": "Atoll",
+  "column": "Atoll",
+  "article": "blog/launchme-vs-atoll.html",
+  "sources": {
+    "github": "https://github.com/Ebullioscopic/Atoll",
+    "releases": "https://github.com/Ebullioscopic/Atoll/releases",
+    "site": "https://getatoll.app/"
+  },
+  "sections": [
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "C1": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free"
+    },
+    "C2": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Simulated notch on other displays"
+    },
+    "C3": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "External displays"
+    },
+    "C5": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Top margin on external displays"
+    },
+    "C11": {
+      "state": "partial",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Minimalistic mode"
+    },
+    "C14": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Hover or shortcut"
+    },
+    "C19": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Live activities in the closed notch"
+    },
+    "C24": {
+      "state": "partial",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Tabs and extensions"
+    },
+    "C31": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free"
+    },
+    "C33": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Word by word"
+    },
+    "C34": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Timers with presets"
+    },
+    "C47": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free"
+    },
+    "C48": {
+      "state": "partial",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Card grid"
+    },
+    "C52": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Shelf"
+    },
+    "C55": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Images, video, audio, rich text"
+    },
+    "C59": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Shelf with AirDrop"
+    },
+    "C68": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "HUDs"
+    },
+    "C69": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "HUDs"
+    },
+    "C70": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free"
+    },
+    "C71": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Charging wattage"
+    },
+    "C75": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Wi-Fi, offline, Hotspot"
+    },
+    "C76": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Downloads with speed"
+    },
+    "C79": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "3 Days, Week, Month"
+    },
+    "A107": {
+      "state": "partial",
+      "source": "releases",
+      "plan": "Free",
+      "text": "On the Lock Screen only"
+    },
+    "A110": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Visualizer"
+    },
+    "A114": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free"
+    },
+    "A119": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free"
+    },
+    "B74": {
+      "state": "partial",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Weather on the Lock Screen"
+    },
+    "B79": {
+      "state": "partial",
+      "source": "releases",
+      "plan": "Free",
+      "text": "System stats in the notch"
+    },
+    "B80": {
+      "state": "partial",
+      "source": "releases",
+      "plan": "Free",
+      "text": "System stats in the notch"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "macOS 14.6 or later"
+    }
+  },
+  "extra": {
+    "group": "Only in Atoll",
+    "rows": [
+      {
+        "label": "AI usage tracking",
+        "desc": "Claude, Codex, Gemini, Cursor limits and costs",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "releases"
+      },
+      {
+        "label": "Per-app volume mixer",
+        "desc": "A slider and mute button for each app",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "releases"
+      },
+      {
+        "label": "Keep Awake",
+        "desc": "Keep the Mac awake from the notch",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "releases"
+      },
+      {
+        "label": "Terminal in the notch",
+        "desc": "A terminal tab that pops out into a window",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "releases"
+      },
+      {
+        "label": "Lock Screen widgets",
+        "desc": "Music, weather and timers on the Lock Screen",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "releases"
+      },
+      {
+        "label": "Intel and open source",
+        "desc": "GPL-3.0 code on GitHub",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "github"
+      }
+    ]
+  }
+}

@@ -7168,7 +7168,27 @@
     "Droppy comparison page": "Strona porównania Droppy",
     "LaunchMe Music": "LaunchMe Music",
     "LaunchMe vs Droppy comparison": "Porównanie LaunchMe i Droppy",
-    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "LaunchMe Notch z widżetami muzyki, pogody i kalendarza oraz LaunchMe Dock z widżetami na MacBooku"
+    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "LaunchMe Notch z widżetami muzyki, pogody i kalendarza oraz LaunchMe Dock z widżetami na MacBooku",
+    "LaunchMe vs NotchNook": "LaunchMe vs NotchNook",
+    "LaunchMe vs Boring Notch": "LaunchMe vs Boring Notch",
+    "LaunchMe vs Alcove": "LaunchMe vs Alcove",
+    "LaunchMe vs DynamicLake": "LaunchMe vs DynamicLake",
+    "LaunchMe vs Atoll": "LaunchMe vs Atoll",
+    "LaunchMe vs uBar": "LaunchMe vs uBar",
+    "LaunchMe vs NotchNook: Notch App, Dock and Launcher for Mac": "LaunchMe vs NotchNook: aplikacja do notcha, Dock i launcher dla Maca",
+    "LaunchMe vs NotchNook compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "Obie zamieniają notch w Dynamic Island. Każda funkcja LaunchMe w porównaniu z NotchNook i to, co dodaje tylko LaunchMe: pełnoekranowy launcher, własny Dock, widżety, animowane tapety i pełnoekranowy odtwarzacz muzyki.",
+    "LaunchMe vs Boring Notch: Notch App, Dock and Launcher for Mac": "LaunchMe vs Boring Notch: aplikacja do notcha, Dock i launcher dla Maca",
+    "LaunchMe vs Boring Notch compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "Obie zamieniają notch w Dynamic Island. Każda funkcja LaunchMe w porównaniu z Boring Notch i to, co dodaje tylko LaunchMe: pełnoekranowy launcher, własny Dock, widżety, animowane tapety i pełnoekranowy odtwarzacz muzyki.",
+    "LaunchMe vs Alcove: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs Alcove: Dynamic Island, Dock i launcher dla Maca",
+    "LaunchMe vs Alcove compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a file Pocket, clipboard, search, a full-screen launcher, its own Dock, widgets and a full-screen music player.": "Obie przenoszą Dynamic Island na Maca. Każda funkcja LaunchMe w porównaniu z Alcove i to, co dodaje tylko LaunchMe: Pocket na pliki, schowek, wyszukiwanie, pełnoekranowy launcher, własny Dock, widżety i pełnoekranowy odtwarzacz muzyki.",
+    "LaunchMe vs DynamicLake: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs DynamicLake: Dynamic Island, Dock i launcher dla Maca",
+    "LaunchMe vs DynamicLake compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "Obie przenoszą Dynamic Island na Maca. Każda funkcja LaunchMe w porównaniu z DynamicLake i to, co dodaje tylko LaunchMe: pełnoekranowy launcher, własny Dock, widżety, animowane tapety i pełnoekranowy odtwarzacz muzyki.",
+    "LaunchMe vs Atoll: Notch App, Dock and Launcher for Mac": "LaunchMe vs Atoll: aplikacja do notcha, Dock i launcher dla Maca",
+    "LaunchMe vs Atoll compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "Obie zamieniają notch w Dynamic Island. Każda funkcja LaunchMe w porównaniu z Atoll i to, co dodaje tylko LaunchMe: pełnoekranowy launcher, własny Dock, widżety, animowane tapety i pełnoekranowy odtwarzacz muzyki.",
+    "LaunchMe vs uBar: Dock Replacement and Launcher for Mac": "LaunchMe vs uBar: zamiennik Docka i launcher dla Maca",
+    "LaunchMe vs uBar compared feature by feature. Both replace the macOS Dock, but only LaunchMe adds widgets in the Dock, a full-screen launcher, a Dynamic Island and a full-screen music player.": "Obie zastępują Dock macOS. Każda funkcja LaunchMe w porównaniu z uBar i to, co dodaje tylko LaunchMe: widżety w Docku, pełnoekranowy launcher, Dynamic Island i pełnoekranowy odtwarzacz muzyki.",
+    "Dec 10, 2026 · 11 min read": "10 gru 2026 · 11 min czytania",
+    "Dec 10, 2026 · 10 min read": "10 gru 2026 · 10 min czytania"
   },
   "pageOverrides": {
     "pricing/index.html": {

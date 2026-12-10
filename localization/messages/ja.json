@@ -7168,7 +7168,27 @@
     "Droppy comparison page": "Droppyの比較ページ",
     "LaunchMe Music": "LaunchMe Music",
     "LaunchMe vs Droppy comparison": "LaunchMe と Droppy の比較",
-    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "MacBook 上の、音楽・天気・カレンダーウィジェットを備えた LaunchMe Notch とウィジェット付きの LaunchMe Dock"
+    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "MacBook 上の、音楽・天気・カレンダーウィジェットを備えた LaunchMe Notch とウィジェット付きの LaunchMe Dock",
+    "LaunchMe vs NotchNook": "LaunchMe vs NotchNook",
+    "LaunchMe vs Boring Notch": "LaunchMe vs Boring Notch",
+    "LaunchMe vs Alcove": "LaunchMe vs Alcove",
+    "LaunchMe vs DynamicLake": "LaunchMe vs DynamicLake",
+    "LaunchMe vs Atoll": "LaunchMe vs Atoll",
+    "LaunchMe vs uBar": "LaunchMe vs uBar",
+    "LaunchMe vs NotchNook: Notch App, Dock and Launcher for Mac": "LaunchMe vs NotchNook：Mac用のノッチアプリ、Dock、ランチャー",
+    "LaunchMe vs NotchNook compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "どちらもノッチをDynamic Islandに変えます。LaunchMeの全機能をNotchNookと比較し、LaunchMeだけが加えるもの（フルスクリーンランチャー、独自のDock、ウィジェット、ライブ壁紙、フルスクリーンの音楽プレーヤー）を紹介します。",
+    "LaunchMe vs Boring Notch: Notch App, Dock and Launcher for Mac": "LaunchMe vs Boring Notch：Mac用のノッチアプリ、Dock、ランチャー",
+    "LaunchMe vs Boring Notch compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "どちらもノッチをDynamic Islandに変えます。LaunchMeの全機能をBoring Notchと比較し、LaunchMeだけが加えるもの（フルスクリーンランチャー、独自のDock、ウィジェット、ライブ壁紙、フルスクリーンの音楽プレーヤー）を紹介します。",
+    "LaunchMe vs Alcove: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs Alcove：Mac用のDynamic Island、Dock、ランチャー",
+    "LaunchMe vs Alcove compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a file Pocket, clipboard, search, a full-screen launcher, its own Dock, widgets and a full-screen music player.": "どちらもMacにDynamic Islandをもたらします。LaunchMeの全機能をAlcoveと比較し、LaunchMeだけが加えるもの（ファイル用のPocket、クリップボード、検索、フルスクリーンランチャー、独自のDock、ウィジェット、フルスクリーンの音楽プレーヤー）を紹介します。",
+    "LaunchMe vs DynamicLake: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs DynamicLake：Mac用のDynamic Island、Dock、ランチャー",
+    "LaunchMe vs DynamicLake compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "どちらもMacにDynamic Islandをもたらします。LaunchMeの全機能をDynamicLakeと比較し、LaunchMeだけが加えるもの（フルスクリーンランチャー、独自のDock、ウィジェット、ライブ壁紙、フルスクリーンの音楽プレーヤー）を紹介します。",
+    "LaunchMe vs Atoll: Notch App, Dock and Launcher for Mac": "LaunchMe vs Atoll：Mac用のノッチアプリ、Dock、ランチャー",
+    "LaunchMe vs Atoll compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "どちらもノッチをDynamic Islandに変えます。LaunchMeの全機能をAtollと比較し、LaunchMeだけが加えるもの（フルスクリーンランチャー、独自のDock、ウィジェット、ライブ壁紙、フルスクリーンの音楽プレーヤー）を紹介します。",
+    "LaunchMe vs uBar: Dock Replacement and Launcher for Mac": "LaunchMe vs uBar：Mac用のDock代替とランチャー",
+    "LaunchMe vs uBar compared feature by feature. Both replace the macOS Dock, but only LaunchMe adds widgets in the Dock, a full-screen launcher, a Dynamic Island and a full-screen music player.": "どちらもmacOSのDockを置き換えます。LaunchMeの全機能をuBarと比較し、LaunchMeだけが加えるもの（Dockのウィジェット、フルスクリーンランチャー、Dynamic Island、フルスクリーンの音楽プレーヤー）を紹介します。",
+    "Dec 10, 2026 · 11 min read": "2026年12月10日 · 11分で読めます",
+    "Dec 10, 2026 · 10 min read": "2026年12月10日 · 10分で読めます"
   },
   "pageOverrides": {
     "pricing/index.html": {

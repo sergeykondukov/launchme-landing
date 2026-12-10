@@ -1,0 +1,181 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-alcove.html: Alcove 1.7 by Henrik Ruscon, as described on tryalcove.com, its FAQ and reviews on 2026-12-10. Alcove has no free plan (72-hour trial, then $12.99 once), so every feature it has gets a Pro chip. Alcove publishes only a short feature list, so the table marks only what the site and reviews confirm. Any LaunchMe feature not listed in 'values' is shown as a red No. Build: python3 scripts/build-comparison-table.py alcove",
+  "name": "Alcove",
+  "column": "Alcove",
+  "article": "blog/launchme-vs-alcove.html",
+  "sources": {
+    "site": "https://tryalcove.com/",
+    "faq": "https://tryalcove.com/faqs",
+    "review": "https://www.ifun.de/alcove-bringt-das-dynamic-island-auf-den-mac-246561/"
+  },
+  "sections": [
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "C1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C2": {
+      "state": "yes",
+      "source": "review",
+      "plan": "Pro",
+      "text": "Island on Macs without a notch"
+    },
+    "C14": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Hover and swipe gestures"
+    },
+    "C19": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Live Activities"
+    },
+    "C31": {
+      "state": "yes",
+      "source": "review",
+      "plan": "Pro",
+      "text": "Play, pause, skip"
+    },
+    "C61": {
+      "state": "partial",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Notifications"
+    },
+    "C68": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Customizable HUDs"
+    },
+    "C69": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Customizable HUDs"
+    },
+    "C74": {
+      "state": "yes",
+      "source": "review",
+      "plan": "Pro",
+      "text": "AirPods"
+    },
+    "A119": {
+      "state": "yes",
+      "source": "review",
+      "plan": "Pro"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "macOS 15 or later"
+    }
+  },
+  "extra": {
+    "group": "Only in Alcove",
+    "rows": [
+      {
+        "label": "Lock Screen widgets",
+        "desc": "Music and info widgets on the Lock Screen",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      },
+      {
+        "label": "Interactive Lock Screen unlock",
+        "desc": "Unlock animation in the island",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      }
+    ]
+  }
+}

@@ -7168,7 +7168,27 @@
     "Droppy comparison page": "Droppy 비교 페이지",
     "LaunchMe Music": "LaunchMe Music",
     "LaunchMe vs Droppy comparison": "LaunchMe와 Droppy 비교",
-    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "MacBook에서 음악·날씨·캘린더 위젯을 갖춘 LaunchMe Notch와 위젯이 있는 LaunchMe Dock"
+    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "MacBook에서 음악·날씨·캘린더 위젯을 갖춘 LaunchMe Notch와 위젯이 있는 LaunchMe Dock",
+    "LaunchMe vs NotchNook": "LaunchMe vs NotchNook",
+    "LaunchMe vs Boring Notch": "LaunchMe vs Boring Notch",
+    "LaunchMe vs Alcove": "LaunchMe vs Alcove",
+    "LaunchMe vs DynamicLake": "LaunchMe vs DynamicLake",
+    "LaunchMe vs Atoll": "LaunchMe vs Atoll",
+    "LaunchMe vs uBar": "LaunchMe vs uBar",
+    "LaunchMe vs NotchNook: Notch App, Dock and Launcher for Mac": "LaunchMe vs NotchNook: Mac용 노치 앱, Dock, 런처",
+    "LaunchMe vs NotchNook compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "둘 다 노치를 Dynamic Island로 바꿉니다. LaunchMe의 모든 기능을 NotchNook와 비교하고, LaunchMe에만 있는 전체 화면 런처, 자체 Dock, 위젯, 라이브 배경화면, 전체 화면 음악 플레이어를 소개합니다.",
+    "LaunchMe vs Boring Notch: Notch App, Dock and Launcher for Mac": "LaunchMe vs Boring Notch: Mac용 노치 앱, Dock, 런처",
+    "LaunchMe vs Boring Notch compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "둘 다 노치를 Dynamic Island로 바꿉니다. LaunchMe의 모든 기능을 Boring Notch와 비교하고, LaunchMe에만 있는 전체 화면 런처, 자체 Dock, 위젯, 라이브 배경화면, 전체 화면 음악 플레이어를 소개합니다.",
+    "LaunchMe vs Alcove: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs Alcove: Mac용 Dynamic Island, Dock, 런처",
+    "LaunchMe vs Alcove compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a file Pocket, clipboard, search, a full-screen launcher, its own Dock, widgets and a full-screen music player.": "둘 다 Mac에 Dynamic Island를 더합니다. LaunchMe의 모든 기능을 Alcove와 비교하고, LaunchMe에만 있는 파일용 Pocket, 클립보드, 검색, 전체 화면 런처, 자체 Dock, 위젯, 전체 화면 음악 플레이어를 소개합니다.",
+    "LaunchMe vs DynamicLake: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs DynamicLake: Mac용 Dynamic Island, Dock, 런처",
+    "LaunchMe vs DynamicLake compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "둘 다 Mac에 Dynamic Island를 더합니다. LaunchMe의 모든 기능을 DynamicLake와 비교하고, LaunchMe에만 있는 전체 화면 런처, 자체 Dock, 위젯, 라이브 배경화면, 전체 화면 음악 플레이어를 소개합니다.",
+    "LaunchMe vs Atoll: Notch App, Dock and Launcher for Mac": "LaunchMe vs Atoll: Mac용 노치 앱, Dock, 런처",
+    "LaunchMe vs Atoll compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "둘 다 노치를 Dynamic Island로 바꿉니다. LaunchMe의 모든 기능을 Atoll와 비교하고, LaunchMe에만 있는 전체 화면 런처, 자체 Dock, 위젯, 라이브 배경화면, 전체 화면 음악 플레이어를 소개합니다.",
+    "LaunchMe vs uBar: Dock Replacement and Launcher for Mac": "LaunchMe vs uBar: Mac용 Dock 대체 앱과 런처",
+    "LaunchMe vs uBar compared feature by feature. Both replace the macOS Dock, but only LaunchMe adds widgets in the Dock, a full-screen launcher, a Dynamic Island and a full-screen music player.": "둘 다 macOS Dock을 대체합니다. LaunchMe의 모든 기능을 uBar와 비교하고, LaunchMe에만 있는 Dock 위젯, 전체 화면 런처, Dynamic Island, 전체 화면 음악 플레이어를 소개합니다.",
+    "Dec 10, 2026 · 11 min read": "2026년 12월 10일 · 11분 분량",
+    "Dec 10, 2026 · 10 min read": "2026년 12월 10일 · 10분 분량"
   },
   "pageOverrides": {
     "pricing/index.html": {

@@ -7168,7 +7168,27 @@
     "Droppy comparison page": "Comparison page ng Droppy",
     "LaunchMe Music": "LaunchMe Music",
     "LaunchMe vs Droppy comparison": "Paghahambing ng LaunchMe at Droppy",
-    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "LaunchMe Notch na may music, weather at calendar widgets at LaunchMe Dock na may widgets sa MacBook"
+    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "LaunchMe Notch na may music, weather at calendar widgets at LaunchMe Dock na may widgets sa MacBook",
+    "LaunchMe vs NotchNook": "LaunchMe vs NotchNook",
+    "LaunchMe vs Boring Notch": "LaunchMe vs Boring Notch",
+    "LaunchMe vs Alcove": "LaunchMe vs Alcove",
+    "LaunchMe vs DynamicLake": "LaunchMe vs DynamicLake",
+    "LaunchMe vs Atoll": "LaunchMe vs Atoll",
+    "LaunchMe vs uBar": "LaunchMe vs uBar",
+    "LaunchMe vs NotchNook: Notch App, Dock and Launcher for Mac": "LaunchMe vs NotchNook: notch app, Dock at launcher para sa Mac",
+    "LaunchMe vs NotchNook compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "Pareho nilang ginagawang Dynamic Island ang notch. Ikumpara ang bawat feature ng LaunchMe sa NotchNook, pati ang lahat ng LaunchMe lang ang mayroon: full-screen launcher, sariling Dock, widgets, live wallpapers at full-screen music player.",
+    "LaunchMe vs Boring Notch: Notch App, Dock and Launcher for Mac": "LaunchMe vs Boring Notch: notch app, Dock at launcher para sa Mac",
+    "LaunchMe vs Boring Notch compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "Pareho nilang ginagawang Dynamic Island ang notch. Ikumpara ang bawat feature ng LaunchMe sa Boring Notch, pati ang lahat ng LaunchMe lang ang mayroon: full-screen launcher, sariling Dock, widgets, live wallpapers at full-screen music player.",
+    "LaunchMe vs Alcove: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs Alcove: Dynamic Island, Dock at launcher para sa Mac",
+    "LaunchMe vs Alcove compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a file Pocket, clipboard, search, a full-screen launcher, its own Dock, widgets and a full-screen music player.": "Pareho silang nagdadala ng Dynamic Island sa Mac. Ikumpara ang bawat feature ng LaunchMe sa Alcove, pati ang lahat ng LaunchMe lang ang mayroon: Pocket para sa files, clipboard, search, full-screen launcher, sariling Dock, widgets at full-screen music player.",
+    "LaunchMe vs DynamicLake: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs DynamicLake: Dynamic Island, Dock at launcher para sa Mac",
+    "LaunchMe vs DynamicLake compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "Pareho silang nagdadala ng Dynamic Island sa Mac. Ikumpara ang bawat feature ng LaunchMe sa DynamicLake, pati ang lahat ng LaunchMe lang ang mayroon: full-screen launcher, sariling Dock, widgets, live wallpapers at full-screen music player.",
+    "LaunchMe vs Atoll: Notch App, Dock and Launcher for Mac": "LaunchMe vs Atoll: notch app, Dock at launcher para sa Mac",
+    "LaunchMe vs Atoll compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "Pareho nilang ginagawang Dynamic Island ang notch. Ikumpara ang bawat feature ng LaunchMe sa Atoll, pati ang lahat ng LaunchMe lang ang mayroon: full-screen launcher, sariling Dock, widgets, live wallpapers at full-screen music player.",
+    "LaunchMe vs uBar: Dock Replacement and Launcher for Mac": "LaunchMe vs uBar: kapalit ng Dock at launcher para sa Mac",
+    "LaunchMe vs uBar compared feature by feature. Both replace the macOS Dock, but only LaunchMe adds widgets in the Dock, a full-screen launcher, a Dynamic Island and a full-screen music player.": "Pareho nilang pinapalitan ang macOS Dock. Ikumpara ang bawat feature ng LaunchMe sa uBar, pati ang lahat ng LaunchMe lang ang mayroon: widgets sa Dock, full-screen launcher, Dynamic Island at full-screen music player.",
+    "Dec 10, 2026 · 11 min read": "Dis 10, 2026 · 11 minutong basa",
+    "Dec 10, 2026 · 10 min read": "Dis 10, 2026 · 10 minutong basa"
   },
   "pageOverrides": {
     "pricing/index.html": {

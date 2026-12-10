@@ -1,0 +1,366 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-notchnook.html: NotchNook Pro 2.0.17 by lo.cafe, as described on lo.cafe/notchnook, its changelog and the lo.cafe Journal on 2026-12-10. NotchNook has no free plan (48-hour trial, then $19 once or $3 a month), so every feature it has gets a Pro chip. Any LaunchMe feature not listed in 'values' is shown as a red No. Build: python3 scripts/build-comparison-table.py notchnook",
+  "name": "NotchNook",
+  "column": "NotchNook",
+  "article": "blog/launchme-vs-notchnook.html",
+  "sources": {
+    "site": "https://lo.cafe/notchnook/",
+    "changelog": "https://lo.cafe/changelog/",
+    "journal": "https://lo.cafe/journal/what-happened-to-notchnook/"
+  },
+  "sections": [
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "C1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C2": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro",
+      "text": "Handle on screens without a notch"
+    },
+    "C3": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro",
+      "text": "External displays, pick the screens"
+    },
+    "C4": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro"
+    },
+    "C7": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro",
+      "text": "Solid black"
+    },
+    "C8": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Liquid Glass"
+    },
+    "C11": {
+      "state": "partial",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "Handle height"
+    },
+    "C14": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro"
+    },
+    "C17": {
+      "state": "partial",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "Hides over full-screen apps"
+    },
+    "C19": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "Album art and bars"
+    },
+    "C23": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "Second activity bubble"
+    },
+    "C24": {
+      "state": "partial",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Nook widgets"
+    },
+    "C31": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C33": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro"
+    },
+    "C34": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro"
+    },
+    "C36": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro"
+    },
+    "C47": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro"
+    },
+    "C48": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro"
+    },
+    "C52": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro",
+      "text": "Tray and Pocket"
+    },
+    "C55": {
+      "state": "partial",
+      "source": "site",
+      "plan": "Pro",
+      "text": "File converter: MP4, PDF, TXT"
+    },
+    "C59": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C61": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro"
+    },
+    "C62": {
+      "state": "partial",
+      "source": "journal",
+      "plan": "Pro",
+      "text": "WhatsApp quick replies"
+    },
+    "C63": {
+      "state": "partial",
+      "source": "journal",
+      "plan": "Pro",
+      "text": "WhatsApp voice messages"
+    },
+    "C68": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro"
+    },
+    "C69": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro"
+    },
+    "C71": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro"
+    },
+    "C72": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro"
+    },
+    "C74": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro"
+    },
+    "C76": {
+      "state": "yes",
+      "source": "journal",
+      "plan": "Pro"
+    },
+    "C79": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Join Meet, Zoom, Teams, Webex"
+    },
+    "C82": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro"
+    },
+    "A110": {
+      "state": "partial",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "Audio spectrum"
+    },
+    "A114": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "In the notch"
+    },
+    "A119": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro"
+    },
+    "A53": {
+      "state": "partial",
+      "source": "journal",
+      "plan": "Pro",
+      "text": "In the notch"
+    },
+    "A54": {
+      "state": "partial",
+      "source": "journal",
+      "plan": "Pro",
+      "text": "In the notch"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "macOS 14.6 or later, Apple silicon"
+    }
+  },
+  "extra": {
+    "group": "Only in NotchNook",
+    "rows": [
+      {
+        "label": "Coding agents in the notch",
+        "desc": "Approve Claude Code and Codex, track usage limits",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      },
+      {
+        "label": "Teleprompter",
+        "desc": "Prompter scrolls under the camera",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "journal"
+      },
+      {
+        "label": "Terminal in the notch",
+        "desc": "Run commands without leaving your work",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "journal"
+      },
+      {
+        "label": "Camera mirror",
+        "desc": "Check how you look before a call",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      },
+      {
+        "label": "Notes and to-dos",
+        "desc": "Quick notes and tasks in the notch",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      },
+      {
+        "label": "Windows version",
+        "desc": "NotchNook Pro for Windows 10 and 11",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "journal"
+      }
+    ]
+  }
+}

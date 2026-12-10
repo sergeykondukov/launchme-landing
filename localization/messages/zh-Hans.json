@@ -7168,7 +7168,27 @@
     "Droppy comparison page": "Droppy 对比页面",
     "LaunchMe Music": "LaunchMe Music",
     "LaunchMe vs Droppy comparison": "LaunchMe 与 Droppy 对比",
-    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "MacBook 上带音乐、天气和日历小组件的 LaunchMe Notch，以及带小组件的 LaunchMe Dock"
+    "LaunchMe Notch with music, weather and calendar widgets and the LaunchMe Dock with widgets on a MacBook": "MacBook 上带音乐、天气和日历小组件的 LaunchMe Notch，以及带小组件的 LaunchMe Dock",
+    "LaunchMe vs NotchNook": "LaunchMe vs NotchNook",
+    "LaunchMe vs Boring Notch": "LaunchMe vs Boring Notch",
+    "LaunchMe vs Alcove": "LaunchMe vs Alcove",
+    "LaunchMe vs DynamicLake": "LaunchMe vs DynamicLake",
+    "LaunchMe vs Atoll": "LaunchMe vs Atoll",
+    "LaunchMe vs uBar": "LaunchMe vs uBar",
+    "LaunchMe vs NotchNook: Notch App, Dock and Launcher for Mac": "LaunchMe vs NotchNook：Mac 刘海应用、Dock 和启动器",
+    "LaunchMe vs NotchNook compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "两者都能把刘海变成灵动岛。逐项对比 LaunchMe 的每项功能与 NotchNook，以及只有 LaunchMe 才有的：全屏启动器、自己的 Dock、小组件、动态墙纸和全屏音乐播放器。",
+    "LaunchMe vs Boring Notch: Notch App, Dock and Launcher for Mac": "LaunchMe vs Boring Notch：Mac 刘海应用、Dock 和启动器",
+    "LaunchMe vs Boring Notch compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "两者都能把刘海变成灵动岛。逐项对比 LaunchMe 的每项功能与 Boring Notch，以及只有 LaunchMe 才有的：全屏启动器、自己的 Dock、小组件、动态墙纸和全屏音乐播放器。",
+    "LaunchMe vs Alcove: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs Alcove：Mac 灵动岛、Dock 和启动器",
+    "LaunchMe vs Alcove compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a file Pocket, clipboard, search, a full-screen launcher, its own Dock, widgets and a full-screen music player.": "两者都为 Mac 带来灵动岛。逐项对比 LaunchMe 的每项功能与 Alcove，以及只有 LaunchMe 才有的：存放文件的 Pocket、剪贴板、搜索、全屏启动器、自己的 Dock、小组件和全屏音乐播放器。",
+    "LaunchMe vs DynamicLake: Dynamic Island, Dock and Launcher for Mac": "LaunchMe vs DynamicLake：Mac 灵动岛、Dock 和启动器",
+    "LaunchMe vs DynamicLake compared feature by feature. Both bring the Dynamic Island to the Mac, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "两者都为 Mac 带来灵动岛。逐项对比 LaunchMe 的每项功能与 DynamicLake，以及只有 LaunchMe 才有的：全屏启动器、自己的 Dock、小组件、动态墙纸和全屏音乐播放器。",
+    "LaunchMe vs Atoll: Notch App, Dock and Launcher for Mac": "LaunchMe vs Atoll：Mac 刘海应用、Dock 和启动器",
+    "LaunchMe vs Atoll compared feature by feature. Both turn the notch into a Dynamic Island, but only LaunchMe adds a full-screen launcher, its own Dock, widgets, live wallpapers and a full-screen music player.": "两者都能把刘海变成灵动岛。逐项对比 LaunchMe 的每项功能与 Atoll，以及只有 LaunchMe 才有的：全屏启动器、自己的 Dock、小组件、动态墙纸和全屏音乐播放器。",
+    "LaunchMe vs uBar: Dock Replacement and Launcher for Mac": "LaunchMe vs uBar：Mac 的 Dock 替代品和启动器",
+    "LaunchMe vs uBar compared feature by feature. Both replace the macOS Dock, but only LaunchMe adds widgets in the Dock, a full-screen launcher, a Dynamic Island and a full-screen music player.": "两者都能取代 macOS Dock。逐项对比 LaunchMe 的每项功能与 uBar，以及只有 LaunchMe 才有的：Dock 中的小组件、全屏启动器、灵动岛和全屏音乐播放器。",
+    "Dec 10, 2026 · 11 min read": "2026年12月10日 · 阅读需 11 分钟",
+    "Dec 10, 2026 · 10 min read": "2026年12月10日 · 阅读需 10 分钟"
   },
   "pageOverrides": {
     "pricing/index.html": {
