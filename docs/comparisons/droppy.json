@@ -1,0 +1,579 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-droppy.html: Droppy 17.0 (getdroppy.app), the website version, as described on getdroppy.app, /features and /compare on 2026-12-10. Droppy has no free plan (3-day trial, then $9.99 once), so every feature it has gets a Pro chip. Features that live in a Droplet (add-on) are named in the note. Any LaunchMe feature not listed in 'values' is shown as a red No. Build: python3 scripts/build-comparison-table.py droppy",
+  "name": "Droppy",
+  "column": "Droppy",
+  "article": "blog/launchme-vs-droppy.html",
+  "sources": {
+    "site": "https://getdroppy.app/",
+    "features": "https://getdroppy.app/features",
+    "compare": "https://getdroppy.app/compare",
+    "user": "Checked by the LaunchMe team, Dec 2026"
+  },
+  "sections": [
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "C1": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C2": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C3": {
+      "state": "yes",
+      "source": "compare",
+      "text": "External displays",
+      "plan": "Pro"
+    },
+    "C4": {
+      "state": "unknown"
+    },
+    "C6": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C7": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C8": {
+      "state": "yes",
+      "source": "site",
+      "text": "Liquid Glass",
+      "plan": "Pro"
+    },
+    "C11": {
+      "state": "partial",
+      "text": "Sizing options",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C12": {
+      "state": "partial",
+      "text": "Sizing options",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C14": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C19": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C24": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C27": {
+      "state": "partial",
+      "text": "Pinned and tracked folders",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C31": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C32": {
+      "state": "partial",
+      "text": "Separate floating player",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C33": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C34": {
+      "state": "partial",
+      "text": "Pomodoro and keep-awake timers",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C36": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C38": {
+      "state": "partial",
+      "text": "Thunderstorm panel, Option-Space",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C39": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C40": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C42": {
+      "state": "yes",
+      "source": "features",
+      "text": "Calculator Droplet",
+      "plan": "Pro"
+    },
+    "C47": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C48": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C50": {
+      "state": "partial",
+      "text": "Saves code, no preview confirmed",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C52": {
+      "state": "yes",
+      "source": "features",
+      "text": "File Tray",
+      "plan": "Pro"
+    },
+    "C54": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C55": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C56": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C58": {
+      "state": "partial",
+      "text": "Image compression",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C59": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C60": {
+      "state": "yes",
+      "source": "site",
+      "text": "ZIP and extract",
+      "plan": "Pro"
+    },
+    "C61": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C62": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C68": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C69": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C70": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C71": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C74": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C75": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C76": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C77": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "C79": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "C83": {
+      "state": "partial",
+      "text": "Sales Droplet: today's sales",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "A107": {
+      "state": "partial",
+      "text": "On the Lock Screen only",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "A107a": {
+      "state": "yes",
+      "source": "site",
+      "text": "Motion art",
+      "plan": "Pro"
+    },
+    "A110": {
+      "state": "partial",
+      "text": "Music visualizer",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A114": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A115": {
+      "state": "yes",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "A116": {
+      "state": "partial",
+      "text": "Mini, Player and Expanded",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "A119": {
+      "state": "yes",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A34": {
+      "state": "yes",
+      "source": "compare",
+      "text": "Cleaner Droplet",
+      "plan": "Pro"
+    },
+    "A45": {
+      "state": "partial",
+      "text": "Thunderstorm panel",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A46": {
+      "state": "partial",
+      "text": "Thunderstorm panel",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A50": {
+      "state": "partial",
+      "text": "Calculator Droplet",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "A51": {
+      "state": "partial",
+      "text": "Emoji Picker Droplet",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A53": {
+      "state": "partial",
+      "text": "In the notch",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A54": {
+      "state": "partial",
+      "text": "In the notch",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A55": {
+      "state": "partial",
+      "text": "Pins",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "A56": {
+      "state": "partial",
+      "text": "In the notch",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "A57": {
+      "state": "partial",
+      "text": "In the notch",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "B17a": {
+      "state": "partial",
+      "text": "DockDoor previews for the macOS Dock",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "B79": {
+      "state": "partial",
+      "text": "System Stats in the notch",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "B80": {
+      "state": "partial",
+      "text": "System Stats in the notch",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "B82": {
+      "state": "partial",
+      "text": "Pomodoro in the notch",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "B84": {
+      "state": "partial",
+      "text": "Breather Droplet",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "B74": {
+      "state": "partial",
+      "text": "Weather in the notch",
+      "source": "compare",
+      "plan": "Pro"
+    },
+    "D1": {
+      "state": "partial",
+      "text": "Sales Droplet",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "D2": {
+      "state": "partial",
+      "text": "Sales Droplet",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "D7": {
+      "state": "partial",
+      "text": "Today's sales",
+      "source": "features",
+      "plan": "Pro"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "site",
+      "text": "macOS 14 to 27",
+      "plan": "Pro"
+    },
+    "C72": {
+      "state": "yes",
+      "source": "user",
+      "plan": "Pro"
+    },
+    "C73": {
+      "state": "yes",
+      "source": "user",
+      "plan": "Pro"
+    },
+    "C81": {
+      "state": "yes",
+      "source": "user",
+      "plan": "Pro"
+    },
+    "C82": {
+      "state": "yes",
+      "source": "user",
+      "plan": "Pro"
+    }
+  },
+  "extra": {
+    "group": "Only in Droppy",
+    "rows": [
+      {
+        "label": "Coding agents in the notch",
+        "desc": "Claude Code, Codex, Cursor and more, with approvals",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "compare"
+      },
+      {
+        "label": "Text capture (OCR)",
+        "desc": "Copy text from the screen, images and PDFs",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "features"
+      },
+      {
+        "label": "Screenshots and screen recording",
+        "desc": "Capture, mark up and record the screen",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "compare"
+      },
+      {
+        "label": "WhatsApp and Telegram replies",
+        "desc": "Reply to more messengers from the notch",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "compare"
+      },
+      {
+        "label": "iPhone and Android apps",
+        "desc": "Send files and clipboard between phone and Mac",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "compare"
+      },
+      {
+        "label": "Window snapping and switcher",
+        "desc": "Snap windows and switch with live previews",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "compare"
+      },
+      {
+        "label": "Lock Screen player and widgets",
+        "desc": "Music, widgets and timers on the Lock Screen",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "compare"
+      }
+    ]
+  }
+}
