@@ -1,31 +1,7 @@
 {
   "de": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -41,32 +17,8 @@
     }
   },
   "es": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -82,32 +34,8 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -123,32 +51,8 @@
     }
   },
   "tr": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -164,32 +68,8 @@
     }
   },
   "fr": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -205,32 +85,8 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -246,32 +102,8 @@
     }
   },
   "ko": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -287,32 +119,8 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -328,32 +136,8 @@
     }
   },
   "ja": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -369,32 +153,8 @@
     }
   },
   "hi": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -410,32 +170,8 @@
     }
   },
   "ru": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -451,32 +187,8 @@
     }
   },
   "it": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -492,32 +204,8 @@
     }
   },
   "vi": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -533,32 +221,8 @@
     }
   },
   "id": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -574,32 +238,8 @@
     }
   },
   "uk": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -615,32 +255,8 @@
     }
   },
   "fil": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
@@ -656,32 +272,8 @@
     }
   },
   "pl": {
-    "completeDraftPages": 100,
+    "completeDraftPages": 106,
     "missingPages": {
-      "blog/launchme-vs-alcove.html": {
-        "missingUnits": 82,
-        "totalUnits": 1962
-      },
-      "blog/launchme-vs-atoll.html": {
-        "missingUnits": 104,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-boring-notch.html": {
-        "missingUnits": 91,
-        "totalUnits": 1995
-      },
-      "blog/launchme-vs-dynamiclake.html": {
-        "missingUnits": 95,
-        "totalUnits": 1998
-      },
-      "blog/launchme-vs-notchnook.html": {
-        "missingUnits": 94,
-        "totalUnits": 2025
-      },
-      "blog/launchme-vs-ubar.html": {
-        "missingUnits": 116,
-        "totalUnits": 1977
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 151
