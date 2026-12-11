@@ -87,6 +87,10 @@ jobs:
           test -f sitemaps/index.xml
           test -f de/index.html
 
+      # Apply after localization so shared metadata never invalidates translation source hashes.
+      - name: Unify preview images across all pages and languages
+        run: python3 scripts/site-preview.py .
+
       # The Pages artifact must be small; node_modules is huge and not served to visitors.
       - name: Remove node_modules before upload
         run: rm -rf node_modules
