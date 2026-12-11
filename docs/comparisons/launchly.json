@@ -1,0 +1,128 @@
+{
+  "sections": [
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "B3",
+    "B29",
+    "B32",
+    "B33",
+    "B37",
+    "B54"
+  ],
+  "_about": "Launchly: documented source comparison checked 2026-12-11. Undocumented features render as No; see article caveats. Build: python3 scripts/build-comparison-table.py launchly",
+  "name": "Launchly",
+  "column": "Launchly",
+  "article": "blog/launchme-vs-launchly.html",
+  "sources": {
+    "primary": "https://apps.apple.com/au/app/launchly-stripe-widget-app/id6748566630"
+  },
+  "values": {
+    "D2": {
+      "state": "partial",
+      "source": "primary",
+      "plan": "Free",
+      "text": "Provider overlap; metric and interface coverage differs"
+    },
+    "D7": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "D5": {
+      "state": "partial",
+      "source": "primary",
+      "plan": "Pro",
+      "text": "Provider overlap; metric and interface coverage differs"
+    }
+  },
+  "extra": {
+    "group": "Only in Launchly",
+    "rows": [
+      {
+        "label": "Mobile revenue goals and Lock Screen widgets",
+        "desc": "Mobile revenue goals and Lock Screen widgets",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "primary"
+      }
+    ]
+  }
+}

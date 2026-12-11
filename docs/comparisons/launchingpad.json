@@ -1,0 +1,201 @@
+{
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "B3",
+    "B29",
+    "B32",
+    "B33",
+    "B37",
+    "B54"
+  ],
+  "_about": "LaunchingPad: documented source comparison checked 2026-12-11. Undocumented features render as No; see article caveats. Build: python3 scripts/build-comparison-table.py launchingpad",
+  "name": "LaunchingPad",
+  "column": "LaunchingPad",
+  "article": "blog/launchme-vs-launchingpad.html",
+  "sources": {
+    "primary": "https://launchingpad.app/"
+  },
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A2": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A19": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A20": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A22": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A24": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A34": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A36": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A40": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A42": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A43": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A68": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A68a": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    }
+  },
+  "extra": {
+    "group": "Only in LaunchingPad",
+    "rows": [
+      {
+        "label": "Smart Folders with rules",
+        "desc": "Smart Folders with rules",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "primary"
+      },
+      {
+        "label": "App aliases in multiple locations",
+        "desc": "App aliases in multiple locations",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "primary"
+      },
+      {
+        "label": "App update badges",
+        "desc": "App update badges",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "primary"
+      }
+    ]
+  }
+}

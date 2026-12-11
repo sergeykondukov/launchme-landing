@@ -252,3 +252,525 @@
 - 6–10 дополнительных фраз с местом в статье;
 - 5–8 вопросов для FAQ (из «Люди также спрашивают», Reddit, форумов);
 - с какими нашими статьями не пересекаться.
+
+
+### 3.5. LaunchMe vs ActiveDock 2 — `launchme-vs-activedock.html`
+
+- Основная фраза: **LaunchMe vs ActiveDock 2**.
+- Намерение: сравнить платную замену Dock с LaunchMe; показать разницу между Start Menu и полноэкранным лаунчером, базовым Dock и Pro-виджетами.
+- Дополнительные фразы и места: ActiveDock alternative (intro); ActiveDock 2 review (intro); ActiveDock pricing (pricing H2); is ActiveDock 2 free (FAQ); best Dock replacement for Mac (FAQ); ActiveDock Launchpad replacement (launcher); ActiveDock window previews (what-is); ActiveDock multiple monitors (FAQ).
+- FAQ: Is ActiveDock 2 free? Is LaunchMe free? What is the best Dock replacement for Mac? Does ActiveDock 2 replace Launchpad? Does ActiveDock 2 support multiple monitors? Does ActiveDock 2 have a Dynamic Island? Does LaunchMe have a full-screen music player? Does LaunchMe work on macOS 26 Tahoe and macOS 27?
+- Не пересекаться: macOS Dock — системный Dock; uBar — taskbar; статья про MacBook Pro — Dynamic Island. Здесь основной запрос только LaunchMe vs ActiveDock 2.
+
+
+### 3.6. LaunchMe vs DockDoor / DockDoor Pro — `launchme-vs-dockdoor.html`
+
+- Основной запрос: **LaunchMe vs DockDoor / DockDoor Pro**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: DockDoor / DockDoor Pro alternative (intro), DockDoor / DockDoor Pro review (intro), DockDoor / DockDoor Pro pricing (H2), is DockDoor / DockDoor Pro free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.7. LaunchMe vs DockFix — `launchme-vs-dockfix.html`
+
+- Основной запрос: **LaunchMe vs DockFix**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: DockFix alternative (intro), DockFix review (intro), DockFix pricing (H2), is DockFix free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.8. LaunchMe vs LaunchNext — `launchme-vs-launchnext.html`
+
+- Основной запрос: **LaunchMe vs LaunchNext**.
+- Намерение: сравнить Launchpad-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: LaunchNext alternative (intro), LaunchNext review (intro), LaunchNext pricing (H2), is LaunchNext free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.9. LaunchMe vs LaunchingPad — `launchme-vs-launchingpad.html`
+
+- Основной запрос: **LaunchMe vs LaunchingPad**.
+- Намерение: сравнить Launchpad-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: LaunchingPad alternative (intro), LaunchingPad review (intro), LaunchingPad pricing (H2), is LaunchingPad free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.10. LaunchMe vs MRRDock — `launchme-vs-mrrdock.html`
+
+- Основной запрос: **LaunchMe vs MRRDock**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: MRRDock alternative (intro), MRRDock review (intro), MRRDock pricing (H2), is MRRDock free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.11. LaunchMe vs Notch Revenue — `launchme-vs-notch-revenue.html`
+
+- Основной запрос: **LaunchMe vs Notch Revenue**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Notch Revenue alternative (intro), Notch Revenue review (intro), Notch Revenue pricing (H2), is Notch Revenue free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.12. LaunchMe vs OtterTally — `launchme-vs-ottertally.html`
+
+- Основной запрос: **LaunchMe vs OtterTally**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: OtterTally alternative (intro), OtterTally review (intro), OtterTally pricing (H2), is OtterTally free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.13. LaunchMe vs Totals — `launchme-vs-totals.html`
+
+- Основной запрос: **LaunchMe vs Totals**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Totals alternative (intro), Totals review (intro), Totals pricing (H2), is Totals free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.14. LaunchMe vs IndieBar — `launchme-vs-indiebar.html`
+
+- Основной запрос: **LaunchMe vs IndieBar**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: IndieBar alternative (intro), IndieBar review (intro), IndieBar pricing (H2), is IndieBar free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.15. LaunchMe vs CatBar — `launchme-vs-catbar.html`
+
+- Основной запрос: **LaunchMe vs CatBar**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: CatBar alternative (intro), CatBar review (intro), CatBar pricing (H2), is CatBar free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.16. LaunchMe vs Notchy — `launchme-vs-notchy.html`
+
+- Основной запрос: **LaunchMe vs Notchy**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Notchy alternative (intro), Notchy review (intro), Notchy pricing (H2), is Notchy free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.17. LaunchMe vs Seam — `launchme-vs-seam.html`
+
+- Основной запрос: **LaunchMe vs Seam**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Seam alternative (intro), Seam review (intro), Seam pricing (H2), is Seam free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.18. LaunchMe vs Halo — `launchme-vs-halo.html`
+
+- Основной запрос: **LaunchMe vs Halo**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Halo alternative (intro), Halo review (intro), Halo pricing (H2), is Halo free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.19. LaunchMe vs DynamicNotch — `launchme-vs-dynamicnotch.html`
+
+- Основной запрос: **LaunchMe vs DynamicNotch**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: DynamicNotch alternative (intro), DynamicNotch review (intro), DynamicNotch pricing (H2), is DynamicNotch free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.20. LaunchMe vs Sapphire — `launchme-vs-sapphire.html`
+
+- Основной запрос: **LaunchMe vs Sapphire**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Sapphire alternative (intro), Sapphire review (intro), Sapphire pricing (H2), is Sapphire free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.21. LaunchMe vs Docky — `launchme-vs-docky.html`
+
+- Основной запрос: **LaunchMe vs Docky**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Docky alternative (intro), Docky review (intro), Docky pricing (H2), is Docky free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.22. LaunchMe vs Sidebar — `launchme-vs-sidebar.html`
+
+- Основной запрос: **LaunchMe vs Sidebar**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Sidebar alternative (intro), Sidebar review (intro), Sidebar pricing (H2), is Sidebar free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.23. LaunchMe vs InfyniDock — `launchme-vs-infynidock.html`
+
+- Основной запрос: **LaunchMe vs InfyniDock**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: InfyniDock alternative (intro), InfyniDock review (intro), InfyniDock pricing (H2), is InfyniDock free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.24. LaunchMe vs ExtraDock — `launchme-vs-extradock.html`
+
+- Основной запрос: **LaunchMe vs ExtraDock**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: ExtraDock alternative (intro), ExtraDock review (intro), ExtraDock pricing (H2), is ExtraDock free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.25. LaunchMe vs CoolDock — `launchme-vs-cooldock.html`
+
+- Основной запрос: **LaunchMe vs CoolDock**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: CoolDock alternative (intro), CoolDock review (intro), CoolDock pricing (H2), is CoolDock free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.26. LaunchMe vs uDock — `launchme-vs-udock.html`
+
+- Основной запрос: **LaunchMe vs uDock**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: uDock alternative (intro), uDock review (intro), uDock pricing (H2), is uDock free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.27. LaunchMe vs CubbyPad — `launchme-vs-cubbypad.html`
+
+- Основной запрос: **LaunchMe vs CubbyPad**.
+- Намерение: сравнить Launchpad-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: CubbyPad alternative (intro), CubbyPad review (intro), CubbyPad pricing (H2), is CubbyPad free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.28. LaunchMe vs Alfred — `launchme-vs-alfred.html`
+
+- Основной запрос: **LaunchMe vs Alfred**.
+- Намерение: сравнить Launchpad-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Alfred alternative (intro), Alfred review (intro), Alfred pricing (H2), is Alfred free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.29. LaunchMe vs Stripe Dashboard — `launchme-vs-stripe-dashboard.html`
+
+- Основной запрос: **LaunchMe vs Stripe Dashboard**.
+- Намерение: сравнить Dashboard-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Stripe Dashboard alternative (intro), Stripe Dashboard review (intro), Stripe Dashboard pricing (H2), is Stripe Dashboard free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.30. LaunchMe vs Paddle Dashboard — `launchme-vs-paddle-dashboard.html`
+
+- Основной запрос: **LaunchMe vs Paddle Dashboard**.
+- Намерение: сравнить Dashboard-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Paddle Dashboard alternative (intro), Paddle Dashboard review (intro), Paddle Dashboard pricing (H2), is Paddle Dashboard free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.31. LaunchMe vs Polar Dashboard — `launchme-vs-polar-dashboard.html`
+
+- Основной запрос: **LaunchMe vs Polar Dashboard**.
+- Намерение: сравнить Dashboard-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Polar Dashboard alternative (intro), Polar Dashboard review (intro), Polar Dashboard pricing (H2), is Polar Dashboard free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.32. LaunchMe vs Dodo Payments Dashboard — `launchme-vs-dodo-payments-dashboard.html`
+
+- Основной запрос: **LaunchMe vs Dodo Payments Dashboard**.
+- Намерение: сравнить Dashboard-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Dodo Payments Dashboard alternative (intro), Dodo Payments Dashboard review (intro), Dodo Payments Dashboard pricing (H2), is Dodo Payments Dashboard free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.33. LaunchMe vs RevenueCat Dashboard — `launchme-vs-revenuecat-dashboard.html`
+
+- Основной запрос: **LaunchMe vs RevenueCat Dashboard**.
+- Намерение: сравнить Dashboard-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: RevenueCat Dashboard alternative (intro), RevenueCat Dashboard review (intro), RevenueCat Dashboard pricing (H2), is RevenueCat Dashboard free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.34. LaunchMe vs Summer Money — `launchme-vs-summer-money.html`
+
+- Основной запрос: **LaunchMe vs Summer Money**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Summer Money alternative (intro), Summer Money review (intro), Summer Money pricing (H2), is Summer Money free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.35. LaunchMe vs RC Menu Stats — `launchme-vs-rc-menu-stats.html`
+
+- Основной запрос: **LaunchMe vs RC Menu Stats**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: RC Menu Stats alternative (intro), RC Menu Stats review (intro), RC Menu Stats pricing (H2), is RC Menu Stats free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.36. LaunchMe vs Revenue Bar — `launchme-vs-revenue-bar.html`
+
+- Основной запрос: **LaunchMe vs Revenue Bar**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Revenue Bar alternative (intro), Revenue Bar review (intro), Revenue Bar pricing (H2), is Revenue Bar free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.37. LaunchMe vs RevStash — `launchme-vs-revstash.html`
+
+- Основной запрос: **LaunchMe vs RevStash**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: RevStash alternative (intro), RevStash review (intro), RevStash pricing (H2), is RevStash free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.38. LaunchMe vs NotchDrop — `launchme-vs-notchdrop.html`
+
+- Основной запрос: **LaunchMe vs NotchDrop**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: NotchDrop alternative (intro), NotchDrop review (intro), NotchDrop pricing (H2), is NotchDrop free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.39. LaunchMe vs MediaMate — `launchme-vs-mediamate.html`
+
+- Основной запрос: **LaunchMe vs MediaMate**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: MediaMate alternative (intro), MediaMate review (intro), MediaMate pricing (H2), is MediaMate free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.40. LaunchMe vs Lynx Notch — `launchme-vs-lynx-notch.html`
+
+- Основной запрос: **LaunchMe vs Lynx Notch**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Lynx Notch alternative (intro), Lynx Notch review (intro), Lynx Notch pricing (H2), is Lynx Notch free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.41. LaunchMe vs Vibe Island — `launchme-vs-vibe-island.html`
+
+- Основной запрос: **LaunchMe vs Vibe Island**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Vibe Island alternative (intro), Vibe Island review (intro), Vibe Island pricing (H2), is Vibe Island free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.42. LaunchMe vs Crest — `launchme-vs-crest.html`
+
+- Основной запрос: **LaunchMe vs Crest**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Crest alternative (intro), Crest review (intro), Crest pricing (H2), is Crest free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.43. LaunchMe vs NotchFlow — `launchme-vs-notchflow.html`
+
+- Основной запрос: **LaunchMe vs NotchFlow**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: NotchFlow alternative (intro), NotchFlow review (intro), NotchFlow pricing (H2), is NotchFlow free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.44. LaunchMe vs Meowdoro — `launchme-vs-meowdoro.html`
+
+- Основной запрос: **LaunchMe vs Meowdoro**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Meowdoro alternative (intro), Meowdoro review (intro), Meowdoro pricing (H2), is Meowdoro free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.45. LaunchMe vs Tabbi — `launchme-vs-tabbi.html`
+
+- Основной запрос: **LaunchMe vs Tabbi**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Tabbi alternative (intro), Tabbi review (intro), Tabbi pricing (H2), is Tabbi free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.46. LaunchMe vs DockGroups — `launchme-vs-dockgroups.html`
+
+- Основной запрос: **LaunchMe vs DockGroups**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: DockGroups alternative (intro), DockGroups review (intro), DockGroups pricing (H2), is DockGroups free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.47. LaunchMe vs DockFlow — `launchme-vs-dockflow.html`
+
+- Основной запрос: **LaunchMe vs DockFlow**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: DockFlow alternative (intro), DockFlow review (intro), DockFlow pricing (H2), is DockFlow free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.48. LaunchMe vs DockMate — `launchme-vs-dockmate.html`
+
+- Основной запрос: **LaunchMe vs DockMate**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: DockMate alternative (intro), DockMate review (intro), DockMate pricing (H2), is DockMate free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.49. LaunchMe vs DockPops — `launchme-vs-dockpops.html`
+
+- Основной запрос: **LaunchMe vs DockPops**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: DockPops alternative (intro), DockPops review (intro), DockPops pricing (H2), is DockPops free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.50. LaunchMe vs Dockspace — `launchme-vs-dockspace.html`
+
+- Основной запрос: **LaunchMe vs Dockspace**.
+- Намерение: сравнить Dock-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Dockspace alternative (intro), Dockspace review (intro), Dockspace pricing (H2), is Dockspace free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.51. LaunchMe vs LaunchPad+ — `launchme-vs-launchpad-plus.html`
+
+- Основной запрос: **LaunchMe vs LaunchPad+**.
+- Намерение: сравнить Launchpad-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: LaunchPad+ alternative (intro), LaunchPad+ review (intro), LaunchPad+ pricing (H2), is LaunchPad+ free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.52. LaunchMe vs AppPad — `launchme-vs-apppad.html`
+
+- Основной запрос: **LaunchMe vs AppPad**.
+- Намерение: сравнить Launchpad-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: AppPad alternative (intro), AppPad review (intro), AppPad pricing (H2), is AppPad free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.53. LaunchMe vs Folder Peek — `launchme-vs-folder-peek.html`
+
+- Основной запрос: **LaunchMe vs Folder Peek**.
+- Намерение: сравнить Launchpad-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Folder Peek alternative (intro), Folder Peek review (intro), Folder Peek pricing (H2), is Folder Peek free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.54. LaunchMe vs Widgets for Stripe — `launchme-vs-widgets-for-stripe.html`
+
+- Основной запрос: **LaunchMe vs Widgets for Stripe**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Widgets for Stripe alternative (intro), Widgets for Stripe review (intro), Widgets for Stripe pricing (H2), is Widgets for Stripe free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.55. LaunchMe vs RevenueHub — `launchme-vs-revenuehub.html`
+
+- Основной запрос: **LaunchMe vs RevenueHub**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: RevenueHub alternative (intro), RevenueHub review (intro), RevenueHub pricing (H2), is RevenueHub free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.56. LaunchMe vs NotchBox — `launchme-vs-notchbox.html`
+
+- Основной запрос: **LaunchMe vs NotchBox**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: NotchBox alternative (intro), NotchBox review (intro), NotchBox pricing (H2), is NotchBox free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.57. LaunchMe vs Perch — `launchme-vs-perch.html`
+
+- Основной запрос: **LaunchMe vs Perch**.
+- Намерение: сравнить Notch-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Perch alternative (intro), Perch review (intro), Perch pricing (H2), is Perch free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.58. LaunchMe vs Launchly — `launchme-vs-launchly.html`
+
+- Основной запрос: **LaunchMe vs Launchly**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Launchly alternative (intro), Launchly review (intro), Launchly pricing (H2), is Launchly free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.59. LaunchMe vs Bevy — `launchme-vs-bevy.html`
+
+- Основной запрос: **LaunchMe vs Bevy**.
+- Намерение: сравнить Launchpad-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Bevy alternative (intro), Bevy review (intro), Bevy pricing (H2), is Bevy free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.60. LaunchMe vs MyRevenue — `launchme-vs-myrevenue.html`
+
+- Основной запрос: **LaunchMe vs MyRevenue**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: MyRevenue alternative (intro), MyRevenue review (intro), MyRevenue pricing (H2), is MyRevenue free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.61. LaunchMe vs Stripe MRR – Widget — `launchme-vs-stripe-mrr-widget.html`
+
+- Основной запрос: **LaunchMe vs Stripe MRR – Widget**.
+- Намерение: сравнить Business-сценарий с целым Mac workspace; подтвердить функции источниками.
+- Вторичные запросы: Stripe MRR – Widget alternative (intro), Stripe MRR – Widget review (intro), Stripe MRR – Widget pricing (H2), is Stripe MRR – Widget free (FAQ), LaunchMe free (FAQ), full-screen music player (FAQ).
+- FAQ: бесплатность обоих продуктов; выбор приложения в категории; свой Dock / замена Launchpad; full-screen player; macOS 26 и 27; работа без Pro.
+- Не каннибализировать: основная фраза только с именем этого конкурента; общие статьи Dock, Apps и MacBook Pro остаются отдельными.
+
+
+### 3.62. LaunchMe vs PayBar — `launchme-vs-paybar.html`
+
+- Основная фраза: LaunchMe vs PayBar.
+- Намерение: сравнить Stripe menu-bar tracker с бизнес-виджетами и целым workspace LaunchMe.
+- Вторичные фразы: PayBar alternative и PayBar review (intro), PayBar pricing (H2), is PayBar free (FAQ), Stripe Mac revenue tracker (what-is).
+- FAQ: бесплатность обоих; лучший revenue-monitoring app; собственный Dock; full-screen music; macOS 26/27; работа LaunchMe без Pro.
+- Не пересекаться: Stripe Dashboard — администрирование; PayBar — отдельный menu-bar tracker.
