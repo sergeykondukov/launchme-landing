@@ -63,17 +63,18 @@
     "blog/launchme-vs-polar-dashboard.html",
     "blog/launchme-vs-dodo-payments-dashboard.html",
     "blog/launchme-vs-revenuecat-dashboard.html",
-    "blog/launchme-vs-myrevenue.html"
+    "blog/launchme-vs-myrevenue.html",
+    "blog/launchme-vs-summer-money.html"
   ],
-  "completeLocalizedResources": 867,
+  "completeLocalizedResources": 884,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 25,
+  "remainingFullArticleTranslations": 24,
   "currentArticle": {
-    "path": "blog/launchme-vs-summer-money.html",
+    "path": "blog/launchme-vs-rc-menu-stats.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -83,6 +84,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "MyRevenue: 17 manually adapted translations and rendered pages checked; preserved June 2026 Orbl attribution, product-name disambiguation and unverified pricing/distribution/compatibility caveats. Translation complete; factual checks still needed before publication as stated in the article."
+    "latestArticle": "Summer Money: 17 manually adapted translations and rendered pages checked; preserved read-only Stripe/Keychain sync, manual recurring income/retainers/sponsorships, paid unlock after free download and goal pace-line wording."
   }
 }
