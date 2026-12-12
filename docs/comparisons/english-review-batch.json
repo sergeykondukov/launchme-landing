@@ -1765,6 +1765,14 @@
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
       "nativeReview": false,
       "publicationCaveat": "Current availability/licensing/modern-macOS compatibility remain unverified; historical-source caveat preserved."
+    },
+    "stripe-mrr-widget": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "publicationCaveat": "Current Mac eligibility/pricing/maintenance/plan limits require confirmation before publication; preserved from English draft."
     }
   }
 }
