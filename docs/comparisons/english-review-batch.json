@@ -1398,6 +1398,13 @@
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant. Machine-generated drafts discarded before publication or commit.",
       "nativeReview": false
+    },
+    "dockfix": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed template matches reused; no machine translation services or sub-agents.",
+      "nativeReview": false
     }
   }
 }
