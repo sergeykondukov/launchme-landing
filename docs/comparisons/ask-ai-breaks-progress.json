@@ -80,17 +80,18 @@
     "blog/launchme-vs-dockflow.html",
     "blog/launchme-vs-dockmate.html",
     "blog/launchme-vs-dockpops.html",
-    "blog/launchme-vs-dockspace.html"
+    "blog/launchme-vs-dockspace.html",
+    "blog/launchme-vs-launchpad-plus.html"
   ],
-  "completeLocalizedResources": 1156,
+  "completeLocalizedResources": 1173,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 8,
+  "remainingFullArticleTranslations": 7,
   "currentArticle": {
-    "path": "blog/launchme-vs-launchpad-plus.html",
+    "path": "blog/launchme-vs-apppad.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -100,6 +101,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "Dockspace: 17 manually adapted translations and rendered pages checked; preserved one-time purchase/no subscription, unspecified trial duration, live information/app collections and Dock stopwatch scope."
+    "latestArticle": "LaunchPad+: 17 manually adapted translations and rendered pages checked; preserved official versus educational distribution/storage differences, free-download attribution, version/architecture requirements and localized proper-name endings."
   }
 }
