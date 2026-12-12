@@ -41,17 +41,18 @@
     "blog/launchme-vs-ottertally.html",
     "blog/launchme-vs-totals.html",
     "blog/launchme-vs-paybar.html",
-    "blog/launchme-vs-indiebar.html"
+    "blog/launchme-vs-indiebar.html",
+    "blog/launchme-vs-catbar.html"
   ],
-  "completeLocalizedResources": 493,
+  "completeLocalizedResources": 510,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 47,
+  "remainingFullArticleTranslations": 46,
   "currentArticle": {
-    "path": "blog/launchme-vs-catbar.html",
+    "path": "blog/launchme-vs-notchy.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -61,6 +62,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "IndieBar: 17 manually adapted translations and rendered pages checked; preserved launch-price qualifier, Solo/Team project limits, Google Analytics traffic, Business Pulse Score and encrypted local storage."
+    "latestArticle": "CatBar: 17 manually adapted translations and rendered pages checked; preserved free sale alerts, Pro-only transaction details/forecasting, subscription versus one-time pricing, RevenueCat scope and macOS minimum."
   }
 }
