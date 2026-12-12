@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-11",
-  "status": "English comparisons; manual contextual translation in progress, without machine translation services or sub-agents.",
+  "status": "Complete: 58 English comparisons and contextual translations into all 17 target locales; no machine translation services or sub-agents used for committed translations.",
   "articles": [
     {
       "slug": "activedock",
@@ -1373,8 +1373,8 @@
   "pending": [],
   "registration": "Draft hub: blog/comparison-drafts.html. Existing Blog index/sidebar and production sitemap registration deferred to avoid invalidating published translations before review.",
   "publicationCaveats": [
-    "Some current prices and plan entitlements could not be verified; they are labeled in the drafts.",
-    "MyRevenue, Stripe MRR – Widget and Bevy need current availability/platform verification before release."
+    "Some current prices and plan entitlements could not be verified; they remain labeled in the drafts.",
+    "MyRevenue, Revenue Bar, Stripe MRR – Widget and Bevy retain historical-source, current availability or platform-compatibility caveats requiring confirmation before release."
   ],
   "paybarVerification": "Official website read directly in browser after the search tool could not access it. Price, 19 metrics, requirements and licensing confirmed.",
   "validation": {
@@ -1384,230 +1384,273 @@
     "existingTranslations": 1802,
     "protectedPage": "Unchanged; a pre-existing source-baseline notice remains",
     "registration": "Existing translated Blog index, sidebars and production sitemap remain unchanged until release. New article header configuration is ready.",
-    "localizationValidation": "18 locales, 167 source pages, 1802 existing complete translations"
+    "localizationValidation": "18 locales, 167 source pages, 1802 existing complete translations",
+    "finalTranslationVerification": {
+      "updated": "2026-12-12",
+      "articles": 58,
+      "targetLocales": 17,
+      "newLocalizedPages": 986,
+      "comparisonPagesWithLocalizedUpdates": 1292,
+      "targetedTests": "7/7 passed",
+      "siteBuild": "Isolated sandbox-configured build passed",
+      "nativeReview": false,
+      "publication": "Not pushed or registered for release; product caveats preserved."
+    }
   },
   "translationProgress": {
     "activedock": {
       "status": "complete",
       "locales": 17,
-      "updated": "2026-12-12"
+      "updated": "2026-12-12",
+      "commit": "f8f3813d"
     },
     "dockdoor": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant. Machine-generated drafts discarded before publication or commit.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "a916a1fd"
     },
     "dockfix": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed template matches reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "34740fa4"
     },
     "launchnext": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; reviewed wording reused only for exact contextual matches; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "2df5d726"
     },
     "launchingpad": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "a74ef87d"
     },
     "mrrdock": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "c7d74a04"
     },
     "notch-revenue": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "e3963cc8"
     },
     "ottertally": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "abcff71a"
     },
     "totals": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "345a4761"
     },
     "paybar": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "4966770a"
     },
     "indiebar": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "be3198f1"
     },
     "catbar": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "0458f638"
     },
     "notchy": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "c99f14d0"
     },
     "seam": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "7394feb6"
     },
     "halo": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "fffc34d4"
     },
     "perch": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "6513e522"
     },
     "notchbox": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "b8892ec1"
     },
     "dynamicnotch": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "42173517"
     },
     "sapphire": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "a00be3e4"
     },
     "docky": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "f483f613"
     },
     "sidebar": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "59947802"
     },
     "infynidock": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "c41273a0"
     },
     "extradock": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "24a851cd"
     },
     "cooldock": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "d0ae2dd4"
     },
     "udock": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "2a25b5c5"
     },
     "cubbypad": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "8283c244"
     },
     "alfred": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "410a90d5"
     },
     "stripe-dashboard": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "6e32c9b3"
     },
     "paddle-dashboard": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "054f4b60"
     },
     "polar-dashboard": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "003596d3"
     },
     "dodo-payments-dashboard": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "ffc7cc3e"
     },
     "revenuecat-dashboard": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "21da16d2"
     },
     "myrevenue": {
       "status": "complete",
@@ -1615,21 +1658,24 @@
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
       "nativeReview": false,
-      "publicationCaveat": "Current distribution, compatibility and pricing remain unverified; caveat preserved from the English draft."
+      "publicationCaveat": "Current distribution, compatibility and pricing remain unverified; caveat preserved from the English draft.",
+      "commit": "9544b649"
     },
     "summer-money": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "5b3b6fb2"
     },
     "rc-menu-stats": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "2a5c491a"
     },
     "revenue-bar": {
       "status": "complete",
@@ -1637,126 +1683,144 @@
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
       "nativeReview": false,
-      "publicationCaveat": "Current distribution, maintenance, compatibility and paid-plan amount are not confirmed; historical-source caveat preserved."
+      "publicationCaveat": "Current distribution, maintenance, compatibility and paid-plan amount are not confirmed; historical-source caveat preserved.",
+      "commit": "53486b05"
     },
     "revstash": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "e818e2c2"
     },
     "notchdrop": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "3b3efa52"
     },
     "mediamate": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "c9faa057"
     },
     "lynx-notch": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "6d622601"
     },
     "vibe-island": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "5dcce51e"
     },
     "crest": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "0c76837a"
     },
     "notchflow": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "8a7db6e6"
     },
     "meowdoro": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "339a6aec"
     },
     "tabbi": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "cb119d6c"
     },
     "dockgroups": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "03f43067"
     },
     "dockflow": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "ad407d5f"
     },
     "dockmate": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "32fb312f"
     },
     "dockpops": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "55b28d11"
     },
     "dockspace": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "a9bbe444"
     },
     "launchpad-plus": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "35db7857"
     },
     "apppad": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "c966c6e1"
     },
     "folder-peek": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "18084b6f"
     },
     "bevy": {
       "status": "complete",
@@ -1764,7 +1828,8 @@
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
       "nativeReview": false,
-      "publicationCaveat": "Current availability/licensing/modern-macOS compatibility remain unverified; historical-source caveat preserved."
+      "publicationCaveat": "Current availability/licensing/modern-macOS compatibility remain unverified; historical-source caveat preserved.",
+      "commit": "fe1ea87b"
     },
     "stripe-mrr-widget": {
       "status": "complete",
@@ -1772,28 +1837,32 @@
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
       "nativeReview": false,
-      "publicationCaveat": "Current Mac eligibility/pricing/maintenance/plan limits require confirmation before publication; preserved from English draft."
+      "publicationCaveat": "Current Mac eligibility/pricing/maintenance/plan limits require confirmation before publication; preserved from English draft.",
+      "commit": "04a7edfa"
     },
     "widgets-for-stripe": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "acfe2789"
     },
     "launchly": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "e136dbf7"
     },
     "revenuehub": {
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
-      "nativeReview": false
+      "nativeReview": false,
+      "commit": "28ae2ed9"
     }
   }
 }
