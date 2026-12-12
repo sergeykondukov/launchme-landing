@@ -56,17 +56,18 @@
     "blog/launchme-vs-extradock.html",
     "blog/launchme-vs-cooldock.html",
     "blog/launchme-vs-udock.html",
-    "blog/launchme-vs-cubbypad.html"
+    "blog/launchme-vs-cubbypad.html",
+    "blog/launchme-vs-alfred.html"
   ],
-  "completeLocalizedResources": 748,
+  "completeLocalizedResources": 765,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 32,
+  "remainingFullArticleTranslations": 31,
   "currentArticle": {
-    "path": "blog/launchme-vs-alfred.html",
+    "path": "blog/launchme-vs-stripe-dashboard.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -76,6 +77,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "CubbyPad: 17 manually adapted translations and rendered pages checked; preserved maker/Product Hunt attribution, unavailable site/checkout caveats, staged launch prices, two-Mac one-time purchase and on-device organization/Focus-linked layouts."
+    "latestArticle": "Alfred: 17 manually adapted translations and rendered pages checked; preserved free search versus paid Powerpack Clipboard History, distinct Workflows systems, GBP v6/Mega Supporter licenses and keyboard versus grid interface."
   }
 }
