@@ -1630,6 +1630,14 @@
       "updated": "2026-12-12",
       "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
       "nativeReview": false
+    },
+    "revenue-bar": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "publicationCaveat": "Current distribution, maintenance, compatibility and paid-plan amount are not confirmed; historical-source caveat preserved."
     }
   }
 }
