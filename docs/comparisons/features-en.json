@@ -767,7 +767,8 @@
       "desc": "Work hours, lunch, weekdays"
     },
     "B86": {
-      "desc": "Waits during calls, recordings, video and full-screen apps"
+      "label": "Breaks reminders and full-screen rest",
+      "desc": "Custom reminders, snooze, skip and full-screen breaks"
     },
     "B87": {
       "desc": "Break Rhythm Score, screen time, breaks taken"
@@ -1254,6 +1255,18 @@
     "A107a": {
       "label": "Animated Song Art",
       "desc": "Animated Spotify and Apple Music covers in all music widgets, the floating and the full-screen player"
+    },
+    "A57a": {
+      "label": "Ask AI: instant answers",
+      "desc": "Mac stats, calendar, calculations and conversions; macOS 27+ and Apple Intelligence"
+    },
+    "A57b": {
+      "label": "Ask AI: AI chat",
+      "desc": "ChatGPT, Apple Cloud and offline Apple On-Device; Notch and Business / Breaks data require the corresponding Pro features"
+    },
+    "B88a": {
+      "label": "Breaks in Ask AI",
+      "desc": "Weekly statistics and BRS suggestions in the Notch and Dynamic Island"
     }
   },
   "_hide_about": "Ids in 'hide' stay in docs/launchme-features.md (the full inventory) but are left out of every comparison table in articles.",
