@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-11",
-  "status": "English drafts awaiting owner review; no translations",
+  "status": "English comparisons; manual contextual translation in progress, without machine translation services or sub-agents.",
   "articles": [
     {
       "slug": "activedock",
@@ -1391,6 +1391,13 @@
       "status": "complete",
       "locales": 17,
       "updated": "2026-12-12"
+    },
+    "dockdoor": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant. Machine-generated drafts discarded before publication or commit.",
+      "nativeReview": false
     }
   }
 }
