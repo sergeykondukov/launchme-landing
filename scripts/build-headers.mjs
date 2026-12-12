@@ -28,7 +28,7 @@ function loadPartial(name) {
   return fs.readFileSync(p, 'utf8');
 }
 
-function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria, dockAria, notchAria, featuresAria, downloadGa }) {
+function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria, askAiAria, dockAria, notchAria, featuresAria, downloadGa }) {
   // On the home page nav anchors are same-page (#features); elsewhere they jump home (/#features).
   const navPrefix = homeHref.startsWith('#') ? '' : '/';
   return template
@@ -38,6 +38,7 @@ function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria
     .replaceAll('__PRICING_ARIA__', pricingAria ? ' aria-current="page"' : '')
     .replaceAll('__DOCK_ARIA__', dockAria ? ' aria-current="page"' : '')
     .replaceAll('__NOTCH_ARIA__', notchAria ? ' aria-current="page"' : '')
+    .replaceAll('__ASK_AI_ARIA__', askAiAria ? ' aria-current="page"' : '')
     .replaceAll('__MUSIC_ARIA__', musicAria ? ' aria-current="page"' : '')
     .replaceAll('__SPACES_ARIA__', spacesAria ? ' aria-current="page"' : '')
     .replaceAll('__DOWNLOAD_GA_AREA__', downloadGa)
@@ -88,6 +89,7 @@ const PAGE_HEADERS = {
   'index.html': { variant: 'marketing', homeHref: '#top', pricingAria: false, downloadGa: 'header' },
   'dock/index.html': { variant: 'marketing', homeHref: '/', dockAria: true, downloadGa: 'dock-header' },
   'notch/index.html': { variant: 'marketing', homeHref: '/', notchAria: true, downloadGa: 'notch-header' },
+  'ask-ai/index.html': { variant: 'marketing', homeHref: '/', askAiAria: true, downloadGa: 'ask-ai-header' },
   'music/index.html': { variant: 'marketing', homeHref: '/', musicAria: true, downloadGa: 'music-header' },
   'pricing/index.html': {
     variant: 'marketing',

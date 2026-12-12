@@ -54,7 +54,12 @@ export const categories = [
       headline: [`${service} Dock Widget`, service === 'RevenueCat' ? 'Revenue & Subscription Metrics' : 'And Notch Notifications'],
       image: `/images/features-own-page/${id === 'dodo-payments-widget' ? 'dodopayments-widget' : id}/features-cards-${id === 'dodo-payments-widget' ? 'dodopayments-widget' : id}.png`,
       description, tags: ['revenue'], href: `/features/${id}/`,
-    })),
+    })).concat([{
+      id: 'breaks', title: 'Breaks', plan: 'PRO', eyebrow: 'Breaks',
+      headline: ['Find your rhythm', 'Of work and rest'],
+      description: 'Break reminders, Dock and Notch timers, full-screen rest and work rhythm statistics.',
+      tags: ['break', 'rest', 'pomodoro', 'BRS', 'schedule'], href: '/features/breaks/',
+    }]),
   },
   {
     id: 'launcher', title: 'Full Screen Apps Launcher', source: 'index.html',
