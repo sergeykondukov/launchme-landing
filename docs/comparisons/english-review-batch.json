@@ -1385,5 +1385,12 @@
     "protectedPage": "Unchanged; a pre-existing source-baseline notice remains",
     "registration": "Existing translated Blog index, sidebars and production sitemap remain unchanged until release. New article header configuration is ready.",
     "localizationValidation": "18 locales, 167 source pages, 1802 existing complete translations"
+  },
+  "translationProgress": {
+    "activedock": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12"
+    }
   }
 }

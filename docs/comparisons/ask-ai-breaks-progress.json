@@ -1,0 +1,56 @@
+{
+  "updated": "2026-12-12",
+  "mode": "Sequential translation by the primary assistant; no sub-agents. Commit each article only once all 17 target locales are complete.",
+  "englishUpdates": {
+    "articles": 76,
+    "dateModified": "2026-12-12",
+    "protectedArticle": "blog/macbook-pro-dynamic-island-vs-launchme.html",
+    "table": "Two Free Ask AI rows; existing Pro Breaks rows refreshed and Ask AI statistics row added; files/voice row excluded."
+  },
+  "sharedAdditionTranslations": {
+    "locales": 17,
+    "variants": 3,
+    "status": "complete"
+  },
+  "completeLocalizedArticles": [
+    "blog/launchme-vs-alcove.html",
+    "blog/launchme-vs-appgrid.html",
+    "blog/launchme-vs-apphub.html",
+    "blog/launchme-vs-atoll.html",
+    "blog/launchme-vs-boring-notch.html",
+    "blog/launchme-vs-buho-launchpad.html",
+    "blog/launchme-vs-droppy.html",
+    "blog/launchme-vs-dynamiclake.html",
+    "blog/launchme-vs-folderx.html",
+    "blog/launchme-vs-hotlaunch.html",
+    "blog/launchme-vs-launchie.html",
+    "blog/launchme-vs-launchos.html",
+    "blog/launchme-vs-macos-apps.html",
+    "blog/launchme-vs-macos-dock.html",
+    "blog/launchme-vs-notchnook.html",
+    "blog/launchme-vs-qal-pro.html",
+    "blog/launchme-vs-raycast.html",
+    "blog/launchme-vs-ubar.html",
+    "blog/launchme-vs-activedock.html"
+  ],
+  "completeLocalizedResources": 323,
+  "commits": {
+    "first": "85cb682",
+    "last": "744bba0",
+    "articleUpdateCommits": 19
+  },
+  "remainingFullArticleTranslations": 57,
+  "currentArticle": {
+    "path": "blog/launchme-vs-dockdoor.html",
+    "completeDictionaryLocales": [],
+    "status": "Next article in the original competitor order."
+  },
+  "validation": {
+    "articleResourceChecks": "306/306: current source hash, matching extraction units, nonempty translations; placeholders checked during preparation.",
+    "localizationValidation": "Valid: 18 locales, 169 source pages, 1411 selected complete translations.",
+    "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
+    "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
+    "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
+    "latestArticle": "ActiveDock 2: 17 complete dictionaries and published resources; 17 rendered localized pages; contextual inline grammar fixes; source hashes and placeholders verified."
+  }
+}

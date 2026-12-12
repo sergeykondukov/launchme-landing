@@ -8083,6 +8083,12 @@
         "translation": "Показывает"
       }
     },
-    "blog/launchme-vs-droppy.html": {}
+    "blog/launchme-vs-droppy.html": {},
+    "blog/launchme-vs-activedock.html": {
+      "text:01868": {
+        "source": "The",
+        "translation": "При проверке"
+      }
+    }
   }
 }
