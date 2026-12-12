@@ -45,17 +45,18 @@
     "blog/launchme-vs-catbar.html",
     "blog/launchme-vs-notchy.html",
     "blog/launchme-vs-seam.html",
-    "blog/launchme-vs-halo.html"
+    "blog/launchme-vs-halo.html",
+    "blog/launchme-vs-perch.html"
   ],
-  "completeLocalizedResources": 561,
+  "completeLocalizedResources": 578,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 43,
+  "remainingFullArticleTranslations": 42,
   "currentArticle": {
-    "path": "blog/launchme-vs-perch.html",
+    "path": "blog/launchme-vs-notchbox.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -65,6 +66,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "Halo: 17 manually adapted translations and rendered pages checked; preserved three-Mac one-time license, version/macOS requirement, per-app 200% volume, coding-agent questions/approvals and system-wide dictation."
+    "latestArticle": "Perch: 17 manually adapted translations and rendered pages checked; preserved Dynamic Notch Island listing name, regional BRL prices, unspecified Free/Pro access and local Apple Intelligence chat."
   }
 }
