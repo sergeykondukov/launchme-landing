@@ -58,17 +58,18 @@
     "blog/launchme-vs-udock.html",
     "blog/launchme-vs-cubbypad.html",
     "blog/launchme-vs-alfred.html",
-    "blog/launchme-vs-stripe-dashboard.html"
+    "blog/launchme-vs-stripe-dashboard.html",
+    "blog/launchme-vs-paddle-dashboard.html"
   ],
-  "completeLocalizedResources": 782,
+  "completeLocalizedResources": 799,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 30,
+  "remainingFullArticleTranslations": 29,
   "currentArticle": {
-    "path": "blog/launchme-vs-paddle-dashboard.html",
+    "path": "blog/launchme-vs-polar-dashboard.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -78,6 +79,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "Stripe Dashboard: 17 manually adapted translations and rendered pages checked; preserved provider account/payment/refund boundaries, account/country-dependent service fees, read-only Mac monitoring and contextual pricing-link text."
+    "latestArticle": "Paddle Dashboard: 17 manually adapted translations and rendered pages checked; preserved billing/Merchant of Record scope, service-fee versus desktop-license distinction and provider administration versus read-only LaunchMe monitoring."
   }
 }
