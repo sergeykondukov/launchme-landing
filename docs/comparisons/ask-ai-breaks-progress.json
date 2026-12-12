@@ -35,17 +35,18 @@
     "blog/launchme-vs-dockdoor.html",
     "blog/launchme-vs-dockfix.html",
     "blog/launchme-vs-launchnext.html",
-    "blog/launchme-vs-launchingpad.html"
+    "blog/launchme-vs-launchingpad.html",
+    "blog/launchme-vs-mrrdock.html"
   ],
-  "completeLocalizedResources": 391,
+  "completeLocalizedResources": 408,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 53,
+  "remainingFullArticleTranslations": 52,
   "currentArticle": {
-    "path": "blog/launchme-vs-mrrdock.html",
+    "path": "blog/launchme-vs-notch-revenue.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -55,6 +56,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "LaunchingPad: 17 manually adapted translations; complete resources and rendered pages; checked full-screen/windowed modes, app aliases, version 4.6, free access and in-app-purchase wording."
+    "latestArticle": "MRRDock: all 17 manual translations and rendered pages checked; revenue/MRR distinction, provider coverage, Keychain credentials, MIT license and proper-name particles reviewed."
   }
 }
