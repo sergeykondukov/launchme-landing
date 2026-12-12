@@ -43,17 +43,18 @@
     "blog/launchme-vs-paybar.html",
     "blog/launchme-vs-indiebar.html",
     "blog/launchme-vs-catbar.html",
-    "blog/launchme-vs-notchy.html"
+    "blog/launchme-vs-notchy.html",
+    "blog/launchme-vs-seam.html"
   ],
-  "completeLocalizedResources": 527,
+  "completeLocalizedResources": 544,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 45,
+  "remainingFullArticleTranslations": 44,
   "currentArticle": {
-    "path": "blog/launchme-vs-seam.html",
+    "path": "blog/launchme-vs-halo.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -63,6 +64,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "Notchy: 17 manually adapted translations and rendered pages checked; preserved trial, one-Mac license and dated-offer wording, distinguished AI usage/agent approvals from Ask AI, localized floating player and per-app mixer."
+    "latestArticle": "Seam: 17 manually adapted translations and rendered pages checked; preserved up-to-two-Mac license, 48-hour trial, local transcription/translation, version attribution and differing footer/FAQ update promises."
   }
 }
