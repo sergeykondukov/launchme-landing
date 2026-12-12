@@ -54,17 +54,18 @@
     "blog/launchme-vs-sidebar.html",
     "blog/launchme-vs-infynidock.html",
     "blog/launchme-vs-extradock.html",
-    "blog/launchme-vs-cooldock.html"
+    "blog/launchme-vs-cooldock.html",
+    "blog/launchme-vs-udock.html"
   ],
-  "completeLocalizedResources": 714,
+  "completeLocalizedResources": 731,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 34,
+  "remainingFullArticleTranslations": 33,
   "currentArticle": {
-    "path": "blog/launchme-vs-udock.html",
+    "path": "blog/launchme-vs-cubbypad.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -74,6 +75,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "CoolDock: 17 manually adapted translations and rendered pages checked; preserved second versus replacement Dock wording, annual-license expiry versus lifetime access/update entitlement, one-Mac lifetime price and hydration/mail widgets."
+    "latestArticle": "uDock: 17 manually adapted translations and rendered pages checked; preserved menu-bar launcher versus replacement Dock scope, subscription-triggered trial, unconfirmed permanent free access, SFTP/drive/process tabs and developer name."
   }
 }
