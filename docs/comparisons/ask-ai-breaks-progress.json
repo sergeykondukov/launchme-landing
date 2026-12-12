@@ -51,17 +51,18 @@
     "blog/launchme-vs-dynamicnotch.html",
     "blog/launchme-vs-sapphire.html",
     "blog/launchme-vs-docky.html",
-    "blog/launchme-vs-sidebar.html"
+    "blog/launchme-vs-sidebar.html",
+    "blog/launchme-vs-infynidock.html"
   ],
-  "completeLocalizedResources": 663,
+  "completeLocalizedResources": 680,
   "commits": {
     "first": "85cb682",
     "last": "744bba0",
     "articleUpdateCommits": 19
   },
-  "remainingFullArticleTranslations": 37,
+  "remainingFullArticleTranslations": 36,
   "currentArticle": {
-    "path": "blog/launchme-vs-infynidock.html",
+    "path": "blog/launchme-vs-extradock.html",
     "completeDictionaryLocales": [],
     "status": "Next article; manual contextual translation only."
   },
@@ -71,6 +72,6 @@
     "isolatedSiteBuild": "Passed after installing locked dependencies in the scratch checkout.",
     "fullLocalizationTests": "Not passing: failures in shared footer/source normalization and stale unrelated pages after the Ask AI/Breaks feature-page change. Do not report the full suite as passed.",
     "localizedRender": "Preview generated 1580 pages / 1411 translations; all 306 updated comparison pages rendered and checked for update blocks, translated text and 2026-12-12 dates.",
-    "latestArticle": "Sidebar: 17 manually adapted translations and rendered pages checked; preserved lifetime/monthly/yearly EUR options, up-to-three-Mac license, seven-day trial, separate browser profiles and window-layout scope."
+    "latestArticle": "InfyniDock: 17 manually adapted translations and rendered pages checked; preserved Full Dock/FloatDock/Notch Dock scope, 14-day trial, unconfirmed purchase amount caveat, Intel/Apple silicon and window-access distinction."
   }
 }
