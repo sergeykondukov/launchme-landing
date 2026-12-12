@@ -8224,7 +8224,18 @@
     "OtterTally does not document a Dynamic Island in the sources checked. A notch tool should be compared by what it actually does. LaunchMe Pro combines music, file actions, messages, search and widgets in that space.": "Các nguồn OtterTally đã kiểm tra không ghi nhận Dynamic Island. Công cụ tai thỏ nên được so sánh bằng những gì thực sự làm được. LaunchMe Pro tập hợp nhạc, thao tác tệp, tin nhắn, tìm kiếm và tiện ích tại đó.",
     "OtterTally pricing and LaunchMe Free / Pro": "Giá OtterTally và LaunchMe Free / Pro",
     "Choose OtterTally": "Chọn OtterTally",
-    "OtterTally: primary source": "OtterTally: nguồn chính"
+    "OtterTally: primary source": "OtterTally: nguồn chính",
+    "puts Stripe and RevenueCat totals and comparisons in the menu bar. Its pricing and access limits are compared below.": "hiển thị tổng số và dữ liệu so sánh từ Stripe và RevenueCat trên thanh menu. Giá và giới hạn sử dụng được so sánh ở bên dưới.",
+    "OtterTally puts Stripe and RevenueCat totals and comparisons in the menu bar.": "OtterTally hiển thị tổng số và dữ liệu so sánh từ Stripe và RevenueCat trên thanh menu.",
+    "The launch listing specifies macOS 14+, Intel and Apple silicon.": "Trang giới thiệu khi ra mắt ghi macOS 14 trở lên, Intel và Apple silicon.",
+    "Multiple accounts and projects": "Nhiều tài khoản và dự án",
+    "Read-only reporting and cached offline views": "Báo cáo chỉ đọc và các chế độ xem đã lưu vào bộ nhớ đệm để xem ngoại tuyến",
+    "Premium insights and purchase alerts": "Phân tích chuyên sâu và thông báo mua hàng trong Premium",
+    "DiscoverLaunches lists a free basic version and Premium at $2.99/month, $9.99/year or $19.99 once. Confirm current terms with the developer.": "DiscoverLaunches liệt kê bản cơ bản miễn phí và Premium với giá 2,99 USD/tháng, 9,99 USD/năm hoặc trả một lần 19,99 USD. Hãy xác nhận điều khoản hiện tại với nhà phát triển.",
+    "The official site did not load during this check; pricing and plan details below are attributed to the launch listing.": "Trang web chính thức không tải được trong lần kiểm tra này; thông tin về giá và gói bên dưới được lấy từ trang giới thiệu khi ra mắt.",
+    "The table lists 320 LaunchMe features, and 86 of them are free. OtterTally itself has 4 of them, fully or in part.": "Bảng liệt kê 320 tính năng của LaunchMe, trong đó 86 tính năng miễn phí. Bản thân OtterTally cung cấp đầy đủ hoặc một phần 4 tính năng trong số đó.",
+    "OtterTally covers some business metrics. OtterTally puts Stripe and RevenueCat totals and comparisons in the menu bar. Revenue belongs next to your work, where a glance is enough. LaunchMe Pro displays business metrics in the Dock and Notch alongside your other widgets.": "OtterTally theo dõi một số chỉ số kinh doanh, hiển thị tổng số và dữ liệu so sánh từ Stripe và RevenueCat trên thanh menu. Doanh thu cũng có thể ở cạnh công việc để nhìn nhanh là biết. LaunchMe Pro hiển thị chỉ số kinh doanh trong Dock và Notch cùng các tiện ích khác.",
+    "OtterTally: launch source": "OtterTally: nguồn thông tin ra mắt"
   },
   "pageOverrides": {
     "pricing/index.html": {

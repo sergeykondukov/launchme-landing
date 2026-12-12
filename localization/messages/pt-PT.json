@@ -8223,7 +8223,18 @@
     "OtterTally does not document a Dynamic Island in the sources checked. A notch tool should be compared by what it actually does. LaunchMe Pro combines music, file actions, messages, search and widgets in that space.": "As fontes consultadas do OtterTally não documentam uma Dynamic Island. Uma ferramenta para o notch deve ser comparada pelo que realmente permite fazer. O LaunchMe Pro reúne música, ações sobre ficheiros, mensagens, pesquisa e widgets nesse espaço.",
     "OtterTally pricing and LaunchMe Free / Pro": "Preços do OtterTally e LaunchMe Free / Pro",
     "Choose OtterTally": "Escolha o OtterTally",
-    "OtterTally: primary source": "OtterTally: fonte principal"
+    "OtterTally: primary source": "OtterTally: fonte principal",
+    "puts Stripe and RevenueCat totals and comparisons in the menu bar. Its pricing and access limits are compared below.": "mostra totais e comparações do Stripe e do RevenueCat na barra de menus. Os preços e as limitações de acesso são comparados abaixo.",
+    "OtterTally puts Stripe and RevenueCat totals and comparisons in the menu bar.": "O OtterTally mostra totais e comparações do Stripe e do RevenueCat na barra de menus.",
+    "The launch listing specifies macOS 14+, Intel and Apple silicon.": "A página de lançamento indica macOS 14 ou posterior, Intel e Apple silicon.",
+    "Multiple accounts and projects": "Várias contas e projetos",
+    "Read-only reporting and cached offline views": "Relatórios apenas de leitura e vistas em cache para consulta offline",
+    "Premium insights and purchase alerts": "Análises avançadas e alertas de compras no Premium",
+    "DiscoverLaunches lists a free basic version and Premium at $2.99/month, $9.99/year or $19.99 once. Confirm current terms with the developer.": "O DiscoverLaunches indica uma versão base gratuita e o Premium por 2,99 US$ por mês, 9,99 US$ por ano ou 19,99 US$ num pagamento único. Confirme as condições atuais com o programador.",
+    "The official site did not load during this check; pricing and plan details below are attributed to the launch listing.": "O site oficial não carregou durante esta verificação; as informações sobre preços e planos abaixo provêm da página de lançamento.",
+    "The table lists 320 LaunchMe features, and 86 of them are free. OtterTally itself has 4 of them, fully or in part.": "A tabela apresenta 320 funcionalidades do LaunchMe, das quais 86 são gratuitas. O próprio OtterTally disponibiliza 4 delas, total ou parcialmente.",
+    "OtterTally covers some business metrics. OtterTally puts Stripe and RevenueCat totals and comparisons in the menu bar. Revenue belongs next to your work, where a glance is enough. LaunchMe Pro displays business metrics in the Dock and Notch alongside your other widgets.": "O OtterTally abrange algumas métricas de negócio e mostra totais e comparações do Stripe e do RevenueCat na barra de menus. A receita pode ficar ao lado do seu trabalho, acessível com um olhar. O LaunchMe Pro mostra as métricas do negócio no Dock e no Notch, junto aos outros widgets.",
+    "OtterTally: launch source": "OtterTally: fonte sobre o lançamento"
   },
   "pageOverrides": {
     "pricing/index.html": {

@@ -8223,7 +8223,18 @@
     "OtterTally does not document a Dynamic Island in the sources checked. A notch tool should be compared by what it actually does. LaunchMe Pro combines music, file actions, messages, search and widgets in that space.": "已查阅的 OtterTally 资料未说明提供 Dynamic Island。刘海工具应当按实际功能来比较。LaunchMe Pro 在这一位置整合音乐、文件操作、消息、搜索和小组件。",
     "OtterTally pricing and LaunchMe Free / Pro": "OtterTally 价格与 LaunchMe Free / Pro",
     "Choose OtterTally": "选择 OtterTally",
-    "OtterTally: primary source": "OtterTally：主要来源"
+    "OtterTally: primary source": "OtterTally：主要来源",
+    "puts Stripe and RevenueCat totals and comparisons in the menu bar. Its pricing and access limits are compared below.": "在菜单栏中显示 Stripe 和 RevenueCat 的总额及对比数据。下文将比较其价格和使用限制。",
+    "OtterTally puts Stripe and RevenueCat totals and comparisons in the menu bar.": "OtterTally 在菜单栏中显示 Stripe 和 RevenueCat 的总额及对比数据。",
+    "The launch listing specifies macOS 14+, Intel and Apple silicon.": "发布介绍页面注明支持 macOS 14 及更高版本、Intel 和 Apple silicon。",
+    "Multiple accounts and projects": "多个账户和项目",
+    "Read-only reporting and cached offline views": "只读报表，以及可供离线查看的缓存视图",
+    "Premium insights and purchase alerts": "Premium 提供深入分析和购买提醒",
+    "DiscoverLaunches lists a free basic version and Premium at $2.99/month, $9.99/year or $19.99 once. Confirm current terms with the developer.": "DiscoverLaunches 列出了免费基础版，以及每月 2.99 美元、每年 9.99 美元或一次性付费 19.99 美元的 Premium。请向开发者确认当前条款。",
+    "The official site did not load during this check; pricing and plan details below are attributed to the launch listing.": "此次核查时官方网站未能加载；下文的价格和套餐信息均来自发布介绍页面。",
+    "The table lists 320 LaunchMe features, and 86 of them are free. OtterTally itself has 4 of them, fully or in part.": "表格列出了 LaunchMe 的 320 项功能，其中 86 项免费。OtterTally 本身完整或部分提供其中的 4 项。",
+    "OtterTally covers some business metrics. OtterTally puts Stripe and RevenueCat totals and comparisons in the menu bar. Revenue belongs next to your work, where a glance is enough. LaunchMe Pro displays business metrics in the Dock and Notch alongside your other widgets.": "OtterTally 涵盖部分业务指标，在菜单栏中显示 Stripe 和 RevenueCat 的总额及对比数据。 收入也可以放在工作旁边，一眼即可查看。LaunchMe Pro 在 Dock 和 Notch 中显示业务指标，与其他小组件并列呈现。",
+    "OtterTally: launch source": "OtterTally：发布信息来源"
   },
   "pageOverrides": {
     "pricing/index.html": {
