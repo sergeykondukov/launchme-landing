@@ -5,7 +5,7 @@
     "articles": 76,
     "dateModified": "2026-12-12",
     "protectedArticle": "blog/macbook-pro-dynamic-island-vs-launchme.html",
-    "table": "Two Free Ask AI rows; existing Pro Breaks rows refreshed and Ask AI statistics row added; files/voice row excluded."
+    "table": "Two Free AskAi rows; existing Pro Breaks rows refreshed and AskAi statistics row added; files/voice row excluded."
   },
   "sharedAdditionTranslations": {
     "locales": 17,
@@ -170,14 +170,14 @@
     "localizationValidation": "Valid: 18 locales, 169 source pages, 2397 selected complete translations. Unrelated outdated page notices remain.",
     "isolatedSiteBuild": "Passed from committed HEAD in a scratch directory using locked dependencies and an explicit sandbox-only placeholder Paddle token. No checkout tested or published.",
     "fullLocalizationTests": "Not passing: FAILED (failures=6, errors=2). Existing shared footer/source-normalization and outdated unrelated-page checks remain; see final verification notes. Do not report the full suite as passed.",
-    "localizedRender": "1368 comparison pages generated (76 English + 1292 localized). All 1292 localized pages checked for language metadata, titles, tables, Ask AI / Breaks update blocks and 2026-12-12 dates.",
+    "localizedRender": "1368 comparison pages generated (76 English + 1292 localized). All 1292 localized pages checked for language metadata, titles, tables, AskAi / Breaks update blocks and 2026-12-12 dates.",
     "latestArticle": "RevenueHub: 17 manually adapted translations and rendered pages checked; preserved version 1.0.3, M1/macOS 15 requirements, unverified macOS status, supported providers and US Pro prices.",
     "targetedTests": "7/7 translation-facts and schema tests passed.",
     "currencyFacts": "918 localized competitor-price units checked against English currency amounts; no numeric mismatches.",
     "protectedArticle": "Byte-for-byte unchanged compared with the English comparison batch commit e0d02dd.",
     "whitespace": "git diff --check passed."
   },
-  "status": "Complete: all 58 new comparisons translated into 17 locales; Ask AI and Breaks additions localized across all 76 comparisons.",
+  "status": "Complete: all 58 new comparisons translated into 17 locales; AskAi and Breaks additions localized across all 76 comparisons.",
   "reviewLimitations": [
     "Translations were manually adapted by the primary assistant; independent native-speaker and visual layout review remain outstanding.",
     "Historical-source and unverified-availability caveats remain for MyRevenue, Revenue Bar, Bevy and Stripe MRR Widget. Translation completion is not confirmation of those product facts.",

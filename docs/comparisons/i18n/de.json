@@ -1361,15 +1361,15 @@
       "desc": "Deine Daten werden auf deinem Mac verarbeitet"
     },
     "A57a": {
-      "label": "Ask AI: sofortige Antworten",
+      "label": "AskAi: sofortige Antworten",
       "desc": "Mac-Statistiken, Kalender, Berechnungen und Umrechnungen; macOS 27+ und Apple Intelligence"
     },
     "A57b": {
-      "label": "Ask AI: KI-Chat",
+      "label": "AskAi: KI-Chat",
       "desc": "ChatGPT, Apple Cloud und Apple On-Device offline; Notch und Business-/Breaks-Daten benötigen die jeweiligen Pro-Funktionen"
     },
     "B88a": {
-      "label": "Breaks in Ask AI",
+      "label": "Breaks in AskAi",
       "desc": "Wochenstatistiken und BRS-Vorschläge im Notch und Dynamic Island"
     }
   }

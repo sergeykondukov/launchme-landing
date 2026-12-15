@@ -1361,11 +1361,11 @@
       "desc": "데이터는 Mac에서 처리됩니다"
     },
     "A57a": {
-      "label": "Ask AI: 즉각적인 답변",
+      "label": "AskAi: 즉각적인 답변",
       "desc": "Mac 통계, 캘린더, 계산 및 변환; macOS 27 이상과 Apple Intelligence 필요"
     },
     "A57b": {
-      "label": "Ask AI: AI 채팅",
+      "label": "AskAi: AI 채팅",
       "desc": "ChatGPT, Apple Cloud 및 오프라인 Apple On-Device; Notch와 Business / Breaks 데이터에는 해당 Pro 기능 필요"
     },
     "B88a": {

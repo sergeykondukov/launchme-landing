@@ -1361,15 +1361,15 @@
       "desc": "你的数据在你的 Mac 上处理"
     },
     "A57a": {
-      "label": "Ask AI：即时回答",
+      "label": "AskAi：即时回答",
       "desc": "Mac 统计、日历、计算与换算；需要 macOS 27 或更高版本及 Apple Intelligence"
     },
     "A57b": {
-      "label": "Ask AI：AI 聊天",
+      "label": "AskAi：AI 聊天",
       "desc": "ChatGPT、Apple Cloud 和离线 Apple On-Device；Notch 及 Business / Breaks 数据需要相应的 Pro 功能"
     },
     "B88a": {
-      "label": "Ask AI 中的 Breaks",
+      "label": "AskAi 中的 Breaks",
       "desc": "在 Notch 和 Dynamic Island 中查看每周统计及 BRS 建议"
     }
   }

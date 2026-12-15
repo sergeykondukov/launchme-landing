@@ -89,6 +89,7 @@ const PAGE_HEADERS = {
   'index.html': { variant: 'marketing', homeHref: '#top', pricingAria: false, downloadGa: 'header' },
   'dock/index.html': { variant: 'marketing', homeHref: '/', dockAria: true, downloadGa: 'dock-header' },
   'notch/index.html': { variant: 'marketing', homeHref: '/', notchAria: true, downloadGa: 'notch-header' },
+  'features/chatgpt-plugin/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'chatgpt-plugin-header' },
   'ask-ai/index.html': { variant: 'marketing', homeHref: '/', askAiAria: true, downloadGa: 'ask-ai-header' },
   'music/index.html': { variant: 'marketing', homeHref: '/', musicAria: true, downloadGa: 'music-header' },
   'pricing/index.html': {

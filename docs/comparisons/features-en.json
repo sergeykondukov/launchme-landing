@@ -1257,15 +1257,15 @@
       "desc": "Animated Spotify and Apple Music covers in all music widgets, the floating and the full-screen player"
     },
     "A57a": {
-      "label": "Ask AI: instant answers",
+      "label": "AskAi: instant answers",
       "desc": "Mac stats, calendar, calculations and conversions; macOS 27+ and Apple Intelligence"
     },
     "A57b": {
-      "label": "Ask AI: AI chat",
+      "label": "AskAi: AI chat",
       "desc": "ChatGPT, Apple Cloud and offline Apple On-Device; Notch and Business / Breaks data require the corresponding Pro features"
     },
     "B88a": {
-      "label": "Breaks in Ask AI",
+      "label": "Breaks in AskAi",
       "desc": "Weekly statistics and BRS suggestions in the Notch and Dynamic Island"
     }
   },

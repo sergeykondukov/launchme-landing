@@ -1361,15 +1361,15 @@
       "desc": "Data Anda diproses di Mac Anda"
     },
     "A57a": {
-      "label": "Ask AI: jawaban instan",
+      "label": "AskAi: jawaban instan",
       "desc": "Statistik Mac, kalender, perhitungan dan konversi; macOS 27+ dan Apple Intelligence"
     },
     "A57b": {
-      "label": "Ask AI: chat AI",
+      "label": "AskAi: chat AI",
       "desc": "ChatGPT, Apple Cloud dan Apple On-Device offline; Notch dan data Business / Breaks memerlukan fitur Pro terkait"
     },
     "B88a": {
-      "label": "Breaks di Ask AI",
+      "label": "Breaks di AskAi",
       "desc": "Statistik mingguan dan saran BRS di Notch dan Dynamic Island"
     }
   }

@@ -1,4 +1,4 @@
-# Ask AI page
+# AskAi page
 
 Route: `/ask-ai/`. English copy follows the Music / Notch / Dock marketing pages.
 Source: `/Users/sergeykondukov/Documents/Appsss/LaunchpadApp/docs/ask-ai-features.md`.
@@ -22,8 +22,12 @@ Implemented: indexable HTML, one H1, canonical, description, Open Graph and Twit
 hero, notch, dock, window, instant, business, models, files, images, history, setup.
 Replace placeholders with actual images or videos, keeping the surrounding product copy.
 Use descriptive English alt text based on the final screenshot; videos need a poster, accessible title and matching dimensions. Use demonstration business data.
-The social card currently uses the existing generic LaunchMe image. Prepare a dedicated 1200 × 630 Ask AI card, then update OG/Twitter fields. Do not add VideoObject until real videos and their metadata exist.
+The social card currently uses the existing generic LaunchMe image. Prepare a dedicated 1200 × 630 AskAi card, then update OG/Twitter fields. Do not add VideoObject until real videos and their metadata exist.
 
 ## Facts still unspecified in the product document
 
-Ask AI Free / Pro entitlement and the first downloadable release containing it are not specified, so the page does not invent them. Confirm before publication. The documented macOS 27+ / Apple Intelligence / website build requirements are shown prominently.
+AskAi Free / Pro entitlement and the first downloadable release containing it are not specified, so the page does not invent them. Confirm before publication. The documented macOS 27+ / Apple Intelligence / website build requirements are shown prominently.
+
+## December 15 design revision
+
+Layout and copy are in `scripts/ask-ai-design.mjs`, based on AskAi.jpg. Hero uses the Paddle feature page MacBook frame and temporary Paddle video. Other new media slots are grey. The two Dock carousels and language section reuse Dock markup. Shared sections.js owns reveal and slider animation. ChatGPT Plugin learn-more text awaits a real destination URL.

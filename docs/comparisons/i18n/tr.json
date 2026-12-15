@@ -1361,15 +1361,15 @@
       "desc": "Verileriniz Mac’inizde işlenir"
     },
     "A57a": {
-      "label": "Ask AI: anında yanıtlar",
+      "label": "AskAi: anında yanıtlar",
       "desc": "Mac istatistikleri, takvim, hesaplamalar ve dönüşümler; macOS 27+ ve Apple Intelligence"
     },
     "A57b": {
-      "label": "Ask AI: yapay zekâ sohbeti",
+      "label": "AskAi: yapay zekâ sohbeti",
       "desc": "ChatGPT, Apple Cloud ve çevrimdışı Apple On-Device; Notch ve Business / Breaks verileri ilgili Pro özelliklerini gerektirir"
     },
     "B88a": {
-      "label": "Ask AI içinde Breaks",
+      "label": "AskAi içinde Breaks",
       "desc": "Notch ve Dynamic Island içinde haftalık istatistikler ve BRS önerileri"
     }
   }

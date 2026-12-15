@@ -1361,15 +1361,15 @@
       "desc": "Dữ liệu của bạn được xử lý trên máy Mac"
     },
     "A57a": {
-      "label": "Ask AI: câu trả lời tức thì",
+      "label": "AskAi: câu trả lời tức thì",
       "desc": "Thống kê Mac, lịch, tính toán và chuyển đổi; macOS 27+ và Apple Intelligence"
     },
     "A57b": {
-      "label": "Ask AI: trò chuyện AI",
+      "label": "AskAi: trò chuyện AI",
       "desc": "ChatGPT, Apple Cloud và Apple On-Device ngoại tuyến; Notch và dữ liệu Business / Breaks cần các tính năng Pro tương ứng"
     },
     "B88a": {
-      "label": "Breaks trong Ask AI",
+      "label": "Breaks trong AskAi",
       "desc": "Thống kê hằng tuần và gợi ý BRS trong Notch và Dynamic Island"
     }
   }

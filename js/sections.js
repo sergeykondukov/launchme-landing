@@ -111,7 +111,8 @@
         // ---- 3) Apple-style scroll reveal: fade + slide up on enter ----
         (function () {
             var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            var sel = '.eyebrow, .section-kicker, .section-title, .section-sub, .lm-card,'
+            var sel = '.ask-page .ask-section > .ask-media, .ask-page .ask-places article, .ask-page .ask-lead, .ask-page .ask-requirements, .ask-page .ask-plugin-link,'
+                + ' .eyebrow, .section-kicker, .section-title, .section-sub, .lm-card,'
                 + ' .lm-feature-tile, .language-item, .accordion-item, .guides-list li, .cta-pill,'
                 + ' .ai-explore__title, .ai-vi__eyebrow, .ai-vi__title, .ai-vi__sub, .vi-card, .music-style,'
                 + ' .dock-page main h1, .dock-page main h2, .dock-plan h3,'
