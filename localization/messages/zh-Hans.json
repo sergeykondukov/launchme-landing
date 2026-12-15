@@ -27,7 +27,7 @@
     "Your Mac Workspace manager": "你的 Mac 工作空间管理工具",
     "LaunchMe brings Full Screen Launcher, Notch, Dock, full screen Music Player, automation, file search, widgets, and deep customization into one beautiful app built for macOS 27.": "LaunchMe 将 Full Screen Launcher、Notch、Dock、全屏音乐播放器、自动化、文件搜索、小组件以及丰富的自定义功能，整合为一款专为 macOS 27 打造的精美应用。",
     "Download for macOS": "下载 macOS 版",
-    "© 2026 LaunchMe — All rights reserved": "© 2026 LaunchMe — 保留所有权利",
+    "© 2026 LaunchMe — All rights reserved": "© 2026 LaunchMe - 保留所有权利",
     "Built with": "用",
     "love": "热爱",
     "by": "打造，开发者：",
@@ -134,7 +134,7 @@
     "18 languages": "18 种语言",
     "iCloud Sync": "iCloud 同步",
     "Soon": "即将推出",
-    "AskAi": "询问 AI",
+    "AskAi": "AskAi",
     "Rename apps": "重命名应用",
     "Emoji & Symbols": "表情与符号",
     "in search bar": "在搜索栏中使用",
@@ -174,7 +174,7 @@
     "Weather wallpaper icon": "天气壁纸",
     "Support languages icon": "18 种语言",
     "iCloud sync icon": "iCloud 同步",
-    "AskAi icon": "询问 AI",
+    "AskAi icon": "AskAi 图标",
     "Rename apps icon": "重命名应用",
     "Emoji and symbols icon": "表情与符号",
     "Weather widgets icon": "天气小组件",
@@ -4174,7 +4174,6 @@
     ": Raycast has thousands of community extensions — Slack, GitHub, Linear, Notion, and much more. LaunchMe doesn't try to compete here; it's focused on the launcher itself.": ": Raycast 有数千个社区扩展——Slack、GitHub、Linear、Notion 等等。LaunchMe 不打算在这方面竞争，它专注于启动器本身。",
     "AI assistant": "AI 助手",
     ": Raycast Pro has an AI chat that can answer questions, draft text, and run automations. LaunchMe doesn't have this yet — but": ": Raycast Pro 有 AI 聊天，可以回答问题、起草文本并运行自动化。LaunchMe 目前还没有——但",
-    "AskAi": "AskAi",
     "is coming in a future update, as on-device AI with no queries sent outside your Mac.": "将在未来的更新中推出，是设备端 AI，不会把任何查询发送到你的 Mac 之外。",
     "Quicklinks and Snippets": "Quicklinks 和 Snippets",
     ": useful if you spend most of your day navigating URLs or reusing text blocks.": ": 如果你一天大部分时间都在访问网址或重复使用文本片段，这很有用。",
@@ -10029,77 +10028,321 @@
     "This is an iPhone/iPad app eligible to install on some Macs, not a verified native Mac Dock or Notch app.": "这是一款可在部分 Mac 上安装的 iPhone/iPad 应用，并非兼容性经过验证的 Mac 原生 Dock 或 Notch 应用。",
     "AdMob revenue and mobile Home Screen widgets": "AdMob 收入和移动端主屏幕小组件",
     "RevenueHub covers some business metrics. RevenueHub combines mobile revenue sources, charts and widgets in an iPad-designed app. Revenue belongs next to your work, where a glance is enough. LaunchMe Pro displays business metrics in the Dock and Notch alongside your other widgets.": "RevenueHub 覆盖部分业务指标。RevenueHub 是一款专为 iPad 设计的应用，整合移动端收入来源、图表和小组件。 收入也可以放在工作旁边，一眼即可查看。LaunchMe Pro 在 Dock 和 Notch 中显示业务指标，与其他小组件并列呈现。",
-    "if you specifically need admob revenue and mobile home screen widgets.": "如果你特别需要 AdMob 收入和移动端主屏幕小组件。"
+    "if you specifically need admob revenue and mobile home screen widgets.": "如果你特别需要 AdMob 收入和移动端主屏幕小组件。",
+    "CPU usage": "CPU 使用率",
+    "Memory usage": "内存使用率",
+    "351 is what percent of 2340": "351是2340的百分之几",
+    "Memory & CPU": "内存和 CPU",
+    "What's using my memory?": "什么在占用内存？",
+    "Why is my Mac slow?": "为什么我的 Mac 很慢？",
+    "What's hogging the CPU?": "什么在占用 CPU？",
+    "How hot is my Mac?": "我的 Mac 温度是多少?",
+    "Mac temperature": "Mac 温度",
+    "Which apps haven't I opened?": "哪些应用很久没用了？",
+    "Apps I haven't used in months": "几个月没用的应用",
+    "Unused apps": "不用的应用",
+    "Storage": "存储空间",
+    "How much free space do I have?": "还剩多少空间？",
+    "What's taking up the most space on my disk?": "什么占用了最多的磁盘空间？",
+    "My disk is full": "磁盘满了",
+    "Disk space": "磁盘空间",
+    "Days until New Year": "距离新年还有几天",
+    "What do I have today?": "今天有什么安排？",
+    "What's on tomorrow?": "明天有什么安排？",
+    "My meetings on Friday": "我周五的会议",
+    "Add a meeting tomorrow at 8 am": "明天早上8点添加会议",
+    "Add a call with Anna on Monday at 3 pm": "周一下午3点添加与安娜的通话",
+    "Add the calendar widget to the Dock": "把日历小组件添加到 Dock",
+    "What's my MRR?": "我的 MRR 是多少？",
+    "How is my business doing today?": "今天生意怎么样？",
+    "Revenue today": "今天的收入",
+    "Revenue yesterday": "昨天的收入",
+    "How much did I make this month?": "这个月我赚了多少？",
+    "How many sales this week?": "本周有多少销量？",
+    "Orders last week": "上周的订单",
+    "New subscriptions this month": "本月新订阅",
+    "How many active subscribers do I have?": "我有多少活跃订阅者？",
+    "Cancellations last month": "上个月的取消订阅",
+    "Churn this week": "本周流失",
+    "Refunds last month": "上个月的退款",
+    "How many active trials?": "有多少活跃试用？",
+    "New trials this week": "本周新试用",
+    "Trial conversion for the last 90 days": "过去90天的试用转化率",
+    "Average order value this month": "本月平均订单金额",
+    "Net earnings last month": "上个月的净收益",
+    "Revenue this quarter": "本季度收入",
+    "All-time revenue": "历史总收入",
+    "MRR for the past month": "过去30天的MRR",
+    "Why did revenue change this week?": "本周收入为什么变了？",
+    "What was my best sales day this month?": "本月销售最好的是哪一天？",
+    "Is my MRR growing?": "我的 MRR 在增长吗？",
+    "How can I reduce churn?": "如何降低订阅流失？",
+    "Summarize my business for last week": "总结一下我上周的生意",
+    "Currency": "货币",
+    "100 dollars in euros": "100美元换欧元",
+    "Bitcoin price": "比特币价格",
+    "How many breaks did I take today?": "我今天休息了几次？",
+    "How long did I work today?": "我今天工作了多久？",
+    "How long did I rest today?": "我今天休息了多久？",
+    "My break score this week": "我本周的休息评分",
+    "Skipped breaks yesterday": "昨天跳过的休息",
+    "How can I improve my break rhythm?": "怎样改善我的休息节奏？",
+    "When do I skip breaks most often?": "我最常在什么时候跳过休息？",
+    "Compare my breaks this week and last week": "比较我本周和上周的休息",
+    "Stripe revenue yesterday": "昨天的 Stripe 收入",
+    "Paddle MRR this month": "本月 Paddle 的 MRR",
+    "Compare Stripe and Paddle this month": "比较本月 Stripe 和 Paddle",
+    "Image Playground": "Image Playground",
+    "MCP": "MCP",
+    "ChatGPT Plugin": "ChatGPT Plugin",
+    "AskAi for Mac: Instant Answers & AI Chat | LaunchMe": "Mac 版 AskAi：即时回答与 AI 聊天 | LaunchMe",
+    "AskAi in LaunchMe brings instant Mac, calendar and business answers together with AI chat, files and images in your Notch, Dock or a dedicated window.": "LaunchMe 的 AskAi 将 Mac、日历和业务的即时回答与 AI 聊天、文件和图片结合，在 Notch、Dock 或独立窗口中随时使用。",
+    "What is AskAi in LaunchMe?": "LaunchMe 中的 AskAi 是什么？",
+    "AskAi combines instant answers about your Mac, calendar, connected business services and breaks with AI chat. Use it in the Notch, Dock or a dedicated window. Instant answers are handled on your Mac without an AI model.": "AskAi 将有关 Mac、日历、已连接业务服务和休息的即时回答与 AI 聊天结合。可在 Notch、Dock 或独立窗口中使用。即时回答在 Mac 上处理，无需 AI 模型。",
+    "What do I need to use AskAi?": "使用 AskAi 需要什么？",
+    "AskAi requires macOS 27 or later with Apple Intelligence. On older macOS versions, its settings are disabled with a notice.": "AskAi 需要 macOS 27 或更新版本以及 Apple Intelligence。在较早的 macOS 上，其设置会停用并显示提示。",
+    "Which AI models can I choose?": "可以选择哪些 AI 模型？",
+    "Choose ChatGPT through Apple Intelligence, Apple Cloud, Apple Cloud Pro or Apple On-Device. Cloud models require internet. Apple On-Device works offline and needs no setup. Each answer is labelled with the model used.": "可选择通过 Apple Intelligence 使用的 ChatGPT，以及 Apple Cloud、Apple Cloud Pro 和 Apple On-Device。云端模型需要联网。Apple On-Device 可离线运行，无需设置。每条回答都会标明所用模型。",
+    "Do I need an API key or a ChatGPT account?": "需要 API 密钥或 ChatGPT 账户吗？",
+    "No API key or account is needed. Add the bundled shortcuts once in LaunchMe Settings for ChatGPT and the Cloud models, then use Test connection. For ChatGPT, also enable the ChatGPT extension in Apple Intelligence settings.": "不需要。使用 ChatGPT 和云端模型时，只需在 LaunchMe 设置中添加一次随附的快捷指令，然后测试连接。使用 ChatGPT 还需在 Apple Intelligence 设置中启用 ChatGPT 扩展。",
+    "What stays on my Mac?": "哪些内容保留在 Mac 上？",
+    "Instant answers are processed on your Mac. Chat history is stored locally and is not synced to ChatGPT history. Nothing is sent while you type. For AI questions, the sent question and earlier messages in that chat go to the selected model; a consent prompt names the destination before your first question.": "即时回答在 Mac 上处理。聊天记录仅保存在本地，不会同步到 ChatGPT。输入时不会发送任何内容。向 AI 提问时，会将问题和该聊天之前的消息发送给所选模型。首次提问前，授权提示会说明发送目的地。",
+    "Can AskAi use my business data?": "AskAi 能使用我的业务数据吗？",
+    "Yes, for connected Stripe, Paddle, Polar, Dodo Payments and RevenueCat services. Instant answers show real metrics and charts. For business analysis questions, the AI receives a summary of your figures, with a notice when using a cloud model. Unrelated questions do not include business figures.": "可以，支持已连接的 Stripe、Paddle、Polar、Dodo Payments 和 RevenueCat。即时回答显示真实指标和图表。进行业务分析时，AI 会收到数据摘要；使用云端模型时会有提示。与业务无关的问题不包含业务数据。",
+    "Which files can I attach?": "可以附加哪些文件？",
+    "Attach text, PDF, Word and RTF documents, or images, through the window or Dock. Scanned PDFs and photos of text use on-device text recognition. Images are sent to the model as pictures. The limit is 25 MB per file; unreadable files show a reason for rejection.": "可通过窗口或 Dock 附加文本、PDF、Word、RTF 文件或图片。扫描版 PDF 和文字照片使用设备端文字识别。图片会以图片形式发送给模型。每个文件上限为 25 MB；无法读取时会说明拒绝原因。",
+    "Does AskAi support other languages?": "AskAi 支持其他语言吗？",
+    "AskAi supports 18 languages. Instant answers understand different word orders and phrasings, and example questions and the list of available actions appear in your language.": "AskAi 支持 18 种语言。即时回答能理解不同措辞和语序，示例问题和可用操作列表会以你的语言显示。",
+    "Just ask.": "尽管问。",
+    "LaunchMe has answers.": "LaunchMe 有答案。",
+    "AskAI in LaunchMe brings instant answers and AI chat to your Mac. Check your storage, find a calendar event, understand your business figures or work through an idea from your Notch, Dock or a dedicated window.": "LaunchMe 的 AskAi 为 Mac 带来即时回答和 AI 聊天。在 Notch、Dock 或独立窗口中查看存储、查找日历事件、了解业务数据，或一起完善想法。",
+    "AskAi requires macOS 27+ and Apple Intelligence.": "AskAi 需要 macOS 27+ 和 Apple Intelligence。",
+    "AskAi preview in a MacBook Pro": "MacBook Pro 上的 AskAi 预览",
+    "AskAi in the Notch and Dock on Mac": "Mac 上 Notch 和 Dock 中的 AskAi",
+    "AskAi business overview with Paddle and Polar revenue, MRR and orders": "AskAi 业务概览，显示 Paddle 和 Polar 的收入、MRR 与订单",
+    "BUSINESS": "业务",
+    "AskAi about your Sales,": "向 AskAi 询问销售额、",
+    "MRR, Subscriptions and more": "MRR、订阅等信息",
+    "AskAi work time and break rhythm statistics": "AskAi 工作时间与休息节奏统计",
+    "BREAKS": "休息",
+    "How long did you work": "你工作了多久？",
+    "today, or this week?": "今天，还是本周？",
+    "Voice dictation in the Notch with AskAi available actions": "Notch 中的语音听写及 AskAi 可用操作",
+    "PRESS YOUR SEARCH SHORTCUT AGAIN TO ACTIVATE VOICE DICTATION": "再次按下搜索快捷键即可启用听写",
+    "Currency conversion from Thai baht to US dollars in AskAi": "AskAi 将泰铢换算为美元",
+    "EXCHANGE RATES": "汇率",
+    "Any currency": "任何货币",
+    "Just ask": "尽管问",
+    "AskAi converting pounds to kilograms": "AskAi 将磅换算为千克",
+    "CALCULATE AND CONVERT": "计算与换算",
+    "Use simple words to ask.": "用自己的话提问。",
+    "Get quick answers": "快速得到答案",
+    "INSTANT ANSWERS": "即时回答",
+    "Less searching. More knowing.": "少些搜索，多些了解。",
+    "Ask in your own words. Instant answers work across 18 languages": "用自己的话提问。即时回答支持 18 种语言，",
+    "with cards that help you take the next step.": "并提供卡片，帮你采取下一步行动。",
+    "Know what your Mac is doing.": "了解 Mac 正在做什么。",
+    "Check free and total disk space, biggest folders and largest files, then click to open Finder. See memory and CPU usage with top apps, or find apps you have not opened in a long time.": "查看可用和总磁盘空间、最大的文件夹及文件，点击即可在访达中打开。查看内存和 CPU 使用情况及占用最多的 App，或找出很久没打开的 App。",
+    "Make time for what matters.": "为重要的事留出时间。",
+    "Find events for today, tomorrow or a weekday. Type “Add a call with Anna on Monday at 3 pm” and add the event with one click. LaunchMe asks for Calendar access when needed.": "查找今天、明天或某个星期几的事件。输入“添加周一下午 3 点与 Anna 通话”，点击一下即可添加。需要时，LaunchMe 会请求日历访问权限。",
+    "Numbers, dates and exchange rates.": "数字、日期和汇率。",
+    "Calculate percentages, convert units or ask how many days remain until a date. Check currency conversions and prices for BTC, ETH, USDT, TON, SOL, XRP, LTC and DOGE. Rate cards show their date and use the last known rates offline.": "计算百分比、换算单位，或询问距离某个日期还有几天。查看货币换算及 BTC、ETH、USDT、TON、SOL、XRP、LTC 和 DOGE 价格。卡片注明汇率日期，离线时使用最近已知汇率。",
+    "Understand your break rhythm.": "了解自己的休息节奏。",
+    "Check breaks taken, work time, rest time, skipped breaks and your Break Rhythm Score for a chosen period. Ask the AI for advice based on those figures or compare your weeks.": "查看所选时段的休息次数、工作和休息时间、跳过的休息及 Break Rhythm Score。让 AI 根据这些数据提供建议，或比较不同星期。",
+    "Learn more about Breaks": "了解更多 Breaks 信息",
+    "SYSTEM STATS": "系统统计",
+    "CPU. Storage. Memory.": "CPU、存储、内存。",
+    "Just Ask": "尽管问",
+    "AskAi CPU usage card showing CPU load and the apps using the most CPU": "AskAi CPU 卡片，显示负载和占用最多的 App",
+    "Ask about your": "询问你的",
+    "AskAi storage card showing free disk space and folders by size": "AskAi 存储卡片，显示可用空间及按大小排列的文件夹",
+    "Disk usage": "磁盘使用情况",
+    "AskAi memory card showing used RAM and memory usage by app": "AskAi 内存卡片，显示已用 RAM 和各 App 内存占用",
+    "AskAi Mac temperature card showing CPU temperature, sensors and fan speeds": "AskAi 温度卡片，显示 CPU 温度、传感器和风扇转速",
+    "Mac Temperature": "Mac 温度",
+    "AskAi WINDOW": "AskAi 窗口",
+    "Manage all your chats": "管理所有聊天",
+    "in AskAi window": "就在 AskAi 窗口中",
+    "Image Playground in AskAi creating a frog illustration": "AskAi 中的 Image Playground 正在生成青蛙插画",
+    "Custom app icon generation in AskAi": "在 AskAi 中生成自定义 App 图标",
+    "Business chat and metrics in AskAi": "AskAi 业务聊天与指标",
+    "Color tags for chats in the AskAi sidebar": "AskAi 侧边栏中的聊天颜色标签",
+    "Custom chat sections in the AskAi sidebar": "AskAi 侧边栏中的自定义聊天分区",
+    ". Create images with Apple Intelligence Image Playground. Results will be saved locally on your device.": "。使用 Apple Intelligence Image Playground 创建图片。结果会保存在你的设备本地。",
+    "Generate Icons For Apps": "生成 App 图标",
+    ". Create an app icon with Apple Intelligence Image Playground and apply it to any app right from your chat. The background will be removed automatically.": "。使用 Apple Intelligence Image Playground 创建图标，并直接在聊天中应用到任意 App。背景会自动移除。",
+    "Business AI": "业务 AI",
+    ". Connect Paddle, Polar, Stripe, Dodo Payments or RevenueCat through Business widgets, then ask about your data. AskAi is already prepared.": "。通过业务小组件连接 Paddle、Polar、Stripe、Dodo Payments 或 RevenueCat，即可询问自己的数据。AskAi 已准备就绪。",
+    "Mark Chat With Color": "用颜色标记聊天",
+    ". Too many chats in the list? Mark them with colors so you can easily navigate through the list.": "。列表里的聊天太多？用颜色标记，更方便查找。",
+    "Sections": "分区",
+    ". Create sections and move chats there for better organization.": "。创建分区并将聊天移入其中，让对话井井有条。",
+    "NOTCH · DOCK · WINDOW": "NOTCH · DOCK · 窗口",
+    "Right where you are.": "就在你需要的地方。",
+    "The same instant answers and cards, in a compact chat or a full window. Start small": "无论是紧凑聊天还是完整窗口，都有相同的即时回答和卡片。从小窗口开始，",
+    "and expand when you need more room.": "需要更多空间时再展开。",
+    "AskAi compact chat in the Notch": "Notch 中的 AskAi 紧凑聊天",
+    "Press ⌥Space to open search, then Tab to switch to AskAi. Press ⌥Space a second time to dictate. Ask follow-ups, change models or expand the conversation into a window.": "按 ⌥Space 打开搜索，再按 Tab 切换到 AskAi。再次按 ⌥Space 即可听写。可继续追问、切换模型，或将对话展开为窗口。",
+    "AskAi chat above the LaunchMe Dock": "LaunchMe Dock 上方的 AskAi 聊天",
+    "Dock.": "Dock。",
+    "Hover over the AskAi icon and start typing into the capsule above it. Press Return to send, or drop a file on the icon to ask about it.": "将指针悬停在 AskAi 图标上，即可在上方输入框中输入。按 Return 发送，或将文件拖到图标上询问相关内容。",
+    "AskAi conversation in a dedicated window": "独立窗口中的 AskAi 对话",
+    "AskAi window.": "AskAi 窗口。",
+    "Open AskAi from the app grid, Dock or search. Keep conversations organized, attach files and give longer questions more room.": "从 App 网格、Dock 或搜索打开 AskAi。整理对话、附加文件，为较长的问题留出更多空间。",
+    "AskAi wherever you need": "AskAi，随处可用",
+    "AskAi is integrated into Dock, Notch and Launcher.": "AskAi 已集成到 Dock、Notch 和启动器中。",
+    "Use it wherever you like at the moment.": "当下哪里方便，就在哪里使用。",
+    "AskAi memory usage in the Notch and a question above the LaunchMe Dock on a MacBook": "MacBook 的 Notch 中显示 AskAi 内存占用，LaunchMe Dock 上方显示问题",
+    "Connect LaunchMe to your ChatGPT app": "将 LaunchMe 连接到 ChatGPT App，",
+    "and generate app icons for individual or all your apps.": "为单个或所有 App 生成图标。",
+    "Learn more about LaunchMe ChatGPT Plugin": "了解更多 LaunchMe ChatGPT 插件信息",
+    "LaunchMe and ChatGPT app icons connected by two arrows": "由双向箭头连接的 LaunchMe 和 ChatGPT 图标",
+    "CONNECT WITH PLUGIN FOR CHATGPT": "连接 CHATGPT 插件",
+    "LaunchMe app grid with custom icons created through the ChatGPT Plugin": "LaunchMe App 网格，展示通过 ChatGPT 插件创建的自定义图标",
+    "What to ask?": "可以问什么？",
+    "AskAI can answer many everyday questions instantly using information on your Mac.": "AskAi 利用 Mac 上的信息，即时回答许多日常问题。",
+    "Check storage, calendar events, business metrics, exchange rates and more. For explanations, comparisons and advice, AskAI uses your selected AI model.": "查看存储、日历事件、业务指标、汇率等。需要解释、比较或建议时，AskAi 会使用你选择的 AI 模型。",
+    "LaunchMe AskAi automatically understands when to use AI for your questions or when it can be answered just with information your Mac already has. Here is the list of some things you can do with AskAi in Notch, Dock or AskAi window.": "LaunchMe 的 AskAi 会自动判断何时需要 AI，何时只需 Mac 上已有的信息。以下是在 Notch、Dock 或 AskAi 窗口中可以使用的一些示例。",
+    "Ask: Show me what you can do? - and it will show your list in chat.": "询问“展示你能做什么”，聊天中就会显示列表。",
+    "Math & Units": "数学与单位",
+    "Length: km, m, cm, mm, miles, feet, inches, yards. 10 km in miles · 6 feet in cm": "长度：千米、米、厘米、毫米、英里、英尺、英寸、码。10 千米换算为英里 · 6 英尺换算为厘米",
+    "Weight: kg, g, pounds, ounces, tons. 120 lbs in kg": "重量：千克、克、磅、盎司、吨。120 磅换算为千克",
+    "Temperature: °C, °F, K. 100 f to c": "温度：°C、°F、K。100°F 换算为 °C",
+    "Volume: liters, ml, gallons, cups. 2 gallons in liters": "体积：升、毫升、加仑、杯。2 加仑换算为升",
+    "Speed: km/h, mph, m/s. 60 mph in km/h": "速度：km/h、mph、m/s。60 mph 换算为 km/h",
+    "Area: m², ft², hectares, acres. 5 acres in hectares": "面积：平方米、平方英尺、公顷、公亩、英亩。5 英亩换算为公顷",
+    "Data: KB, MB, GB, TB. 5 GB in MB": "数据：KB、MB、GB、TB。5 GB 换算为 MB",
+    "Time: hours, minutes, seconds. 2.5 hours in minutes": "时间：小时、分钟、秒。2.5 小时换算为分钟",
+    "10 km in miles": "10 千米换算为英里",
+    "6 feet in cm": "6 英尺换算为厘米",
+    "120 lbs in kg": "120 磅换算为千克",
+    "100 F to C": "100°F 换算为 °C",
+    "2 gallons in liters": "2 加仑换算为升",
+    "60 mph in km/h": "60 mph 换算为 km/h",
+    "5 acres in hectares": "5 英亩换算为公顷",
+    "5 GB in MB": "5 GB 换算为 MB",
+    "2.5 hours in minutes": "2.5 小时换算为分钟",
+    "15% of 2340": "2340 的 15%",
+    "What is 20 percent of 150?": "150 的 20% 是多少？",
+    "CPU temperature": "CPU 温度",
+    "GPU temperature": "GPU 温度",
+    "Why are my Mac fans so loud?": "Mac 风扇为什么这么响？",
+    "Unused Apps": "未使用的 App",
+    "Find apps you have not opened in a long time.": "找出很久没有打开的 App。",
+    "Dates": "日期",
+    "Days until Christmas": "距离圣诞节还有几天",
+    "Days until July 1": "距离 7 月 1 日还有几天",
+    "Days until 2027-12-31": "距离 2027-12-31 还有几天",
+    "In 45 days": "45 天后",
+    "In 3 weeks": "3 周后",
+    "2 months ago": "2 个月前",
+    "1 year from now": "1 年后",
+    "View upcoming events, prepare a new event, or add the Calendar widget.": "查看即将发生的事件、准备新事件，或添加日历小组件。",
+    "Add the calendar widget to the notch": "将日历小组件添加到 Notch",
+    "Your business (Stripe, Paddle, Polar, Dodo Payments, RevenueCat)": "你的业务（Stripe、Paddle、Polar、Dodo Payments、RevenueCat）",
+    "How’s Stripe doing lately": "Stripe 最近表现如何",
+    "Metrics: revenue, orders, MRR, active subscriptions, average order value, net earnings, refunds, new subscriptions, cancellations, active trials, new trials, trial conversion.": "指标：收入、订单、MRR、活跃订阅、平均订单金额、净收入、退款、新订阅、取消订阅、活跃试用、新试用、试用转化率。",
+    "Periods: today, yesterday, this week, last week, last 7 days, last 28 days, this month, last month, last 30 days, last 90 days, all time.": "时段：今天、昨天、本周、上周、最近 7 天、最近 28 天、本月、上月、最近 30 天、最近 90 天、全部时间。",
+    "Without a period, business queries default to the last 30 days.": "未指定时段时，业务查询默认使用最近 30 天。",
+    "Service templates: “[Service] revenue yesterday”, “[Service] MRR this month”, “Compare [Service A] and [Service B] this month”. Use connected services.": "服务模板：“[服务] 昨天的收入”“[服务] 本月 MRR”“比较 [服务 A] 和 [服务 B] 本月表现”。请使用已连接的服务。",
+    "Follow-up example: “and last week?” after a business question keeps the business context.": "追问示例：业务问题后接着问“那上周呢？”，会保留业务上下文。",
+    "100 Thai baht in HKD": "100 泰铢换算为港币",
+    "56 THB in USD": "56 THB 换算为 USD",
+    "$100 to €": "100 美元换算为欧元",
+    "1.5k euros in tenge": "1500 欧元换算为坚戈",
+    "50 Canadian dollars to euros": "50 加元换算为欧元",
+    "Dollar exchange rate": "美元汇率",
+    "100 baht": "100 泰铢",
+    "Ethereum price": "以太坊价格",
+    "Tether price": "泰达币价格",
+    "Toncoin price": "Toncoin 价格",
+    "Solana price": "Solana 价格",
+    "XRP price": "XRP 价格",
+    "Litecoin price": "莱特币价格",
+    "Dogecoin price": "狗狗币价格",
+    "0.5 BTC in euros": "0.5 BTC 换算为欧元",
+    "0.01 BTC in dollars": "0.01 BTC 换算为美元",
+    "Breaks & Work Time": "休息与工作时间",
+    "Additional AI capabilities": "其他 AI 功能",
+    "Writing": "写作",
+    "Translation": "翻译",
+    "Explanations": "解释",
+    "Summaries of attached files": "总结附加文件",
+    "Image creation": "生成图片",
+    "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "这些是通用功能，没有固定的预设提示词列表。生成图片会打开 Image Playground。文件和图片支持取决于所选模型和模式。",
+    "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - 保留所有权利",
+    "Find your rhythm": "找到自己的节奏",
+    "Of work and rest": "工作与休息，张弛有度"
   },
   "pageOverrides": {
     "pricing/index.html": {
-      "text:00127": {
+      "text:00129": {
         "source": "Support",
         "translation": "支持"
       }
     },
     "index.html": {
-      "attribute:00059": {
+      "attribute:00060": {
         "source": "Copy discount code XMAS40",
         "translation": "Copy discount code XMAS40"
       },
-      "text:00051": {
+      "text:00052": {
         "source": "LAUNCHME",
         "translation": "LAUNCHME"
       },
-      "text:00052": {
+      "text:00053": {
         "source": "A little holiday magic",
         "translation": "A little holiday magic"
       },
-      "text:00053": {
+      "text:00054": {
         "source": "THE SEASON OF A LITTLE MORE",
         "translation": "THE SEASON OF A LITTLE MORE"
       },
-      "text:00054": {
+      "text:00055": {
         "source": "Christmas",
         "translation": "Christmas"
       },
-      "text:00055": {
+      "text:00056": {
         "source": "Sale",
         "translation": "Sale"
       },
-      "text:00056": {
+      "text:00057": {
         "source": "5–31 December",
         "translation": "5–31 December"
       },
-      "text:00057": {
+      "text:00058": {
         "source": "Off",
         "translation": "Off"
       },
-      "text:00058": {
+      "text:00059": {
         "source": "A little gift. A whole new Mac experience.",
         "translation": "A little gift. A whole new Mac experience."
       },
-      "text:00060": {
+      "text:00061": {
         "source": "CODE",
         "translation": "CODE"
       },
-      "text:00061": {
+      "text:00062": {
         "source": "XMAS40",
         "translation": "XMAS40"
       },
-      "text:00062": {
+      "text:00063": {
         "source": "Click to copy · Use the code on checkout",
         "translation": "Click to copy · Use the code on checkout"
       },
-      "text:00063": {
+      "text:00064": {
         "source": "Download for Mac",
         "translation": "Download for Mac"
       },
-      "text:00064": {
+      "text:00065": {
         "source": "MADE FOR YOUR MAC. GIFTED WITH LOVE.",
         "translation": "MADE FOR YOUR MAC. GIFTED WITH LOVE."
       },
-      "text:00065": {
+      "text:00066": {
         "source": "Discover LaunchMe",
         "translation": "Discover LaunchMe"
       },
-      "text:00066": {
+      "text:00067": {
         "source": "LET IT SNOW",
         "translation": "LET IT SNOW"
       }
@@ -10113,49 +10356,49 @@
         "source": "Apps",
         "translation": "Apps"
       },
-      "text:01975": {
+      "text:01994": {
         "source": "Apps",
         "translation": "Apps"
       },
-      "text:01835": {
+      "text:01850": {
         "source": "Space",
         "translation": "空格"
       },
-      "text:01891": {
+      "text:01906": {
         "source": "Choose",
         "translation": "选择"
       },
-      "text:01933": {
+      "text:01948": {
         "source": "Choose LaunchMe",
         "translation": "选择 LaunchMe，"
       }
     },
     "blog/launchme-vs-macos-dock.html": {
-      "text:01770": {
+      "text:01785": {
         "source": "and click",
         "translation": "并在边栏中点按"
       },
-      "text:01772": {
+      "text:01787": {
         "source": "in the sidebar.",
         "translation": "选项。"
       },
-      "text:01776": {
+      "text:01791": {
         "source": "Turn on",
         "translation": "打开"
       },
-      "text:01779": {
+      "text:01794": {
         "source": "Choose",
         "translation": "选择"
       },
-      "text:01890": {
+      "text:01905": {
         "source": "Press",
         "translation": "按下"
       },
-      "text:01900": {
+      "text:01915": {
         "source": "press",
         "translation": "按下"
       },
-      "text:01933": {
+      "text:01948": {
         "source": "Right-click the Dock and choose",
         "translation": "右键点按 Dock 并选择"
       },

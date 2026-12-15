@@ -27,7 +27,7 @@
     "Your Mac Workspace manager": "Macのワークスペースを管理",
     "LaunchMe brings Full Screen Launcher, Notch, Dock, full screen Music Player, automation, file search, widgets, and deep customization into one beautiful app built for macOS 27.": "LaunchMeは、Full Screen Launcher、Notch、Dock、フルスクリーンの音楽プレーヤー、自動化、ファイル検索、ウィジェット、豊富なカスタマイズ機能を、macOS 27向けの美しいひとつのアプリにまとめました。",
     "Download for macOS": "macOS用をダウンロード",
-    "© 2026 LaunchMe — All rights reserved": "© 2026 LaunchMe — 無断転載を禁じます",
+    "© 2026 LaunchMe — All rights reserved": "© 2026 LaunchMe - 無断転載を禁じます",
     "Built with": "開発への",
     "love": "愛を込めて",
     "by": "制作：",
@@ -134,7 +134,7 @@
     "18 languages": "18言語",
     "iCloud Sync": "iCloud同期",
     "Soon": "近日公開",
-    "AskAi": "AIに質問",
+    "AskAi": "AskAi",
     "Rename apps": "アプリの名前を変更",
     "Emoji & Symbols": "絵文字と記号",
     "in search bar": "検索バーで利用",
@@ -174,7 +174,7 @@
     "Weather wallpaper icon": "天気の壁紙",
     "Support languages icon": "18言語",
     "iCloud sync icon": "iCloud同期",
-    "AskAi icon": "AIに質問",
+    "AskAi icon": "AskAiのアイコン",
     "Rename apps icon": "アプリの名前を変更",
     "Emoji and symbols icon": "絵文字と記号",
     "Weather widgets icon": "天気ウィジェット",
@@ -4174,7 +4174,6 @@
     ": Raycast has thousands of community extensions — Slack, GitHub, Linear, Notion, and much more. LaunchMe doesn't try to compete here; it's focused on the launcher itself.": ": Raycastには、Slack、GitHub、Linear、Notionなど数千のコミュニティ拡張があります。LaunchMeはここで競うつもりはなく、ランチャー自体に集中しています。",
     "AI assistant": "AIアシスタント",
     ": Raycast Pro has an AI chat that can answer questions, draft text, and run automations. LaunchMe doesn't have this yet — but": ": Raycast Proには、質問に答え、文章を下書きし、自動化を実行できるAIチャットがあります。LaunchMeにはまだありませんが、",
-    "AskAi": "AskAi",
     "is coming in a future update, as on-device AI with no queries sent outside your Mac.": "は今後のアップデートで登場予定で、クエリがMacの外に送信されないオンデバイスAIです。",
     "Quicklinks and Snippets": "QuicklinksとSnippets",
     ": useful if you spend most of your day navigating URLs or reusing text blocks.": ": 1日の大半をURLの移動やテキストブロックの再利用に費やすなら便利です。",
@@ -10029,77 +10028,321 @@
     "This is an iPhone/iPad app eligible to install on some Macs, not a verified native Mac Dock or Notch app.": "一部のMacにもインストールできるiPhone・iPadアプリであり、Mac用のDockやNotchアプリとして動作検証されたネイティブアプリではありません。",
     "AdMob revenue and mobile Home Screen widgets": "AdMobの収益とモバイルのホーム画面ウィジェット",
     "RevenueHub covers some business metrics. RevenueHub combines mobile revenue sources, charts and widgets in an iPad-designed app. Revenue belongs next to your work, where a glance is enough. LaunchMe Pro displays business metrics in the Dock and Notch alongside your other widgets.": "RevenueHubは一部のビジネス指標に対応しています。RevenueHubは、モバイルの収益源、グラフ、ウィジェットをまとめたiPad向けアプリです。 収益も作業のそばに表示して、ひと目で確認できます。LaunchMe ProはDockとNotchで、ほかのウィジェットと並べてビジネス指標を表示します。",
-    "if you specifically need admob revenue and mobile home screen widgets.": "AdMobの収益とモバイルのホーム画面ウィジェットが特に必要な場合。"
+    "if you specifically need admob revenue and mobile home screen widgets.": "AdMobの収益とモバイルのホーム画面ウィジェットが特に必要な場合。",
+    "CPU usage": "CPU 使用率",
+    "Memory usage": "メモリ使用量",
+    "351 is what percent of 2340": "351は2340の何パーセント",
+    "Memory & CPU": "メモリとCPU",
+    "What's using my memory?": "メモリの使用量は？",
+    "Why is my Mac slow?": "Macが重いのはなぜ？",
+    "What's hogging the CPU?": "CPUを使っているのは？",
+    "How hot is my Mac?": "Macの温度は?",
+    "Mac temperature": "Macの温度",
+    "Which apps haven't I opened?": "最近開いていないアプリは？",
+    "Apps I haven't used in months": "何か月も使っていないアプリ",
+    "Unused apps": "使っていないアプリ",
+    "Storage": "ストレージ",
+    "How much free space do I have?": "ストレージの空き容量は？",
+    "What's taking up the most space on my disk?": "ディスクの容量を一番使っているのは？",
+    "My disk is full": "ディスクがいっぱい",
+    "Disk space": "ディスク容量",
+    "Days until New Year": "お正月まであと何日",
+    "What do I have today?": "今日の予定は？",
+    "What's on tomorrow?": "明日の予定は？",
+    "My meetings on Friday": "金曜日の会議",
+    "Add a meeting tomorrow at 8 am": "明日8時に会議を追加",
+    "Add a call with Anna on Monday at 3 pm": "月曜日15時にアンナとの通話を追加",
+    "Add the calendar widget to the Dock": "カレンダーウィジェットをDockに追加",
+    "What's my MRR?": "MRRはいくら？",
+    "How is my business doing today?": "今日のビジネスの調子は？",
+    "Revenue today": "今日の売上",
+    "Revenue yesterday": "昨日の売上",
+    "How much did I make this month?": "今月はいくら稼いだ？",
+    "How many sales this week?": "今週の販売数は？",
+    "Orders last week": "先週の注文",
+    "New subscriptions this month": "今月の新規サブスク",
+    "How many active subscribers do I have?": "アクティブな購読者は何人？",
+    "Cancellations last month": "先月の解約",
+    "Churn this week": "今週のチャーン",
+    "Refunds last month": "先月の返金",
+    "How many active trials?": "アクティブなトライアルは何件？",
+    "New trials this week": "今週の新規トライアル",
+    "Trial conversion for the last 90 days": "過去90日のトライアル転換率",
+    "Average order value this month": "今月の平均注文額",
+    "Net earnings last month": "先月の純収益",
+    "Revenue this quarter": "今四半期の売上",
+    "All-time revenue": "累計売上",
+    "MRR for the past month": "過去30日のMRR",
+    "Why did revenue change this week?": "今週の売上はなぜ変わった？",
+    "What was my best sales day this month?": "今月一番売れた日は？",
+    "Is my MRR growing?": "MRRは伸びている？",
+    "How can I reduce churn?": "チャーンを減らすには？",
+    "Summarize my business for last week": "先週のビジネスをまとめて",
+    "Currency": "通貨",
+    "100 dollars in euros": "100ドルをユーロで",
+    "Bitcoin price": "ビットコインの価格",
+    "How many breaks did I take today?": "今日は休憩を何回取った？",
+    "How long did I work today?": "今日は何時間働いた？",
+    "How long did I rest today?": "今日はどのくらい休んだ？",
+    "My break score this week": "今週の休憩スコア",
+    "Skipped breaks yesterday": "昨日スキップした休憩",
+    "How can I improve my break rhythm?": "休憩のリズムを改善するには？",
+    "When do I skip breaks most often?": "休憩をいちばんよく飛ばすのはいつ？",
+    "Compare my breaks this week and last week": "今週と先週の休憩を比較して",
+    "Stripe revenue yesterday": "昨日のStripeの売上",
+    "Paddle MRR this month": "今月のPaddleのMRR",
+    "Compare Stripe and Paddle this month": "今月のStripeとPaddleを比較",
+    "Image Playground": "Image Playground",
+    "MCP": "MCP",
+    "ChatGPT Plugin": "ChatGPT Plugin",
+    "AskAi for Mac: Instant Answers & AI Chat | LaunchMe": "Mac用AskAi：すぐに答え、AIとチャット | LaunchMe",
+    "AskAi in LaunchMe brings instant Mac, calendar and business answers together with AI chat, files and images in your Notch, Dock or a dedicated window.": "LaunchMeのAskAiは、Mac、カレンダー、ビジネスの即時回答とAIチャット、ファイル、画像をNotch、Dock、専用ウインドウで利用できます。",
+    "What is AskAi in LaunchMe?": "LaunchMeのAskAiとは？",
+    "AskAi combines instant answers about your Mac, calendar, connected business services and breaks with AI chat. Use it in the Notch, Dock or a dedicated window. Instant answers are handled on your Mac without an AI model.": "AskAiは、Mac、カレンダー、接続済みビジネスサービス、休憩についての即時回答とAIチャットを組み合わせた機能です。Notch、Dock、専用ウインドウで使えます。即時回答はAIモデルを使わず、Mac上で処理します。",
+    "What do I need to use AskAi?": "AskAiを使うには何が必要ですか？",
+    "AskAi requires macOS 27 or later with Apple Intelligence. On older macOS versions, its settings are disabled with a notice.": "AskAiにはApple Intelligenceを搭載したmacOS 27以降が必要です。以前のmacOSでは、設定が無効になり、その旨が表示されます。",
+    "Which AI models can I choose?": "どのAIモデルを選べますか？",
+    "Choose ChatGPT through Apple Intelligence, Apple Cloud, Apple Cloud Pro or Apple On-Device. Cloud models require internet. Apple On-Device works offline and needs no setup. Each answer is labelled with the model used.": "Apple Intelligence経由のChatGPT、Apple Cloud、Apple Cloud Pro、Apple On-Deviceを選べます。クラウドモデルにはインターネットが必要です。Apple On-Deviceは設定不要でオフラインでも動作します。各回答に使用モデルを表示します。",
+    "Do I need an API key or a ChatGPT account?": "APIキーやChatGPTアカウントは必要ですか？",
+    "No API key or account is needed. Add the bundled shortcuts once in LaunchMe Settings for ChatGPT and the Cloud models, then use Test connection. For ChatGPT, also enable the ChatGPT extension in Apple Intelligence settings.": "不要です。ChatGPTとクラウドモデルは、LaunchMeの設定で付属のショートカットを一度追加し、接続をテストします。ChatGPTを使う場合は、Apple Intelligenceの設定でChatGPT機能拡張も有効にしてください。",
+    "What stays on my Mac?": "Macに保存されるのは何ですか？",
+    "Instant answers are processed on your Mac. Chat history is stored locally and is not synced to ChatGPT history. Nothing is sent while you type. For AI questions, the sent question and earlier messages in that chat go to the selected model; a consent prompt names the destination before your first question.": "即時回答はMac上で処理します。チャット履歴はローカルに保存され、ChatGPTの履歴には同期されません。入力中は何も送信しません。AIへの質問時には、その質問と同じチャットの以前のメッセージを選択したモデルに送ります。最初の質問の前に、送信先を示す同意画面が表示されます。",
+    "Can AskAi use my business data?": "AskAiでビジネスデータを使えますか？",
+    "Yes, for connected Stripe, Paddle, Polar, Dodo Payments and RevenueCat services. Instant answers show real metrics and charts. For business analysis questions, the AI receives a summary of your figures, with a notice when using a cloud model. Unrelated questions do not include business figures.": "接続済みのStripe、Paddle、Polar、Dodo Payments、RevenueCatに対応しています。即時回答には実際の指標とグラフを表示します。ビジネス分析ではAIに数値の要約を渡し、クラウドモデルでは通知を表示します。無関係な質問にはビジネスデータを含めません。",
+    "Which files can I attach?": "どんなファイルを添付できますか？",
+    "Attach text, PDF, Word and RTF documents, or images, through the window or Dock. Scanned PDFs and photos of text use on-device text recognition. Images are sent to the model as pictures. The limit is 25 MB per file; unreadable files show a reason for rejection.": "ウインドウやDockからテキスト、PDF、Word、RTF、画像を添付できます。スキャンしたPDFや文字の写真はデバイス上で文字認識します。画像は画像としてモデルに送信します。1ファイル25 MBまでです。読み取れない場合は理由を表示します。",
+    "Does AskAi support other languages?": "AskAiはほかの言語に対応していますか？",
+    "AskAi supports 18 languages. Instant answers understand different word orders and phrasings, and example questions and the list of available actions appear in your language.": "AskAiは18言語に対応しています。即時回答はさまざまな表現や語順を理解し、質問例と操作一覧をお使いの言語で表示します。",
+    "Just ask.": "気軽に聞いてみよう。",
+    "LaunchMe has answers.": "LaunchMeが答えます。",
+    "AskAI in LaunchMe brings instant answers and AI chat to your Mac. Check your storage, find a calendar event, understand your business figures or work through an idea from your Notch, Dock or a dedicated window.": "LaunchMeのAskAiで、Macに即時回答とAIチャットを。ストレージの確認、予定の検索、ビジネス数値の理解、アイデアの相談をNotch、Dock、専用ウインドウで行えます。",
+    "AskAi requires macOS 27+ and Apple Intelligence.": "AskAiにはmacOS 27以降とApple Intelligenceが必要です。",
+    "AskAi preview in a MacBook Pro": "MacBook ProでのAskAiのプレビュー",
+    "AskAi in the Notch and Dock on Mac": "MacのNotchとDockで使うAskAi",
+    "AskAi business overview with Paddle and Polar revenue, MRR and orders": "PaddleとPolarの売上、MRR、注文を表示するAskAiビジネス概要",
+    "BUSINESS": "ビジネス",
+    "AskAi about your Sales,": "売上についてAskAiに質問。",
+    "MRR, Subscriptions and more": "MRRやサブスクリプションも",
+    "AskAi work time and break rhythm statistics": "AskAiの作業時間と休憩リズムの統計",
+    "BREAKS": "休憩",
+    "How long did you work": "どれくらい作業しましたか？",
+    "today, or this week?": "今日も、今週も。",
+    "Voice dictation in the Notch with AskAi available actions": "Notchの音声入力とAskAiの操作一覧",
+    "PRESS YOUR SEARCH SHORTCUT AGAIN TO ACTIVATE VOICE DICTATION": "検索ショートカットをもう一度押すと音声入力を開始",
+    "Currency conversion from Thai baht to US dollars in AskAi": "AskAiでタイバーツを米ドルに換算",
+    "EXCHANGE RATES": "為替レート",
+    "Any currency": "どの通貨でも",
+    "Just ask": "気軽に聞いてみよう",
+    "AskAi converting pounds to kilograms": "AskAiでポンドをキログラムに換算",
+    "CALCULATE AND CONVERT": "計算と単位換算",
+    "Use simple words to ask.": "いつもの言葉で聞くだけ。",
+    "Get quick answers": "すぐに答えが見つかる",
+    "INSTANT ANSWERS": "即時回答",
+    "Less searching. More knowing.": "探す時間を減らして、理解を深める。",
+    "Ask in your own words. Instant answers work across 18 languages": "いつもの言葉で質問。即時回答は18言語に対応し、",
+    "with cards that help you take the next step.": "次の操作に進めるカードを表示します。",
+    "Know what your Mac is doing.": "Macの今を把握。",
+    "Check free and total disk space, biggest folders and largest files, then click to open Finder. See memory and CPU usage with top apps, or find apps you have not opened in a long time.": "ディスクの空き容量と総容量、大きなフォルダやファイルを確認し、クリックでFinderに開けます。メモリとCPUの使用状況や負荷の高いアプリ、長く開いていないアプリも確認できます。",
+    "Make time for what matters.": "大切なことに時間を。",
+    "Find events for today, tomorrow or a weekday. Type “Add a call with Anna on Monday at 3 pm” and add the event with one click. LaunchMe asks for Calendar access when needed.": "今日、明日、指定した曜日の予定を検索。「月曜の午後3時にAnnaとの通話を追加」と入力し、ワンクリックで追加できます。必要に応じてカレンダーへのアクセスを求めます。",
+    "Numbers, dates and exchange rates.": "数値も、日付も、為替も。",
+    "Calculate percentages, convert units or ask how many days remain until a date. Check currency conversions and prices for BTC, ETH, USDT, TON, SOL, XRP, LTC and DOGE. Rate cards show their date and use the last known rates offline.": "割合の計算、単位換算、指定日までの日数を質問できます。通貨換算とBTC、ETH、USDT、TON、SOL、XRP、LTC、DOGEの価格も確認できます。カードにレートの日付を表示し、オフラインでは最後に取得したレートを使います。",
+    "Understand your break rhythm.": "自分の休憩リズムを知る。",
+    "Check breaks taken, work time, rest time, skipped breaks and your Break Rhythm Score for a chosen period. Ask the AI for advice based on those figures or compare your weeks.": "指定期間の休憩回数、作業時間、休憩時間、スキップした休憩、Break Rhythm Scoreを確認できます。数値をもとにAIにアドバイスを求めたり、週ごとに比較したりできます。",
+    "Learn more about Breaks": "Breaksについて詳しく",
+    "SYSTEM STATS": "システム統計",
+    "CPU. Storage. Memory.": "CPU。ストレージ。メモリ。",
+    "Just Ask": "気軽に聞いてみよう",
+    "AskAi CPU usage card showing CPU load and the apps using the most CPU": "CPU負荷と使用量の多いアプリを表示するAskAiカード",
+    "Ask about your": "知りたいことを質問",
+    "AskAi storage card showing free disk space and folders by size": "ディスクの空き容量とフォルダサイズを表示するAskAiカード",
+    "Disk usage": "ディスク使用量",
+    "AskAi memory card showing used RAM and memory usage by app": "使用中のRAMとアプリ別メモリ使用量を表示するAskAiカード",
+    "AskAi Mac temperature card showing CPU temperature, sensors and fan speeds": "CPU温度、センサー、ファン回転数を表示するAskAiカード",
+    "Mac Temperature": "Macの温度",
+    "AskAi WINDOW": "AskAiウインドウ",
+    "Manage all your chats": "すべてのチャットを管理",
+    "in AskAi window": "AskAiウインドウで",
+    "Image Playground in AskAi creating a frog illustration": "AskAiのImage Playgroundでカエルのイラストを作成",
+    "Custom app icon generation in AskAi": "AskAiでアプリのカスタムアイコンを生成",
+    "Business chat and metrics in AskAi": "AskAiのビジネスチャットと指標",
+    "Color tags for chats in the AskAi sidebar": "AskAiサイドバーのチャットのカラータグ",
+    "Custom chat sections in the AskAi sidebar": "AskAiサイドバーのカスタムチャットセクション",
+    ". Create images with Apple Intelligence Image Playground. Results will be saved locally on your device.": "。Apple IntelligenceのImage Playgroundで画像を作成。結果はデバイスにローカル保存されます。",
+    "Generate Icons For Apps": "アプリのアイコンを生成",
+    ". Create an app icon with Apple Intelligence Image Playground and apply it to any app right from your chat. The background will be removed automatically.": "。Apple IntelligenceのImage Playgroundでアイコンを作り、チャットから直接好きなアプリに設定できます。背景は自動で削除されます。",
+    "Business AI": "ビジネスAI",
+    ". Connect Paddle, Polar, Stripe, Dodo Payments or RevenueCat through Business widgets, then ask about your data. AskAi is already prepared.": "。ビジネスウィジェットでPaddle、Polar、Stripe、Dodo Payments、RevenueCatを接続し、自分のデータについて質問できます。AskAiは準備万端です。",
+    "Mark Chat With Color": "チャットを色で分類",
+    ". Too many chats in the list? Mark them with colors so you can easily navigate through the list.": "。チャットが増えてきたら、色で目印を付けて見つけやすくしましょう。",
+    "Sections": "セクション",
+    ". Create sections and move chats there for better organization.": "。セクションを作成し、チャットを移動して整理できます。",
+    "NOTCH · DOCK · WINDOW": "NOTCH · DOCK · ウインドウ",
+    "Right where you are.": "いつもの場所で。",
+    "The same instant answers and cards, in a compact chat or a full window. Start small": "コンパクトなチャットでも専用ウインドウでも、同じ即時回答とカードを。小さく始めて、",
+    "and expand when you need more room.": "スペースが必要になったら広げられます。",
+    "AskAi compact chat in the Notch": "Notch内のコンパクトなAskAiチャット",
+    "Press ⌥Space to open search, then Tab to switch to AskAi. Press ⌥Space a second time to dictate. Ask follow-ups, change models or expand the conversation into a window.": "⌥Spaceで検索を開き、TabでAskAiに切り替えます。もう一度⌥Spaceを押すと音声入力を開始。追加の質問、モデルの変更、専用ウインドウへの展開もできます。",
+    "AskAi chat above the LaunchMe Dock": "LaunchMeのDock上部に表示されるAskAiチャット",
+    "Dock.": "Dock。",
+    "Hover over the AskAi icon and start typing into the capsule above it. Press Return to send, or drop a file on the icon to ask about it.": "AskAiアイコンにポインタを合わせ、上の入力欄にそのまま入力。Returnで送信できます。ファイルをアイコンにドロップして、その内容について質問することもできます。",
+    "AskAi conversation in a dedicated window": "専用ウインドウ内のAskAiの会話",
+    "AskAi window.": "AskAiウインドウ。",
+    "Open AskAi from the app grid, Dock or search. Keep conversations organized, attach files and give longer questions more room.": "アプリのグリッド、Dock、検索からAskAiを開けます。会話を整理し、ファイルを添付して、長い質問にもゆとりを。",
+    "AskAi wherever you need": "必要な場所にAskAi",
+    "AskAi is integrated into Dock, Notch and Launcher.": "AskAiはDock、Notch、ランチャーに統合されています。",
+    "Use it wherever you like at the moment.": "そのとき使いやすい場所で。",
+    "AskAi memory usage in the Notch and a question above the LaunchMe Dock on a MacBook": "MacBookのNotchにメモリ使用量、LaunchMeのDock上部に質問を表示するAskAi",
+    "Connect LaunchMe to your ChatGPT app": "LaunchMeをChatGPTアプリに接続して、",
+    "and generate app icons for individual or all your apps.": "個別のアプリやすべてのアプリのアイコンを生成。",
+    "Learn more about LaunchMe ChatGPT Plugin": "LaunchMeのChatGPTプラグインについて詳しく",
+    "LaunchMe and ChatGPT app icons connected by two arrows": "2本の矢印でつながったLaunchMeとChatGPTのアイコン",
+    "CONNECT WITH PLUGIN FOR CHATGPT": "CHATGPT用プラグインで接続",
+    "LaunchMe app grid with custom icons created through the ChatGPT Plugin": "ChatGPTプラグインで作成したカスタムアイコンを表示するLaunchMeのアプリグリッド",
+    "What to ask?": "何を聞ける？",
+    "AskAI can answer many everyday questions instantly using information on your Mac.": "AskAiはMac内の情報を使い、日常のさまざまな質問に即座に答えます。",
+    "Check storage, calendar events, business metrics, exchange rates and more. For explanations, comparisons and advice, AskAI uses your selected AI model.": "ストレージ、カレンダーの予定、ビジネス指標、為替などを確認。説明、比較、アドバイスには、選択したAIモデルを使います。",
+    "LaunchMe AskAi automatically understands when to use AI for your questions or when it can be answered just with information your Mac already has. Here is the list of some things you can do with AskAi in Notch, Dock or AskAi window.": "LaunchMeのAskAiは、AIが必要か、Mac内の情報だけで答えられるかを自動で判断します。Notch、Dock、AskAiウインドウでできることの例をご覧ください。",
+    "Ask: Show me what you can do? - and it will show your list in chat.": "「できることを見せて」と聞くと、チャットに一覧が表示されます。",
+    "Math & Units": "計算と単位",
+    "Length: km, m, cm, mm, miles, feet, inches, yards. 10 km in miles · 6 feet in cm": "長さ：km、m、cm、mm、マイル、フィート、インチ、ヤード。10 kmをマイルに · 6フィートをcmに",
+    "Weight: kg, g, pounds, ounces, tons. 120 lbs in kg": "重さ：kg、g、ポンド、オンス、トン。120ポンドをkgに",
+    "Temperature: °C, °F, K. 100 f to c": "温度：°C、°F、K。100°Fを°Cに",
+    "Volume: liters, ml, gallons, cups. 2 gallons in liters": "体積：リットル、ml、ガロン、カップ。2ガロンをリットルに",
+    "Speed: km/h, mph, m/s. 60 mph in km/h": "速度：km/h、mph、m/s。60 mphをkm/hに",
+    "Area: m², ft², hectares, acres. 5 acres in hectares": "面積：m²、ft²、ヘクタール、アール、エーカー。5エーカーをヘクタールに",
+    "Data: KB, MB, GB, TB. 5 GB in MB": "データ：KB、MB、GB、TB。5 GBをMBに",
+    "Time: hours, minutes, seconds. 2.5 hours in minutes": "時間：時、分、秒。2.5時間を分に",
+    "10 km in miles": "10 kmをマイルに",
+    "6 feet in cm": "6フィートをcmに",
+    "120 lbs in kg": "120ポンドをkgに",
+    "100 F to C": "100°Fを°Cに",
+    "2 gallons in liters": "2ガロンをリットルに",
+    "60 mph in km/h": "60 mphをkm/hに",
+    "5 acres in hectares": "5エーカーをヘクタールに",
+    "5 GB in MB": "5 GBをMBに",
+    "2.5 hours in minutes": "2.5時間を分に",
+    "15% of 2340": "2340の15%",
+    "What is 20 percent of 150?": "150の20パーセントはいくつ？",
+    "CPU temperature": "CPU温度",
+    "GPU temperature": "GPU温度",
+    "Why are my Mac fans so loud?": "Macのファンがうるさいのはなぜ？",
+    "Unused Apps": "使っていないアプリ",
+    "Find apps you have not opened in a long time.": "長く開いていないアプリを見つける。",
+    "Dates": "日付",
+    "Days until Christmas": "クリスマスまでの日数",
+    "Days until July 1": "7月1日までの日数",
+    "Days until 2027-12-31": "2027-12-31までの日数",
+    "In 45 days": "45日後",
+    "In 3 weeks": "3週間後",
+    "2 months ago": "2か月前",
+    "1 year from now": "1年後",
+    "View upcoming events, prepare a new event, or add the Calendar widget.": "今後の予定を確認し、新しい予定を用意したり、カレンダーウィジェットを追加したりできます。",
+    "Add the calendar widget to the notch": "Notchにカレンダーウィジェットを追加",
+    "Your business (Stripe, Paddle, Polar, Dodo Payments, RevenueCat)": "あなたのビジネス（Stripe、Paddle、Polar、Dodo Payments、RevenueCat）",
+    "How’s Stripe doing lately": "最近のStripeの調子は？",
+    "Metrics: revenue, orders, MRR, active subscriptions, average order value, net earnings, refunds, new subscriptions, cancellations, active trials, new trials, trial conversion.": "指標：売上、注文、MRR、有効なサブスクリプション、平均注文額、純収益、返金、新規サブスクリプション、解約、有効なトライアル、新規トライアル、トライアル転換率。",
+    "Periods: today, yesterday, this week, last week, last 7 days, last 28 days, this month, last month, last 30 days, last 90 days, all time.": "期間：今日、昨日、今週、先週、過去7日間、過去28日間、今月、先月、過去30日間、過去90日間、全期間。",
+    "Without a period, business queries default to the last 30 days.": "期間を指定しないビジネスの質問は、過去30日間が対象です。",
+    "Service templates: “[Service] revenue yesterday”, “[Service] MRR this month”, “Compare [Service A] and [Service B] this month”. Use connected services.": "サービス別の例：「[サービス]の昨日の売上」「[サービス]の今月のMRR」「[サービスA]と[サービスB]を今月で比較」。接続済みサービスを指定してください。",
+    "Follow-up example: “and last week?” after a business question keeps the business context.": "追加質問の例：ビジネスの質問後に「先週は？」と聞くと、ビジネスの文脈を引き継ぎます。",
+    "100 Thai baht in HKD": "100タイバーツをHKDに",
+    "56 THB in USD": "56 THBをUSDに",
+    "$100 to €": "100ドルをユーロに",
+    "1.5k euros in tenge": "1500ユーロをテンゲに",
+    "50 Canadian dollars to euros": "50カナダドルをユーロに",
+    "Dollar exchange rate": "ドルの為替レート",
+    "100 baht": "100バーツ",
+    "Ethereum price": "イーサリアムの価格",
+    "Tether price": "テザーの価格",
+    "Toncoin price": "Toncoinの価格",
+    "Solana price": "Solanaの価格",
+    "XRP price": "XRPの価格",
+    "Litecoin price": "ライトコインの価格",
+    "Dogecoin price": "ドージコインの価格",
+    "0.5 BTC in euros": "0.5 BTCをユーロに",
+    "0.01 BTC in dollars": "0.01 BTCをドルに",
+    "Breaks & Work Time": "休憩と作業時間",
+    "Additional AI capabilities": "そのほかのAI機能",
+    "Writing": "文章作成",
+    "Translation": "翻訳",
+    "Explanations": "説明",
+    "Summaries of attached files": "添付ファイルの要約",
+    "Image creation": "画像作成",
+    "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "これらは一般的な機能で、定型プロンプトの固定リストはありません。画像作成ではImage Playgroundを開きます。ファイルと画像の対応は、選択したモデルとモードによって異なります。",
+    "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - 無断転載を禁じます",
+    "Find your rhythm": "自分に合ったリズムで",
+    "Of work and rest": "仕事も、休憩も"
   },
   "pageOverrides": {
     "pricing/index.html": {
-      "text:00127": {
+      "text:00129": {
         "source": "Support",
         "translation": "対応言語"
       }
     },
     "index.html": {
-      "attribute:00059": {
+      "attribute:00060": {
         "source": "Copy discount code XMAS40",
         "translation": "Copy discount code XMAS40"
       },
-      "text:00051": {
+      "text:00052": {
         "source": "LAUNCHME",
         "translation": "LAUNCHME"
       },
-      "text:00052": {
+      "text:00053": {
         "source": "A little holiday magic",
         "translation": "A little holiday magic"
       },
-      "text:00053": {
+      "text:00054": {
         "source": "THE SEASON OF A LITTLE MORE",
         "translation": "THE SEASON OF A LITTLE MORE"
       },
-      "text:00054": {
+      "text:00055": {
         "source": "Christmas",
         "translation": "Christmas"
       },
-      "text:00055": {
+      "text:00056": {
         "source": "Sale",
         "translation": "Sale"
       },
-      "text:00056": {
+      "text:00057": {
         "source": "5–31 December",
         "translation": "5–31 December"
       },
-      "text:00057": {
+      "text:00058": {
         "source": "Off",
         "translation": "Off"
       },
-      "text:00058": {
+      "text:00059": {
         "source": "A little gift. A whole new Mac experience.",
         "translation": "A little gift. A whole new Mac experience."
       },
-      "text:00060": {
+      "text:00061": {
         "source": "CODE",
         "translation": "CODE"
       },
-      "text:00061": {
+      "text:00062": {
         "source": "XMAS40",
         "translation": "XMAS40"
       },
-      "text:00062": {
+      "text:00063": {
         "source": "Click to copy · Use the code on checkout",
         "translation": "Click to copy · Use the code on checkout"
       },
-      "text:00063": {
+      "text:00064": {
         "source": "Download for Mac",
         "translation": "Download for Mac"
       },
-      "text:00064": {
+      "text:00065": {
         "source": "MADE FOR YOUR MAC. GIFTED WITH LOVE.",
         "translation": "MADE FOR YOUR MAC. GIFTED WITH LOVE."
       },
-      "text:00065": {
+      "text:00066": {
         "source": "Discover LaunchMe",
         "translation": "Discover LaunchMe"
       },
-      "text:00066": {
+      "text:00067": {
         "source": "LET IT SNOW",
         "translation": "LET IT SNOW"
       }
@@ -10113,49 +10356,49 @@
         "source": "Apps",
         "translation": "Apps"
       },
-      "text:01975": {
+      "text:01994": {
         "source": "Apps",
         "translation": "Apps"
       },
-      "text:01835": {
+      "text:01850": {
         "source": "Space",
         "translation": "スペース"
       },
-      "text:01933": {
+      "text:01948": {
         "source": "Choose LaunchMe",
         "translation": "LaunchMeを選ぶべきなのは、"
       }
     },
     "blog/launchme-vs-macos-dock.html": {
-      "text:01770": {
+      "text:01785": {
         "source": "and click",
         "translation": "を開き、サイドバーの"
       },
-      "text:01772": {
+      "text:01787": {
         "source": "in the sidebar.",
         "translation": "をクリックします。"
       },
-      "text:01776": {
+      "text:01791": {
         "source": "Turn on",
         "translation": "Dockの"
       },
-      "text:01779": {
+      "text:01794": {
         "source": "Choose",
         "translation": "Dockの"
       },
-      "text:01890": {
+      "text:01905": {
         "source": "Press",
         "translation": "ショートカット"
       },
-      "text:01900": {
+      "text:01915": {
         "source": "press",
         "translation": "ショートカット"
       },
-      "text:01895": {
+      "text:01910": {
         "source": "Or open System Settings → Desktop & Dock and turn on",
         "translation": "または、システム設定 → デスクトップとDockを開き、次をオンにします："
       },
-      "text:01933": {
+      "text:01948": {
         "source": "Right-click the Dock and choose",
         "translation": "Dockを右クリックして"
       },

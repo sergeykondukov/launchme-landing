@@ -19,3 +19,6 @@ __pycache__/
 
 # Local editorial instructions — never commit or release
 /FEATURE_PAGE_WRITING.local.md
+
+# macOS Finder metadata
+.DS_Store

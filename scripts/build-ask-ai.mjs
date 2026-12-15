@@ -40,7 +40,7 @@ const html = `<!DOCTYPE html>
 <noscript><style>.accordion-panel[hidden]{display:block!important}</style></noscript>
 </head><body class="dock-page ask-page">
 <header class="lp-header"></header>
-${renderAskDesign({DMG_PATH,faq})}${getFooterMarkup().replaceAll("—", "-").replaceAll("–", "-")}
+${renderAskDesign({DMG_PATH,faq})}${getFooterMarkup()}
 </body></html>`;
 fs.mkdirSync(new URL('../ask-ai/',import.meta.url),{recursive:true});
 fs.writeFileSync(new URL('../ask-ai/index.html',import.meta.url),html);

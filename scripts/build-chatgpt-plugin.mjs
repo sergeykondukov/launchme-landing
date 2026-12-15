@@ -14,7 +14,7 @@ const html=`<!DOCTYPE html>
 <section class="feature-hero container"><img class="feature-hero__icon" src="/images/logo-icon.png" alt="LaunchMe" width="88" height="88"><h1>ChatGPT Plugin</h1><p class="feature-hero__description">Connect LaunchMe to your ChatGPT app and generate app icons for individual or all your apps.</p><a class="lp-btn lp-btn--lg" href="${DMG_PATH}" data-ga="direct-dmg" data-ga-area="chatgpt-plugin-hero">Download for macOS</a></section>
 <div class="feature-device container" aria-label="ChatGPT Plugin preview placeholder"><div class="feature-device__stage"><div class="feature-device__screen"><div class="feature-device__placeholder"></div></div><img class="feature-device__frame" src="/images/features-own-page/shared/macbook-pro-2026.png" alt="MacBook Pro" width="1120" height="676"></div></div>
 <div class="container"><div class="chatgpt-plugin-placeholder">ChatGPT Plugin content placeholder</div></div>
-</main>${getFooterMarkup().replaceAll('—','-')}</body></html>`;
+</main>${getFooterMarkup()}</body></html>`;
 fs.mkdirSync(new URL('../features/chatgpt-plugin/',import.meta.url),{recursive:true});
 fs.writeFileSync(new URL('../features/chatgpt-plugin/index.html',import.meta.url),html);
 console.log('Built features/chatgpt-plugin/index.html placeholder');

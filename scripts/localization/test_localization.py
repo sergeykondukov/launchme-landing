@@ -41,6 +41,32 @@ class LocalizationTests(unittest.TestCase):
         self.assertIn('<h1>Hello</h1>', english)
         self.assertIn('hreflang="ru"', english)
 
+    def test_runtime_assets_are_reused_within_each_build(self):
+        messages=self.root/'localization/messages'
+        messages.mkdir()
+        (messages/'ru.json').write_text(json.dumps({'messages':{}}))
+        second=SOURCE.replace('/support/', '/about/')
+        parser=Inventory(second);parser.feed(second)
+        sources={'support/index.html':('/support/',SOURCE,self.parser),
+                 'about/index.html':('/about/',second,parser)}
+        entries={('ru',rel):dict(self.entry, units={k:'Перевод' for k in item[2].units})
+                 for rel,item in sources.items()}
+        with patch.object(build,'load_inputs',return_value=(self.locales,sources,entries)), \
+             patch.object(build,'runtime_assets',return_value={'localized-assets/ru/js/example.js':'// translated'}) as runtime:
+            build.build(self.root/'out')
+            self.assertEqual(runtime.call_count,1)
+            for rel in sources:
+                self.assertIn('<h1>Перевод</h1>',(self.root/'out/ru'/rel).read_text())
+            build.build(self.root/'out')
+            self.assertEqual(runtime.call_count,2,'Caches must not survive a build with changed dictionaries')
+            build.build(self.root/'selected',page_filter=['about/index.html'])
+            self.assertTrue((self.root/'selected/ru/about/index.html').exists())
+            self.assertFalse((self.root/'selected/ru/support/index.html').exists())
+            manifest=json.loads((self.root/'selected/manifest.json').read_text())
+            self.assertEqual(manifest['translatedPages'],1)
+            with self.assertRaisesRegex(ValueError,'Unknown selected pages'):
+                build.build(self.root/'bad',page_filter=['missing/index.html'])
+
     def test_incomplete_and_outdated_rejected(self):
         for mutate in (lambda e:e['units'].pop(next(iter(e['units']))), lambda e:e.update(sourceHash='old'), lambda e:e.update(runtimeReview=False), lambda e:e['units'].update(extra='text'), lambda e:e['units'].update({next(iter(e['units'])):''})):
             entry = copy.deepcopy(self.entry); mutate(entry); self.write(entry)

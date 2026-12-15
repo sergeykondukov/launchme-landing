@@ -27,7 +27,7 @@
     "Your Mac Workspace manager": "Twój menedżer przestrzeni roboczej na Macu",
     "LaunchMe brings Full Screen Launcher, Notch, Dock, full screen Music Player, automation, file search, widgets, and deep customization into one beautiful app built for macOS 27.": "LaunchMe łączy Full Screen Launcher, Notch, Dock, pełnoekranowy odtwarzacz muzyki, automatyzację, wyszukiwanie plików, widżety i rozbudowane opcje personalizacji w jednej pięknej aplikacji stworzonej dla macOS 27.",
     "Download for macOS": "Pobierz dla macOS",
-    "© 2026 LaunchMe — All rights reserved": "© 2026 LaunchMe — Wszelkie prawa zastrzeżone",
+    "© 2026 LaunchMe — All rights reserved": "© 2026 LaunchMe - Wszelkie prawa zastrzeżone",
     "Built with": "Stworzone z",
     "love": "miłością",
     "by": "przez",
@@ -134,7 +134,7 @@
     "18 languages": "18 języków",
     "iCloud Sync": "Synchronizacja iCloud",
     "Soon": "Wkrótce",
-    "AskAi": "Zapytaj AI",
+    "AskAi": "AskAi",
     "Rename apps": "Zmiana nazw aplikacji",
     "Emoji & Symbols": "Emoji i symbole",
     "in search bar": "W pasku wyszukiwania",
@@ -174,7 +174,7 @@
     "Weather wallpaper icon": "Tapety pogodowe",
     "Support languages icon": "18 języków",
     "iCloud sync icon": "Synchronizacja iCloud",
-    "AskAi icon": "Zapytaj AI",
+    "AskAi icon": "Ikona AskAi",
     "Rename apps icon": "Zmiana nazw aplikacji",
     "Emoji and symbols icon": "Emoji i symbole",
     "Weather widgets icon": "Widżety pogodowe",
@@ -534,7 +534,7 @@
     "Emoji & Symbols.": "Emoji i symbole.",
     "Fast access in Search bar to Emoji & Sumbols. Search, pin, find recently used.": "Szybki dostęp do emoji i symboli z paska wyszukiwania. Szukaj, przypinaj i znajduj ostatnio używane.",
     "Clipboard.": "Schowek.",
-    "Jump back to anything you copied from text to files, folders and links - right from Search bar.": "Wracaj do wszystkiego, co skopiowano — tekstu, plików, folderów i linków — bezpośrednio z paska wyszukiwania.",
+    "Jump back to anything you copied from text to files, folders and links - right from Search bar.": "Wracaj do wszystkiego, co skopiowano - tekstu, plików, folderów i linków - bezpośrednio z paska wyszukiwania.",
     "Trackpad gesture.": "Gest gładzika.",
     "Open LaunchMe with a pinch, just like the original Launchpad.": "Otwieraj LaunchMe gestem zsunięcia palców, tak jak oryginalny Launchpad.",
     "Hot corners.": "Aktywne narożniki.",
@@ -546,7 +546,7 @@
     "Animations.": "Animacje.",
     "Widgets with cute cats animations. There will be more characters in future": "Widżety z animacjami uroczych kotów. W przyszłości pojawi się więcej postaci.",
     "Rename apps.": "Zmiana nazw aplikacji.",
-    "Give any app the name you want - your launcher, your labels.": "Nadaj aplikacjom dowolne nazwy — Twój launcher, Twoje etykiety.",
+    "Give any app the name you want - your launcher, your labels.": "Nadaj aplikacjom dowolne nazwy - Twój launcher, Twoje etykiety.",
     "LaunchMe can be what you want": "LaunchMe może być taki, jak chcesz",
     "And even more": "I jeszcze więcej",
     "Categories cards.": "Karty kategorii.",
@@ -562,7 +562,7 @@
     "Files.": "Pliki.",
     "Group apps with your work files to have fast access to everything for your projects.": "Grupuj aplikacje z plikami roboczymi, by szybko znajdować wszystko do swoich projektów.",
     "Weather widgets.": "Widżety pogody.",
-    "Eight styles, four sizes - unlimited ways to customize and check your weather": "Osiem stylów, cztery rozmiary — nieograniczone możliwości personalizacji i sprawdzania pogody.",
+    "Eight styles, four sizes - unlimited ways to customize and check your weather": "Osiem stylów, cztery rozmiary - nieograniczone możliwości personalizacji i sprawdzania pogody.",
     "Pause": "Wstrzymaj",
     "Supported Languages": "Obsługiwane języki",
     "LaunchMe supports interface localization in major global languages, helping users launch apps and organize workflows in their native language on macOS 26 Tahoe.": "LaunchMe oferuje interfejs w głównych językach świata, aby użytkownicy mogli uruchamiać aplikacje i organizować przepływy pracy w swoim języku w macOS 26 Tahoe.",
@@ -4164,7 +4164,6 @@
     ": Raycast has thousands of community extensions — Slack, GitHub, Linear, Notion, and much more. LaunchMe doesn't try to compete here; it's focused on the launcher itself.": ": Raycast ma tysiące rozszerzeń od społeczności — Slack, GitHub, Linear, Notion i wiele więcej. LaunchMe nie próbuje tu konkurować; skupia się na samym launcherze.",
     "AI assistant": "Asystent AI",
     ": Raycast Pro has an AI chat that can answer questions, draft text, and run automations. LaunchMe doesn't have this yet — but": ": Raycast Pro ma czat AI, który odpowiada na pytania, pisze teksty i uruchamia automatyzacje. LaunchMe jeszcze tego nie ma — ale",
-    "AskAi": "AskAi",
     "is coming in a future update, as on-device AI with no queries sent outside your Mac.": "pojawi się w przyszłej aktualizacji jako AI działające na urządzeniu, bez wysyłania zapytań poza twojego Maca.",
     "Quicklinks and Snippets": "Quicklinks i Snippets",
     ": useful if you spend most of your day navigating URLs or reusing text blocks.": ": przydatne, jeśli większość dnia spędzasz na przechodzeniu po adresach URL lub ponownym używaniu bloków tekstu.",
@@ -10029,77 +10028,321 @@
     "This is an iPhone/iPad app eligible to install on some Macs, not a verified native Mac Dock or Notch app.": "To aplikacja na iPhone’a i iPada, którą można zainstalować na niektórych Makach, a nie natywna aplikacja Mac do Dock lub Notch ze zweryfikowaną zgodnością.",
     "AdMob revenue and mobile Home Screen widgets": "Przychody AdMob i widżety ekranu początkowego urządzenia mobilnego",
     "RevenueHub covers some business metrics. RevenueHub combines mobile revenue sources, charts and widgets in an iPad-designed app. Revenue belongs next to your work, where a glance is enough. LaunchMe Pro displays business metrics in the Dock and Notch alongside your other widgets.": "RevenueHub obejmuje część wskaźników biznesowych. RevenueHub łączy źródła przychodów mobilnych, wykresy i widżety w aplikacji zaprojektowanej na iPada. Przychody mogą być obok pracy, dostępne na pierwszy rzut oka. LaunchMe Pro pokazuje wskaźniki biznesowe w Dock i Notch obok pozostałych widżetów.",
-    "if you specifically need admob revenue and mobile home screen widgets.": "jeśli potrzebujesz konkretnie przychodów AdMob i widżetów ekranu początkowego urządzenia mobilnego."
+    "if you specifically need admob revenue and mobile home screen widgets.": "jeśli potrzebujesz konkretnie przychodów AdMob i widżetów ekranu początkowego urządzenia mobilnego.",
+    "CPU usage": "Obciążenie procesora",
+    "Memory usage": "Użycie pamięci",
+    "351 is what percent of 2340": "351 to ile procent z 2340",
+    "Memory & CPU": "Pamięć i procesor",
+    "What's using my memory?": "Co zużywa pamięć?",
+    "Why is my Mac slow?": "Dlaczego mój Mac jest wolny?",
+    "What's hogging the CPU?": "Co obciąża procesor?",
+    "How hot is my Mac?": "Jaka temperatura ma mój Mac?",
+    "Mac temperature": "Temperatura Maca",
+    "Which apps haven't I opened?": "Których aplikacji nie używam?",
+    "Apps I haven't used in months": "Aplikacje, których nie używam od miesięcy",
+    "Unused apps": "Nieużywane aplikacje",
+    "Storage": "Pamięć masowa",
+    "How much free space do I have?": "Ile mam wolnego miejsca?",
+    "What's taking up the most space on my disk?": "Co zajmuje najwięcej miejsca na dysku?",
+    "My disk is full": "Mój dysk jest pełny",
+    "Disk space": "Miejsce na dysku",
+    "Days until New Year": "Ile dni do Nowego Roku",
+    "What do I have today?": "Co mam dzisiaj?",
+    "What's on tomorrow?": "Co mam jutro?",
+    "My meetings on Friday": "Moje spotkania w piątek",
+    "Add a meeting tomorrow at 8 am": "Dodaj spotkanie jutro o 8 rano",
+    "Add a call with Anna on Monday at 3 pm": "Dodaj rozmowę z Anną w poniedziałek o 15",
+    "Add the calendar widget to the Dock": "Dodaj widżet kalendarza do Docka",
+    "What's my MRR?": "Jaki mam MRR?",
+    "How is my business doing today?": "Jak idzie mój biznes dzisiaj?",
+    "Revenue today": "Przychód dzisiaj",
+    "Revenue yesterday": "Przychód wczoraj",
+    "How much did I make this month?": "Ile zarobiłem w tym miesiącu?",
+    "How many sales this week?": "Ile sprzedaży w tym tygodniu?",
+    "Orders last week": "Zamówienia z zeszłego tygodnia",
+    "New subscriptions this month": "Nowe subskrypcje w tym miesiącu",
+    "How many active subscribers do I have?": "Ilu mam aktywnych subskrybentów?",
+    "Cancellations last month": "Anulowania z zeszłego miesiąca",
+    "Churn this week": "Churn w tym tygodniu",
+    "Refunds last month": "Zwroty z zeszłego miesiąca",
+    "How many active trials?": "Ile aktywnych okresów próbnych?",
+    "New trials this week": "Nowe okresy próbne w tym tygodniu",
+    "Trial conversion for the last 90 days": "Konwersja okresów próbnych z ostatnich 90 dni",
+    "Average order value this month": "Średnia wartość zamówienia w tym miesiącu",
+    "Net earnings last month": "Zarobki netto z zeszłego miesiąca",
+    "Revenue this quarter": "Przychód w tym kwartale",
+    "All-time revenue": "Przychód od początku",
+    "MRR for the past month": "MRR z ostatniego miesiąca",
+    "Why did revenue change this week?": "Dlaczego przychód zmienił się w tym tygodniu?",
+    "What was my best sales day this month?": "Jaki był mój najlepszy dzień sprzedaży w tym miesiącu?",
+    "Is my MRR growing?": "Czy mój MRR rośnie?",
+    "How can I reduce churn?": "Jak mogę zmniejszyć churn?",
+    "Summarize my business for last week": "Podsumuj mój biznes z zeszłego tygodnia",
+    "Currency": "Waluta",
+    "100 dollars in euros": "100 dolarów na euro",
+    "Bitcoin price": "Kurs bitcoina",
+    "How many breaks did I take today?": "Ile przerw zrobiłem dzisiaj?",
+    "How long did I work today?": "Ile dzisiaj pracowałem?",
+    "How long did I rest today?": "Ile dzisiaj odpoczywałem?",
+    "My break score this week": "Mój wynik przerw w tym tygodniu",
+    "Skipped breaks yesterday": "Pominięte przerwy wczoraj",
+    "How can I improve my break rhythm?": "Jak mogę poprawić rytm przerw?",
+    "When do I skip breaks most often?": "Kiedy najczęściej pomijam przerwy?",
+    "Compare my breaks this week and last week": "Porównaj moje przerwy z tego i zeszłego tygodnia",
+    "Stripe revenue yesterday": "Przychód Stripe wczoraj",
+    "Paddle MRR this month": "MRR Paddle w tym miesiącu",
+    "Compare Stripe and Paddle this month": "Porównaj Stripe i Paddle w tym miesiącu",
+    "Image Playground": "Image Playground",
+    "MCP": "MCP",
+    "ChatGPT Plugin": "ChatGPT Plugin",
+    "AskAi for Mac: Instant Answers & AI Chat | LaunchMe": "AskAi na Maca: natychmiastowe odpowiedzi i czat AI | LaunchMe",
+    "AskAi in LaunchMe brings instant Mac, calendar and business answers together with AI chat, files and images in your Notch, Dock or a dedicated window.": "AskAi w LaunchMe łączy odpowiedzi o Macu, kalendarzu i firmie z czatem AI, plikami i obrazami w Notch, Docku lub osobnym oknie.",
+    "What is AskAi in LaunchMe?": "Czym jest AskAi w LaunchMe?",
+    "AskAi combines instant answers about your Mac, calendar, connected business services and breaks with AI chat. Use it in the Notch, Dock or a dedicated window. Instant answers are handled on your Mac without an AI model.": "AskAi łączy natychmiastowe odpowiedzi o Macu, kalendarzu, połączonych usługach firmowych i przerwach z czatem AI. Korzystaj z niego w Notch, Docku lub osobnym oknie. Natychmiastowe odpowiedzi są przetwarzane na Macu bez modelu AI.",
+    "What do I need to use AskAi?": "Czego potrzebuję do korzystania z AskAi?",
+    "AskAi requires macOS 27 or later with Apple Intelligence. On older macOS versions, its settings are disabled with a notice.": "AskAi wymaga macOS 27 lub nowszego z Apple Intelligence. W starszych wersjach macOS ustawienia są wyłączone z odpowiednim komunikatem.",
+    "Which AI models can I choose?": "Jakie modele AI mogę wybrać?",
+    "Choose ChatGPT through Apple Intelligence, Apple Cloud, Apple Cloud Pro or Apple On-Device. Cloud models require internet. Apple On-Device works offline and needs no setup. Each answer is labelled with the model used.": "Wybierz ChatGPT przez Apple Intelligence, Apple Cloud, Apple Cloud Pro lub Apple On-Device. Modele chmurowe wymagają internetu. Apple On-Device działa offline bez konfiguracji. Każda odpowiedź wskazuje użyty model.",
+    "Do I need an API key or a ChatGPT account?": "Czy potrzebuję klucza API lub konta ChatGPT?",
+    "No API key or account is needed. Add the bundled shortcuts once in LaunchMe Settings for ChatGPT and the Cloud models, then use Test connection. For ChatGPT, also enable the ChatGPT extension in Apple Intelligence settings.": "Nie. Dla ChatGPT i modeli chmurowych dodaj raz dołączone skróty w ustawieniach LaunchMe i przetestuj połączenie. Dla ChatGPT włącz też jego rozszerzenie w ustawieniach Apple Intelligence.",
+    "What stays on my Mac?": "Co pozostaje na moim Macu?",
+    "Instant answers are processed on your Mac. Chat history is stored locally and is not synced to ChatGPT history. Nothing is sent while you type. For AI questions, the sent question and earlier messages in that chat go to the selected model; a consent prompt names the destination before your first question.": "Natychmiastowe odpowiedzi są przetwarzane na Macu. Historia czatów jest lokalna i nie synchronizuje się z ChatGPT. Podczas pisania nic nie jest wysyłane. Przy pytaniu do AI wybrany model otrzymuje pytanie i wcześniejsze wiadomości tego czatu. Przed pierwszym pytaniem prośba o zgodę wskazuje odbiorcę danych.",
+    "Can AskAi use my business data?": "Czy AskAi może korzystać z danych mojej firmy?",
+    "Yes, for connected Stripe, Paddle, Polar, Dodo Payments and RevenueCat services. Instant answers show real metrics and charts. For business analysis questions, the AI receives a summary of your figures, with a notice when using a cloud model. Unrelated questions do not include business figures.": "Tak, dla połączonych Stripe, Paddle, Polar, Dodo Payments i RevenueCat. Natychmiastowe odpowiedzi pokazują rzeczywiste wskaźniki i wykresy. Do analizy firmy AI otrzymuje podsumowanie liczb, z powiadomieniem dla modeli chmurowych. Pytania na inne tematy nie zawierają danych firmowych.",
+    "Which files can I attach?": "Jakie pliki mogę dołączyć?",
+    "Attach text, PDF, Word and RTF documents, or images, through the window or Dock. Scanned PDFs and photos of text use on-device text recognition. Images are sent to the model as pictures. The limit is 25 MB per file; unreadable files show a reason for rejection.": "Dołącz tekst, PDF, Word, RTF lub obrazy przez okno albo Dock. Skany PDF i zdjęcia tekstu korzystają z rozpoznawania na urządzeniu. Obrazy są wysyłane do modelu jako obrazy. Limit to 25 MB na plik; przy nieczytelnym pliku zobaczysz powód odrzucenia.",
+    "Does AskAi support other languages?": "Czy AskAi obsługuje inne języki?",
+    "AskAi supports 18 languages. Instant answers understand different word orders and phrasings, and example questions and the list of available actions appear in your language.": "AskAi obsługuje 18 języków. Natychmiastowe odpowiedzi rozumieją różne sformułowania i szyk słów. Przykłady pytań i lista działań są w Twoim języku.",
+    "Just ask.": "Po prostu zapytaj.",
+    "LaunchMe has answers.": "LaunchMe zna odpowiedzi.",
+    "AskAI in LaunchMe brings instant answers and AI chat to your Mac. Check your storage, find a calendar event, understand your business figures or work through an idea from your Notch, Dock or a dedicated window.": "AskAi w LaunchMe to natychmiastowe odpowiedzi i czat AI na Macu. Sprawdź miejsce na dysku, znajdź wydarzenie, poznaj wyniki firmy lub rozwiń pomysł w Notch, Docku albo osobnym oknie.",
+    "AskAi requires macOS 27+ and Apple Intelligence.": "AskAi wymaga macOS 27+ i Apple Intelligence.",
+    "AskAi preview in a MacBook Pro": "Podgląd AskAi na MacBooku Pro",
+    "AskAi in the Notch and Dock on Mac": "AskAi w Notch i Docku na Macu",
+    "AskAi business overview with Paddle and Polar revenue, MRR and orders": "Przegląd firmy w AskAi z przychodami, MRR i zamówieniami Paddle i Polar",
+    "BUSINESS": "FIRMA",
+    "AskAi about your Sales,": "Zapytaj AskAi o sprzedaż,",
+    "MRR, Subscriptions and more": "MRR, subskrypcje i nie tylko",
+    "AskAi work time and break rhythm statistics": "Statystyki czasu pracy i rytmu przerw w AskAi",
+    "BREAKS": "PRZERWY",
+    "How long did you work": "Ile czasu pracujesz",
+    "today, or this week?": "dzisiaj lub w tym tygodniu?",
+    "Voice dictation in the Notch with AskAi available actions": "Dyktowanie w Notch i lista działań AskAi",
+    "PRESS YOUR SEARCH SHORTCUT AGAIN TO ACTIVATE VOICE DICTATION": "NACIŚNIJ PONOWNIE SKRÓT WYSZUKIWANIA, ABY WŁĄCZYĆ DYKTOWANIE",
+    "Currency conversion from Thai baht to US dollars in AskAi": "Przeliczanie batów tajskich na dolary amerykańskie w AskAi",
+    "EXCHANGE RATES": "KURSY WALUT",
+    "Any currency": "Dowolna waluta",
+    "Just ask": "Po prostu zapytaj",
+    "AskAi converting pounds to kilograms": "AskAi przelicza funty na kilogramy",
+    "CALCULATE AND CONVERT": "OBLICZAJ I PRZELICZAJ",
+    "Use simple words to ask.": "Pytaj własnymi słowami.",
+    "Get quick answers": "Otrzymuj szybkie odpowiedzi",
+    "INSTANT ANSWERS": "NATYCHMIASTOWE ODPOWIEDZI",
+    "Less searching. More knowing.": "Mniej szukania. Więcej wiedzy.",
+    "Ask in your own words. Instant answers work across 18 languages": "Pytaj własnymi słowami. Natychmiastowe odpowiedzi działają w 18 językach",
+    "with cards that help you take the next step.": "z kartami, które ułatwiają następny krok.",
+    "Know what your Mac is doing.": "Wiedz, co robi Twój Mac.",
+    "Check free and total disk space, biggest folders and largest files, then click to open Finder. See memory and CPU usage with top apps, or find apps you have not opened in a long time.": "Sprawdź wolne i całkowite miejsce, największe foldery i pliki, a następnie otwórz je w Finderze. Zobacz użycie pamięci i CPU z najbardziej obciążającymi aplikacjami lub znajdź dawno nieotwierane aplikacje.",
+    "Make time for what matters.": "Znajdź czas na to, co ważne.",
+    "Find events for today, tomorrow or a weekday. Type “Add a call with Anna on Monday at 3 pm” and add the event with one click. LaunchMe asks for Calendar access when needed.": "Znajdź wydarzenia na dziś, jutro lub wybrany dzień tygodnia. Wpisz „Dodaj rozmowę z Anną w poniedziałek o 15:00” i dodaj ją kliknięciem. W razie potrzeby LaunchMe poprosi o dostęp do kalendarza.",
+    "Numbers, dates and exchange rates.": "Liczby, daty i kursy walut.",
+    "Calculate percentages, convert units or ask how many days remain until a date. Check currency conversions and prices for BTC, ETH, USDT, TON, SOL, XRP, LTC and DOGE. Rate cards show their date and use the last known rates offline.": "Obliczaj procenty, przeliczaj jednostki lub pytaj o liczbę dni do daty. Sprawdzaj waluty i ceny BTC, ETH, USDT, TON, SOL, XRP, LTC i DOGE. Karty pokazują datę kursu, a offline korzystają z ostatnich znanych kursów.",
+    "Understand your break rhythm.": "Poznaj swój rytm przerw.",
+    "Check breaks taken, work time, rest time, skipped breaks and your Break Rhythm Score for a chosen period. Ask the AI for advice based on those figures or compare your weeks.": "Sprawdź odbyte i pominięte przerwy, czas pracy i odpoczynku oraz Break Rhythm Score w wybranym okresie. Poproś AI o poradę na podstawie tych liczb lub porównaj tygodnie.",
+    "Learn more about Breaks": "Więcej o Breaks",
+    "SYSTEM STATS": "STATYSTYKI SYSTEMU",
+    "CPU. Storage. Memory.": "CPU. Dysk. Pamięć.",
+    "Just Ask": "Po prostu zapytaj",
+    "AskAi CPU usage card showing CPU load and the apps using the most CPU": "Karta AskAi z obciążeniem CPU i aplikacjami zużywającymi go najwięcej",
+    "Ask about your": "Zapytaj AskAi:",
+    "AskAi storage card showing free disk space and folders by size": "Karta AskAi z wolnym miejscem na dysku i rozmiarami folderów",
+    "Disk usage": "Użycie dysku",
+    "AskAi memory card showing used RAM and memory usage by app": "Karta AskAi z zajętą pamięcią RAM i użyciem przez aplikacje",
+    "AskAi Mac temperature card showing CPU temperature, sensors and fan speeds": "Karta AskAi z temperaturą CPU, czujnikami i obrotami wentylatorów",
+    "Mac Temperature": "Temperatura Maca",
+    "AskAi WINDOW": "OKNO AskAi",
+    "Manage all your chats": "Zarządzaj wszystkimi czatami",
+    "in AskAi window": "w oknie AskAi",
+    "Image Playground in AskAi creating a frog illustration": "Tworzenie ilustracji żaby w Image Playground w AskAi",
+    "Custom app icon generation in AskAi": "Tworzenie własnych ikon aplikacji w AskAi",
+    "Business chat and metrics in AskAi": "Czat firmowy i wskaźniki w AskAi",
+    "Color tags for chats in the AskAi sidebar": "Kolorowe etykiety czatów na pasku bocznym AskAi",
+    "Custom chat sections in the AskAi sidebar": "Własne sekcje czatów na pasku bocznym AskAi",
+    ". Create images with Apple Intelligence Image Playground. Results will be saved locally on your device.": ". Twórz obrazy za pomocą Apple Intelligence Image Playground. Wyniki zapisują się lokalnie na urządzeniu.",
+    "Generate Icons For Apps": "Generuj ikony aplikacji",
+    ". Create an app icon with Apple Intelligence Image Playground and apply it to any app right from your chat. The background will be removed automatically.": ". Stwórz ikonę w Apple Intelligence Image Playground i przypisz ją dowolnej aplikacji prosto z czatu. Tło zostanie usunięte automatycznie.",
+    "Business AI": "AI dla firmy",
+    ". Connect Paddle, Polar, Stripe, Dodo Payments or RevenueCat through Business widgets, then ask about your data. AskAi is already prepared.": ". Połącz Paddle, Polar, Stripe, Dodo Payments lub RevenueCat przez widżety firmowe i pytaj o swoje dane. AskAi jest gotowy.",
+    "Mark Chat With Color": "Oznaczaj czaty kolorami",
+    ". Too many chats in the list? Mark them with colors so you can easily navigate through the list.": ". Za dużo czatów na liście? Oznacz je kolorami, by łatwiej się w niej odnaleźć.",
+    "Sections": "Sekcje",
+    ". Create sections and move chats there for better organization.": ". Twórz sekcje i przenoś do nich czaty, aby lepiej je uporządkować.",
+    "NOTCH · DOCK · WINDOW": "NOTCH · DOCK · OKNO",
+    "Right where you are.": "Tam, gdzie jesteś.",
+    "The same instant answers and cards, in a compact chat or a full window. Start small": "Te same odpowiedzi i karty w małym czacie lub pełnym oknie. Zacznij od małego",
+    "and expand when you need more room.": "i rozwiń czat, gdy potrzebujesz więcej miejsca.",
+    "AskAi compact chat in the Notch": "Kompaktowy czat AskAi w Notch",
+    "Press ⌥Space to open search, then Tab to switch to AskAi. Press ⌥Space a second time to dictate. Ask follow-ups, change models or expand the conversation into a window.": "Naciśnij ⌥Space, aby otworzyć wyszukiwanie, a potem Tab, aby przejść do AskAi. Ponownie naciśnij ⌥Space, by dyktować. Zadawaj kolejne pytania, zmieniaj modele lub otwórz rozmowę w oknie.",
+    "AskAi chat above the LaunchMe Dock": "Czat AskAi nad Dockiem LaunchMe",
+    "Dock.": "Dock.",
+    "Hover over the AskAi icon and start typing into the capsule above it. Press Return to send, or drop a file on the icon to ask about it.": "Najedź na ikonę AskAi i zacznij pisać w polu nad nią. Naciśnij Return, by wysłać, lub upuść plik na ikonę, aby o niego zapytać.",
+    "AskAi conversation in a dedicated window": "Rozmowa AskAi w osobnym oknie",
+    "AskAi window.": "Okno AskAi.",
+    "Open AskAi from the app grid, Dock or search. Keep conversations organized, attach files and give longer questions more room.": "Otwórz AskAi z siatki aplikacji, Docka lub wyszukiwania. Porządkuj rozmowy, dołączaj pliki i daj długim pytaniom więcej miejsca.",
+    "AskAi wherever you need": "AskAi tam, gdzie go potrzebujesz",
+    "AskAi is integrated into Dock, Notch and Launcher.": "AskAi jest częścią Docka, Notch i launchera.",
+    "Use it wherever you like at the moment.": "Korzystaj tam, gdzie w danej chwili jest najwygodniej.",
+    "AskAi memory usage in the Notch and a question above the LaunchMe Dock on a MacBook": "Użycie pamięci w Notch i pytanie nad Dockiem LaunchMe na MacBooku",
+    "Connect LaunchMe to your ChatGPT app": "Połącz LaunchMe z aplikacją ChatGPT",
+    "and generate app icons for individual or all your apps.": "i generuj ikony dla jednej lub wszystkich aplikacji.",
+    "Learn more about LaunchMe ChatGPT Plugin": "Więcej o wtyczce LaunchMe do ChatGPT",
+    "LaunchMe and ChatGPT app icons connected by two arrows": "Ikony LaunchMe i ChatGPT połączone dwiema strzałkami",
+    "CONNECT WITH PLUGIN FOR CHATGPT": "POŁĄCZ WTYCZKĘ DO CHATGPT",
+    "LaunchMe app grid with custom icons created through the ChatGPT Plugin": "Siatka aplikacji LaunchMe z ikonami utworzonymi przez wtyczkę ChatGPT",
+    "What to ask?": "O co zapytać?",
+    "AskAI can answer many everyday questions instantly using information on your Mac.": "AskAi odpowiada od razu na wiele codziennych pytań, korzystając z informacji na Macu.",
+    "Check storage, calendar events, business metrics, exchange rates and more. For explanations, comparisons and advice, AskAI uses your selected AI model.": "Sprawdzaj dysk, kalendarz, wskaźniki firmy, kursy walut i nie tylko. Do wyjaśnień, porównań i porad AskAi używa wybranego modelu AI.",
+    "LaunchMe AskAi automatically understands when to use AI for your questions or when it can be answered just with information your Mac already has. Here is the list of some things you can do with AskAi in Notch, Dock or AskAi window.": "AskAi w LaunchMe sam rozpoznaje, kiedy potrzebna jest AI, a kiedy wystarczą informacje na Macu. Oto przykłady zastosowań w Notch, Docku i oknie AskAi.",
+    "Ask: Show me what you can do? - and it will show your list in chat.": "Zapytaj „Pokaż, co potrafisz”, a w czacie pojawi się lista.",
+    "Math & Units": "Matematyka i jednostki",
+    "Length: km, m, cm, mm, miles, feet, inches, yards. 10 km in miles · 6 feet in cm": "Długość: km, m, cm, mm, mile, stopy, cale, jardy. 10 km na mile · 6 stóp na cm",
+    "Weight: kg, g, pounds, ounces, tons. 120 lbs in kg": "Masa: kg, g, funty, uncje, tony. 120 funtów na kg",
+    "Temperature: °C, °F, K. 100 f to c": "Temperatura: °C, °F, K. 100 °F na °C",
+    "Volume: liters, ml, gallons, cups. 2 gallons in liters": "Objętość: litry, ml, galony, filiżanki. 2 galony na litry",
+    "Speed: km/h, mph, m/s. 60 mph in km/h": "Prędkość: km/h, mph, m/s. 60 mph na km/h",
+    "Area: m², ft², hectares, acres. 5 acres in hectares": "Powierzchnia: m², ft², hektary, ary, akry. 5 akrów na hektary",
+    "Data: KB, MB, GB, TB. 5 GB in MB": "Dane: KB, MB, GB, TB. 5 GB na MB",
+    "Time: hours, minutes, seconds. 2.5 hours in minutes": "Czas: godziny, minuty, sekundy. 2,5 godziny na minuty",
+    "10 km in miles": "10 km na mile",
+    "6 feet in cm": "6 stóp na cm",
+    "120 lbs in kg": "120 funtów na kg",
+    "100 F to C": "100 °F na °C",
+    "2 gallons in liters": "2 galony na litry",
+    "60 mph in km/h": "60 mph na km/h",
+    "5 acres in hectares": "5 akrów na hektary",
+    "5 GB in MB": "5 GB na MB",
+    "2.5 hours in minutes": "2,5 godziny na minuty",
+    "15% of 2340": "15% z 2340",
+    "What is 20 percent of 150?": "Ile wynosi 20 procent ze 150?",
+    "CPU temperature": "Temperatura CPU",
+    "GPU temperature": "Temperatura GPU",
+    "Why are my Mac fans so loud?": "Dlaczego wentylatory Maca są tak głośne?",
+    "Unused Apps": "Nieużywane aplikacje",
+    "Find apps you have not opened in a long time.": "Znajdź aplikacje, których dawno nie otwierasz.",
+    "Dates": "Daty",
+    "Days until Christmas": "Dni do Bożego Narodzenia",
+    "Days until July 1": "Dni do 1 lipca",
+    "Days until 2027-12-31": "Dni do 2027-12-31",
+    "In 45 days": "Za 45 dni",
+    "In 3 weeks": "Za 3 tygodnie",
+    "2 months ago": "2 miesiące temu",
+    "1 year from now": "Za 1 rok",
+    "View upcoming events, prepare a new event, or add the Calendar widget.": "Przeglądaj nadchodzące wydarzenia, przygotuj nowe lub dodaj widżet Kalendarza.",
+    "Add the calendar widget to the notch": "Dodaj widżet Kalendarza do Notch",
+    "Your business (Stripe, Paddle, Polar, Dodo Payments, RevenueCat)": "Twoja firma (Stripe, Paddle, Polar, Dodo Payments, RevenueCat)",
+    "How’s Stripe doing lately": "Jak ostatnio radzi sobie Stripe",
+    "Metrics: revenue, orders, MRR, active subscriptions, average order value, net earnings, refunds, new subscriptions, cancellations, active trials, new trials, trial conversion.": "Wskaźniki: przychody, zamówienia, MRR, aktywne subskrypcje, średnia wartość zamówienia, zysk netto, zwroty, nowe subskrypcje, anulowania, aktywne okresy próbne, nowe okresy próbne, konwersja okresów próbnych.",
+    "Periods: today, yesterday, this week, last week, last 7 days, last 28 days, this month, last month, last 30 days, last 90 days, all time.": "Okresy: dziś, wczoraj, ten tydzień, zeszły tydzień, ostatnie 7 dni, ostatnie 28 dni, ten miesiąc, zeszły miesiąc, ostatnie 30 dni, ostatnie 90 dni, cały czas.",
+    "Without a period, business queries default to the last 30 days.": "Bez podania okresu pytania firmowe dotyczą ostatnich 30 dni.",
+    "Service templates: “[Service] revenue yesterday”, “[Service] MRR this month”, “Compare [Service A] and [Service B] this month”. Use connected services.": "Szablony usług: „[Usługa] przychód wczoraj”, „[Usługa] MRR w tym miesiącu”, „Porównaj [Usługę A] i [Usługę B] w tym miesiącu”. Korzystaj z połączonych usług.",
+    "Follow-up example: “and last week?” after a business question keeps the business context.": "Przykład kontynuacji: „a w zeszłym tygodniu?” po pytaniu firmowym zachowuje kontekst.",
+    "100 Thai baht in HKD": "100 batów tajskich na HKD",
+    "56 THB in USD": "56 THB na USD",
+    "$100 to €": "100 dolarów na euro",
+    "1.5k euros in tenge": "1,5 tys. euro na tenge",
+    "50 Canadian dollars to euros": "50 dolarów kanadyjskich na euro",
+    "Dollar exchange rate": "Kurs dolara",
+    "100 baht": "100 batów",
+    "Ethereum price": "Cena Ethereum",
+    "Tether price": "Cena Tether",
+    "Toncoin price": "Cena Toncoin",
+    "Solana price": "Cena Solana",
+    "XRP price": "Cena XRP",
+    "Litecoin price": "Cena Litecoin",
+    "Dogecoin price": "Cena Dogecoin",
+    "0.5 BTC in euros": "0,5 BTC na euro",
+    "0.01 BTC in dollars": "0,01 BTC na dolary",
+    "Breaks & Work Time": "Przerwy i czas pracy",
+    "Additional AI capabilities": "Dodatkowe możliwości AI",
+    "Writing": "Pisanie",
+    "Translation": "Tłumaczenie",
+    "Explanations": "Wyjaśnienia",
+    "Summaries of attached files": "Podsumowania załączonych plików",
+    "Image creation": "Tworzenie obrazów",
+    "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "To ogólne możliwości bez zamkniętej listy gotowych poleceń. Tworzenie obrazów otwiera Image Playground. Obsługa plików i obrazów zależy od wybranego modelu i trybu.",
+    "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - Wszelkie prawa zastrzeżone",
+    "Find your rhythm": "Znajdź swój rytm",
+    "Of work and rest": "pracy i odpoczynku"
   },
   "pageOverrides": {
     "pricing/index.html": {
-      "text:00127": {
+      "text:00129": {
         "source": "Support",
         "translation": "Obsługa"
       }
     },
     "index.html": {
-      "attribute:00059": {
+      "attribute:00060": {
         "source": "Copy discount code XMAS40",
         "translation": "Copy discount code XMAS40"
       },
-      "text:00051": {
+      "text:00052": {
         "source": "LAUNCHME",
         "translation": "LAUNCHME"
       },
-      "text:00052": {
+      "text:00053": {
         "source": "A little holiday magic",
         "translation": "A little holiday magic"
       },
-      "text:00053": {
+      "text:00054": {
         "source": "THE SEASON OF A LITTLE MORE",
         "translation": "THE SEASON OF A LITTLE MORE"
       },
-      "text:00054": {
+      "text:00055": {
         "source": "Christmas",
         "translation": "Christmas"
       },
-      "text:00055": {
+      "text:00056": {
         "source": "Sale",
         "translation": "Sale"
       },
-      "text:00056": {
+      "text:00057": {
         "source": "5–31 December",
         "translation": "5–31 December"
       },
-      "text:00057": {
+      "text:00058": {
         "source": "Off",
         "translation": "Off"
       },
-      "text:00058": {
+      "text:00059": {
         "source": "A little gift. A whole new Mac experience.",
         "translation": "A little gift. A whole new Mac experience."
       },
-      "text:00060": {
+      "text:00061": {
         "source": "CODE",
         "translation": "CODE"
       },
-      "text:00061": {
+      "text:00062": {
         "source": "XMAS40",
         "translation": "XMAS40"
       },
-      "text:00062": {
+      "text:00063": {
         "source": "Click to copy · Use the code on checkout",
         "translation": "Click to copy · Use the code on checkout"
       },
-      "text:00063": {
+      "text:00064": {
         "source": "Download for Mac",
         "translation": "Download for Mac"
       },
-      "text:00064": {
+      "text:00065": {
         "source": "MADE FOR YOUR MAC. GIFTED WITH LOVE.",
         "translation": "MADE FOR YOUR MAC. GIFTED WITH LOVE."
       },
-      "text:00065": {
+      "text:00066": {
         "source": "Discover LaunchMe",
         "translation": "Discover LaunchMe"
       },
-      "text:00066": {
+      "text:00067": {
         "source": "LET IT SNOW",
         "translation": "LET IT SNOW"
       }
@@ -10109,11 +10352,11 @@
         "source": "In",
         "translation": "W"
       },
-      "text:01835": {
+      "text:01850": {
         "source": "Space",
         "translation": "Spacja"
       },
-      "text:01933": {
+      "text:01948": {
         "source": "Choose LaunchMe",
         "translation": "Wybierz LaunchMe,"
       },
@@ -10125,41 +10368,41 @@
         "source": "Apps",
         "translation": "Apps"
       },
-      "text:01975": {
+      "text:01994": {
         "source": "Apps",
         "translation": "Apps"
       }
     },
     "blog/launchme-vs-macos-dock.html": {
-      "text:01794": {
+      "text:01809": {
         "source": ", or open Apps.",
         "translation": " albo otwórz Apps."
       },
-      "text:01801": {
+      "text:01816": {
         "source": ",\n                        or right-click any app in the LaunchMe launcher and choose",
         "translation": " albo kliknij prawym przyciskiem dowolną aplikację w launcherze LaunchMe i wybierz"
       },
-      "text:01905": {
+      "text:01920": {
         "source": ",\n                        or turn on",
         "translation": " albo włącz"
       },
-      "text:01890": {
+      "text:01905": {
         "source": "Press",
         "translation": "Naciśnij"
       },
-      "text:01900": {
+      "text:01915": {
         "source": "press",
         "translation": "naciśnij"
       },
-      "text:01776": {
+      "text:01791": {
         "source": "Turn on",
         "translation": "Włącz"
       },
-      "text:01779": {
+      "text:01794": {
         "source": "Choose",
         "translation": "Wybierz"
       },
-      "text:01933": {
+      "text:01948": {
         "source": "Right-click the Dock and choose",
         "translation": "Kliknij Dock prawym przyciskiem i wybierz"
       },
