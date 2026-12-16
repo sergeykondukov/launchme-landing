@@ -10274,7 +10274,117 @@
     "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "Bunlar, hazır istemlerden oluşan sabit bir listeyle sınırlı olmayan genel özelliklerdir. Görsel oluşturma Image Playground’u açar. Dosya ve görsel desteği, seçilen modele ve moda bağlıdır.",
     "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - Tüm hakları saklıdır",
     "Find your rhythm": "Kendi ritminizi bulun",
-    "Of work and rest": "çalışmak ve dinlenmek için"
+    "Of work and rest": "çalışmak ve dinlenmek için",
+    "Breaks for Mac — Work & Rest Reminders | LaunchMe": "Mac için Breaks — çalışma ve mola hatırlatıcıları | LaunchMe",
+    "Find your rhythm of work and rest with LaunchMe Breaks. Keep timers in your Dock and Notch, schedule breaks, enjoy full-screen rest and explore your habits.": "LaunchMe Breaks ile ritminizi bulun: Dock ve Notch’ta sayaç, planlı molalar, tam ekran dinlenme ve alışkanlık istatistikleri.",
+    "Breaks for Mac": "Mac için Breaks",
+    "Find your rhythm of work and rest. Breaks reminds you to pause, keeps your timer in the Dock and Notch, and helps you notice long work sessions. Set your schedule, take a quiet full-screen break and see your habits over time.": "Çalışma ve dinlenme ritminizi bulun. Breaks mola vermeyi hatırlatır, sayacı Dock ve Notch’ta gösterir, uzun çalışma oturumlarını fark etmenize yardımcı olur. Programınızı ayarlayın, tam ekranda dinlenin ve alışkanlıklarınızı izleyin.",
+    "Breaks for Mac preview in a MacBook Pro": "MacBook Pro içinde Mac için Breaks önizlemesi",
+    "LaunchMe Breaks preview showing the work and rest interface on Mac": "Mac’te LaunchMe Breaks çalışma ve dinlenme arayüzü",
+    "Breaks for Mac screen recording": "Mac için Breaks ekran kaydı",
+    "Make room for regular breaks": "Düzenli molalara yer açın",
+    "Start with a simple rhythm: 30 minutes of work, 5 minutes of rest and a 15-minute long break after every fourth work session. Or build your own plan with 5–120 minutes of work, 2–30 minutes of short rest and 5–60 minutes of long rest. Schedule a long break every 2–12 sessions, or turn long breaks off.": "30 dakika çalışma, 5 dakika dinlenme ve her dördüncü oturumdan sonra 15 dakikalık uzun molayla başlayın. Çalışmayı 5–120, kısa dinlenmeyi 2–30, uzun dinlenmeyi 5–60 dakika ayarlayabilirsiniz. Uzun molayı her 2–12 oturumda planlayın veya kapatın.",
+    "Choose your working days, start and finish times, and a separate lunch interval. Overnight shifts are supported too. Automatic tracking pauses outside your schedule, but you can start or resume work manually whenever you need to. You can also disable the schedule and enable an end-of-day reminder.": "Çalışma günleri, başlangıç-bitiş ve ayrı öğle aralığı seçin. Gece yarısını aşan vardiyalar desteklenir. Program dışında otomatik takip duraklar; istediğiniz an elle başlayabilir veya sürdürebilirsiniz. Programı kapatabilir, mesai sonu hatırlatıcısını açabilirsiniz.",
+    "Breaks work schedule settings with weekdays, working hours and a lunch interval": "Breaks ayarlarında çalışma günleri, saatleri ve öğle arası",
+    "Set your work and rest rhythm, then choose when Breaks follows your schedule.": "Çalışma-dinlenme ritminizi ve Breaks’in programa uyacağı zamanları belirleyin.",
+    "Your timer, right where you work": "Sayaç çalıştığınız yerde",
+    "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.": "Küçük, orta veya büyük Dock araç takımı seçin. Boyuta ve duruma göre sayaç, Break Rhythm Score, günlük çalışma-dinlenme toplamları, iki ilerleme halkası ve denetimler gösterilir. Mor çalışma, turkuaz dinlenmedir.",
+    "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.": "Sayaç ve ilerlemeyi Notch veya Dynamic Island yanında izleyin. Müzik ortada, Breaks yanlarda kalabilir. Büyütmek için üzerine gelin, denetimler için etkinliği açın.",
+    "Breaks tracking runs while its widget is in the enabled LaunchMe Dock. Keep the widget there to record your work and rest rhythm.": "Takip, Breaks araç takımı etkin LaunchMe Dock’ta bulunduğu sürece çalışır. Ritminizi kaydetmek için araç takımını Dock’ta tutun.",
+    "Break widget in the dock in three sizes": "Dock’ta üç boyutlu Breaks araç takımı",
+    "Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline": "BRS, çalışma-dinlenme toplamları, sayaç ve günlük zaman çizelgesi gösteren Breaks Dock araç takımı",
+    "Follow your timer in the Dock without leaving your work.": "İşinizden ayrılmadan sayacı Dock’ta izleyin.",
+    "Break live activity in the notch and dynamic island": "Notch ve Dynamic Island’da Breaks canlı etkinliği",
+    "Purple Breaks work timer and progress beside the music activity in Dynamic Island": "Dynamic Island’da müziğin yanında mor Breaks çalışma sayacı ve ilerleme",
+    "Keep your work timer beside music in the Notch and Dynamic Island.": "Notch ve Dynamic Island’da müzikle birlikte çalışma sayacı.",
+    "Open live activity to have more control": "Daha fazla denetim için canlı etkinliği açın",
+    "Expanded turquoise short rest timer with pause, snooze and skip controls in Dynamic Island": "Dynamic Island’da duraklatma, erteleme ve atlama denetimli genişletilmiş turkuaz kısa mola sayacı",
+    "Open the activity to pause, snooze or skip a break.": "Molayı duraklatmak, ertelemek veya atlamak için etkinliği açın.",
+    "A pause that fits your day": "Gününüze uyan molalar",
+    "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.": "Molayı erken başlatın, atlayın, işe dönün veya hatırlatmayı 5 ya da 15 dakika erteleyin. Takibi elle veya 30 dakika duraklatın, sürdürün ya da kapatın. Ön uyarıyı 5–120 saniye ayarlayın; sesleri ayrı açın. Dinlenme otomatik veya onayla başlayabilir.",
+    "When planned rest ends, the timer shows extra time with a + sign. Confirm your return to work with a button, so finishing the countdown does not automatically mean you are working again.": "Planlanan dinlenme bitince sayaç ek süreyi + ile gösterir. İşe dönüşü düğmeyle onaylayın; geri sayımın bitmesi otomatik olarak çalıştığınız anlamına gelmez.",
+    "For a quieter pause, open full-screen rest on your connected displays. Slow waves, twinkling stars, Liquid Glass controls, the clock and a countdown accompany a reminder to step away and move a little. The Dock hides during rest. Snooze, skip, return to work or close the screen with Escape.": "Bağlı ekranlarda tam ekran dinlenmeyi açın: yavaş dalgalar, yıldızlar, Liquid Glass denetimleri, saat ve geri sayım uzaklaşıp hareket etmeyi hatırlatır. Dock gizlenir. Erteleyin, atlayın, işe dönün veya Escape ile kapatın.",
+    "Full-screen Breaks rest view with stars, waves, a countdown and break controls": "Yıldızlar, dalgalar, geri sayım ve denetimler içeren Breaks tam ekran dinlenmesi",
+    "A quiet full-screen reminder to step away from your Mac.": "Mac’ten uzaklaşmak için sakin bir tam ekran hatırlatma.",
+    "See the rhythm behind your working hours": "Çalışma saatlerinizin ritmini görün",
+    "The large widget combines your planned day with recorded work and rest on a scrollable timeline. Hold Command while scrolling to zoom between one and four visible hours. Hover over a segment for its type, start, finish and duration; after browsing, the timeline returns to the current period.": "Büyük araç takımı planı ve kaydedilen çalışma-dinlenmeyi kaydırılabilir çizelgede birleştirir. Command ile kaydırarak bir ila dört saat görünüm seçin. Üzerine gelince tür, başlangıç, bitiş ve süre görünür; ardından çizelge güncel döneme döner.",
+    "Explore daily, weekly, monthly and yearly statistics, including earlier periods. Switch between BRS, time at the computer, counted breaks, total rest, skipped breaks, longest work session and tracked time. Charts and articles help you understand your recorded habits.": "Geçmiş dönemler dahil günlük, haftalık, aylık ve yıllık istatistikleri inceleyin: BRS, bilgisayar süresi, sayılan molalar, toplam dinlenme, atlanan molalar, en uzun oturum ve takip edilen süre. Grafik ve yazılar kaydedilen alışkanlıkları açıklar.",
+    "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.": "Break Rhythm Score 0–100 arasıdır: düzenlilik %70, dinlenme miktarı %30. Tek uzun mola tüm uzun oturumları telafi etmez. Kısa molalar süreye eklenir; düzenlilik hesabında ancak en az iki dakikalık mola kesintisiz oturumu böler. Verisiz günler sıfır sayılmaz.",
+    "BRS describes recorded break habits, not health or your whole day. LaunchMe does not determine whether you are sitting or walking and does not verify physical activity.": "BRS kaydedilen alışkanlıkları anlatır; sağlığı veya tüm günü değil. LaunchMe oturmayı ya da yürümeyi algılamaz, fiziksel aktiviteyi doğrulamaz.",
+    "Breaks statistics window with computer time chart and work and rest metrics above the Dock": "Dock üzerinde bilgisayar süresi grafiği ve çalışma-dinlenme ölçümleri içeren Breaks istatistikleri",
+    "Compare your planned day with recorded activity and explore your break habits.": "Planı kaydedilen etkinlikle karşılaştırın, mola alışkanlıklarınızı keşfedin.",
+    "A history grounded in recorded activity": "Kaydedilen etkinliğe dayalı geçmiş",
+    "Reading, watching videos, calls, games and a lack of keyboard input do not stop work tracking on their own. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded, and unknown intervals are not added to work or rest.": "Okuma, video, arama, oyun ve giriş olmaması kendi başına çalışma takibini durdurmaz. Dinlenme sırasında klavye veya fare girişi çalışma sayılır. Uyku ve sistem kilidi dışlanır; bilinmeyen aralıklar eklenmez.",
+    "Link Breaks with LaunchMe Pomodoro to share one timer, coordinated work and rest periods, and synchronized controls. Your history stays locally on this Mac with no time limit until you delete it. Export it as JSON or delete it while preserving your schedule and reminder settings. There is no automatic cloud sync.": "Ortak sayaç, uyumlu dönemler ve eşzamanlı denetimler için Breaks’i LaunchMe Pomodoro’ya bağlayın. Geçmiş, siz silene kadar süre sınırı olmadan bu Mac’te kalır. JSON dışa aktarın veya program ve hatırlatıcıları koruyarak silin. Otomatik bulut eşzamanlaması yoktur.",
+    "Choose system, light or dark panel appearance. Breaks supports 18 interface languages. For screenshots and videos, a demo mode supplies work, rest or paused values in every widget size while real tracking continues separately. Enable it from the context menu or with Shift–Command–T while hovering over the widget; it resets when you quit LaunchMe.": "Sistem, açık veya koyu tema seçin. Breaks 18 dil destekler. Çekimler için demo modu her boyutta çalışma, dinlenme veya duraklama gösterir; gerçek takip ayrı sürer. Bağlam menüsünden veya araç takımı üzerinde Shift–Command–T ile açın; LaunchMe’den çıkınca sıfırlanır.",
+    "What is BRS? Break Rhythm Score explained": "BRS nedir? Break Rhythm Score açıklaması",
+    "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.": "BRS, LaunchMe’nin 0–100 arası alışkanlık puanıdır. Geçerli molalar arasındaki oturum uzunluğunu, bilgisayar çalışmasına göre dinlenme miktarıyla birleştirir. Düzenlilik %70, dinlenme miktarı %30 ağırlıktadır.",
+    "One long rest does not replace regular pauses throughout the day in this calculation. Breaks shorter than two minutes contribute to rest duration but do not reset a continuous work session for regularity. Use BRS alongside tracked time, your longest work session and the individual work and rest metrics. Days without data are not counted as zero.": "Bu hesapta uzun dinlenme düzenli molaların yerini tutmaz. İki dakikadan kısa molalar dinlenmeye eklenir ama düzenlilik için kesintisiz oturumu sıfırlamaz. BRS’yi takip süresi, en uzun oturum ve diğer ölçümlerle değerlendirin. Verisiz günler sıfır değildir.",
+    "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.": "BRS, klinik doğrulamadan geçmemiş yaklaşık LaunchMe alışkanlık puanıdır. Tansiyon, hastalık riski veya genel sağlık ölçmez. Bilgisayar etkinliği oturduğunuzu, ayakta durduğunuzu veya yürüdüğünüzü belirleyemez.",
+    "Why take movement breaks during computer work?": "Bilgisayar çalışırken neden hareket molası verilmeli?",
+    "A break reminder for Mac can help you make room for movement during a busy day. WHO recommends limiting sedentary time and replacing it with physical activity of any intensity. LaunchMe Breaks provides reminders and recorded-time feedback; it cannot verify what you do during a pause.": "Mac mola hatırlatıcısı harekete zaman ayırmanıza yardımcı olabilir. WHO hareketsiz süreyi azaltıp herhangi bir yoğunlukta fiziksel aktiviteyle değiştirmeyi önerir. Breaks hatırlatır ve kayıtlı süreyi gösterir; molada ne yaptığınızı doğrulamaz.",
+    "A large 2024 observational study in JACC associated greater sedentary time with higher risks of heart failure and cardiovascular mortality, including among people meeting recommended exercise levels. An association does not prove that a particular desk routine causes disease, or that a break timer prevents it.": "2024 tarihli büyük JACC gözlemsel çalışması, yeterince egzersiz yapanlar dahil daha çok hareketsiz zamanı artmış kalp yetmezliği ve kardiyovasküler ölüm riskiyle ilişkilendirdi. İlişki, belirli masa rutinlerinin hastalığa yol açtığını veya sayacın önlediğini kanıtlamaz.",
+    "WHO — Physical activity and sedentary behaviour": "WHO — fiziksel aktivite ve hareketsiz davranış",
+    "Ajufo et al. — Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo ve ark. — hareketsizlik ve kardiyovasküler sonuçlar, JACC (2024)",
+    "What research says about short, frequent walking breaks": "Araştırmalar kısa ve sık yürüyüş molaları için ne diyor?",
+    "In a small randomized crossover trial with 11 adults, Duran and colleagues tested several walking-break patterns. Five minutes of walking every 30 minutes improved the post-meal glucose response compared with uninterrupted sitting; several tested patterns reduced systolic blood pressure. These were short-term laboratory results, not evidence of long-term disease prevention.": "Duran ve arkadaşları 11 yetişkinle küçük randomize çapraz çalışmada farklı yürüyüş molalarını test etti. Her 30 dakikada beş dakika yürümek, kesintisiz oturmaya göre yemek sonrası glikoz yanıtını iyileştirdi; birkaç düzen sistolik tansiyonu düşürdü. Kısa süreli laboratuvar bulguları uzun vadeli korunma kanıtı değildir.",
+    "A 2024 systematic review by Yin and colleagues examined how often sitting should be interrupted. The authors noted that precise conclusions about the optimal frequency remain poorly defined. Breaks lets you customize your schedule; its default timer is not a clinically established prescription.": "Yin ve arkadaşlarının 2024 sistematik derlemesi oturmaya ara verme sıklığını inceledi. En uygun sıklık hâlâ kesin değildir. Breaks programı özelleştirilebilir; varsayılan sayaç klinik olarak belirlenmiş bir reçete değildir.",
+    "Duran et al. — Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran ve ark. — uzun oturmaya ara vermek: randomize çapraz çalışma (2023)",
+    "Yin et al. — Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin ve ark. — oturmaya ara verme sıklığı: sistematik derleme ve meta-analiz (2024)",
+    "Walking breaks, energy, mood and cerebral blood flow": "Yürüyüş molaları, enerji, ruh hâli ve beyin kan akımı",
+    "In a 2018 crossover study of 15 adults, Carter and colleagues found that two-minute walking breaks every 30 minutes prevented the reduction in cerebral blood flow seen during four hours of uninterrupted sitting. This does not establish that breaks prevent dementia or improve cognition in everyone.": "Carter ve arkadaşları 2018’de 15 yetişkinle çapraz çalışmada, her 30 dakikada iki dakika yürümenin dört saat kesintisiz otururken görülen beyin kan akımı düşüşünü önlediğini buldu. Bu, demansın önlendiğini veya herkesin bilişinin iyileştiğini kanıtlamaz.",
+    "A 2016 randomized crossover study of 30 sedentary adults also examined short hourly walking bouts and reported improvements in self-perceived energy and mood compared with prolonged sitting. Individual responses and real-world routines can differ from laboratory conditions.": "2016’da 30 hareketsiz yetişkinle randomize çapraz çalışma, saatlik kısa yürüyüşlerde uzun oturmaya kıyasla öznel enerji ve ruh hâli iyileşmesi bildirdi. Bireysel tepkiler ve günlük yaşam laboratuvardan farklı olabilir.",
+    "Use Breaks to notice long recorded work sessions and plan regular pauses. A higher BRS has not been shown to lower disease risk. Reminders complement overall physical activity, appropriate ergonomics and individual medical care.": "Uzun kayıtlı oturumları fark etmek ve mola planlamak için Breaks’i kullanın. Yüksek BRS’nin hastalık riskini azalttığı gösterilmemiştir. Hatırlatıcılar genel aktiviteyi, uygun ergonomiyi ve kişisel tıbbi bakımı tamamlar.",
+    "Carter et al. — Walking breaks and cerebral blood flow (2018)": "Carter ve ark. — yürüyüş molaları ve beyin kan akımı (2018)",
+    "Bergouignan et al. — Activity breaks, energy and mood (2016)": "Bergouignan ve ark. — aktif molalar, enerji ve ruh hâli (2016)",
+    "Ask AI about your break statistics on Mac": "Mac’te mola istatistiklerinizi yapay zekâya sorun",
+    "Use LaunchMe AskAI in the Notch or Dock to explore your Breaks statistics in everyday language. Ask how many breaks you took today, how long you worked or rested, or what your Break Rhythm Score looks like this week. Get answers about your recorded work and rest without searching through each chart.": "Notch veya Dock’ta LaunchMe AskAI ile Breaks verilerini günlük dille sorun: bugün kaç mola, ne kadar çalışma veya dinlenme, bu hafta hangi BRS? Her grafiği aramadan kayıtlı sürelere ilişkin yanıt alın.",
+    "Go beyond daily totals: compare this week’s breaks with last week’s, review skipped breaks and ask when you tend to miss a pause. AskAI helps you explore patterns in your Breaks history and consider practical ways to build a more consistent work and rest rhythm. Answers reflect the time LaunchMe has recorded, so you can use them alongside your timeline, BRS and detailed statistics.": "Bu haftayı geçen haftayla karşılaştırın, atlanan molaları inceleyin ve en çok ne zaman atladığınızı sorun. AskAI geçmişteki örüntüleri ve daha düzenli ritim seçeneklerini keşfetmeye yardımcı olur. Yanıtlar LaunchMe’nin kaydına dayanır; çizelge, BRS ve ayrıntılı istatistiklerle birlikte kullanın.",
+    "Not sure where to start? Try these questions in LaunchMe AskAI:": "Nereden başlamalı? LaunchMe AskAI’da bu soruları deneyin:",
+    "LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks": "Notch’ta BRS, bilgisayar süresi, mola sayısı, süresi ve atlanan molaları gösteren LaunchMe AskAI",
+    "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.": "Notch veya Dock’ta günlük toplamlardan haftalık örüntülere kadar çalışma ve dinlenmenizi sorun.",
+    "A closer look at what Breaks for Mac brings to your Mac workspace.": "Breaks’in Mac çalışma alanınıza kattıklarını yakından tanıyın.",
+    "Your own work and rest plan.": "Kendi çalışma ve dinlenme planınız.",
+    "Customize work, short breaks and long breaks. Start with 30 minutes of work and 5 minutes of rest, with a longer pause after every fourth session.": "Çalışma, kısa ve uzun molaları ayarlayın. 30 dakika çalışma, 5 dakika dinlenme ve her dördüncü oturumda uzun molayla başlayın.",
+    "A schedule that fits your hours.": "Saatlerinize uygun program.",
+    "Choose working days, overnight shifts and a lunch interval. Resume manually outside the schedule and get a reminder when your workday ends.": "Günleri, gece vardiyalarını ve öğle arasını seçin. Program dışında elle sürdürün, mesai sonunda hatırlatma alın.",
+    "Three Dock widget sizes.": "Üç Dock araç takımı boyutu.",
+    "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.": "Kompakt sayaç veya toplamlar, BRS, halkalar ve denetimler için daha fazla alan. Mor çalışma, turkuaz dinlenme.",
+    "Your day on a timeline.": "Gününüz zaman çizelgesinde.",
+    "Compare planned periods with recorded activity. Scroll, use Command + scroll to zoom and hover for the details of each segment.": "Planı kayıtla karşılaştırın. Kaydırın, Command ile yakınlaştırın, ayrıntı için üzerine gelin.",
+    "Live in your Notch and Island.": "Notch ve Island’da canlı.",
+    "Follow time and progress beside your Notch or Dynamic Island, even while music stays in the center. Open the activity for controls.": "Müzik ortadayken Notch veya Dynamic Island yanında süre ve ilerlemeyi izleyin. Denetlemek için etkinliği açın.",
+    "Full-screen time to unwind.": "Tam ekranda dinlenme zamanı.",
+    "Slow waves, stars and a countdown on your connected displays. Step away, snooze, skip or return to work when you are ready.": "Bağlı ekranlarda yavaş dalgalar, yıldızlar ve geri sayım. Uzaklaşın, erteleyin, atlayın veya hazır olunca dönün.",
+    "Flexible reminders.": "Esnek hatırlatıcılar.",
+    "Choose a warning 5–120 seconds ahead, optional sounds and automatic or confirmed rest. Snooze for 5 or 15 minutes, or pause tracking for 30 minutes.": "5–120 saniye önce uyarı, isteğe bağlı ses, otomatik veya onaylı dinlenme. 5 veya 15 dakika erteleyin ya da takibi 30 dakika duraklatın.",
+    "Understand your break habits.": "Mola alışkanlıklarınızı anlayın.",
+    "Explore work, rest, skipped breaks and your longest session across days, weeks, months and years. BRS measures recorded break habits, not health.": "Gün, hafta, ay ve yıl bazında çalışma, dinlenme, atlanan molalar ve en uzun oturum. BRS kayıtlı alışkanlığı ölçer, sağlığı değil.",
+    "One timer with Pomodoro.": "Pomodoro ile tek sayaç.",
+    "Link Breaks and LaunchMe Pomodoro for shared work, short rest and long rest periods, with controls that stay in sync.": "Ortak çalışma, kısa ve uzun dinlenme dönemleri ve eşzamanlı denetimler için Breaks’i LaunchMe Pomodoro’ya bağlayın.",
+    "Your history stays on your Mac.": "Geçmişiniz Mac’inizde kalır.",
+    "Keep your history locally with no time limit until you delete it. Export JSON or clear history while keeping your settings. No automatic cloud sync.": "Siz silene kadar sınırsız yerel saklama. JSON dışa aktarın veya ayarları koruyarak silin. Otomatik bulut eşzamanlaması yok.",
+    "Breaks FAQ": "Breaks hakkında sık sorulanlar",
+    "When does Breaks track my time?": "Breaks ne zaman zamanımı kaydeder?",
+    "Tracking works while the Breaks widget is in the enabled LaunchMe Dock. Your schedule can pause automatic tracking outside working hours, and you can start or resume manually at any time.": "Araç takımı etkin LaunchMe Dock’ta olduğu sürece. Program mesai dışında otomatik takibi duraklatabilir; istediğiniz an elle başlayabilir veya sürdürebilirsiniz.",
+    "Does BRS measure health or physical activity?": "BRS sağlığı veya fiziksel aktiviteyi ölçer mi?",
+    "No. Break Rhythm Score describes the regularity and volume of recorded breaks. It does not assess health, detect walking or sitting, or confirm that you moved away from your Mac. Days without data are not treated as zero.": "Hayır. Kayıtlı molaların düzenini ve miktarını anlatır; sağlığı değerlendirmez, oturma veya yürümeyi algılamaz, Mac’ten uzaklaşmayı doğrulamaz. Verisiz günler sıfır değildir.",
+    "Does inactivity automatically count as rest?": "Hareketsizlik otomatik dinlenme sayılır mı?",
+    "No. Reading, video, calls, games and no input do not stop work tracking by themselves. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded; unknown intervals are not filled in.": "Hayır. Okuma, video, arama, oyun ve giriş olmaması çalışmayı durdurmaz. Dinlenmede giriş çalışma sayılır. Uyku ve sistem kilidi dışlanır; bilinmeyen aralıklar doldurulmaz.",
+    "Can I postpone a break or start one early?": "Molayı erteleyebilir veya erken başlatabilir miyim?",
+    "Yes. Start rest early, skip a break, snooze for 5 or 15 minutes, or return to work. You can pause tracking manually or for 30 minutes. After planned rest ends, extra time appears with a + sign until you confirm your return to work.": "Evet. Erken başlayın, atlayın, 5 veya 15 dakika erteleyin ya da işe dönün. Takibi elle veya 30 dakika duraklatın. Planlı dinlenmeden sonra dönüşü onaylayana kadar süre + gösterir.",
+    "Can Breaks work with Pomodoro?": "Breaks, Pomodoro ile çalışır mı?",
+    "Yes. Link it to LaunchMe Pomodoro to use a shared timer and coordinated work, short rest and long rest periods. Controls synchronize between both features.": "Evet. Ortak sayaç, uyumlu çalışma ve kısa-uzun dinlenme dönemleri ve eşzamanlı denetimler için LaunchMe Pomodoro’ya bağlayın.",
+    "Where is my history stored?": "Geçmişim nerede saklanır?",
+    "On this Mac, with no time limit until you delete it, without automatic cloud synchronization. Export it as JSON or delete the history; your schedule and reminder settings are kept.": "Siz silene kadar süre sınırı olmadan bu Mac’te, otomatik bulut eşzamanlaması olmadan. JSON dışa aktarın veya geçmişi silin; program ve hatırlatıcılar korunur.",
+    "of work and rest.": "çalışma ve dinlenmede.",
+    "Breaks for Mac: Work & Rest Reminders | LaunchMe": "Mac için Breaks: çalışma ve mola hatırlatıcıları | LaunchMe",
+    "WHO: Physical activity and sedentary behaviour": "WHO: fiziksel aktivite ve hareketsiz davranış",
+    "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo ve ark.: hareketsizlik ve kardiyovasküler sonuçlar, JACC (2024)",
+    "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran ve ark.: uzun oturmaya ara vermek: randomize çapraz çalışma (2023)",
+    "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin ve ark.: oturmaya ara verme sıklığı: sistematik derleme ve meta-analiz (2024)",
+    "Carter et al.: Walking breaks and cerebral blood flow (2018)": "Carter ve ark.: yürüyüş molaları ve beyin kan akımı (2018)",
+    "Bergouignan et al.: Activity breaks, energy and mood (2016)": "Bergouignan ve ark.: aktif molalar, enerji ve ruh hâli (2016)"
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10527,6 +10637,62 @@
       "text:01868": {
         "source": "The",
         "translation": "Bu"
+      }
+    },
+    "features/index.html": {
+      "attribute:00106": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00107": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "attribute:00193": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00194": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      }
+    },
+    "features/breaks/index.html": {
+      "text:00000": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac için Breaks: çalışma ve mola hatırlatıcıları | LaunchMe"
+      },
+      "attribute:00002": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac için Breaks: çalışma ve mola hatırlatıcıları | LaunchMe"
+      },
+      "json:00004": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac için Breaks: çalışma ve mola hatırlatıcıları | LaunchMe"
+      },
+      "text:00072": {
+        "source": "WHO: Physical activity and sedentary behaviour",
+        "translation": "WHO: fiziksel aktivite ve hareketsiz davranış"
+      },
+      "text:00073": {
+        "source": "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)",
+        "translation": "Ajufo ve ark.: hareketsizlik ve kardiyovasküler sonuçlar, JACC (2024)"
+      },
+      "text:00077": {
+        "source": "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)",
+        "translation": "Duran ve ark.: uzun oturmaya ara vermek: randomize çapraz çalışma (2023)"
+      },
+      "text:00078": {
+        "source": "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)",
+        "translation": "Yin ve ark.: oturmaya ara verme sıklığı: sistematik derleme ve meta-analiz (2024)"
+      },
+      "text:00083": {
+        "source": "Carter et al.: Walking breaks and cerebral blood flow (2018)",
+        "translation": "Carter ve ark.: yürüyüş molaları ve beyin kan akımı (2018)"
+      },
+      "text:00084": {
+        "source": "Bergouignan et al.: Activity breaks, energy and mood (2016)",
+        "translation": "Bergouignan ve ark.: aktif molalar, enerji ve ruh hâli (2016)"
       }
     }
   }

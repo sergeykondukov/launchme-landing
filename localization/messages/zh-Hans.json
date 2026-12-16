@@ -10272,7 +10272,117 @@
     "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "这些是通用功能，没有固定的预设提示词列表。生成图片会打开 Image Playground。文件和图片支持取决于所选模型和模式。",
     "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - 保留所有权利",
     "Find your rhythm": "找到自己的节奏",
-    "Of work and rest": "工作与休息，张弛有度"
+    "Of work and rest": "工作与休息，张弛有度",
+    "Breaks for Mac — Work & Rest Reminders | LaunchMe": "Mac 休息提醒与工作计时 — Breaks | LaunchMe",
+    "Find your rhythm of work and rest with LaunchMe Breaks. Keep timers in your Dock and Notch, schedule breaks, enjoy full-screen rest and explore your habits.": "用 LaunchMe Breaks 找到工作与休息的节奏：在 Dock 和 Notch 查看计时器，安排休息、享受全屏放松并了解自己的习惯。",
+    "Breaks for Mac": "Mac 版 Breaks",
+    "Find your rhythm of work and rest. Breaks reminds you to pause, keeps your timer in the Dock and Notch, and helps you notice long work sessions. Set your schedule, take a quiet full-screen break and see your habits over time.": "找到适合自己的工作与休息节奏。Breaks 提醒你暂停工作，在 Dock 和 Notch 显示计时器，帮你留意过长的工作时段。设置日程，开启安静的全屏休息，通过统计了解习惯的变化。",
+    "Breaks for Mac preview in a MacBook Pro": "MacBook Pro 中的 Mac 版 Breaks 预览",
+    "LaunchMe Breaks preview showing the work and rest interface on Mac": "LaunchMe Breaks 在 Mac 上的工作与休息界面",
+    "Breaks for Mac screen recording": "Mac 版 Breaks 屏幕录制",
+    "Make room for regular breaks": "为定期休息留出时间",
+    "Start with a simple rhythm: 30 minutes of work, 5 minutes of rest and a 15-minute long break after every fourth work session. Or build your own plan with 5–120 minutes of work, 2–30 minutes of short rest and 5–60 minutes of long rest. Schedule a long break every 2–12 sessions, or turn long breaks off.": "从工作 30 分钟、休息 5 分钟开始，每完成四次工作时段，长休息 15 分钟。也可自定：工作 5–120 分钟、短休息 2–30 分钟、长休息 5–60 分钟。长休息可设为每 2–12 次工作后进行，也可关闭。",
+    "Choose your working days, start and finish times, and a separate lunch interval. Overnight shifts are supported too. Automatic tracking pauses outside your schedule, but you can start or resume work manually whenever you need to. You can also disable the schedule and enable an end-of-day reminder.": "选择工作日、开始和结束时间，以及单独的午餐时段，也支持跨午夜的班次。日程之外会暂停自动记录，但你随时可以手动开始或继续。也可关闭日程，或开启下班提醒。",
+    "Breaks work schedule settings with weekdays, working hours and a lunch interval": "Breaks 日程设置，显示工作日、工作时间和午餐时段",
+    "Set your work and rest rhythm, then choose when Breaks follows your schedule.": "设置工作与休息节奏，并选择 Breaks 遵循日程的时间。",
+    "Your timer, right where you work": "计时器就在工作所在之处",
+    "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.": "Dock 小组件有小、中、大三种尺寸。根据尺寸和状态，可显示计时器、Break Rhythm Score、当天工作与休息总时长、两个进度圆环和控制按钮。紫色代表工作，青绿色代表休息。",
+    "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.": "在 Notch 或 Dynamic Island 旁查看时间与进度。音乐可留在中央，Breaks 显示在两侧。悬停放大元素，或打开实时活动使用控制功能。",
+    "Breaks tracking runs while its widget is in the enabled LaunchMe Dock. Keep the widget there to record your work and rest rhythm.": "只有在 LaunchMe Dock 已启用且其中放有 Breaks 小组件时才会记录。请将小组件保留在 Dock 中，以记录工作与休息节奏。",
+    "Break widget in the dock in three sizes": "三种尺寸的 Dock Breaks 小组件",
+    "Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline": "Dock 中的 Breaks 小组件，显示 BRS、工作与休息总时长、计时器和每日时间线",
+    "Follow your timer in the Dock without leaving your work.": "在 Dock 查看计时器，无需离开工作。",
+    "Break live activity in the notch and dynamic island": "Notch 与 Dynamic Island 中的 Breaks 实时活动",
+    "Purple Breaks work timer and progress beside the music activity in Dynamic Island": "Dynamic Island 中，紫色 Breaks 工作计时器及进度位于音乐活动旁",
+    "Keep your work timer beside music in the Notch and Dynamic Island.": "在 Notch 和 Dynamic Island 中同时查看工作计时器与音乐。",
+    "Open live activity to have more control": "打开实时活动，使用更多控制功能",
+    "Expanded turquoise short rest timer with pause, snooze and skip controls in Dynamic Island": "Dynamic Island 中展开的青绿色短休息计时器，带暂停、推迟和跳过按钮",
+    "Open the activity to pause, snooze or skip a break.": "打开活动即可暂停、推迟或跳过休息。",
+    "A pause that fits your day": "让休息配合你的一天",
+    "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.": "提前休息、跳过休息、返回工作，或将提醒推迟 5 或 15 分钟。可手动暂停记录、暂停 30 分钟、继续或关闭记录。提前提醒可设为 5–120 秒，声音单独开关。休息可自动开始，也可等待确认。",
+    "When planned rest ends, the timer shows extra time with a + sign. Confirm your return to work with a button, so finishing the countdown does not automatically mean you are working again.": "计划休息结束后，计时器以 + 显示额外时间。点击按钮确认返回工作；倒计时结束不代表你已经重新工作。",
+    "For a quieter pause, open full-screen rest on your connected displays. Slow waves, twinkling stars, Liquid Glass controls, the clock and a countdown accompany a reminder to step away and move a little. The Dock hides during rest. Snooze, skip, return to work or close the screen with Escape.": "在连接的显示器上开启全屏休息：缓慢波浪、闪烁星星、Liquid Glass 控件、时钟和倒计时提醒你离开电脑、稍微活动。Dock 此时隐藏。可推迟、跳过、返回工作，或按 Escape 关闭。",
+    "Full-screen Breaks rest view with stars, waves, a countdown and break controls": "Breaks 全屏休息界面，含星星、波浪、倒计时和控制按钮",
+    "A quiet full-screen reminder to step away from your Mac.": "用安静的全屏提醒，暂时离开 Mac。",
+    "See the rhythm behind your working hours": "看见工作时间背后的节奏",
+    "The large widget combines your planned day with recorded work and rest on a scrollable timeline. Hold Command while scrolling to zoom between one and four visible hours. Hover over a segment for its type, start, finish and duration; after browsing, the timeline returns to the current period.": "大号小组件将日程与已记录的工作、休息片段放在可滚动时间线上。按住 Command 滚动，可缩放至显示一至四小时。悬停查看片段类型、起止时间和时长；浏览后会自动返回当前时段。",
+    "Explore daily, weekly, monthly and yearly statistics, including earlier periods. Switch between BRS, time at the computer, counted breaks, total rest, skipped breaks, longest work session and tracked time. Charts and articles help you understand your recorded habits.": "查看当天、每周、每月、每年及过往时段的统计：BRS、电脑使用时间、计入的休息次数、总休息时长、跳过次数、最长工作时段和已跟踪时间。图表与文章帮助你理解已记录的习惯。",
+    "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.": "Break Rhythm Score 是 LaunchMe 的 0–100 分休息习惯指标：规律性占 70%，休息量占 30%。一次长休息无法抵消所有过长工作时段。短休息会计入时长，但只有至少两分钟的休息才会在规律性计算中中断连续工作。无数据的日期不按零分计算。",
+    "BRS describes recorded break habits, not health or your whole day. LaunchMe does not determine whether you are sitting or walking and does not verify physical activity.": "BRS 描述已记录的休息习惯，不代表健康状况或完整一天。LaunchMe 无法判断你在坐着还是走动，也不验证身体活动。",
+    "Breaks statistics window with computer time chart and work and rest metrics above the Dock": "Dock 上方的 Breaks 统计窗口，显示电脑使用时间图表及工作与休息指标",
+    "Compare your planned day with recorded activity and explore your break habits.": "比较日程和已记录活动，了解自己的休息习惯。",
+    "A history grounded in recorded activity": "以实际记录为依据的历史",
+    "Reading, watching videos, calls, games and a lack of keyboard input do not stop work tracking on their own. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded, and unknown intervals are not added to work or rest.": "阅读、视频、通话、游戏或没有输入，本身都不会停止工作记录。休息进行期间，键盘或鼠标输入计为工作。睡眠和系统锁定不计入；未知时段不会补入工作或休息。",
+    "Link Breaks with LaunchMe Pomodoro to share one timer, coordinated work and rest periods, and synchronized controls. Your history stays locally on this Mac with no time limit until you delete it. Export it as JSON or delete it while preserving your schedule and reminder settings. There is no automatic cloud sync.": "将 Breaks 与 LaunchMe Pomodoro 关联，可共享计时器、协调工作与休息并同步控制。历史一直保存在这台 Mac 上，没有时间限制，直到你删除。可导出 JSON，或删除历史并保留日程与提醒设置。没有自动云同步。",
+    "Choose system, light or dark panel appearance. Breaks supports 18 interface languages. For screenshots and videos, a demo mode supplies work, rest or paused values in every widget size while real tracking continues separately. Enable it from the context menu or with Shift–Command–T while hovering over the widget; it resets when you quit LaunchMe.": "面板可选系统、浅色或深色主题。Breaks 支持 18 种界面语言。拍摄演示模式可在所有尺寸中显示工作、休息或暂停示例，真实记录独立继续。通过右键菜单或悬停时按 Shift–Command–T 开启，退出 LaunchMe 后重置。",
+    "What is BRS? Break Rhythm Score explained": "什么是 BRS？了解 Break Rhythm Score",
+    "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.": "BRS 是 LaunchMe 创建的 0–100 分习惯指标，帮助理解已记录的工作与休息节奏。它结合有效休息之间的工作时长，以及休息相对于电脑工作的比例。规律性占 70%，休息量占 30%。",
+    "One long rest does not replace regular pauses throughout the day in this calculation. Breaks shorter than two minutes contribute to rest duration but do not reset a continuous work session for regularity. Use BRS alongside tracked time, your longest work session and the individual work and rest metrics. Days without data are not counted as zero.": "在这个计算中，一次长休息不能替代全天规律的暂停。少于两分钟的休息会增加休息时长，但不会重置规律性计算中的连续工作时段。请结合已记录时间、最长工作时段和各项指标查看 BRS。无数据日期不按零分计算。",
+    "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.": "BRS 是 LaunchMe 的近似习惯评分，未经临床验证，不测量血压、疾病风险或整体健康。电脑活动无法确定你是在坐、站还是走动。",
+    "Why take movement breaks during computer work?": "为什么电脑工作时要安排活动休息？",
+    "A break reminder for Mac can help you make room for movement during a busy day. WHO recommends limiting sedentary time and replacing it with physical activity of any intensity. LaunchMe Breaks provides reminders and recorded-time feedback; it cannot verify what you do during a pause.": "Mac 休息提醒可帮助你在忙碌中为活动留出时间。世界卫生组织建议减少久坐，以任何强度的身体活动代替。LaunchMe Breaks 提供提醒和记录反馈，不能核实你在休息时做了什么。",
+    "A large 2024 observational study in JACC associated greater sedentary time with higher risks of heart failure and cardiovascular mortality, including among people meeting recommended exercise levels. An association does not prove that a particular desk routine causes disease, or that a break timer prevents it.": "2024 年发表于 JACC 的大型观察研究发现，久坐较多与心力衰竭及心血管死亡风险较高有关，达到运动建议量的人群中也存在关联。关联不证明某种办公习惯会导致疾病，也不证明休息计时器能预防疾病。",
+    "WHO — Physical activity and sedentary behaviour": "世界卫生组织 — 身体活动与久坐行为",
+    "Ajufo et al. — Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo 等 — 久坐行为与心血管结局，JACC（2024）",
+    "What research says about short, frequent walking breaks": "研究如何看待短暂而频繁的步行休息",
+    "In a small randomized crossover trial with 11 adults, Duran and colleagues tested several walking-break patterns. Five minutes of walking every 30 minutes improved the post-meal glucose response compared with uninterrupted sitting; several tested patterns reduced systolic blood pressure. These were short-term laboratory results, not evidence of long-term disease prevention.": "Duran 等人在 11 名成年人参与的小型随机交叉试验中测试了不同步行休息方式。与持续坐着相比，每 30 分钟步行五分钟改善了餐后血糖反应；多种方式降低了收缩压。这是短期实验室结果，不是长期疾病预防的证据。",
+    "A 2024 systematic review by Yin and colleagues examined how often sitting should be interrupted. The authors noted that precise conclusions about the optimal frequency remain poorly defined. Breaks lets you customize your schedule; its default timer is not a clinically established prescription.": "Yin 等人在 2024 年的系统综述中研究了中断久坐的频率，指出最佳频率仍缺乏明确结论。Breaks 可自定日程；默认计时方案不是临床确立的处方。",
+    "Duran et al. — Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran 等 — 中断长时间久坐：随机交叉试验（2023）",
+    "Yin et al. — Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin 等 — 久坐中断频率：系统综述与荟萃分析（2024）",
+    "Walking breaks, energy, mood and cerebral blood flow": "步行休息、精力、情绪与脑血流",
+    "In a 2018 crossover study of 15 adults, Carter and colleagues found that two-minute walking breaks every 30 minutes prevented the reduction in cerebral blood flow seen during four hours of uninterrupted sitting. This does not establish that breaks prevent dementia or improve cognition in everyone.": "Carter 等人于 2018 年对 15 名成年人开展交叉研究，发现每 30 分钟步行两分钟，避免了连续坐四小时所见的脑血流下降。这不证明休息能预防痴呆，也不代表每个人的认知能力都会改善。",
+    "A 2016 randomized crossover study of 30 sedentary adults also examined short hourly walking bouts and reported improvements in self-perceived energy and mood compared with prolonged sitting. Individual responses and real-world routines can differ from laboratory conditions.": "2016 年一项涉及 30 名久坐成年人的随机交叉研究也研究了每小时短暂步行，报告其自评精力和情绪优于长时间坐着。个人反应和现实生活可能不同于实验条件。",
+    "Use Breaks to notice long recorded work sessions and plan regular pauses. A higher BRS has not been shown to lower disease risk. Reminders complement overall physical activity, appropriate ergonomics and individual medical care.": "用 Breaks 留意已记录的长工作时段并安排定期暂停。尚无证据表明更高 BRS 会降低疾病风险。提醒是整体身体活动、合适人体工学和个人医疗照护的补充。",
+    "Carter et al. — Walking breaks and cerebral blood flow (2018)": "Carter 等 — 步行休息与脑血流（2018）",
+    "Bergouignan et al. — Activity breaks, energy and mood (2016)": "Bergouignan 等 — 活动休息、精力与情绪（2016）",
+    "Ask AI about your break statistics on Mac": "用 AI 查询 Mac 上的休息统计",
+    "Use LaunchMe AskAI in the Notch or Dock to explore your Breaks statistics in everyday language. Ask how many breaks you took today, how long you worked or rested, or what your Break Rhythm Score looks like this week. Get answers about your recorded work and rest without searching through each chart.": "在 Notch 或 Dock 中使用 LaunchMe AskAI，以日常语言查询 Breaks：今天休息几次、工作或休息多久、本周 BRS 如何？无需逐个查找图表，即可了解已记录的工作与休息。",
+    "Go beyond daily totals: compare this week’s breaks with last week’s, review skipped breaks and ask when you tend to miss a pause. AskAI helps you explore patterns in your Breaks history and consider practical ways to build a more consistent work and rest rhythm. Answers reflect the time LaunchMe has recorded, so you can use them alongside your timeline, BRS and detailed statistics.": "比较本周与上周、查看跳过的休息，询问自己何时最常错过暂停。AskAI 帮助探索 Breaks 历史中的模式，思考更规律的工作与休息方式。回答以 LaunchMe 已记录时间为依据，可结合时间线、BRS 和详细统计阅读。",
+    "Not sure where to start? Try these questions in LaunchMe AskAI:": "不知道从哪里开始？试试在 LaunchMe AskAI 中提问：",
+    "LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks": "Notch 中的 LaunchMe AskAI，显示 BRS、电脑使用时间、休息次数、时长及跳过次数",
+    "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.": "在 Notch 或 Dock 中询问工作与休息，从每日总计到每周习惯。",
+    "A closer look at what Breaks for Mac brings to your Mac workspace.": "进一步了解 Breaks 为 Mac 工作空间带来的功能。",
+    "Your own work and rest plan.": "自定工作与休息计划。",
+    "Customize work, short breaks and long breaks. Start with 30 minutes of work and 5 minutes of rest, with a longer pause after every fourth session.": "设置工作、短休息和长休息。先从工作 30 分钟、休息 5 分钟开始，每四次工作后长休息。",
+    "A schedule that fits your hours.": "适合你的工作日程。",
+    "Choose working days, overnight shifts and a lunch interval. Resume manually outside the schedule and get a reminder when your workday ends.": "选择工作日、夜班与午餐。可在日程之外手动继续，并在下班时收到提醒。",
+    "Three Dock widget sizes.": "三种 Dock 小组件尺寸。",
+    "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.": "使用紧凑计时器，或显示每日总计、BRS、进度圆环和控制按钮。紫色工作，青绿色休息。",
+    "Your day on a timeline.": "时间线上的一天。",
+    "Compare planned periods with recorded activity. Scroll, use Command + scroll to zoom and hover for the details of each segment.": "比较计划与记录。滚动浏览、按 Command 缩放、悬停查看片段详情。",
+    "Live in your Notch and Island.": "Notch 和 Island 实时活动。",
+    "Follow time and progress beside your Notch or Dynamic Island, even while music stays in the center. Open the activity for controls.": "在 Notch 或 Dynamic Island 旁查看时间与进度，音乐仍居中。打开活动即可控制。",
+    "Full-screen time to unwind.": "全屏放松时间。",
+    "Slow waves, stars and a countdown on your connected displays. Step away, snooze, skip or return to work when you are ready.": "连接的显示器上呈现缓慢波浪、星星和倒计时。离开片刻、推迟、跳过或准备好后返回。",
+    "Flexible reminders.": "灵活的提醒设置。",
+    "Choose a warning 5–120 seconds ahead, optional sounds and automatic or confirmed rest. Snooze for 5 or 15 minutes, or pause tracking for 30 minutes.": "提前 5–120 秒提醒、可选声音、自动或确认后休息。推迟 5 或 15 分钟，或暂停记录 30 分钟。",
+    "Understand your break habits.": "了解休息习惯。",
+    "Explore work, rest, skipped breaks and your longest session across days, weeks, months and years. BRS measures recorded break habits, not health.": "按日、周、月、年查看工作、休息、跳过次数与最长工作时段。BRS 反映已记录习惯，不评估健康。",
+    "One timer with Pomodoro.": "与 Pomodoro 共用计时器。",
+    "Link Breaks and LaunchMe Pomodoro for shared work, short rest and long rest periods, with controls that stay in sync.": "关联 Breaks 和 LaunchMe Pomodoro，共享工作、短休息与长休息时段，同步控制。",
+    "Your history stays on your Mac.": "历史留在你的 Mac 上。",
+    "Keep your history locally with no time limit until you delete it. Export JSON or clear history while keeping your settings. No automatic cloud sync.": "本地保存，无期限，直到你删除。导出 JSON 或清除历史并保留设置。没有自动云同步。",
+    "Breaks FAQ": "Breaks 常见问题",
+    "When does Breaks track my time?": "Breaks 什么时候记录时间？",
+    "Tracking works while the Breaks widget is in the enabled LaunchMe Dock. Your schedule can pause automatic tracking outside working hours, and you can start or resume manually at any time.": "当小组件位于已启用的 LaunchMe Dock 中时。日程可在工作时间外暂停自动记录；你随时可以手动开始或继续。",
+    "Does BRS measure health or physical activity?": "BRS 会衡量健康或身体活动吗？",
+    "No. Break Rhythm Score describes the regularity and volume of recorded breaks. It does not assess health, detect walking or sitting, or confirm that you moved away from your Mac. Days without data are not treated as zero.": "不会。它描述已记录休息的规律性和休息量，不评估健康，不检测坐或走，也不确认你已离开 Mac。无数据日期不按零分计算。",
+    "Does inactivity automatically count as rest?": "没有操作会自动算作休息吗？",
+    "No. Reading, video, calls, games and no input do not stop work tracking by themselves. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded; unknown intervals are not filled in.": "不会。阅读、视频、通话、游戏或没有输入不自动停止工作记录。休息中的输入计为工作。睡眠与系统锁定不计入；未知时段不会补齐。",
+    "Can I postpone a break or start one early?": "可以推迟或提前开始休息吗？",
+    "Yes. Start rest early, skip a break, snooze for 5 or 15 minutes, or return to work. You can pause tracking manually or for 30 minutes. After planned rest ends, extra time appears with a + sign until you confirm your return to work.": "可以。提前休息、跳过、推迟 5 或 15 分钟，或返回工作。可手动暂停记录或暂停 30 分钟。计划休息结束后以 + 继续计时，直到你确认返回。",
+    "Can Breaks work with Pomodoro?": "Breaks 能与 Pomodoro 配合吗？",
+    "Yes. Link it to LaunchMe Pomodoro to use a shared timer and coordinated work, short rest and long rest periods. Controls synchronize between both features.": "可以。关联 LaunchMe Pomodoro 后共享计时器，协调工作、短休息和长休息，并同步控制。",
+    "Where is my history stored?": "历史保存在哪里？",
+    "On this Mac, with no time limit until you delete it, without automatic cloud synchronization. Export it as JSON or delete the history; your schedule and reminder settings are kept.": "保存在这台 Mac 上，无期限，直到你删除，没有自动云同步。可导出 JSON 或删除历史；日程与提醒设置保留。",
+    "of work and rest.": "让工作与休息相伴。",
+    "Breaks for Mac: Work & Rest Reminders | LaunchMe": "Mac 休息提醒与工作计时：Breaks | LaunchMe",
+    "WHO: Physical activity and sedentary behaviour": "世界卫生组织：身体活动与久坐行为",
+    "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo 等：久坐行为与心血管结局，JACC（2024）",
+    "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran 等：中断长时间久坐：随机交叉试验（2023）",
+    "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin 等：久坐中断频率：系统综述与荟萃分析（2024）",
+    "Carter et al.: Walking breaks and cerebral blood flow (2018)": "Carter 等：步行休息与脑血流（2018）",
+    "Bergouignan et al.: Activity breaks, energy and mood (2016)": "Bergouignan 等：活动休息、精力与情绪（2016）"
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10420,6 +10530,62 @@
       "text:01868": {
         "source": "The",
         "translation": "该"
+      }
+    },
+    "features/index.html": {
+      "attribute:00106": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00107": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "attribute:00193": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00194": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      }
+    },
+    "features/breaks/index.html": {
+      "text:00000": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac 休息提醒与工作计时：Breaks | LaunchMe"
+      },
+      "attribute:00002": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac 休息提醒与工作计时：Breaks | LaunchMe"
+      },
+      "json:00004": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac 休息提醒与工作计时：Breaks | LaunchMe"
+      },
+      "text:00072": {
+        "source": "WHO: Physical activity and sedentary behaviour",
+        "translation": "世界卫生组织：身体活动与久坐行为"
+      },
+      "text:00073": {
+        "source": "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)",
+        "translation": "Ajufo 等：久坐行为与心血管结局，JACC（2024）"
+      },
+      "text:00077": {
+        "source": "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)",
+        "translation": "Duran 等：中断长时间久坐：随机交叉试验（2023）"
+      },
+      "text:00078": {
+        "source": "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)",
+        "translation": "Yin 等：久坐中断频率：系统综述与荟萃分析（2024）"
+      },
+      "text:00083": {
+        "source": "Carter et al.: Walking breaks and cerebral blood flow (2018)",
+        "translation": "Carter 等：步行休息与脑血流（2018）"
+      },
+      "text:00084": {
+        "source": "Bergouignan et al.: Activity breaks, energy and mood (2016)",
+        "translation": "Bergouignan 等：活动休息、精力与情绪（2016）"
       }
     }
   }

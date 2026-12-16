@@ -10272,7 +10272,117 @@
     "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "São funcionalidades gerais, sem uma lista fechada de perguntas prontas. A criação de imagens abre o Image Playground. O suporte a ficheiros e imagens depende do modelo e do modo escolhidos.",
     "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - Todos os direitos reservados",
     "Find your rhythm": "Encontre o seu ritmo",
-    "Of work and rest": "de trabalho e descanso"
+    "Of work and rest": "de trabalho e descanso",
+    "Breaks for Mac — Work & Rest Reminders | LaunchMe": "Breaks para Mac — lembretes de trabalho e descanso | LaunchMe",
+    "Find your rhythm of work and rest with LaunchMe Breaks. Keep timers in your Dock and Notch, schedule breaks, enjoy full-screen rest and explore your habits.": "Encontre o seu ritmo com LaunchMe Breaks: temporizadores no Dock e Notch, pausas programadas, descanso em ecrã inteiro e estatísticas dos seus hábitos.",
+    "Breaks for Mac": "Breaks para Mac",
+    "Find your rhythm of work and rest. Breaks reminds you to pause, keeps your timer in the Dock and Notch, and helps you notice long work sessions. Set your schedule, take a quiet full-screen break and see your habits over time.": "Encontre o seu ritmo de trabalho e descanso. Breaks lembra-o de fazer pausas, mostra o temporizador no Dock e Notch e ajuda a identificar sessões longas. Configure os horários, descanse em ecrã inteiro e acompanhe os seus hábitos.",
+    "Breaks for Mac preview in a MacBook Pro": "Pré-visualização do Breaks para Mac num MacBook Pro",
+    "LaunchMe Breaks preview showing the work and rest interface on Mac": "Interface de trabalho e descanso do LaunchMe Breaks no Mac",
+    "Breaks for Mac screen recording": "Gravação do ecrã do Breaks para Mac",
+    "Make room for regular breaks": "Reserve tempo para pausas regulares",
+    "Start with a simple rhythm: 30 minutes of work, 5 minutes of rest and a 15-minute long break after every fourth work session. Or build your own plan with 5–120 minutes of work, 2–30 minutes of short rest and 5–60 minutes of long rest. Schedule a long break every 2–12 sessions, or turn long breaks off.": "Comece com 30 minutos de trabalho, 5 de descanso e uma pausa longa de 15 após cada quarta sessão. Personalize: trabalho de 5–120 minutos, descanso curto de 2–30 e longo de 5–60. Programe pausas longas a cada 2–12 sessões ou desative-as.",
+    "Choose your working days, start and finish times, and a separate lunch interval. Overnight shifts are supported too. Automatic tracking pauses outside your schedule, but you can start or resume work manually whenever you need to. You can also disable the schedule and enable an end-of-day reminder.": "Escolha dias, início e fim do trabalho e um intervalo de almoço separado. Turnos que passam da meia-noite são compatíveis. Fora do horário, o registo automático pausa, mas o utilizador pode iniciar ou retomar manualmente quando quiser. Também pode desativar a programação e ativar um lembrete de final do dia de trabalho.",
+    "Breaks work schedule settings with weekdays, working hours and a lunch interval": "Programação Breaks com dias úteis, horário de trabalho e intervalo de almoço",
+    "Set your work and rest rhythm, then choose when Breaks follows your schedule.": "Defina o seu ritmo e quando o Breaks segue a sua programação.",
+    "Your timer, right where you work": "O temporizador onde trabalha",
+    "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.": "Escolha um widget Dock pequeno, médio ou grande. Conforme tamanho e estado, ele mostra temporizador, Break Rhythm Score, totais diários de trabalho e descanso, dois anéis de progresso e controlos. Roxo indica trabalho; turquesa, descanso.",
+    "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.": "Veja temporizador e progresso ao lado da Notch ou Dynamic Island. A música pode permanecer no centro e Breaks nas laterais. Passe o ponteiro para ampliar ou abra a atividade para aceder os controlos.",
+    "Breaks tracking runs while its widget is in the enabled LaunchMe Dock. Keep the widget there to record your work and rest rhythm.": "O registo funciona enquanto o widget Breaks estiver no Dock LaunchMe ativado. Mantenha-o lá para registar o seu ritmo de trabalho e descanso.",
+    "Break widget in the dock in three sizes": "Widget Breaks no Dock em três tamanhos",
+    "Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline": "Widget Dock Breaks com BRS, totais de trabalho e descanso, temporizador e linha temporal diária",
+    "Follow your timer in the Dock without leaving your work.": "Acompanhe o temporizador no Dock enquanto trabalha.",
+    "Break live activity in the notch and dynamic island": "Atividade ao vivo Breaks na Notch e Dynamic Island",
+    "Purple Breaks work timer and progress beside the music activity in Dynamic Island": "Temporizador roxo de trabalho e progresso Breaks ao lado da música na Dynamic Island",
+    "Keep your work timer beside music in the Notch and Dynamic Island.": "O seu temporizador de trabalho junto da música na Notch e Dynamic Island.",
+    "Open live activity to have more control": "Abra a atividade ao vivo para ter mais controlo",
+    "Expanded turquoise short rest timer with pause, snooze and skip controls in Dynamic Island": "Temporizador turquesa de descanso curto expandido com pausa, adiamento e ignorar na Dynamic Island",
+    "Open the activity to pause, snooze or skip a break.": "Abra a atividade para pausar, adiar ou ignorar uma pausa.",
+    "A pause that fits your day": "Pausas que cabem no seu dia",
+    "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.": "Comece antes, ignore, volte ao trabalho ou adie o lembrete por 5 ou 15 minutos. Pause o registo manualmente ou por 30 minutos, retome ou desative. Ajuste o aviso prévio entre 5–120 segundos e os sons separadamente. O descanso começa automaticamente ou após confirmação.",
+    "When planned rest ends, the timer shows extra time with a + sign. Confirm your return to work with a button, so finishing the countdown does not automatically mean you are working again.": "Após o descanso planeado, o temporizador mostra tempo extra com +. Confirme a volta num botão: o fim da contagem não significa que o utilizador voltou a trabalhar.",
+    "For a quieter pause, open full-screen rest on your connected displays. Slow waves, twinkling stars, Liquid Glass controls, the clock and a countdown accompany a reminder to step away and move a little. The Dock hides during rest. Snooze, skip, return to work or close the screen with Escape.": "Abra o descanso em ecrã inteiro nos ecrãs ligados: ondas lentas, estrelas, Liquid Glass, relógio e contagem decrescente convidam a afastar-se e movimentar-se. O Dock fica oculto. Adie, ignore, volte ao trabalho ou feche com Escape.",
+    "Full-screen Breaks rest view with stars, waves, a countdown and break controls": "Descanso Breaks em ecrã inteiro com estrelas, ondas, contagem e controlos",
+    "A quiet full-screen reminder to step away from your Mac.": "Um lembrete tranquilo em ecrã inteiro para afastar-se do Mac.",
+    "See the rhythm behind your working hours": "Conheça o ritmo das suas horas de trabalho",
+    "The large widget combines your planned day with recorded work and rest on a scrollable timeline. Hold Command while scrolling to zoom between one and four visible hours. Hover over a segment for its type, start, finish and duration; after browsing, the timeline returns to the current period.": "O widget grande combina programação e períodos registados numa linha temporal deslocável. Command + deslocamento ajusta de uma a quatro horas visíveis. Passe o ponteiro para ver tipo, início, fim e duração; depois, a linha retorna ao período atual.",
+    "Explore daily, weekly, monthly and yearly statistics, including earlier periods. Switch between BRS, time at the computer, counted breaks, total rest, skipped breaks, longest work session and tracked time. Charts and articles help you understand your recorded habits.": "Explore estatísticas diárias, semanais, mensais e anuais, inclusive anteriores: BRS, tempo no computador, pausas contabilizadas, descanso total, pausas ignoradas, sessão mais longa e tempo registado. Gráficos e artigos ajudam a compreender os seus hábitos.",
+    "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.": "Break Rhythm Score avalia hábitos de 0 a 100: regularidade vale 70%, volume de descanso 30%. Um descanso longo não compensa todas as sessões prolongadas. Pausas curtas somam duração, mas só as de pelo menos dois minutos interrompem uma sessão contínua no cálculo da regularidade. Dias sem dados não contam como zero.",
+    "BRS describes recorded break habits, not health or your whole day. LaunchMe does not determine whether you are sitting or walking and does not verify physical activity.": "BRS descreve hábitos registados, não saúde ou o dia inteiro. LaunchMe não detecta se o utilizador está sentado ou a caminhar nem verifica atividade física.",
+    "Breaks statistics window with computer time chart and work and rest metrics above the Dock": "Estatísticas Breaks com gráfico de tempo no computador e métricas de trabalho e descanso acima do Dock",
+    "Compare your planned day with recorded activity and explore your break habits.": "Compare a sua programação com a atividade registada e explore os seus hábitos de pausa.",
+    "A history grounded in recorded activity": "Um histórico baseado na atividade registada",
+    "Reading, watching videos, calls, games and a lack of keyboard input do not stop work tracking on their own. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded, and unknown intervals are not added to work or rest.": "Leitura, vídeos, chamadas, jogos e ausência de entrada não interrompem sozinhos o registo do trabalho. Durante um descanso ativo, teclado e rato contam como trabalho. Repouso e bloqueio do sistema são excluídos; intervalos desconhecidos não são acrescentados.",
+    "Link Breaks with LaunchMe Pomodoro to share one timer, coordinated work and rest periods, and synchronized controls. Your history stays locally on this Mac with no time limit until you delete it. Export it as JSON or delete it while preserving your schedule and reminder settings. There is no automatic cloud sync.": "Associe Breaks ao LaunchMe Pomodoro para partilhar temporizador, períodos coordenados e controlos sincronizados. O histórico permanece neste Mac sem limite de tempo até o eliminar. Exporte JSON ou apague mantendo programação e lembretes. Sem sincronização automática na nuvem.",
+    "Choose system, light or dark panel appearance. Breaks supports 18 interface languages. For screenshots and videos, a demo mode supplies work, rest or paused values in every widget size while real tracking continues separately. Enable it from the context menu or with Shift–Command–T while hovering over the widget; it resets when you quit LaunchMe.": "Escolha tema do sistema, claro ou escuro. Breaks tem 18 idiomas. Para capturas, o modo de demonstração mostra trabalho, descanso ou pausa em todos os tamanhos; o registo real continua separado. Ative pelo menu de contexto ou Shift–Command–T com o ponteiro sobre o widget; ele é redefinido ao sair do LaunchMe.",
+    "What is BRS? Break Rhythm Score explained": "O que é BRS? Compreenda o Break Rhythm Score",
+    "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.": "BRS é uma pontuação de hábitos de 0 a 100 criada pelo LaunchMe. Combina duração das sessões entre pausas válidas e quantidade de descanso em relação ao trabalho no computador. Regularidade vale 70%, descanso 30%.",
+    "One long rest does not replace regular pauses throughout the day in this calculation. Breaks shorter than two minutes contribute to rest duration but do not reset a continuous work session for regularity. Use BRS alongside tracked time, your longest work session and the individual work and rest metrics. Days without data are not counted as zero.": "Um descanso longo não substitui pausas regulares nesse cálculo. Pausas abaixo de dois minutos somam descanso, mas não reiniciam a sessão contínua para regularidade. Veja BRS junto do tempo registado, sessão mais longa e outras métricas. Dias sem dados não contam como zero.",
+    "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.": "BRS é uma pontuação aproximada do LaunchMe sem validação clínica. Não mede pressão arterial, risco de doenças ou saúde geral. A atividade do computador não determina se o utilizador está sentado, em pé ou a caminhar.",
+    "Why take movement breaks during computer work?": "Por que movimentar-se nas pausas do computador?",
+    "A break reminder for Mac can help you make room for movement during a busy day. WHO recommends limiting sedentary time and replacing it with physical activity of any intensity. LaunchMe Breaks provides reminders and recorded-time feedback; it cannot verify what you do during a pause.": "Um lembrete de pausas para Mac ajuda a abrir espaço para movimento. A OMS recomenda limitar o tempo sedentário e substituí-lo por atividade de qualquer intensidade. Breaks oferece lembretes e dados registados, sem verificar o que o utilizador faz na pausa.",
+    "A large 2024 observational study in JACC associated greater sedentary time with higher risks of heart failure and cardiovascular mortality, including among people meeting recommended exercise levels. An association does not prove that a particular desk routine causes disease, or that a break timer prevents it.": "Um grande estudo observacional JACC de 2024 associou mais tempo sedentário a maior risco de insuficiência cardíaca e mortalidade cardiovascular, mesmo entre pessoas suficientemente ativas. Associação não prova que uma rotina específica cause doença nem que um temporizador a previna.",
+    "WHO — Physical activity and sedentary behaviour": "OMS — atividade física e comportamento sedentário",
+    "Ajufo et al. — Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo e colaboradores — sedentarismo e resultados cardiovasculares, JACC (2024)",
+    "What research says about short, frequent walking breaks": "O que os estudos dizem sobre caminhadas curtas e frequentes",
+    "In a small randomized crossover trial with 11 adults, Duran and colleagues tested several walking-break patterns. Five minutes of walking every 30 minutes improved the post-meal glucose response compared with uninterrupted sitting; several tested patterns reduced systolic blood pressure. These were short-term laboratory results, not evidence of long-term disease prevention.": "Num pequeno ensaio cruzado aleatorizado com 11 adultos, Duran e colegas testaram pausas de caminhada. Cinco minutos a cada 30 melhoraram a resposta de glicose após refeições em relação a permanecer sentado sem interrupção; vários padrões reduziram a pressão sistólica. São resultados laboratoriais de curto prazo, não provas de prevenção duradoura.",
+    "A 2024 systematic review by Yin and colleagues examined how often sitting should be interrupted. The authors noted that precise conclusions about the optimal frequency remain poorly defined. Breaks lets you customize your schedule; its default timer is not a clinically established prescription.": "Uma revisão sistemática de Yin e colegas de 2024 estudou a frequência das interrupções ao sentar. A frequência ideal continua pouco definida. Breaks permite personalizar horários; o temporizador predefinido não é uma prescrição clínica estabelecida.",
+    "Duran et al. — Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran e colaboradores — interromper o tempo sentado: ensaio cruzado aleatorizado (2023)",
+    "Yin et al. — Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin e colaboradores — frequência de interrupções: revisão sistemática e meta-análise (2024)",
+    "Walking breaks, energy, mood and cerebral blood flow": "Caminhadas, energia, humor e fluxo sanguíneo cerebral",
+    "In a 2018 crossover study of 15 adults, Carter and colleagues found that two-minute walking breaks every 30 minutes prevented the reduction in cerebral blood flow seen during four hours of uninterrupted sitting. This does not establish that breaks prevent dementia or improve cognition in everyone.": "Num estudo cruzado de 2018 com 15 adultos, Carter e colegas observaram que caminhar dois minutos a cada 30 evitava a queda do fluxo sanguíneo cerebral em quatro horas sentado sem interrupção. Isso não comprova prevenção de demência nem melhoria cognitiva para todos.",
+    "A 2016 randomized crossover study of 30 sedentary adults also examined short hourly walking bouts and reported improvements in self-perceived energy and mood compared with prolonged sitting. Individual responses and real-world routines can differ from laboratory conditions.": "Um ensaio cruzado aleatorizado de 2016 com 30 adultos sedentários também estudou caminhadas curtas a cada hora e indicou melhorias na energia e no humor percebidos em relação a permanecer sentado por muito tempo. Respostas individuais e rotina podem diferir do laboratório.",
+    "Use Breaks to notice long recorded work sessions and plan regular pauses. A higher BRS has not been shown to lower disease risk. Reminders complement overall physical activity, appropriate ergonomics and individual medical care.": "Use Breaks para perceber sessões longas registadas e planear pausas. Não foi demonstrado que BRS alto reduza risco de doenças. Lembretes complementam atividade física, ergonomia e cuidados médicos individuais.",
+    "Carter et al. — Walking breaks and cerebral blood flow (2018)": "Carter e colaboradores — caminhadas e fluxo sanguíneo cerebral (2018)",
+    "Bergouignan et al. — Activity breaks, energy and mood (2016)": "Bergouignan e colaboradores — pausas ativas, energia e humor (2016)",
+    "Ask AI about your break statistics on Mac": "Pergunte à IA sobre as suas estatísticas de pausas no Mac",
+    "Use LaunchMe AskAI in the Notch or Dock to explore your Breaks statistics in everyday language. Ask how many breaks you took today, how long you worked or rested, or what your Break Rhythm Score looks like this week. Get answers about your recorded work and rest without searching through each chart.": "Use LaunchMe AskAI na Notch ou no Dock para perguntar sobre Breaks em linguagem natural: quantas pausas hoje, quanto trabalho e descanso e qual BRS nesta semana? Obtenha respostas sobre o tempo registado sem procurar em cada gráfico.",
+    "Go beyond daily totals: compare this week’s breaks with last week’s, review skipped breaks and ask when you tend to miss a pause. AskAI helps you explore patterns in your Breaks history and consider practical ways to build a more consistent work and rest rhythm. Answers reflect the time LaunchMe has recorded, so you can use them alongside your timeline, BRS and detailed statistics.": "Compare esta semana com a anterior, reveja pausas ignoradas e pergunte quando costuma perder uma pausa. AskAI ajuda a explorar padrões no histórico e formas de ter um ritmo mais regular. As respostas refletem o tempo registado pelo LaunchMe e complementam linha temporal, BRS e estatísticas.",
+    "Not sure where to start? Try these questions in LaunchMe AskAI:": "Não sabe por onde começar? Experimente estas perguntas no LaunchMe AskAI:",
+    "LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks": "LaunchMe AskAI na Notch com BRS, tempo no computador, quantidade e duração das pausas e pausas ignoradas",
+    "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.": "Pergunte sobre trabalho e descanso na Notch ou no Dock, dos totais diários aos padrões semanais.",
+    "A closer look at what Breaks for Mac brings to your Mac workspace.": "Veja o que Breaks traz para o seu espaço de trabalho no Mac.",
+    "Your own work and rest plan.": "O seu próprio plano de trabalho e descanso.",
+    "Customize work, short breaks and long breaks. Start with 30 minutes of work and 5 minutes of rest, with a longer pause after every fourth session.": "Personalize trabalho e descansos curtos e longos. Comece com 30 minutos de trabalho e 5 de descanso, com pausa longa após cada quarta sessão.",
+    "A schedule that fits your hours.": "Um horário à sua medida.",
+    "Choose working days, overnight shifts and a lunch interval. Resume manually outside the schedule and get a reminder when your workday ends.": "Escolha dias, turnos noturnos e almoço. Retome manualmente fora do horário e receba um lembrete no final do dia de trabalho.",
+    "Three Dock widget sizes.": "Três tamanhos de widget Dock.",
+    "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.": "Temporizador compacto ou espaço para totais, BRS, anéis e controlos. Roxo para trabalho, turquesa para descanso.",
+    "Your day on a timeline.": "O seu dia numa linha temporal.",
+    "Compare planned periods with recorded activity. Scroll, use Command + scroll to zoom and hover for the details of each segment.": "Compare planeamento e atividade registada. Desloque, amplie com Command e passe o ponteiro nos trechos para ver detalhes.",
+    "Live in your Notch and Island.": "Ao vivo na Notch e Island.",
+    "Follow time and progress beside your Notch or Dynamic Island, even while music stays in the center. Open the activity for controls.": "Siga tempo e progresso junto à Notch ou Dynamic Island com música no centro. Abra a atividade para controlar.",
+    "Full-screen time to unwind.": "Hora de relaxar em ecrã inteiro.",
+    "Slow waves, stars and a countdown on your connected displays. Step away, snooze, skip or return to work when you are ready.": "Ondas lentas, estrelas e contagem nos ecrãs ligados. Afaste-se, adie, ignore ou volte quando estiver pronto.",
+    "Flexible reminders.": "Lembretes flexíveis.",
+    "Choose a warning 5–120 seconds ahead, optional sounds and automatic or confirmed rest. Snooze for 5 or 15 minutes, or pause tracking for 30 minutes.": "Aviso 5–120 segundos antes, sons opcionais e descanso automático ou confirmado. Adie 5 ou 15 minutos ou pause o registo por 30 minutos.",
+    "Understand your break habits.": "Compreenda os seus hábitos de pausa.",
+    "Explore work, rest, skipped breaks and your longest session across days, weeks, months and years. BRS measures recorded break habits, not health.": "Explore trabalho, descanso, pausas ignoradas e sessão mais longa por dia, semana, mês e ano. BRS avalia hábitos registados, não saúde.",
+    "One timer with Pomodoro.": "Um temporizador com Pomodoro.",
+    "Link Breaks and LaunchMe Pomodoro for shared work, short rest and long rest periods, with controls that stay in sync.": "Associe Breaks e LaunchMe Pomodoro para partilhar trabalho, descansos curtos e longos e controlos sincronizados.",
+    "Your history stays on your Mac.": "O seu histórico permanece no Mac.",
+    "Keep your history locally with no time limit until you delete it. Export JSON or clear history while keeping your settings. No automatic cloud sync.": "Armazenamento local sem limite até o eliminar. Exporte JSON ou apague o histórico mantendo definições. Sem sincronização automática na nuvem.",
+    "Breaks FAQ": "Perguntas frequentes sobre Breaks",
+    "When does Breaks track my time?": "Quando é que o Breaks regista o meu tempo?",
+    "Tracking works while the Breaks widget is in the enabled LaunchMe Dock. Your schedule can pause automatic tracking outside working hours, and you can start or resume manually at any time.": "Enquanto o widget estiver no Dock LaunchMe ativado. A programação pode pausar o registo automático fora do dia de trabalho; o utilizador pode iniciar ou retomar manualmente sempre.",
+    "Does BRS measure health or physical activity?": "BRS mede saúde ou atividade física?",
+    "No. Break Rhythm Score describes the regularity and volume of recorded breaks. It does not assess health, detect walking or sitting, or confirm that you moved away from your Mac. Days without data are not treated as zero.": "Não. Descreve regularidade e volume de pausas registadas, sem avaliar saúde, detectar sentar ou caminhar ou confirmar que o utilizador saiu do Mac. Dias sem dados não contam como zero.",
+    "Does inactivity automatically count as rest?": "Inatividade conta automaticamente como descanso?",
+    "No. Reading, video, calls, games and no input do not stop work tracking by themselves. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded; unknown intervals are not filled in.": "Não. Leitura, vídeos, chamadas, jogos e falta de entrada não param o trabalho. Entrada durante o descanso conta como trabalho. Repouso e bloqueio são excluídos; intervalos desconhecidos não são preenchidos.",
+    "Can I postpone a break or start one early?": "Posso adiar uma pausa ou começar antes?",
+    "Yes. Start rest early, skip a break, snooze for 5 or 15 minutes, or return to work. You can pause tracking manually or for 30 minutes. After planned rest ends, extra time appears with a + sign until you confirm your return to work.": "Sim. Comece antes, ignore, adie 5 ou 15 minutos ou volte ao trabalho. Pause o registo manualmente ou por 30 minutos. Após o descanso previsto, o tempo mostra + até confirmar a volta.",
+    "Can Breaks work with Pomodoro?": "Breaks funciona com Pomodoro?",
+    "Yes. Link it to LaunchMe Pomodoro to use a shared timer and coordinated work, short rest and long rest periods. Controls synchronize between both features.": "Sim. Associe ao LaunchMe Pomodoro para temporizador comum, trabalho e descansos curtos e longos coordenados e controlos sincronizados.",
+    "Where is my history stored?": "Onde é guardado o meu histórico?",
+    "On this Mac, with no time limit until you delete it, without automatic cloud synchronization. Export it as JSON or delete the history; your schedule and reminder settings are kept.": "Neste Mac sem limite de tempo até o eliminar, sem sincronização automática na nuvem. Exporte JSON ou apague o histórico; programação e lembretes são preservados.",
+    "of work and rest.": "de trabalho e descanso.",
+    "Breaks for Mac: Work & Rest Reminders | LaunchMe": "Breaks para Mac: lembretes de trabalho e descanso | LaunchMe",
+    "WHO: Physical activity and sedentary behaviour": "OMS: atividade física e comportamento sedentário",
+    "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo e colaboradores: sedentarismo e resultados cardiovasculares, JACC (2024)",
+    "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran e colaboradores: interromper o tempo sentado: ensaio cruzado aleatorizado (2023)",
+    "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin e colaboradores: frequência de interrupções: revisão sistemática e meta-análise (2024)",
+    "Carter et al.: Walking breaks and cerebral blood flow (2018)": "Carter e colaboradores: caminhadas e fluxo sanguíneo cerebral (2018)",
+    "Bergouignan et al.: Activity breaks, energy and mood (2016)": "Bergouignan e colaboradores: pausas ativas, energia e humor (2016)"
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10412,6 +10522,62 @@
       "text:01868": {
         "source": "The",
         "translation": "A"
+      }
+    },
+    "features/index.html": {
+      "attribute:00106": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00107": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "attribute:00193": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00194": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      }
+    },
+    "features/breaks/index.html": {
+      "text:00000": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks para Mac: lembretes de trabalho e descanso | LaunchMe"
+      },
+      "attribute:00002": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks para Mac: lembretes de trabalho e descanso | LaunchMe"
+      },
+      "json:00004": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks para Mac: lembretes de trabalho e descanso | LaunchMe"
+      },
+      "text:00072": {
+        "source": "WHO: Physical activity and sedentary behaviour",
+        "translation": "OMS: atividade física e comportamento sedentário"
+      },
+      "text:00073": {
+        "source": "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)",
+        "translation": "Ajufo e colaboradores: sedentarismo e resultados cardiovasculares, JACC (2024)"
+      },
+      "text:00077": {
+        "source": "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)",
+        "translation": "Duran e colaboradores: interromper o tempo sentado: ensaio cruzado aleatorizado (2023)"
+      },
+      "text:00078": {
+        "source": "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)",
+        "translation": "Yin e colaboradores: frequência de interrupções: revisão sistemática e meta-análise (2024)"
+      },
+      "text:00083": {
+        "source": "Carter et al.: Walking breaks and cerebral blood flow (2018)",
+        "translation": "Carter e colaboradores: caminhadas e fluxo sanguíneo cerebral (2018)"
+      },
+      "text:00084": {
+        "source": "Bergouignan et al.: Activity breaks, energy and mood (2016)",
+        "translation": "Bergouignan e colaboradores: pausas ativas, energia e humor (2016)"
       }
     }
   }

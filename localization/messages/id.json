@@ -10272,7 +10272,117 @@
     "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "Ini kemampuan umum tanpa daftar tetap prompt siap pakai. Pembuatan gambar membuka Image Playground. Dukungan file dan gambar bergantung pada model dan mode yang dipilih.",
     "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - Hak cipta dilindungi",
     "Find your rhythm": "Temukan ritme Anda",
-    "Of work and rest": "untuk bekerja dan beristirahat"
+    "Of work and rest": "untuk bekerja dan beristirahat",
+    "Breaks for Mac — Work & Rest Reminders | LaunchMe": "Breaks untuk Mac — pengingat kerja dan istirahat | LaunchMe",
+    "Find your rhythm of work and rest with LaunchMe Breaks. Keep timers in your Dock and Notch, schedule breaks, enjoy full-screen rest and explore your habits.": "Temukan ritme Anda dengan LaunchMe Breaks: timer di Dock dan Notch, jadwal jeda, istirahat layar penuh, dan statistik kebiasaan.",
+    "Breaks for Mac": "Breaks untuk Mac",
+    "Find your rhythm of work and rest. Breaks reminds you to pause, keeps your timer in the Dock and Notch, and helps you notice long work sessions. Set your schedule, take a quiet full-screen break and see your habits over time.": "Temukan ritme kerja dan istirahat Anda. Breaks mengingatkan untuk berhenti sejenak, menampilkan timer di Dock dan Notch, dan membantu mengenali sesi panjang. Atur jadwal, nikmati istirahat layar penuh, dan pantau kebiasaan Anda.",
+    "Breaks for Mac preview in a MacBook Pro": "Pratinjau Breaks untuk Mac dalam MacBook Pro",
+    "LaunchMe Breaks preview showing the work and rest interface on Mac": "Antarmuka kerja dan istirahat LaunchMe Breaks di Mac",
+    "Breaks for Mac screen recording": "Rekaman layar Breaks untuk Mac",
+    "Make room for regular breaks": "Luangkan waktu untuk jeda rutin",
+    "Start with a simple rhythm: 30 minutes of work, 5 minutes of rest and a 15-minute long break after every fourth work session. Or build your own plan with 5–120 minutes of work, 2–30 minutes of short rest and 5–60 minutes of long rest. Schedule a long break every 2–12 sessions, or turn long breaks off.": "Mulai dengan 30 menit kerja, 5 menit istirahat, dan jeda panjang 15 menit setelah setiap sesi keempat. Atau atur kerja 5–120 menit, jeda singkat 2–30, dan panjang 5–60. Jadwalkan jeda panjang tiap 2–12 sesi atau nonaktifkan.",
+    "Choose your working days, start and finish times, and a separate lunch interval. Overnight shifts are supported too. Automatic tracking pauses outside your schedule, but you can start or resume work manually whenever you need to. You can also disable the schedule and enable an end-of-day reminder.": "Pilih hari kerja, waktu mulai dan selesai, serta jam makan siang terpisah. Mendukung sif melewati tengah malam. Pencatatan otomatis berhenti di luar jadwal, tetapi Anda bisa mulai atau melanjutkan manual kapan saja. Jadwal dapat dinonaktifkan dan pengingat akhir kerja dapat diaktifkan.",
+    "Breaks work schedule settings with weekdays, working hours and a lunch interval": "Pengaturan jadwal Breaks dengan hari, jam kerja, dan jeda makan siang",
+    "Set your work and rest rhythm, then choose when Breaks follows your schedule.": "Atur ritme kerja-istirahat dan kapan Breaks mengikuti jadwal Anda.",
+    "Your timer, right where you work": "Timer tepat di tempat Anda bekerja",
+    "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.": "Pilih widget Dock kecil, sedang, atau besar. Sesuai ukuran dan status, widget menampilkan timer, Break Rhythm Score, total kerja dan istirahat harian, dua cincin progres, dan kontrol. Ungu berarti kerja, pirus berarti istirahat.",
+    "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.": "Lihat timer dan progres di samping Notch atau Dynamic Island. Musik tetap di tengah, Breaks di sisi-sisinya. Arahkan penunjuk untuk memperbesar atau buka aktivitas untuk mengontrolnya.",
+    "Breaks tracking runs while its widget is in the enabled LaunchMe Dock. Keep the widget there to record your work and rest rhythm.": "Pencatatan berjalan selama widget Breaks berada di Dock LaunchMe yang aktif. Biarkan widget di sana untuk merekam ritme kerja-istirahat.",
+    "Break widget in the dock in three sizes": "Widget Breaks di Dock dalam tiga ukuran",
+    "Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline": "Widget Dock Breaks dengan BRS, total kerja-istirahat, timer, dan linimasa harian",
+    "Follow your timer in the Dock without leaving your work.": "Pantau timer di Dock tanpa meninggalkan pekerjaan.",
+    "Break live activity in the notch and dynamic island": "Aktivitas langsung Breaks di Notch dan Dynamic Island",
+    "Purple Breaks work timer and progress beside the music activity in Dynamic Island": "Timer kerja ungu dan progres Breaks di samping musik dalam Dynamic Island",
+    "Keep your work timer beside music in the Notch and Dynamic Island.": "Timer kerja bersama musik di Notch dan Dynamic Island.",
+    "Open live activity to have more control": "Buka aktivitas langsung untuk kontrol lebih lengkap",
+    "Expanded turquoise short rest timer with pause, snooze and skip controls in Dynamic Island": "Timer jeda singkat pirus yang diperluas dengan kontrol jeda, tunda, dan lewati di Dynamic Island",
+    "Open the activity to pause, snooze or skip a break.": "Buka aktivitas untuk menjeda, menunda, atau melewati istirahat.",
+    "A pause that fits your day": "Jeda yang sesuai dengan hari Anda",
+    "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.": "Mulai lebih awal, lewati jeda, kembali bekerja, atau tunda pengingat 5 atau 15 menit. Jeda pencatatan manual atau 30 menit, lanjutkan, atau matikan. Atur peringatan 5–120 detik sebelumnya dan suara secara terpisah. Istirahat bisa dimulai otomatis atau menunggu konfirmasi.",
+    "When planned rest ends, the timer shows extra time with a + sign. Confirm your return to work with a button, so finishing the countdown does not automatically mean you are working again.": "Setelah istirahat terjadwal selesai, timer menampilkan waktu tambahan dengan +. Konfirmasikan kembali bekerja lewat tombol; hitung mundur selesai bukan berarti Anda otomatis bekerja lagi.",
+    "For a quieter pause, open full-screen rest on your connected displays. Slow waves, twinkling stars, Liquid Glass controls, the clock and a countdown accompany a reminder to step away and move a little. The Dock hides during rest. Snooze, skip, return to work or close the screen with Escape.": "Buka istirahat layar penuh pada layar terhubung: ombak lambat, bintang, Liquid Glass, jam, dan hitung mundur mengingatkan untuk menjauh dan bergerak. Dock disembunyikan. Tunda, lewati, kembali bekerja, atau tutup dengan Escape.",
+    "Full-screen Breaks rest view with stars, waves, a countdown and break controls": "Istirahat layar penuh Breaks dengan bintang, ombak, hitung mundur, dan kontrol",
+    "A quiet full-screen reminder to step away from your Mac.": "Pengingat layar penuh yang tenang untuk menjauh sejenak dari Mac.",
+    "See the rhythm behind your working hours": "Kenali ritme di balik jam kerja",
+    "The large widget combines your planned day with recorded work and rest on a scrollable timeline. Hold Command while scrolling to zoom between one and four visible hours. Hover over a segment for its type, start, finish and duration; after browsing, the timeline returns to the current period.": "Widget besar menggabungkan rencana dan periode kerja-istirahat tercatat dalam linimasa bergulir. Command + gulir mengatur tampilan satu hingga empat jam. Sorot segmen untuk jenis, awal, akhir, dan durasi; sesudahnya tampilan kembali ke periode kini.",
+    "Explore daily, weekly, monthly and yearly statistics, including earlier periods. Switch between BRS, time at the computer, counted breaks, total rest, skipped breaks, longest work session and tracked time. Charts and articles help you understand your recorded habits.": "Jelajahi statistik harian, mingguan, bulanan, tahunan, termasuk periode sebelumnya: BRS, waktu komputer, jumlah jeda, total istirahat, jeda terlewat, sesi terpanjang, dan waktu terlacak. Grafik dan artikel membantu memahami kebiasaan tercatat.",
+    "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.": "Break Rhythm Score memberi nilai 0–100: keteraturan 70%, jumlah istirahat 30%. Satu istirahat panjang tidak menutup semua sesi panjang. Jeda singkat menambah durasi, tetapi hanya jeda minimal dua menit memutus sesi berkelanjutan dalam perhitungan keteraturan. Hari tanpa data bukan nol.",
+    "BRS describes recorded break habits, not health or your whole day. LaunchMe does not determine whether you are sitting or walking and does not verify physical activity.": "BRS menggambarkan kebiasaan tercatat, bukan kesehatan atau seluruh hari. LaunchMe tidak mendeteksi duduk atau berjalan dan tidak memverifikasi aktivitas fisik.",
+    "Breaks statistics window with computer time chart and work and rest metrics above the Dock": "Statistik Breaks dengan grafik waktu komputer dan metrik kerja-istirahat di atas Dock",
+    "Compare your planned day with recorded activity and explore your break habits.": "Bandingkan rencana dengan aktivitas tercatat dan pahami kebiasaan jeda.",
+    "A history grounded in recorded activity": "Riwayat berdasarkan aktivitas tercatat",
+    "Reading, watching videos, calls, games and a lack of keyboard input do not stop work tracking on their own. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded, and unknown intervals are not added to work or rest.": "Membaca, video, panggilan, gim, dan tanpa input tidak menghentikan pencatatan kerja dengan sendirinya. Saat istirahat berjalan, input keyboard atau mouse dihitung sebagai kerja. Tidur dan kunci sistem dikecualikan; interval tak diketahui tidak ditambahkan.",
+    "Link Breaks with LaunchMe Pomodoro to share one timer, coordinated work and rest periods, and synchronized controls. Your history stays locally on this Mac with no time limit until you delete it. Export it as JSON or delete it while preserving your schedule and reminder settings. There is no automatic cloud sync.": "Hubungkan Breaks dengan LaunchMe Pomodoro untuk timer bersama, periode selaras, dan kontrol tersinkron. Riwayat tersimpan di Mac ini tanpa batas waktu sampai Anda hapus. Ekspor JSON atau hapus riwayat tanpa menghapus jadwal dan pengingat. Tidak ada sinkronisasi cloud otomatis.",
+    "Choose system, light or dark panel appearance. Breaks supports 18 interface languages. For screenshots and videos, a demo mode supplies work, rest or paused values in every widget size while real tracking continues separately. Enable it from the context menu or with Shift–Command–T while hovering over the widget; it resets when you quit LaunchMe.": "Pilih tema sistem, terang, atau gelap. Breaks mendukung 18 bahasa. Mode demo untuk tangkapan menampilkan kerja, istirahat, atau jeda pada semua ukuran, sementara pencatatan asli berlanjut terpisah. Aktifkan lewat menu konteks atau Shift–Command–T saat penunjuk di widget; mode direset saat keluar LaunchMe.",
+    "What is BRS? Break Rhythm Score explained": "Apa itu BRS? Mengenal Break Rhythm Score",
+    "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.": "BRS ialah skor kebiasaan 0–100 buatan LaunchMe. Skor menggabungkan panjang sesi di antara jeda yang memenuhi syarat dan jumlah istirahat relatif terhadap kerja komputer. Keteraturan berbobot 70%, jumlah istirahat 30%.",
+    "One long rest does not replace regular pauses throughout the day in this calculation. Breaks shorter than two minutes contribute to rest duration but do not reset a continuous work session for regularity. Use BRS alongside tracked time, your longest work session and the individual work and rest metrics. Days without data are not counted as zero.": "Satu istirahat panjang tidak menggantikan jeda rutin dalam perhitungan ini. Jeda di bawah dua menit menambah istirahat tetapi tidak mereset sesi berkelanjutan untuk keteraturan. Baca BRS bersama waktu terlacak, sesi terpanjang, dan metrik lain. Hari tanpa data bukan nol.",
+    "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.": "BRS adalah perkiraan kebiasaan LaunchMe tanpa validasi klinis. Tidak mengukur tekanan darah, risiko penyakit, atau kesehatan umum. Aktivitas komputer tidak memastikan apakah Anda duduk, berdiri, atau berjalan.",
+    "Why take movement breaks during computer work?": "Mengapa bergerak saat jeda kerja komputer?",
+    "A break reminder for Mac can help you make room for movement during a busy day. WHO recommends limiting sedentary time and replacing it with physical activity of any intensity. LaunchMe Breaks provides reminders and recorded-time feedback; it cannot verify what you do during a pause.": "Pengingat jeda Mac membantu menyediakan waktu bergerak. WHO menyarankan membatasi waktu sedentari dan menggantinya dengan aktivitas berintensitas apa pun. Breaks memberi pengingat dan umpan balik waktu tercatat, bukan memverifikasi kegiatan saat jeda.",
+    "A large 2024 observational study in JACC associated greater sedentary time with higher risks of heart failure and cardiovascular mortality, including among people meeting recommended exercise levels. An association does not prove that a particular desk routine causes disease, or that a break timer prevents it.": "Studi observasional besar JACC tahun 2024 mengaitkan lebih banyak waktu sedentari dengan risiko gagal jantung dan kematian kardiovaskular lebih tinggi, termasuk pada orang cukup aktif. Hubungan bukan bukti rutinitas tertentu menyebabkan penyakit atau timer mencegahnya.",
+    "WHO — Physical activity and sedentary behaviour": "WHO — aktivitas fisik dan perilaku sedentari",
+    "Ajufo et al. — Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo dkk. — perilaku sedentari dan hasil kardiovaskular, JACC (2024)",
+    "What research says about short, frequent walking breaks": "Temuan penelitian tentang jeda berjalan singkat dan rutin",
+    "In a small randomized crossover trial with 11 adults, Duran and colleagues tested several walking-break patterns. Five minutes of walking every 30 minutes improved the post-meal glucose response compared with uninterrupted sitting; several tested patterns reduced systolic blood pressure. These were short-term laboratory results, not evidence of long-term disease prevention.": "Dalam uji silang acak kecil dengan 11 orang dewasa, Duran dkk. menguji pola jeda berjalan. Lima menit setiap 30 menit memperbaiki respons glukosa setelah makan dibanding duduk terus; beberapa pola menurunkan tekanan sistolik. Temuan laboratorium jangka pendek ini bukan bukti pencegahan penyakit jangka panjang.",
+    "A 2024 systematic review by Yin and colleagues examined how often sitting should be interrupted. The authors noted that precise conclusions about the optimal frequency remain poorly defined. Breaks lets you customize your schedule; its default timer is not a clinically established prescription.": "Tinjauan sistematis Yin dkk. tahun 2024 meneliti frekuensi interupsi duduk. Frekuensi optimal belum jelas. Jadwal Breaks bisa diubah; timer bawaan bukan resep klinis yang sudah ditetapkan.",
+    "Duran et al. — Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran dkk. — menyela duduk lama: uji silang acak (2023)",
+    "Yin et al. — Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin dkk. — frekuensi interupsi duduk: tinjauan sistematis dan meta-analisis (2024)",
+    "Walking breaks, energy, mood and cerebral blood flow": "Jeda berjalan, energi, suasana hati, dan aliran darah otak",
+    "In a 2018 crossover study of 15 adults, Carter and colleagues found that two-minute walking breaks every 30 minutes prevented the reduction in cerebral blood flow seen during four hours of uninterrupted sitting. This does not establish that breaks prevent dementia or improve cognition in everyone.": "Dalam studi silang 2018 dengan 15 orang dewasa, Carter dkk. mendapati berjalan dua menit tiap 30 menit mencegah penurunan aliran darah otak saat duduk terus selama empat jam. Ini tidak membuktikan pencegahan demensia atau peningkatan kognisi bagi semua orang.",
+    "A 2016 randomized crossover study of 30 sedentary adults also examined short hourly walking bouts and reported improvements in self-perceived energy and mood compared with prolonged sitting. Individual responses and real-world routines can differ from laboratory conditions.": "Uji silang acak 2016 dengan 30 orang dewasa sedentari juga meneliti jalan singkat tiap jam dan melaporkan energi serta suasana hati yang dirasakan lebih baik dibanding duduk lama. Respons pribadi dan kehidupan nyata dapat berbeda dari laboratorium.",
+    "Use Breaks to notice long recorded work sessions and plan regular pauses. A higher BRS has not been shown to lower disease risk. Reminders complement overall physical activity, appropriate ergonomics and individual medical care.": "Gunakan Breaks untuk mengenali sesi panjang tercatat dan merencanakan jeda. Belum terbukti BRS tinggi menurunkan risiko penyakit. Pengingat melengkapi aktivitas fisik, ergonomi, dan perawatan medis pribadi.",
+    "Carter et al. — Walking breaks and cerebral blood flow (2018)": "Carter dkk. — jeda berjalan dan aliran darah otak (2018)",
+    "Bergouignan et al. — Activity breaks, energy and mood (2016)": "Bergouignan dkk. — jeda aktif, energi, dan suasana hati (2016)",
+    "Ask AI about your break statistics on Mac": "Tanya AI tentang statistik jeda di Mac",
+    "Use LaunchMe AskAI in the Notch or Dock to explore your Breaks statistics in everyday language. Ask how many breaks you took today, how long you worked or rested, or what your Break Rhythm Score looks like this week. Get answers about your recorded work and rest without searching through each chart.": "Gunakan LaunchMe AskAI di Notch atau Dock untuk bertanya tentang Breaks dengan bahasa sehari-hari: berapa jeda hari ini, lama kerja atau istirahat, atau BRS minggu ini. Dapatkan jawaban tentang waktu tercatat tanpa menelusuri setiap grafik.",
+    "Go beyond daily totals: compare this week’s breaks with last week’s, review skipped breaks and ask when you tend to miss a pause. AskAI helps you explore patterns in your Breaks history and consider practical ways to build a more consistent work and rest rhythm. Answers reflect the time LaunchMe has recorded, so you can use them alongside your timeline, BRS and detailed statistics.": "Bandingkan jeda minggu ini dan lalu, tinjau jeda terlewat, dan tanyakan kapan Anda sering melewatinya. AskAI membantu menjelajahi pola riwayat dan cara membangun ritme lebih teratur. Jawaban berdasarkan waktu yang direkam LaunchMe dan melengkapi linimasa, BRS, serta statistik.",
+    "Not sure where to start? Try these questions in LaunchMe AskAI:": "Bingung mulai dari mana? Coba pertanyaan ini di LaunchMe AskAI:",
+    "LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks": "LaunchMe AskAI di Notch menampilkan BRS, waktu komputer, jumlah dan durasi jeda, serta jeda terlewat",
+    "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.": "Tanyakan kerja-istirahat di Notch atau Dock, dari total harian hingga pola mingguan.",
+    "A closer look at what Breaks for Mac brings to your Mac workspace.": "Kenali fitur Breaks untuk ruang kerja Mac Anda.",
+    "Your own work and rest plan.": "Rencana kerja dan istirahat sendiri.",
+    "Customize work, short breaks and long breaks. Start with 30 minutes of work and 5 minutes of rest, with a longer pause after every fourth session.": "Atur kerja, jeda singkat, dan panjang. Mulai 30 menit kerja dan 5 menit istirahat dengan jeda panjang tiap sesi keempat.",
+    "A schedule that fits your hours.": "Jadwal sesuai jam Anda.",
+    "Choose working days, overnight shifts and a lunch interval. Resume manually outside the schedule and get a reminder when your workday ends.": "Pilih hari, sif malam, dan makan siang. Lanjutkan manual di luar jadwal dan dapatkan pengingat akhir kerja.",
+    "Three Dock widget sizes.": "Tiga ukuran widget Dock.",
+    "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.": "Timer ringkas atau ruang untuk total, BRS, cincin progres, dan kontrol. Ungu kerja, pirus istirahat.",
+    "Your day on a timeline.": "Hari Anda dalam linimasa.",
+    "Compare planned periods with recorded activity. Scroll, use Command + scroll to zoom and hover for the details of each segment.": "Bandingkan rencana dan aktivitas tercatat. Gulir, zoom dengan Command, dan sorot segmen untuk detail.",
+    "Live in your Notch and Island.": "Langsung di Notch dan Island.",
+    "Follow time and progress beside your Notch or Dynamic Island, even while music stays in the center. Open the activity for controls.": "Pantau waktu dan progres di samping Notch atau Dynamic Island, musik tetap di tengah. Buka aktivitas untuk mengontrol.",
+    "Full-screen time to unwind.": "Waktu santai layar penuh.",
+    "Slow waves, stars and a countdown on your connected displays. Step away, snooze, skip or return to work when you are ready.": "Ombak lambat, bintang, dan hitung mundur pada layar terhubung. Menjauh, tunda, lewati, atau kembali saat siap.",
+    "Flexible reminders.": "Pengingat fleksibel.",
+    "Choose a warning 5–120 seconds ahead, optional sounds and automatic or confirmed rest. Snooze for 5 or 15 minutes, or pause tracking for 30 minutes.": "Peringatan 5–120 detik sebelumnya, suara opsional, istirahat otomatis atau dikonfirmasi. Tunda 5 atau 15 menit atau jeda pencatatan 30 menit.",
+    "Understand your break habits.": "Pahami kebiasaan jeda.",
+    "Explore work, rest, skipped breaks and your longest session across days, weeks, months and years. BRS measures recorded break habits, not health.": "Jelajahi kerja, istirahat, jeda terlewat, dan sesi terpanjang per hari, minggu, bulan, tahun. BRS menilai kebiasaan tercatat, bukan kesehatan.",
+    "One timer with Pomodoro.": "Satu timer dengan Pomodoro.",
+    "Link Breaks and LaunchMe Pomodoro for shared work, short rest and long rest periods, with controls that stay in sync.": "Hubungkan Breaks dan LaunchMe Pomodoro untuk kerja, jeda singkat dan panjang bersama serta kontrol tersinkron.",
+    "Your history stays on your Mac.": "Riwayat tetap di Mac Anda.",
+    "Keep your history locally with no time limit until you delete it. Export JSON or clear history while keeping your settings. No automatic cloud sync.": "Penyimpanan lokal tanpa batas sampai dihapus. Ekspor JSON atau hapus riwayat sambil menjaga pengaturan. Tanpa sinkronisasi cloud otomatis.",
+    "Breaks FAQ": "Pertanyaan umum Breaks",
+    "When does Breaks track my time?": "Kapan Breaks mencatat waktu saya?",
+    "Tracking works while the Breaks widget is in the enabled LaunchMe Dock. Your schedule can pause automatic tracking outside working hours, and you can start or resume manually at any time.": "Saat widget berada di Dock LaunchMe aktif. Jadwal dapat menjeda pencatatan otomatis di luar jam kerja; mulai atau lanjutkan manual kapan saja.",
+    "Does BRS measure health or physical activity?": "Apakah BRS mengukur kesehatan atau aktivitas fisik?",
+    "No. Break Rhythm Score describes the regularity and volume of recorded breaks. It does not assess health, detect walking or sitting, or confirm that you moved away from your Mac. Days without data are not treated as zero.": "Tidak. BRS menggambarkan keteraturan dan jumlah jeda tercatat, bukan menilai kesehatan, mendeteksi duduk atau berjalan, atau memastikan Anda menjauh dari Mac. Hari tanpa data bukan nol.",
+    "Does inactivity automatically count as rest?": "Apakah tanpa aktivitas otomatis dianggap istirahat?",
+    "No. Reading, video, calls, games and no input do not stop work tracking by themselves. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded; unknown intervals are not filled in.": "Tidak. Membaca, video, panggilan, gim, dan tanpa input tidak menghentikan kerja. Input saat istirahat dihitung kerja. Tidur dan kunci sistem dikecualikan; interval tak diketahui tidak diisi.",
+    "Can I postpone a break or start one early?": "Bisakah saya menunda atau memulai jeda lebih awal?",
+    "Yes. Start rest early, skip a break, snooze for 5 or 15 minutes, or return to work. You can pause tracking manually or for 30 minutes. After planned rest ends, extra time appears with a + sign until you confirm your return to work.": "Ya. Mulai lebih awal, lewati, tunda 5 atau 15 menit, atau kembali bekerja. Jeda pencatatan manual atau 30 menit. Sesudah istirahat terjadwal, timer menunjukkan + sampai Anda konfirmasi kembali.",
+    "Can Breaks work with Pomodoro?": "Apakah Breaks dapat terhubung dengan Pomodoro?",
+    "Yes. Link it to LaunchMe Pomodoro to use a shared timer and coordinated work, short rest and long rest periods. Controls synchronize between both features.": "Ya. Hubungkan dengan LaunchMe Pomodoro untuk timer bersama, periode kerja dan jeda singkat-panjang yang selaras, serta kontrol tersinkron.",
+    "Where is my history stored?": "Di mana riwayat disimpan?",
+    "On this Mac, with no time limit until you delete it, without automatic cloud synchronization. Export it as JSON or delete the history; your schedule and reminder settings are kept.": "Di Mac ini tanpa batas waktu sampai dihapus, tanpa sinkronisasi cloud otomatis. Ekspor JSON atau hapus riwayat; jadwal dan pengingat tetap tersimpan.",
+    "of work and rest.": "dalam kerja dan istirahat.",
+    "Breaks for Mac: Work & Rest Reminders | LaunchMe": "Breaks untuk Mac: pengingat kerja dan istirahat | LaunchMe",
+    "WHO: Physical activity and sedentary behaviour": "WHO: aktivitas fisik dan perilaku sedentari",
+    "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo dkk.: perilaku sedentari dan hasil kardiovaskular, JACC (2024)",
+    "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran dkk.: menyela duduk lama: uji silang acak (2023)",
+    "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin dkk.: frekuensi interupsi duduk: tinjauan sistematis dan meta-analisis (2024)",
+    "Carter et al.: Walking breaks and cerebral blood flow (2018)": "Carter dkk.: jeda berjalan dan aliran darah otak (2018)",
+    "Bergouignan et al.: Activity breaks, energy and mood (2016)": "Bergouignan dkk.: jeda aktif, energi, dan suasana hati (2016)"
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10436,6 +10546,62 @@
       "text:01868": {
         "source": "The",
         "translation": "Pada saat itu,"
+      }
+    },
+    "features/index.html": {
+      "attribute:00106": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00107": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "attribute:00193": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00194": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      }
+    },
+    "features/breaks/index.html": {
+      "text:00000": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks untuk Mac: pengingat kerja dan istirahat | LaunchMe"
+      },
+      "attribute:00002": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks untuk Mac: pengingat kerja dan istirahat | LaunchMe"
+      },
+      "json:00004": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks untuk Mac: pengingat kerja dan istirahat | LaunchMe"
+      },
+      "text:00072": {
+        "source": "WHO: Physical activity and sedentary behaviour",
+        "translation": "WHO: aktivitas fisik dan perilaku sedentari"
+      },
+      "text:00073": {
+        "source": "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)",
+        "translation": "Ajufo dkk.: perilaku sedentari dan hasil kardiovaskular, JACC (2024)"
+      },
+      "text:00077": {
+        "source": "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)",
+        "translation": "Duran dkk.: menyela duduk lama: uji silang acak (2023)"
+      },
+      "text:00078": {
+        "source": "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)",
+        "translation": "Yin dkk.: frekuensi interupsi duduk: tinjauan sistematis dan meta-analisis (2024)"
+      },
+      "text:00083": {
+        "source": "Carter et al.: Walking breaks and cerebral blood flow (2018)",
+        "translation": "Carter dkk.: jeda berjalan dan aliran darah otak (2018)"
+      },
+      "text:00084": {
+        "source": "Bergouignan et al.: Activity breaks, energy and mood (2016)",
+        "translation": "Bergouignan dkk.: jeda aktif, energi, dan suasana hati (2016)"
       }
     }
   }

@@ -10272,7 +10272,117 @@
     "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "Це загальні можливості без фіксованого списку готових запитів. Для створення зображень відкривається Image Playground. Підтримка файлів і зображень залежить від вибраної моделі та режиму.",
     "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - Усі права захищено",
     "Find your rhythm": "Знайдіть свій ритм",
-    "Of work and rest": "роботи й відпочинку"
+    "Of work and rest": "роботи й відпочинку",
+    "Breaks for Mac — Work & Rest Reminders | LaunchMe": "Breaks для Mac — нагадування про роботу й відпочинок | LaunchMe",
+    "Find your rhythm of work and rest with LaunchMe Breaks. Keep timers in your Dock and Notch, schedule breaks, enjoy full-screen rest and explore your habits.": "Знайдіть свій ритм із LaunchMe Breaks: таймери в Dock і Notch, розклад перерв, повноекранний відпочинок і статистика звичок.",
+    "Breaks for Mac": "Breaks для Mac",
+    "Find your rhythm of work and rest. Breaks reminds you to pause, keeps your timer in the Dock and Notch, and helps you notice long work sessions. Set your schedule, take a quiet full-screen break and see your habits over time.": "Знайдіть свій ритм роботи й відпочинку. Breaks нагадує зробити паузу, показує таймер у Dock і Notch та допомагає помічати затяжні сеанси. Налаштуйте розклад, увімкніть спокійний повноекранний відпочинок і стежте за звичками.",
+    "Breaks for Mac preview in a MacBook Pro": "Попередній перегляд Breaks для Mac у MacBook Pro",
+    "LaunchMe Breaks preview showing the work and rest interface on Mac": "Інтерфейс роботи й відпочинку LaunchMe Breaks на Mac",
+    "Breaks for Mac screen recording": "Запис екрана Breaks для Mac",
+    "Make room for regular breaks": "Знайдіть час для регулярних перерв",
+    "Start with a simple rhythm: 30 minutes of work, 5 minutes of rest and a 15-minute long break after every fourth work session. Or build your own plan with 5–120 minutes of work, 2–30 minutes of short rest and 5–60 minutes of long rest. Schedule a long break every 2–12 sessions, or turn long breaks off.": "Почніть із 30 хвилин роботи й 5 хвилин відпочинку та довгої перерви на 15 хвилин після кожного четвертого сеансу. Або задайте роботу 5–120 хвилин, короткий відпочинок 2–30, довгий 5–60. Довгу перерву можна призначити кожні 2–12 сеансів або вимкнути.",
+    "Choose your working days, start and finish times, and a separate lunch interval. Overnight shifts are supported too. Automatic tracking pauses outside your schedule, but you can start or resume work manually whenever you need to. You can also disable the schedule and enable an end-of-day reminder.": "Виберіть робочі дні, початок і кінець роботи та окремий обідній інтервал. Підтримуються зміни через північ. Поза розкладом автоматичний облік призупиняється, але вручну можна почати чи продовжити будь-коли. Розклад можна вимкнути й увімкнути нагадування про завершення дня.",
+    "Breaks work schedule settings with weekdays, working hours and a lunch interval": "Налаштування Breaks із робочими днями, годинами роботи та обіднім інтервалом",
+    "Set your work and rest rhythm, then choose when Breaks follows your schedule.": "Налаштуйте ритм роботи й відпочинку та час, коли Breaks дотримується розкладу.",
+    "Your timer, right where you work": "Таймер там, де ви працюєте",
+    "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.": "Виберіть малий, середній або великий віджет Dock. Залежно від розміру й стану він показує таймер, Break Rhythm Score, денні підсумки роботи й відпочинку, два кільця поступу та керування. Фіолетовий означає роботу, бірюзовий — відпочинок.",
+    "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.": "Таймер і поступ доступні поруч із Notch або Dynamic Island. Музика може лишатися в центрі, а Breaks — обабіч. Наведіть вказівник для збільшення або відкрийте активність для керування.",
+    "Breaks tracking runs while its widget is in the enabled LaunchMe Dock. Keep the widget there to record your work and rest rhythm.": "Облік Breaks працює, поки віджет перебуває в увімкненому Dock LaunchMe. Залиште його там для запису ритму роботи й відпочинку.",
+    "Break widget in the dock in three sizes": "Віджет Breaks у Dock у трьох розмірах",
+    "Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline": "Віджет Breaks у Dock із BRS, підсумками роботи й відпочинку, таймером і шкалою дня",
+    "Follow your timer in the Dock without leaving your work.": "Стежте за таймером у Dock, не відриваючись від роботи.",
+    "Break live activity in the notch and dynamic island": "Live Activity Breaks у Notch і Dynamic Island",
+    "Purple Breaks work timer and progress beside the music activity in Dynamic Island": "Фіолетовий таймер роботи Breaks і поступ поруч із музикою в Dynamic Island",
+    "Keep your work timer beside music in the Notch and Dynamic Island.": "Таймер роботи разом із музикою в Notch і Dynamic Island.",
+    "Open live activity to have more control": "Відкрийте Live Activity для зручного керування",
+    "Expanded turquoise short rest timer with pause, snooze and skip controls in Dynamic Island": "Розгорнутий бірюзовий таймер короткої перерви з паузою, відкладенням і пропуском у Dynamic Island",
+    "Open the activity to pause, snooze or skip a break.": "Відкрийте активність, щоб призупинити, відкласти або пропустити перерву.",
+    "A pause that fits your day": "Перерви під ваш день",
+    "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.": "Почніть раніше, пропустіть перерву, поверніться до роботи чи відкладіть нагадування на 5 або 15 хвилин. Призупиніть облік вручну чи на 30 хвилин, продовжте або вимкніть. Попередження налаштовується за 5–120 секунд, звуки — окремо. Відпочинок починається автоматично або після підтвердження.",
+    "When planned rest ends, the timer shows extra time with a + sign. Confirm your return to work with a button, so finishing the countdown does not automatically mean you are working again.": "Після запланованого відпочинку таймер показує додатковий час зі знаком «+». Повернення підтверджується кнопкою: завершення відліку не означає автоматичного початку роботи.",
+    "For a quieter pause, open full-screen rest on your connected displays. Slow waves, twinkling stars, Liquid Glass controls, the clock and a countdown accompany a reminder to step away and move a little. The Dock hides during rest. Snooze, skip, return to work or close the screen with Escape.": "Увімкніть повноекранний відпочинок на підключених дисплеях: повільні хвилі, зірки, Liquid Glass, годинник і відлік нагадують відійти й порухатися. Dock приховується. Відкладіть, пропустіть, поверніться до роботи або закрийте екран через Escape.",
+    "Full-screen Breaks rest view with stars, waves, a countdown and break controls": "Повноекранний відпочинок Breaks із зірками, хвилями, відліком і керуванням",
+    "A quiet full-screen reminder to step away from your Mac.": "Спокійне повноекранне нагадування відійти від Mac.",
+    "See the rhythm behind your working hours": "Побачте ритм робочих годин",
+    "The large widget combines your planned day with recorded work and rest on a scrollable timeline. Hold Command while scrolling to zoom between one and four visible hours. Hover over a segment for its type, start, finish and duration; after browsing, the timeline returns to the current period.": "Великий віджет поєднує план і записані відрізки на прокручуваній часовій шкалі. Command + прокручування змінює масштаб від однієї до чотирьох годин. Наведення показує тип, початок, кінець і тривалість; після перегляду шкала повертається до поточного періоду.",
+    "Explore daily, weekly, monthly and yearly statistics, including earlier periods. Switch between BRS, time at the computer, counted breaks, total rest, skipped breaks, longest work session and tracked time. Charts and articles help you understand your recorded habits.": "Переглядайте денну, тижневу, місячну й річну статистику, включно з минулими періодами: BRS, час за комп’ютером, зараховані перерви, загальний відпочинок, пропуски, найдовший сеанс і відстежений час. Графіки та статті пояснюють записані звички.",
+    "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.": "Break Rhythm Score оцінює звички від 0 до 100: регулярність дає 70%, обсяг відпочинку — 30%. Одна довга перерва не компенсує всі затяжні сеанси. Короткі паузи враховуються за тривалістю, але лише відпочинок від двох хвилин перериває безперервний сеанс у розрахунку регулярності. Дні без даних не вважаються нульовими.",
+    "BRS describes recorded break habits, not health or your whole day. LaunchMe does not determine whether you are sitting or walking and does not verify physical activity.": "BRS описує записані звички, а не здоров’я чи весь день. LaunchMe не визначає, сидите ви чи ходите, і не підтверджує фізичну активність.",
+    "Breaks statistics window with computer time chart and work and rest metrics above the Dock": "Статистика Breaks із графіком часу за комп’ютером і показниками роботи й відпочинку над Dock",
+    "Compare your planned day with recorded activity and explore your break habits.": "Порівняйте план із записаною активністю та вивчіть звички робити перерви.",
+    "A history grounded in recorded activity": "Історія на основі записаної активності",
+    "Reading, watching videos, calls, games and a lack of keyboard input do not stop work tracking on their own. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded, and unknown intervals are not added to work or rest.": "Читання, відео, дзвінки, ігри й відсутність введення самі не зупиняють облік роботи. Під час запущеного відпочинку клавіатура чи миша враховуються як робота. Сон і блокування системи виключаються; невідомі інтервали не додаються.",
+    "Link Breaks with LaunchMe Pomodoro to share one timer, coordinated work and rest periods, and synchronized controls. Your history stays locally on this Mac with no time limit until you delete it. Export it as JSON or delete it while preserving your schedule and reminder settings. There is no automatic cloud sync.": "Пов’яжіть Breaks із LaunchMe Pomodoro для спільного таймера, узгоджених періодів і синхронного керування. Історія зберігається на цьому Mac без обмеження строку, поки ви її не видалите. Експортуйте JSON або очистьте історію, зберігши розклад і нагадування. Автоматичної хмарної синхронізації немає.",
+    "Choose system, light or dark panel appearance. Breaks supports 18 interface languages. For screenshots and videos, a demo mode supplies work, rest or paused values in every widget size while real tracking continues separately. Enable it from the context menu or with Shift–Command–T while hovering over the widget; it resets when you quit LaunchMe.": "Виберіть системну, світлу чи темну тему. Breaks підтримує 18 мов. Деморежим для знімання показує роботу, відпочинок або паузу в усіх розмірах; справжній облік триває окремо. Увімкніть через контекстне меню чи Shift–Command–T при наведенні; після виходу з LaunchMe режим скидається.",
+    "What is BRS? Break Rhythm Score explained": "Що таке BRS — Break Rhythm Score",
+    "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.": "BRS — створена LaunchMe оцінка звичок від 0 до 100. Вона поєднує довжину сеансів між відповідними перервами й обсяг відпочинку відносно роботи за комп’ютером. Регулярність становить 70%, обсяг — 30%.",
+    "One long rest does not replace regular pauses throughout the day in this calculation. Breaks shorter than two minutes contribute to rest duration but do not reset a continuous work session for regularity. Use BRS alongside tracked time, your longest work session and the individual work and rest metrics. Days without data are not counted as zero.": "Одна довга перерва не замінює регулярних пауз у цьому розрахунку. Паузи до двох хвилин додають відпочинок, але не скидають безперервний сеанс для регулярності. Дивіться BRS разом із відстеженим часом, найдовшим сеансом та іншими показниками. Дні без даних не нульові.",
+    "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.": "BRS — приблизна оцінка звичок LaunchMe без клінічної валідації. Вона не вимірює тиск, ризик хвороб чи загальне здоров’я. Комп’ютерна активність не визначає, сидите ви, стоїте чи ходите.",
+    "Why take movement breaks during computer work?": "Навіщо рухатися під час перерв за комп’ютером?",
+    "A break reminder for Mac can help you make room for movement during a busy day. WHO recommends limiting sedentary time and replacing it with physical activity of any intensity. LaunchMe Breaks provides reminders and recorded-time feedback; it cannot verify what you do during a pause.": "Нагадування про перерви на Mac допомагає знайти час для руху. ВООЗ радить обмежувати малорухливий час і замінювати його активністю будь-якої інтенсивності. Breaks нагадує й показує записані дані, але не перевіряє, що ви робите під час паузи.",
+    "A large 2024 observational study in JACC associated greater sedentary time with higher risks of heart failure and cardiovascular mortality, including among people meeting recommended exercise levels. An association does not prove that a particular desk routine causes disease, or that a break timer prevents it.": "Велике спостережне дослідження JACC 2024 року пов’язало триваліший малорухливий час із вищим ризиком серцевої недостатності й серцево-судинної смертності, навіть у достатньо активних людей. Зв’язок не доводить, що конкретний режим спричиняє хворобу або таймер її запобігає.",
+    "WHO — Physical activity and sedentary behaviour": "ВООЗ — фізична активність і малорухлива поведінка",
+    "Ajufo et al. — Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo та співавт. — малорухливість і серцево-судинні наслідки, JACC (2024)",
+    "What research says about short, frequent walking breaks": "Що кажуть дослідження про короткі часті прогулянки",
+    "In a small randomized crossover trial with 11 adults, Duran and colleagues tested several walking-break patterns. Five minutes of walking every 30 minutes improved the post-meal glucose response compared with uninterrupted sitting; several tested patterns reduced systolic blood pressure. These were short-term laboratory results, not evidence of long-term disease prevention.": "У невеликому рандомізованому перехресному дослідженні з 11 дорослими Duran і колеги перевірили різні паузи для ходьби. П’ять хвилин кожні 30 поліпшували реакцію глюкози після їжі порівняно з безперервним сидінням; кілька режимів знижували систолічний тиск. Це короткострокові лабораторні результати, не доказ тривалої профілактики.",
+    "A 2024 systematic review by Yin and colleagues examined how often sitting should be interrupted. The authors noted that precise conclusions about the optimal frequency remain poorly defined. Breaks lets you customize your schedule; its default timer is not a clinically established prescription.": "Систематичний огляд Yin і колег 2024 року досліджував частоту переривання сидіння. Оптимальна частота залишається недостатньо визначеною. Розклад Breaks можна змінювати; стандартний таймер не є клінічно встановленим призначенням.",
+    "Duran et al. — Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran та співавт. — переривання тривалого сидіння: рандомізоване перехресне дослідження (2023)",
+    "Yin et al. — Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin та співавт. — частота переривання сидіння: систематичний огляд і метааналіз (2024)",
+    "Walking breaks, energy, mood and cerebral blood flow": "Прогулянки, енергія, настрій і мозковий кровообіг",
+    "In a 2018 crossover study of 15 adults, Carter and colleagues found that two-minute walking breaks every 30 minutes prevented the reduction in cerebral blood flow seen during four hours of uninterrupted sitting. This does not establish that breaks prevent dementia or improve cognition in everyone.": "У перехресному дослідженні 2018 року з 15 дорослими Carter і колеги виявили: дві хвилини ходьби кожні 30 запобігали зниженню мозкового кровотоку при чотиригодинному сидінні без перерв. Це не доводить профілактику деменції чи поліпшення когнітивних функцій у всіх.",
+    "A 2016 randomized crossover study of 30 sedentary adults also examined short hourly walking bouts and reported improvements in self-perceived energy and mood compared with prolonged sitting. Individual responses and real-world routines can differ from laboratory conditions.": "Рандомізоване перехресне дослідження 2016 року з 30 малорухливими дорослими також вивчало короткі щогодинні прогулянки й виявило поліпшення суб’єктивної енергії та настрою порівняно з тривалим сидінням. Реакції людей і повсякденні умови можуть відрізнятися від лабораторних.",
+    "Use Breaks to notice long recorded work sessions and plan regular pauses. A higher BRS has not been shown to lower disease risk. Reminders complement overall physical activity, appropriate ergonomics and individual medical care.": "Breaks допомагає помічати тривалі записані сеанси й планувати паузи. Не доведено, що високий BRS знижує ризик хвороб. Нагадування доповнюють активність, належну ергономіку й індивідуальну медичну допомогу.",
+    "Carter et al. — Walking breaks and cerebral blood flow (2018)": "Carter та співавт. — прогулянки й мозковий кровотік (2018)",
+    "Bergouignan et al. — Activity breaks, energy and mood (2016)": "Bergouignan та співавт. — активні перерви, енергія й настрій (2016)",
+    "Ask AI about your break statistics on Mac": "Запитайте ШІ про статистику перерв на Mac",
+    "Use LaunchMe AskAI in the Notch or Dock to explore your Breaks statistics in everyday language. Ask how many breaks you took today, how long you worked or rested, or what your Break Rhythm Score looks like this week. Get answers about your recorded work and rest without searching through each chart.": "У LaunchMe AskAI в Notch або Dock запитуйте про Breaks звичайними словами: скільки перерв сьогодні, скільки роботи чи відпочинку, який BRS цього тижня? Отримуйте відповіді про записаний час без пошуку в кожному графіку.",
+    "Go beyond daily totals: compare this week’s breaks with last week’s, review skipped breaks and ask when you tend to miss a pause. AskAI helps you explore patterns in your Breaks history and consider practical ways to build a more consistent work and rest rhythm. Answers reflect the time LaunchMe has recorded, so you can use them alongside your timeline, BRS and detailed statistics.": "Порівнюйте цей тиждень із минулим, переглядайте пропуски й питайте, коли найчастіше пропускаєте паузи. AskAI допомагає вивчати закономірності історії й способи зробити ритм регулярнішим. Відповіді спираються на записаний LaunchMe час і доповнюють шкалу, BRS та статистику.",
+    "Not sure where to start? Try these questions in LaunchMe AskAI:": "Не знаєте, з чого почати? Спробуйте ці запитання в LaunchMe AskAI:",
+    "LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks": "LaunchMe AskAI у Notch із BRS, часом за комп’ютером, кількістю, тривалістю й пропусками перерв",
+    "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.": "Запитуйте про роботу й відпочинок у Notch або Dock — від підсумків дня до тижневих звичок.",
+    "A closer look at what Breaks for Mac brings to your Mac workspace.": "Дізнайтеся більше про можливості Breaks для вашого Mac.",
+    "Your own work and rest plan.": "Власний план роботи й відпочинку.",
+    "Customize work, short breaks and long breaks. Start with 30 minutes of work and 5 minutes of rest, with a longer pause after every fourth session.": "Налаштуйте роботу, короткі й довгі перерви. Почніть із 30 хвилин роботи й 5 відпочинку та довгої паузи кожного четвертого сеансу.",
+    "A schedule that fits your hours.": "Розклад під ваші години.",
+    "Choose working days, overnight shifts and a lunch interval. Resume manually outside the schedule and get a reminder when your workday ends.": "Виберіть дні, нічні зміни й обід. Продовжуйте вручну поза розкладом і отримуйте нагадування про кінець дня.",
+    "Three Dock widget sizes.": "Три розміри віджета Dock.",
+    "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.": "Компактний таймер або місце для підсумків, BRS, кілець і керування. Фіолетовий — робота, бірюзовий — відпочинок.",
+    "Your day on a timeline.": "День на часовій шкалі.",
+    "Compare planned periods with recorded activity. Scroll, use Command + scroll to zoom and hover for the details of each segment.": "Порівнюйте план із записом. Прокручуйте, масштабуйте з Command і наводьте вказівник для деталей.",
+    "Live in your Notch and Island.": "Наживо в Notch та Island.",
+    "Follow time and progress beside your Notch or Dynamic Island, even while music stays in the center. Open the activity for controls.": "Стежте за часом і поступом поруч із Notch або Dynamic Island, поки музика в центрі. Відкрийте активність для керування.",
+    "Full-screen time to unwind.": "Час для повноекранного відпочинку.",
+    "Slow waves, stars and a countdown on your connected displays. Step away, snooze, skip or return to work when you are ready.": "Повільні хвилі, зірки й відлік на підключених дисплеях. Відійдіть, відкладіть, пропустіть або поверніться, коли готові.",
+    "Flexible reminders.": "Гнучкі нагадування.",
+    "Choose a warning 5–120 seconds ahead, optional sounds and automatic or confirmed rest. Snooze for 5 or 15 minutes, or pause tracking for 30 minutes.": "Попередження за 5–120 секунд, звуки за бажанням, автоматичний чи підтверджений відпочинок. Відкладіть на 5 чи 15 хвилин або зупиніть облік на 30.",
+    "Understand your break habits.": "Зрозумійте свої звички.",
+    "Explore work, rest, skipped breaks and your longest session across days, weeks, months and years. BRS measures recorded break habits, not health.": "Робота, відпочинок, пропуски й найдовший сеанс за дні, тижні, місяці й роки. BRS оцінює записані звички, а не здоров’я.",
+    "One timer with Pomodoro.": "Спільний таймер із Pomodoro.",
+    "Link Breaks and LaunchMe Pomodoro for shared work, short rest and long rest periods, with controls that stay in sync.": "Пов’яжіть Breaks і LaunchMe Pomodoro для спільних періодів роботи, короткого й довгого відпочинку та синхронного керування.",
+    "Your history stays on your Mac.": "Історія залишається на Mac.",
+    "Keep your history locally with no time limit until you delete it. Export JSON or clear history while keeping your settings. No automatic cloud sync.": "Локальне зберігання без строку до видалення. Експортуйте JSON або очистьте історію, зберігши налаштування. Без автоматичної хмарної синхронізації.",
+    "Breaks FAQ": "Запитання про Breaks",
+    "When does Breaks track my time?": "Коли Breaks обліковує час?",
+    "Tracking works while the Breaks widget is in the enabled LaunchMe Dock. Your schedule can pause automatic tracking outside working hours, and you can start or resume manually at any time.": "Коли віджет перебуває в увімкненому Dock LaunchMe. Розклад може зупиняти автоматичний облік поза роботою; почати чи продовжити вручну можна будь-коли.",
+    "Does BRS measure health or physical activity?": "Чи оцінює BRS здоров’я або фізичну активність?",
+    "No. Break Rhythm Score describes the regularity and volume of recorded breaks. It does not assess health, detect walking or sitting, or confirm that you moved away from your Mac. Days without data are not treated as zero.": "Ні. Він описує регулярність і обсяг записаних перерв, не оцінює здоров’я, не визначає ходьбу чи сидіння й не підтверджує відхід від Mac. Дні без даних не нульові.",
+    "Does inactivity automatically count as rest?": "Чи вважається бездіяльність відпочинком автоматично?",
+    "No. Reading, video, calls, games and no input do not stop work tracking by themselves. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded; unknown intervals are not filled in.": "Ні. Читання, відео, дзвінки, ігри й відсутність введення не зупиняють роботу. Під час відпочинку введення рахується роботою. Сон і блокування виключаються; невідомі інтервали не заповнюються.",
+    "Can I postpone a break or start one early?": "Чи можна відкласти перерву або почати раніше?",
+    "Yes. Start rest early, skip a break, snooze for 5 or 15 minutes, or return to work. You can pause tracking manually or for 30 minutes. After planned rest ends, extra time appears with a + sign until you confirm your return to work.": "Так. Почніть раніше, пропустіть, відкладіть на 5 чи 15 хвилин або поверніться до роботи. Зупиніть облік вручну чи на 30 хвилин. Після планового відпочинку час іде зі знаком + до підтвердження повернення.",
+    "Can Breaks work with Pomodoro?": "Чи працює Breaks із Pomodoro?",
+    "Yes. Link it to LaunchMe Pomodoro to use a shared timer and coordinated work, short rest and long rest periods. Controls synchronize between both features.": "Так. Пов’яжіть із LaunchMe Pomodoro для спільного таймера, узгоджених періодів роботи, короткого й довгого відпочинку та синхронного керування.",
+    "Where is my history stored?": "Де зберігається історія?",
+    "On this Mac, with no time limit until you delete it, without automatic cloud synchronization. Export it as JSON or delete the history; your schedule and reminder settings are kept.": "На цьому Mac без обмеження строку, доки ви її не видалите, без автоматичної хмарної синхронізації. Експортуйте JSON або видаліть історію; розклад і нагадування залишаться.",
+    "of work and rest.": "роботи й відпочинку.",
+    "Breaks for Mac: Work & Rest Reminders | LaunchMe": "Breaks для Mac: нагадування про роботу й відпочинок | LaunchMe",
+    "WHO: Physical activity and sedentary behaviour": "ВООЗ: фізична активність і малорухлива поведінка",
+    "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo та співавт.: малорухливість і серцево-судинні наслідки, JACC (2024)",
+    "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran та співавт.: переривання тривалого сидіння: рандомізоване перехресне дослідження (2023)",
+    "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin та співавт.: частота переривання сидіння: систематичний огляд і метааналіз (2024)",
+    "Carter et al.: Walking breaks and cerebral blood flow (2018)": "Carter та співавт.: прогулянки й мозковий кровотік (2018)",
+    "Bergouignan et al.: Activity breaks, energy and mood (2016)": "Bergouignan та співавт.: активні перерви, енергія й настрій (2016)"
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10432,6 +10542,98 @@
       "text:01868": {
         "source": "The",
         "translation": "На момент перевірки"
+      }
+    },
+    "features/index.html": {
+      "attribute:00106": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00107": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "attribute:00193": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00194": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      }
+    },
+    "features/breaks/index.html": {
+      "text:00000": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks для Mac: нагадування про роботу й відпочинок | LaunchMe"
+      },
+      "attribute:00002": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks для Mac: нагадування про роботу й відпочинок | LaunchMe"
+      },
+      "json:00004": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks для Mac: нагадування про роботу й відпочинок | LaunchMe"
+      },
+      "text:00036": {
+        "source": "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.",
+        "translation": "Виберіть малий, середній або великий віджет Dock. Залежно від розміру й стану він показує таймер, Break Rhythm Score, денні підсумки роботи й відпочинку, два кільця поступу та керування. Фіолетовий означає роботу, бірюзовий: відпочинок."
+      },
+      "text:00037": {
+        "source": "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.",
+        "translation": "Таймер і поступ доступні поруч із Notch або Dynamic Island. Музика може лишатися в центрі, а Breaks: обабіч. Наведіть вказівник для збільшення або відкрийте активність для керування."
+      },
+      "text:00049": {
+        "source": "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.",
+        "translation": "Почніть раніше, пропустіть перерву, поверніться до роботи чи відкладіть нагадування на 5 або 15 хвилин. Призупиніть облік вручну чи на 30 хвилин, продовжте або вимкніть. Попередження налаштовується за 5–120 секунд, звуки: окремо. Відпочинок починається автоматично або після підтвердження."
+      },
+      "text:00057": {
+        "source": "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.",
+        "translation": "Break Rhythm Score оцінює звички від 0 до 100: регулярність дає 70%, обсяг відпочинку: 30%. Одна довга перерва не компенсує всі затяжні сеанси. Короткі паузи враховуються за тривалістю, але лише відпочинок від двох хвилин перериває безперервний сеанс у розрахунку регулярності. Дні без даних не вважаються нульовими."
+      },
+      "text:00065": {
+        "source": "What is BRS? Break Rhythm Score explained",
+        "translation": "Що таке BRS: Break Rhythm Score"
+      },
+      "text:00066": {
+        "source": "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.",
+        "translation": "BRS: створена LaunchMe оцінка звичок від 0 до 100. Вона поєднує довжину сеансів між відповідними перервами й обсяг відпочинку відносно роботи за комп’ютером. Регулярність становить 70%, обсяг: 30%."
+      },
+      "text:00068": {
+        "source": "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.",
+        "translation": "BRS: приблизна оцінка звичок LaunchMe без клінічної валідації. Вона не вимірює тиск, ризик хвороб чи загальне здоров’я. Комп’ютерна активність не визначає, сидите ви, стоїте чи ходите."
+      },
+      "text:00072": {
+        "source": "WHO: Physical activity and sedentary behaviour",
+        "translation": "ВООЗ: фізична активність і малорухлива поведінка"
+      },
+      "text:00073": {
+        "source": "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)",
+        "translation": "Ajufo та співавт.: малорухливість і серцево-судинні наслідки, JACC (2024)"
+      },
+      "text:00077": {
+        "source": "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)",
+        "translation": "Duran та співавт.: переривання тривалого сидіння: рандомізоване перехресне дослідження (2023)"
+      },
+      "text:00078": {
+        "source": "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)",
+        "translation": "Yin та співавт.: частота переривання сидіння: систематичний огляд і метааналіз (2024)"
+      },
+      "text:00083": {
+        "source": "Carter et al.: Walking breaks and cerebral blood flow (2018)",
+        "translation": "Carter та співавт.: прогулянки й мозковий кровотік (2018)"
+      },
+      "text:00084": {
+        "source": "Bergouignan et al.: Activity breaks, energy and mood (2016)",
+        "translation": "Bergouignan та співавт.: активні перерви, енергія й настрій (2016)"
+      },
+      "text:00098": {
+        "source": "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.",
+        "translation": "Запитуйте про роботу й відпочинок у Notch або Dock: від підсумків дня до тижневих звичок."
+      },
+      "text:00110": {
+        "source": "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.",
+        "translation": "Компактний таймер або місце для підсумків, BRS, кілець і керування. Фіолетовий: робота, бірюзовий: відпочинок."
       }
     }
   }

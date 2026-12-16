@@ -25,7 +25,7 @@
     "Need Help?": "मदद चाहिए?",
     "If you have any questions or need support, feel free to contact us:": "कोई सवाल हो या सहायता चाहिए, तो बेझिझक हमसे संपर्क करें:",
     "Your Mac Workspace manager": "आपके Mac के कार्यक्षेत्र का मैनेजर",
-    "LaunchMe brings Full Screen Launcher, Notch, Dock, full screen Music Player, automation, file search, widgets, and deep customization into one beautiful app built for macOS 27.": "LaunchMe में Full Screen Launcher, Notch, Dock, फ़ुल-स्क्रीन म्यूज़िक प्लेयर, ऑटोमेशन, फ़ाइल खोज, विजेट और अपनी पसंद के अनुसार बदलाव करने के ढेरों विकल्प हैं—macOS 27 के लिए बने एक ही सुंदर ऐप में।",
+    "LaunchMe brings Full Screen Launcher, Notch, Dock, full screen Music Player, automation, file search, widgets, and deep customization into one beautiful app built for macOS 27.": "LaunchMe में Full Screen Launcher, Notch, Dock, फ़ुल-स्क्रीन म्यूज़िक प्लेयर, ऑटोमेशन, फ़ाइल खोज, विजेट और अपनी पसंद के अनुसार बदलाव करने के ढेरों विकल्प हैं, macOS 27 के लिए बने एक ही सुंदर ऐप में।",
     "Download for macOS": "macOS के लिए डाउनलोड करें",
     "© 2026 LaunchMe — All rights reserved": "© 2026 LaunchMe - सर्वाधिकार सुरक्षित",
     "Built with": "बनाया है",
@@ -10271,8 +10271,118 @@
     "Image creation": "तस्वीरें बनाना",
     "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "ये सामान्य क्षमताएँ हैं, तैयार प्रॉम्प्ट की कोई तय सूची नहीं है। तस्वीर बनाने के लिए Image Playground खुलता है। फ़ाइल और तस्वीर का समर्थन चुने गए मॉडल और मोड पर निर्भर करता है।",
     "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - सर्वाधिकार सुरक्षित",
-    "Find your rhythm": "अपनी लय पाएँ",
-    "Of work and rest": "काम और आराम की"
+    "Find your rhythm": "अपनी लय खोजें",
+    "Of work and rest": "काम और आराम की",
+    "Breaks for Mac — Work & Rest Reminders | LaunchMe": "Mac के लिए Breaks — काम और आराम के रिमाइंडर | LaunchMe",
+    "Find your rhythm of work and rest with LaunchMe Breaks. Keep timers in your Dock and Notch, schedule breaks, enjoy full-screen rest and explore your habits.": "LaunchMe Breaks के साथ अपनी लय पाएँ: Dock और Notch में टाइमर, तय ब्रेक, फ़ुल-स्क्रीन आराम और आदतों के आँकड़े।",
+    "Breaks for Mac": "Mac के लिए Breaks",
+    "Find your rhythm of work and rest. Breaks reminds you to pause, keeps your timer in the Dock and Notch, and helps you notice long work sessions. Set your schedule, take a quiet full-screen break and see your habits over time.": "काम और आराम की अपनी लय खोजें। Breaks विराम याद दिलाता है, Dock और Notch में टाइमर दिखाता है और लंबे कार्य सत्र पहचानने में मदद करता है। समय-सारणी बनाएँ, शांत फ़ुल-स्क्रीन आराम लें और अपनी आदतें देखें।",
+    "Breaks for Mac preview in a MacBook Pro": "MacBook Pro में Mac के लिए Breaks का पूर्वावलोकन",
+    "LaunchMe Breaks preview showing the work and rest interface on Mac": "Mac पर LaunchMe Breaks का काम और आराम वाला इंटरफ़ेस",
+    "Breaks for Mac screen recording": "Mac के लिए Breaks की स्क्रीन रिकॉर्डिंग",
+    "Make room for regular breaks": "नियमित ब्रेक के लिए समय निकालें",
+    "Start with a simple rhythm: 30 minutes of work, 5 minutes of rest and a 15-minute long break after every fourth work session. Or build your own plan with 5–120 minutes of work, 2–30 minutes of short rest and 5–60 minutes of long rest. Schedule a long break every 2–12 sessions, or turn long breaks off.": "30 मिनट काम, 5 मिनट आराम और हर चौथे सत्र के बाद 15 मिनट के लंबे ब्रेक से शुरू करें। या काम 5–120 मिनट, छोटा आराम 2–30 और लंबा आराम 5–60 मिनट रखें। लंबा ब्रेक हर 2–12 सत्र पर रखें या बंद करें।",
+    "Choose your working days, start and finish times, and a separate lunch interval. Overnight shifts are supported too. Automatic tracking pauses outside your schedule, but you can start or resume work manually whenever you need to. You can also disable the schedule and enable an end-of-day reminder.": "काम के दिन, शुरू और खत्म होने का समय तथा अलग दोपहर का अंतराल चुनें। आधी रात पार करने वाली शिफ़्ट भी चलती हैं। तय समय के बाहर अपने-आप रिकॉर्डिंग रुकती है; आप कभी भी मैन्युअल रूप से शुरू या जारी रख सकते हैं। समय-सारणी बंद कर सकते हैं और दिन खत्म होने का रिमाइंडर चालू कर सकते हैं।",
+    "Breaks work schedule settings with weekdays, working hours and a lunch interval": "Breaks में कार्यदिवस, काम के घंटे और दोपहर के ब्रेक की सेटिंग",
+    "Set your work and rest rhythm, then choose when Breaks follows your schedule.": "काम-आराम की लय और Breaks कब समय-सारणी माने, यह तय करें।",
+    "Your timer, right where you work": "टाइमर वहीं, जहाँ आप काम करते हैं",
+    "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.": "छोटा, मध्यम या बड़ा Dock विजेट चुनें। आकार और स्थिति के अनुसार टाइमर, Break Rhythm Score, रोज़ का काम-आराम, प्रगति के दो छल्ले और नियंत्रण दिखते हैं। बैंगनी काम और फ़िरोज़ी आराम है।",
+    "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.": "Notch या Dynamic Island के पास टाइमर और प्रगति देखें। संगीत बीच में और Breaks दोनों ओर रह सकता है। बड़ा करने के लिए पॉइंटर रखें या नियंत्रण के लिए गतिविधि खोलें।",
+    "Breaks tracking runs while its widget is in the enabled LaunchMe Dock. Keep the widget there to record your work and rest rhythm.": "रिकॉर्डिंग तभी चलती है जब Breaks विजेट चालू LaunchMe Dock में हो। काम-आराम दर्ज करने के लिए विजेट वहीं रखें।",
+    "Break widget in the dock in three sizes": "Dock में तीन आकारों वाला Breaks विजेट",
+    "Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline": "BRS, काम-आराम का कुल समय, टाइमर और दिन की टाइमलाइन वाला Breaks Dock विजेट",
+    "Follow your timer in the Dock without leaving your work.": "काम छोड़ने की ज़रूरत बिना Dock में टाइमर देखें।",
+    "Break live activity in the notch and dynamic island": "Notch और Dynamic Island में Breaks की लाइव गतिविधि",
+    "Purple Breaks work timer and progress beside the music activity in Dynamic Island": "Dynamic Island में संगीत के पास बैंगनी Breaks कार्य टाइमर और प्रगति",
+    "Keep your work timer beside music in the Notch and Dynamic Island.": "Notch और Dynamic Island में संगीत के साथ कार्य टाइमर।",
+    "Open live activity to have more control": "ज़्यादा नियंत्रण के लिए लाइव गतिविधि खोलें",
+    "Expanded turquoise short rest timer with pause, snooze and skip controls in Dynamic Island": "Dynamic Island में खुला फ़िरोज़ी छोटे आराम का टाइमर, रोकने, टालने और छोड़ने के बटन के साथ",
+    "Open the activity to pause, snooze or skip a break.": "ब्रेक रोकने, टालने या छोड़ने के लिए गतिविधि खोलें।",
+    "A pause that fits your day": "आपके दिन के अनुसार ब्रेक",
+    "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.": "जल्दी आराम शुरू करें, ब्रेक छोड़ें, काम पर लौटें या रिमाइंडर 5 या 15 मिनट टालें। रिकॉर्डिंग मैन्युअल रूप से या 30 मिनट रोकें, जारी रखें या बंद करें। पहले की चेतावनी 5–120 सेकंड रखें; आवाज़ अलग चुनें। आराम अपने-आप या पुष्टि के बाद शुरू हो सकता है।",
+    "When planned rest ends, the timer shows extra time with a + sign. Confirm your return to work with a button, so finishing the countdown does not automatically mean you are working again.": "तय आराम खत्म होने पर टाइमर अतिरिक्त समय + के साथ दिखाता है। बटन से काम पर वापसी की पुष्टि करें; उलटी गिनती खत्म होना अपने-आप काम शुरू होना नहीं है।",
+    "For a quieter pause, open full-screen rest on your connected displays. Slow waves, twinkling stars, Liquid Glass controls, the clock and a countdown accompany a reminder to step away and move a little. The Dock hides during rest. Snooze, skip, return to work or close the screen with Escape.": "जुड़े डिस्प्ले पर फ़ुल-स्क्रीन आराम खोलें: धीमी लहरें, तारे, Liquid Glass नियंत्रण, घड़ी और उलटी गिनती दूर हटकर थोड़ा चलने की याद दिलाते हैं। Dock छिपता है। टालें, छोड़ें, काम पर लौटें या Escape से बंद करें।",
+    "Full-screen Breaks rest view with stars, waves, a countdown and break controls": "तारों, लहरों, उलटी गिनती और नियंत्रण वाला Breaks फ़ुल-स्क्रीन आराम",
+    "A quiet full-screen reminder to step away from your Mac.": "Mac से थोड़ी देर दूर होने का शांत फ़ुल-स्क्रीन रिमाइंडर।",
+    "See the rhythm behind your working hours": "काम के घंटों के पीछे की लय समझें",
+    "The large widget combines your planned day with recorded work and rest on a scrollable timeline. Hold Command while scrolling to zoom between one and four visible hours. Hover over a segment for its type, start, finish and duration; after browsing, the timeline returns to the current period.": "बड़ा विजेट योजना और दर्ज काम-आराम को स्क्रॉल होने वाली टाइमलाइन में जोड़ता है। Command के साथ स्क्रॉल कर एक से चार घंटे दिखाएँ। हिस्से पर पॉइंटर रखने से प्रकार, शुरुआत, अंत और अवधि दिखती है; फिर वर्तमान समय पर लौटता है।",
+    "Explore daily, weekly, monthly and yearly statistics, including earlier periods. Switch between BRS, time at the computer, counted breaks, total rest, skipped breaks, longest work session and tracked time. Charts and articles help you understand your recorded habits.": "पुरानी अवधि सहित दिन, सप्ताह, महीने और साल के आँकड़े देखें: BRS, कंप्यूटर समय, गिने गए ब्रेक, कुल आराम, छोड़े ब्रेक, सबसे लंबा सत्र और ट्रैक किया समय। ग्राफ़ और लेख दर्ज आदतें समझाते हैं।",
+    "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.": "Break Rhythm Score 0–100 की आदत-रेटिंग है: नियमितता 70%, आराम की मात्रा 30%। एक लंबा आराम सभी लंबे सत्रों की भरपाई नहीं करता। छोटे ब्रेक अवधि में जुड़ते हैं, लेकिन नियमितता में कम-से-कम दो मिनट का ब्रेक ही लगातार सत्र तोड़ता है। बिना डेटा वाले दिन शून्य नहीं गिने जाते।",
+    "BRS describes recorded break habits, not health or your whole day. LaunchMe does not determine whether you are sitting or walking and does not verify physical activity.": "BRS दर्ज आदतें बताता है, स्वास्थ्य या पूरा दिन नहीं। LaunchMe बैठना या चलना नहीं पहचानता और शारीरिक गतिविधि की पुष्टि नहीं करता।",
+    "Breaks statistics window with computer time chart and work and rest metrics above the Dock": "Dock के ऊपर कंप्यूटर समय के ग्राफ़ और काम-आराम के मापों वाली Breaks सांख्यिकी",
+    "Compare your planned day with recorded activity and explore your break habits.": "योजना को दर्ज गतिविधि से मिलाएँ और ब्रेक की आदतें समझें।",
+    "A history grounded in recorded activity": "दर्ज गतिविधि पर आधारित इतिहास",
+    "Reading, watching videos, calls, games and a lack of keyboard input do not stop work tracking on their own. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded, and unknown intervals are not added to work or rest.": "पढ़ना, वीडियो, कॉल, गेम या इनपुट न होना अपने-आप काम की रिकॉर्डिंग नहीं रोकते। चलते आराम में कीबोर्ड या माउस इनपुट काम गिना जाता है। स्लीप और सिस्टम लॉक बाहर रखे जाते हैं; अज्ञात अंतराल नहीं जोड़े जाते।",
+    "Link Breaks with LaunchMe Pomodoro to share one timer, coordinated work and rest periods, and synchronized controls. Your history stays locally on this Mac with no time limit until you delete it. Export it as JSON or delete it while preserving your schedule and reminder settings. There is no automatic cloud sync.": "साझा टाइमर, तालमेल वाले चरण और सिंक नियंत्रण के लिए Breaks को LaunchMe Pomodoro से जोड़ें। इतिहास इस Mac पर बिना समय-सीमा रहता है, जब तक आप मिटाएँ नहीं। JSON निर्यात करें या इतिहास मिटाकर समय-सारणी और रिमाइंडर बचाएँ। अपने-आप क्लाउड सिंक नहीं होता।",
+    "Choose system, light or dark panel appearance. Breaks supports 18 interface languages. For screenshots and videos, a demo mode supplies work, rest or paused values in every widget size while real tracking continues separately. Enable it from the context menu or with Shift–Command–T while hovering over the widget; it resets when you quit LaunchMe.": "सिस्टम, हल्की या गहरी थीम चुनें। Breaks 18 भाषाएँ देता है। फ़ोटो-वीडियो के लिए डेमो मोड हर आकार में काम, आराम या रुकी स्थिति दिखाता है; असली रिकॉर्डिंग अलग चलती है। संदर्भ मेनू या विजेट पर पॉइंटर रखकर Shift–Command–T से चालू करें; LaunchMe छोड़ने पर रीसेट होता है।",
+    "What is BRS? Break Rhythm Score explained": "BRS क्या है? Break Rhythm Score समझें",
+    "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.": "BRS, LaunchMe का बनाया 0–100 का आदत स्कोर है। यह मान्य ब्रेक के बीच सत्र की लंबाई और कंप्यूटर काम के मुकाबले आराम की मात्रा जोड़ता है। नियमितता का भार 70%, आराम का 30% है।",
+    "One long rest does not replace regular pauses throughout the day in this calculation. Breaks shorter than two minutes contribute to rest duration but do not reset a continuous work session for regularity. Use BRS alongside tracked time, your longest work session and the individual work and rest metrics. Days without data are not counted as zero.": "इस गणना में एक लंबा आराम नियमित विराम की जगह नहीं लेता। दो मिनट से छोटे ब्रेक आराम में जुड़ते हैं पर नियमितता का लगातार सत्र रीसेट नहीं करते। BRS के साथ रिकॉर्ड समय, सबसे लंबा सत्र और बाकी माप देखें। बिना डेटा के दिन शून्य नहीं हैं।",
+    "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.": "BRS, LaunchMe का अनुमानित आदत स्कोर है, जिसका नैदानिक सत्यापन नहीं हुआ। यह रक्तचाप, बीमारी का जोखिम या कुल स्वास्थ्य नहीं मापता। कंप्यूटर गतिविधि से बैठना, खड़ा होना या चलना तय नहीं होता।",
+    "Why take movement breaks during computer work?": "कंप्यूटर पर काम करते समय चलने-फिरने का ब्रेक क्यों लें?",
+    "A break reminder for Mac can help you make room for movement during a busy day. WHO recommends limiting sedentary time and replacing it with physical activity of any intensity. LaunchMe Breaks provides reminders and recorded-time feedback; it cannot verify what you do during a pause.": "Mac का ब्रेक रिमाइंडर व्यस्त दिन में चलने-फिरने का समय बनाने में मदद करता है। WHO निष्क्रिय समय घटाकर किसी भी तीव्रता की गतिविधि करने की सलाह देता है। Breaks याद दिलाता और दर्ज समय दिखाता है; ब्रेक में आप क्या करते हैं, यह नहीं जाँचता।",
+    "A large 2024 observational study in JACC associated greater sedentary time with higher risks of heart failure and cardiovascular mortality, including among people meeting recommended exercise levels. An association does not prove that a particular desk routine causes disease, or that a break timer prevents it.": "2024 के बड़े JACC अवलोकन अध्ययन ने अधिक निष्क्रिय समय को हृदय विफलता और हृदय-संबंधी मृत्यु के बढ़े जोखिम से जोड़ा, पर्याप्त व्यायाम करने वालों में भी। संबंध से यह साबित नहीं होता कि कोई खास दिनचर्या बीमारी करती है या टाइमर उसे रोकता है।",
+    "WHO — Physical activity and sedentary behaviour": "WHO — शारीरिक गतिविधि और निष्क्रिय व्यवहार",
+    "Ajufo et al. — Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo व सहकर्मी — निष्क्रियता और हृदय-संबंधी परिणाम, JACC (2024)",
+    "What research says about short, frequent walking breaks": "छोटे, बार-बार चलने के ब्रेक पर शोध क्या कहता है?",
+    "In a small randomized crossover trial with 11 adults, Duran and colleagues tested several walking-break patterns. Five minutes of walking every 30 minutes improved the post-meal glucose response compared with uninterrupted sitting; several tested patterns reduced systolic blood pressure. These were short-term laboratory results, not evidence of long-term disease prevention.": "Duran व सहकर्मियों ने 11 वयस्कों के छोटे यादृच्छिक क्रॉसओवर परीक्षण में चलने के अलग ब्रेक जाँचे। हर 30 मिनट में पाँच मिनट चलने से लगातार बैठने के मुकाबले भोजन के बाद ग्लूकोज़ प्रतिक्रिया सुधरी; कई तरीकों से सिस्टोलिक रक्तचाप घटा। ये अल्पकालिक प्रयोगशाला नतीजे हैं, दीर्घकालिक रोकथाम का प्रमाण नहीं।",
+    "A 2024 systematic review by Yin and colleagues examined how often sitting should be interrupted. The authors noted that precise conclusions about the optimal frequency remain poorly defined. Breaks lets you customize your schedule; its default timer is not a clinically established prescription.": "Yin व सहकर्मियों की 2024 व्यवस्थित समीक्षा ने बैठने में विराम की आवृत्ति देखी। सर्वोत्तम आवृत्ति अब भी स्पष्ट नहीं है। Breaks का कार्यक्रम बदला जा सकता है; डिफ़ॉल्ट टाइमर स्थापित नैदानिक निर्देश नहीं है।",
+    "Duran et al. — Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran व सहकर्मी — लंबे समय बैठने में विराम: यादृच्छिक क्रॉसओवर परीक्षण (2023)",
+    "Yin et al. — Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin व सहकर्मी — बैठने में विराम की आवृत्ति: व्यवस्थित समीक्षा और मेटा-विश्लेषण (2024)",
+    "Walking breaks, energy, mood and cerebral blood flow": "चलने के ब्रेक, ऊर्जा, मनोदशा और मस्तिष्क रक्त प्रवाह",
+    "In a 2018 crossover study of 15 adults, Carter and colleagues found that two-minute walking breaks every 30 minutes prevented the reduction in cerebral blood flow seen during four hours of uninterrupted sitting. This does not establish that breaks prevent dementia or improve cognition in everyone.": "Carter व सहकर्मियों के 2018 क्रॉसओवर अध्ययन में 15 वयस्कों में हर 30 मिनट पर दो मिनट चलने ने लगातार चार घंटे बैठने पर दिखी मस्तिष्क रक्त प्रवाह की कमी रोकी। यह डिमेंशिया रोकथाम या सभी की संज्ञानात्मक क्षमता बेहतर होने का प्रमाण नहीं।",
+    "A 2016 randomized crossover study of 30 sedentary adults also examined short hourly walking bouts and reported improvements in self-perceived energy and mood compared with prolonged sitting. Individual responses and real-world routines can differ from laboratory conditions.": "2016 के 30 निष्क्रिय वयस्कों वाले यादृच्छिक क्रॉसओवर परीक्षण ने भी हर घंटे छोटी सैर देखी और लंबे समय बैठने के मुकाबले स्वयं बताई ऊर्जा व मनोदशा में सुधार पाया। व्यक्तिगत प्रतिक्रिया और रोज़मर्रा की स्थितियाँ प्रयोगशाला से अलग हो सकती हैं।",
+    "Use Breaks to notice long recorded work sessions and plan regular pauses. A higher BRS has not been shown to lower disease risk. Reminders complement overall physical activity, appropriate ergonomics and individual medical care.": "Breaks से लंबे दर्ज सत्र पहचानें और नियमित विराम बनाएँ। ऊँचे BRS से बीमारी का जोखिम घटने का प्रमाण नहीं है। रिमाइंडर शारीरिक गतिविधि, उचित एर्गोनॉमिक्स और व्यक्तिगत चिकित्सा देखभाल के पूरक हैं।",
+    "Carter et al. — Walking breaks and cerebral blood flow (2018)": "Carter व सहकर्मी — चलने के ब्रेक और मस्तिष्क रक्त प्रवाह (2018)",
+    "Bergouignan et al. — Activity breaks, energy and mood (2016)": "Bergouignan व सहकर्मी — सक्रिय ब्रेक, ऊर्जा और मनोदशा (2016)",
+    "Ask AI about your break statistics on Mac": "Mac पर अपने ब्रेक के आँकड़े AI से पूछें",
+    "Use LaunchMe AskAI in the Notch or Dock to explore your Breaks statistics in everyday language. Ask how many breaks you took today, how long you worked or rested, or what your Break Rhythm Score looks like this week. Get answers about your recorded work and rest without searching through each chart.": "Notch या Dock में LaunchMe AskAI से सामान्य भाषा में Breaks पूछें: आज कितने ब्रेक, कितना काम या आराम, इस सप्ताह BRS क्या है? हर ग्राफ़ खोजे बिना दर्ज समय के उत्तर पाएँ।",
+    "Go beyond daily totals: compare this week’s breaks with last week’s, review skipped breaks and ask when you tend to miss a pause. AskAI helps you explore patterns in your Breaks history and consider practical ways to build a more consistent work and rest rhythm. Answers reflect the time LaunchMe has recorded, so you can use them alongside your timeline, BRS and detailed statistics.": "इस सप्ताह को पिछले से मिलाएँ, छोड़े ब्रेक देखें और पूछें कि कब सबसे ज़्यादा छूटते हैं। AskAI इतिहास के पैटर्न और ज़्यादा नियमित लय के तरीके खोजने में मदद करता है। उत्तर LaunchMe के दर्ज समय पर आधारित हैं; टाइमलाइन, BRS और विस्तृत आँकड़ों के साथ उपयोग करें।",
+    "Not sure where to start? Try these questions in LaunchMe AskAI:": "कहाँ से शुरू करें? LaunchMe AskAI में ये सवाल आज़माएँ:",
+    "LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks": "Notch में LaunchMe AskAI के साथ BRS, कंप्यूटर समय, ब्रेक की संख्या, अवधि और छोड़े ब्रेक",
+    "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.": "Notch या Dock में काम-आराम पूछें, रोज़ के कुल से साप्ताहिक पैटर्न तक।",
+    "A closer look at what Breaks for Mac brings to your Mac workspace.": "जानें Breaks आपके Mac कार्यक्षेत्र में क्या जोड़ता है।",
+    "Your own work and rest plan.": "अपनी काम और आराम की योजना।",
+    "Customize work, short breaks and long breaks. Start with 30 minutes of work and 5 minutes of rest, with a longer pause after every fourth session.": "काम, छोटा और लंबा आराम सेट करें। 30 मिनट काम, 5 मिनट आराम और हर चौथे सत्र पर लंबे ब्रेक से शुरू करें।",
+    "A schedule that fits your hours.": "आपके घंटों के अनुसार समय-सारणी।",
+    "Choose working days, overnight shifts and a lunch interval. Resume manually outside the schedule and get a reminder when your workday ends.": "दिन, रात की शिफ़्ट और दोपहर चुनें। समय के बाहर मैन्युअल रूप से जारी रखें और दिन खत्म होने का रिमाइंडर पाएँ।",
+    "Three Dock widget sizes.": "Dock विजेट के तीन आकार।",
+    "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.": "छोटा टाइमर या कुल समय, BRS, प्रगति छल्ले और नियंत्रण के लिए जगह। बैंगनी काम, फ़िरोज़ी आराम।",
+    "Your day on a timeline.": "टाइमलाइन में आपका दिन।",
+    "Compare planned periods with recorded activity. Scroll, use Command + scroll to zoom and hover for the details of each segment.": "योजना और रिकॉर्ड मिलाएँ। स्क्रॉल करें, Command से ज़ूम और हिस्से पर पॉइंटर रखकर विवरण देखें।",
+    "Live in your Notch and Island.": "Notch और Island में लाइव।",
+    "Follow time and progress beside your Notch or Dynamic Island, even while music stays in the center. Open the activity for controls.": "संगीत बीच में रहते हुए Notch या Dynamic Island के पास समय व प्रगति देखें। नियंत्रण के लिए गतिविधि खोलें।",
+    "Full-screen time to unwind.": "फ़ुल-स्क्रीन आराम का समय।",
+    "Slow waves, stars and a countdown on your connected displays. Step away, snooze, skip or return to work when you are ready.": "जुड़े डिस्प्ले पर धीमी लहरें, तारे और उलटी गिनती। दूर हटें, टालें, छोड़ें या तैयार होने पर लौटें।",
+    "Flexible reminders.": "लचीले रिमाइंडर।",
+    "Choose a warning 5–120 seconds ahead, optional sounds and automatic or confirmed rest. Snooze for 5 or 15 minutes, or pause tracking for 30 minutes.": "5–120 सेकंड पहले चेतावनी, वैकल्पिक आवाज़, अपने-आप या पुष्टि पर आराम। 5 या 15 मिनट टालें या रिकॉर्डिंग 30 मिनट रोकें।",
+    "Understand your break habits.": "अपनी ब्रेक की आदत समझें।",
+    "Explore work, rest, skipped breaks and your longest session across days, weeks, months and years. BRS measures recorded break habits, not health.": "दिन, सप्ताह, महीने और साल के काम, आराम, छूटे ब्रेक व सबसे लंबे सत्र देखें। BRS दर्ज आदतों का माप है, स्वास्थ्य का नहीं।",
+    "One timer with Pomodoro.": "Pomodoro के साथ एक टाइमर।",
+    "Link Breaks and LaunchMe Pomodoro for shared work, short rest and long rest periods, with controls that stay in sync.": "Breaks और LaunchMe Pomodoro जोड़कर काम, छोटे-लंबे आराम और नियंत्रण सिंक करें।",
+    "Your history stays on your Mac.": "इतिहास आपके Mac पर रहता है।",
+    "Keep your history locally with no time limit until you delete it. Export JSON or clear history while keeping your settings. No automatic cloud sync.": "मिटाने तक बिना समय-सीमा स्थानीय संग्रह। JSON निर्यात या सेटिंग बचाकर इतिहास साफ़ करें। अपने-आप क्लाउड सिंक नहीं।",
+    "Breaks FAQ": "Breaks के आम सवाल",
+    "When does Breaks track my time?": "Breaks मेरा समय कब दर्ज करता है?",
+    "Tracking works while the Breaks widget is in the enabled LaunchMe Dock. Your schedule can pause automatic tracking outside working hours, and you can start or resume manually at any time.": "जब विजेट चालू LaunchMe Dock में हो। समय-सारणी काम के बाहर अपने-आप रिकॉर्डिंग रोक सकती है; कभी भी मैन्युअल शुरुआत या वापसी कर सकते हैं।",
+    "Does BRS measure health or physical activity?": "क्या BRS स्वास्थ्य या शारीरिक गतिविधि मापता है?",
+    "No. Break Rhythm Score describes the regularity and volume of recorded breaks. It does not assess health, detect walking or sitting, or confirm that you moved away from your Mac. Days without data are not treated as zero.": "नहीं। यह दर्ज ब्रेक की नियमितता और मात्रा बताता है, स्वास्थ्य नहीं जाँचता, बैठना-चलना नहीं पहचानता और Mac से दूर जाने की पुष्टि नहीं करता। बिना डेटा के दिन शून्य नहीं हैं।",
+    "Does inactivity automatically count as rest?": "क्या निष्क्रियता अपने-आप आराम है?",
+    "No. Reading, video, calls, games and no input do not stop work tracking by themselves. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded; unknown intervals are not filled in.": "नहीं। पढ़ना, वीडियो, कॉल, गेम और इनपुट न होना काम नहीं रोकते। आराम में इनपुट काम गिना जाता है। स्लीप व लॉक बाहर रहते हैं; अज्ञात समय नहीं भरा जाता।",
+    "Can I postpone a break or start one early?": "क्या ब्रेक टाल या जल्दी शुरू कर सकता हूँ?",
+    "Yes. Start rest early, skip a break, snooze for 5 or 15 minutes, or return to work. You can pause tracking manually or for 30 minutes. After planned rest ends, extra time appears with a + sign until you confirm your return to work.": "हाँ। जल्दी शुरू करें, छोड़ें, 5 या 15 मिनट टालें या काम पर लौटें। रिकॉर्डिंग मैन्युअल या 30 मिनट रोकें। तय आराम के बाद वापसी की पुष्टि तक समय + के साथ दिखता है।",
+    "Can Breaks work with Pomodoro?": "क्या Breaks Pomodoro के साथ काम करता है?",
+    "Yes. Link it to LaunchMe Pomodoro to use a shared timer and coordinated work, short rest and long rest periods. Controls synchronize between both features.": "हाँ। साझा टाइमर, तालमेल वाले काम व छोटे-लंबे आराम और सिंक नियंत्रण के लिए LaunchMe Pomodoro से जोड़ें।",
+    "Where is my history stored?": "इतिहास कहाँ रहता है?",
+    "On this Mac, with no time limit until you delete it, without automatic cloud synchronization. Export it as JSON or delete the history; your schedule and reminder settings are kept.": "इस Mac पर बिना समय-सीमा जब तक आप मिटाएँ नहीं; अपने-आप क्लाउड सिंक नहीं। JSON निर्यात या इतिहास हटाएँ; समय-सारणी और रिमाइंडर बचते हैं।",
+    "of work and rest.": "काम और आराम के बीच।",
+    "Breaks for Mac: Work & Rest Reminders | LaunchMe": "Mac के लिए Breaks: काम और आराम के रिमाइंडर | LaunchMe",
+    "WHO: Physical activity and sedentary behaviour": "WHO: शारीरिक गतिविधि और निष्क्रिय व्यवहार",
+    "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo व सहकर्मी: निष्क्रियता और हृदय-संबंधी परिणाम, JACC (2024)",
+    "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran व सहकर्मी: लंबे समय बैठने में विराम: यादृच्छिक क्रॉसओवर परीक्षण (2023)",
+    "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin व सहकर्मी: बैठने में विराम की आवृत्ति: व्यवस्थित समीक्षा और मेटा-विश्लेषण (2024)",
+    "Carter et al.: Walking breaks and cerebral blood flow (2018)": "Carter व सहकर्मी: चलने के ब्रेक और मस्तिष्क रक्त प्रवाह (2018)",
+    "Bergouignan et al.: Activity breaks, energy and mood (2016)": "Bergouignan व सहकर्मी: सक्रिय ब्रेक, ऊर्जा और मनोदशा (2016)"
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10533,6 +10643,62 @@
       "text:01868": {
         "source": "The",
         "translation": "उस समय"
+      }
+    },
+    "features/index.html": {
+      "attribute:00106": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00107": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "attribute:00193": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00194": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      }
+    },
+    "features/breaks/index.html": {
+      "text:00000": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac के लिए Breaks: काम और आराम के रिमाइंडर | LaunchMe"
+      },
+      "attribute:00002": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac के लिए Breaks: काम और आराम के रिमाइंडर | LaunchMe"
+      },
+      "json:00004": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac के लिए Breaks: काम और आराम के रिमाइंडर | LaunchMe"
+      },
+      "text:00072": {
+        "source": "WHO: Physical activity and sedentary behaviour",
+        "translation": "WHO: शारीरिक गतिविधि और निष्क्रिय व्यवहार"
+      },
+      "text:00073": {
+        "source": "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)",
+        "translation": "Ajufo व सहकर्मी: निष्क्रियता और हृदय-संबंधी परिणाम, JACC (2024)"
+      },
+      "text:00077": {
+        "source": "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)",
+        "translation": "Duran व सहकर्मी: लंबे समय बैठने में विराम: यादृच्छिक क्रॉसओवर परीक्षण (2023)"
+      },
+      "text:00078": {
+        "source": "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)",
+        "translation": "Yin व सहकर्मी: बैठने में विराम की आवृत्ति: व्यवस्थित समीक्षा और मेटा-विश्लेषण (2024)"
+      },
+      "text:00083": {
+        "source": "Carter et al.: Walking breaks and cerebral blood flow (2018)",
+        "translation": "Carter व सहकर्मी: चलने के ब्रेक और मस्तिष्क रक्त प्रवाह (2018)"
+      },
+      "text:00084": {
+        "source": "Bergouignan et al.: Activity breaks, energy and mood (2016)",
+        "translation": "Bergouignan व सहकर्मी: सक्रिय ब्रेक, ऊर्जा और मनोदशा (2016)"
       }
     }
   }

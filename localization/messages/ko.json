@@ -10272,7 +10272,117 @@
     "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "정해진 프롬프트 목록이 없는 일반 기능입니다. 이미지 생성은 Image Playground를 엽니다. 파일 및 이미지 지원은 선택한 모델과 모드에 따라 다릅니다.",
     "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - 모든 권리 보유",
     "Find your rhythm": "나만의 리듬을 찾으세요",
-    "Of work and rest": "일과 휴식 모두"
+    "Of work and rest": "일과 휴식 모두",
+    "Breaks for Mac — Work & Rest Reminders | LaunchMe": "Mac 휴식·작업 알림 — Breaks | LaunchMe",
+    "Find your rhythm of work and rest with LaunchMe Breaks. Keep timers in your Dock and Notch, schedule breaks, enjoy full-screen rest and explore your habits.": "LaunchMe Breaks로 나만의 리듬을 찾으세요. Dock과 Notch 타이머, 휴식 일정, 전체 화면 휴식, 습관 통계를 제공합니다.",
+    "Breaks for Mac": "Mac용 Breaks",
+    "Find your rhythm of work and rest. Breaks reminds you to pause, keeps your timer in the Dock and Notch, and helps you notice long work sessions. Set your schedule, take a quiet full-screen break and see your habits over time.": "일과 휴식의 리듬을 찾으세요. Breaks는 쉬어 갈 때를 알려 주고 Dock과 Notch에 타이머를 표시하며 긴 작업 세션을 알아차리도록 돕습니다. 일정을 정하고 조용한 전체 화면으로 쉬면서 습관의 변화를 살펴보세요.",
+    "Breaks for Mac preview in a MacBook Pro": "MacBook Pro 안의 Mac용 Breaks 미리보기",
+    "LaunchMe Breaks preview showing the work and rest interface on Mac": "Mac에서 실행 중인 LaunchMe Breaks 작업·휴식 인터페이스",
+    "Breaks for Mac screen recording": "Mac용 Breaks 화면 녹화",
+    "Make room for regular breaks": "규칙적인 휴식을 위한 시간",
+    "Start with a simple rhythm: 30 minutes of work, 5 minutes of rest and a 15-minute long break after every fourth work session. Or build your own plan with 5–120 minutes of work, 2–30 minutes of short rest and 5–60 minutes of long rest. Schedule a long break every 2–12 sessions, or turn long breaks off.": "30분 작업, 5분 휴식, 네 번째 작업마다 15분 긴 휴식으로 시작하세요. 작업 5–120분, 짧은 휴식 2–30분, 긴 휴식 5–60분으로 조정할 수 있습니다. 긴 휴식은 2–12회 작업마다 설정하거나 끌 수 있습니다.",
+    "Choose your working days, start and finish times, and a separate lunch interval. Overnight shifts are supported too. Automatic tracking pauses outside your schedule, but you can start or resume work manually whenever you need to. You can also disable the schedule and enable an end-of-day reminder.": "작업 요일, 시작·종료 시각, 별도 점심시간을 선택하세요. 자정을 넘는 근무도 지원합니다. 일정 밖에서는 자동 기록이 멈추지만 언제든 수동으로 시작하거나 재개할 수 있습니다. 일정을 끄거나 업무 종료 알림을 켤 수도 있습니다.",
+    "Breaks work schedule settings with weekdays, working hours and a lunch interval": "작업 요일, 시간, 점심 구간을 보여 주는 Breaks 일정 설정",
+    "Set your work and rest rhythm, then choose when Breaks follows your schedule.": "일과 휴식의 리듬, Breaks가 일정을 따를 시간을 정하세요.",
+    "Your timer, right where you work": "작업하는 곳에 있는 타이머",
+    "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.": "Dock 위젯은 소형·중형·대형 중 선택할 수 있습니다. 크기와 상태에 따라 타이머, Break Rhythm Score, 일일 작업·휴식 합계, 진행 링 두 개와 제어 버튼을 보여 줍니다. 보라색은 작업, 청록색은 휴식입니다.",
+    "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.": "Notch나 Dynamic Island 옆에서 시간과 진행 상황을 확인하세요. 음악은 가운데, Breaks는 양옆에 표시할 수 있습니다. 포인터를 올려 확대하거나 활동을 열어 제어하세요.",
+    "Breaks tracking runs while its widget is in the enabled LaunchMe Dock. Keep the widget there to record your work and rest rhythm.": "Breaks 기록은 위젯이 켜진 LaunchMe Dock에 있는 동안 작동합니다. 작업·휴식 리듬을 기록하려면 위젯을 Dock에 두세요.",
+    "Break widget in the dock in three sizes": "세 가지 크기의 Dock Breaks 위젯",
+    "Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline": "BRS, 작업·휴식 합계, 타이머와 일일 타임라인을 보여 주는 Breaks Dock 위젯",
+    "Follow your timer in the Dock without leaving your work.": "작업을 이어 가면서 Dock에서 타이머를 확인하세요.",
+    "Break live activity in the notch and dynamic island": "Notch와 Dynamic Island의 Breaks 실시간 활동",
+    "Purple Breaks work timer and progress beside the music activity in Dynamic Island": "Dynamic Island 음악 옆의 보라색 Breaks 작업 타이머와 진행 표시",
+    "Keep your work timer beside music in the Notch and Dynamic Island.": "Notch와 Dynamic Island에서 음악과 작업 타이머를 함께 보세요.",
+    "Open live activity to have more control": "실시간 활동을 열어 더 자세히 제어하세요",
+    "Expanded turquoise short rest timer with pause, snooze and skip controls in Dynamic Island": "Dynamic Island에서 펼친 청록색 짧은 휴식 타이머와 일시 정지·미루기·건너뛰기 버튼",
+    "Open the activity to pause, snooze or skip a break.": "활동을 열어 휴식을 멈추거나 미루거나 건너뛰세요.",
+    "A pause that fits your day": "하루 흐름에 맞는 휴식",
+    "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.": "일찍 쉬거나 건너뛰거나 작업으로 돌아가고, 알림을 5분 또는 15분 미룰 수 있습니다. 기록을 수동 또는 30분간 멈추고 재개하거나 끄세요. 사전 알림은 5–120초, 소리는 별도 설정입니다. 휴식은 자동 또는 확인 후 시작할 수 있습니다.",
+    "When planned rest ends, the timer shows extra time with a + sign. Confirm your return to work with a button, so finishing the countdown does not automatically mean you are working again.": "예정된 휴식이 끝나면 타이머가 추가 시간을 +로 보여 줍니다. 버튼으로 복귀를 확인하므로 카운트 종료가 자동으로 작업 재개를 뜻하지 않습니다.",
+    "For a quieter pause, open full-screen rest on your connected displays. Slow waves, twinkling stars, Liquid Glass controls, the clock and a countdown accompany a reminder to step away and move a little. The Dock hides during rest. Snooze, skip, return to work or close the screen with Escape.": "연결된 화면에서 전체 화면 휴식을 여세요. 느린 파도, 별, Liquid Glass 제어부, 시계와 카운트다운이 컴퓨터에서 떨어져 움직일 때를 알려 줍니다. Dock은 숨겨집니다. 미루기, 건너뛰기, 복귀 또는 Escape로 닫기가 가능합니다.",
+    "Full-screen Breaks rest view with stars, waves, a countdown and break controls": "별, 파도, 카운트다운과 제어 버튼이 있는 Breaks 전체 화면 휴식",
+    "A quiet full-screen reminder to step away from your Mac.": "Mac에서 잠시 떨어지도록 돕는 조용한 전체 화면 알림.",
+    "See the rhythm behind your working hours": "작업 시간 속 리듬을 살펴보세요",
+    "The large widget combines your planned day with recorded work and rest on a scrollable timeline. Hold Command while scrolling to zoom between one and four visible hours. Hover over a segment for its type, start, finish and duration; after browsing, the timeline returns to the current period.": "대형 위젯은 계획과 기록된 작업·휴식 구간을 스크롤 타임라인에 함께 표시합니다. Command를 누르고 스크롤하면 1~4시간 범위로 확대·축소됩니다. 구간 위에서 종류, 시작, 종료, 길이를 확인하고 나면 현재 구간으로 돌아옵니다.",
+    "Explore daily, weekly, monthly and yearly statistics, including earlier periods. Switch between BRS, time at the computer, counted breaks, total rest, skipped breaks, longest work session and tracked time. Charts and articles help you understand your recorded habits.": "이전 기간을 포함한 일·주·월·년 통계를 살펴보세요. BRS, 컴퓨터 시간, 인정된 휴식 수, 총 휴식, 건너뛴 휴식, 최장 작업 세션과 추적 시간을 전환할 수 있습니다. 그래프와 글이 기록된 습관의 이해를 돕습니다.",
+    "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.": "Break Rhythm Score는 0–100점으로, 규칙성 70%, 휴식량 30%를 반영합니다. 한 번의 긴 휴식으로 모든 긴 작업을 상쇄할 수 없습니다. 짧은 휴식도 시간에 포함되지만 규칙성 계산에서 연속 작업을 끊는 것은 최소 2분 휴식입니다. 데이터 없는 날은 0점으로 세지 않습니다.",
+    "BRS describes recorded break habits, not health or your whole day. LaunchMe does not determine whether you are sitting or walking and does not verify physical activity.": "BRS는 기록된 습관을 설명하며 건강이나 하루 전체를 평가하지 않습니다. LaunchMe는 앉기·걷기를 감지하거나 신체 활동을 확인하지 않습니다.",
+    "Breaks statistics window with computer time chart and work and rest metrics above the Dock": "Dock 위 컴퓨터 시간 그래프와 작업·휴식 지표가 있는 Breaks 통계 창",
+    "Compare your planned day with recorded activity and explore your break habits.": "계획과 기록된 활동을 비교하며 휴식 습관을 살펴보세요.",
+    "A history grounded in recorded activity": "기록된 활동에 근거한 이력",
+    "Reading, watching videos, calls, games and a lack of keyboard input do not stop work tracking on their own. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded, and unknown intervals are not added to work or rest.": "읽기, 영상, 통화, 게임, 입력 없음만으로는 작업 기록이 멈추지 않습니다. 진행 중인 휴식에서 키보드·마우스 입력은 작업으로 계산됩니다. 잠자기와 시스템 잠금은 제외하고 알 수 없는 시간은 추가하지 않습니다.",
+    "Link Breaks with LaunchMe Pomodoro to share one timer, coordinated work and rest periods, and synchronized controls. Your history stays locally on this Mac with no time limit until you delete it. Export it as JSON or delete it while preserving your schedule and reminder settings. There is no automatic cloud sync.": "LaunchMe Pomodoro와 연결하면 타이머, 작업·휴식 주기, 제어를 공유·동기화합니다. 이력은 삭제할 때까지 기한 없이 이 Mac에 저장됩니다. JSON 내보내기 또는 일정·알림 설정을 남긴 이력 삭제가 가능합니다. 자동 클라우드 동기화는 없습니다.",
+    "Choose system, light or dark panel appearance. Breaks supports 18 interface languages. For screenshots and videos, a demo mode supplies work, rest or paused values in every widget size while real tracking continues separately. Enable it from the context menu or with Shift–Command–T while hovering over the widget; it resets when you quit LaunchMe.": "시스템·라이트·다크 테마와 18개 언어를 지원합니다. 촬영용 데모 모드는 모든 크기에 작업·휴식·일시 정지 예시를 표시하며 실제 기록은 별도로 계속됩니다. 위젯 위에서 메뉴 또는 Shift–Command–T로 켜며 LaunchMe 종료 시 초기화됩니다.",
+    "What is BRS? Break Rhythm Score explained": "BRS란? Break Rhythm Score 이해하기",
+    "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.": "BRS는 LaunchMe가 만든 0–100점 습관 지표입니다. 인정되는 휴식 사이 작업 세션 길이와 컴퓨터 작업 대비 휴식량을 합칩니다. 규칙성 70%, 휴식량 30%입니다.",
+    "One long rest does not replace regular pauses throughout the day in this calculation. Breaks shorter than two minutes contribute to rest duration but do not reset a continuous work session for regularity. Use BRS alongside tracked time, your longest work session and the individual work and rest metrics. Days without data are not counted as zero.": "이 계산에서 한 번의 긴 휴식은 규칙적인 쉼을 대체하지 않습니다. 2분 미만 휴식은 시간에 더해지지만 규칙성의 연속 작업을 초기화하지 않습니다. 기록 시간, 최장 세션, 개별 지표와 함께 보세요. 데이터 없는 날은 0점이 아닙니다.",
+    "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.": "BRS는 임상 검증을 받지 않은 LaunchMe의 대략적 습관 점수입니다. 혈압, 질병 위험, 전반적 건강을 측정하지 않습니다. 컴퓨터 활동으로 앉기·서기·걷기를 알 수 없습니다.",
+    "Why take movement breaks during computer work?": "컴퓨터 작업 중 움직이는 휴식이 필요한 이유",
+    "A break reminder for Mac can help you make room for movement during a busy day. WHO recommends limiting sedentary time and replacing it with physical activity of any intensity. LaunchMe Breaks provides reminders and recorded-time feedback; it cannot verify what you do during a pause.": "Mac 휴식 알림은 바쁜 날 움직일 시간을 만드는 데 도움이 됩니다. WHO는 좌식 시간을 줄이고 어떤 강도든 신체 활동으로 대체하도록 권합니다. Breaks는 알림과 기록 피드백을 제공하지만 휴식 중 행동을 확인하지 않습니다.",
+    "A large 2024 observational study in JACC associated greater sedentary time with higher risks of heart failure and cardiovascular mortality, including among people meeting recommended exercise levels. An association does not prove that a particular desk routine causes disease, or that a break timer prevents it.": "2024년 JACC 대규모 관찰 연구는 충분히 운동하는 사람을 포함해 좌식 시간이 길수록 심부전·심혈관 사망 위험이 높다는 연관성을 보고했습니다. 특정 책상 습관이 질병을 유발하거나 타이머가 예방한다는 증거는 아닙니다.",
+    "WHO — Physical activity and sedentary behaviour": "WHO — 신체 활동과 좌식 행동",
+    "Ajufo et al. — Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo 등 — 좌식 행동과 심혈관 결과, JACC (2024)",
+    "What research says about short, frequent walking breaks": "짧고 잦은 걷기 휴식에 관한 연구",
+    "In a small randomized crossover trial with 11 adults, Duran and colleagues tested several walking-break patterns. Five minutes of walking every 30 minutes improved the post-meal glucose response compared with uninterrupted sitting; several tested patterns reduced systolic blood pressure. These were short-term laboratory results, not evidence of long-term disease prevention.": "Duran 등은 성인 11명의 소규모 무작위 교차시험에서 여러 걷기 휴식을 시험했습니다. 30분마다 5분 걷기는 계속 앉기보다 식후 혈당 반응을 개선했고 여러 방식이 수축기 혈압을 낮췄습니다. 단기 실험실 결과이며 장기 질병 예방의 증거는 아닙니다.",
+    "A 2024 systematic review by Yin and colleagues examined how often sitting should be interrupted. The authors noted that precise conclusions about the optimal frequency remain poorly defined. Breaks lets you customize your schedule; its default timer is not a clinically established prescription.": "Yin 등의 2024년 체계적 문헌고찰은 앉는 시간을 끊는 빈도를 살펴봤습니다. 최적 빈도에 대한 명확한 결론은 아직 부족합니다. Breaks 일정은 조절 가능하며 기본 타이머는 임상적으로 확립된 처방이 아닙니다.",
+    "Duran et al. — Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran 등 — 장시간 앉기 중단: 무작위 교차시험 (2023)",
+    "Yin et al. — Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin 등 — 앉기 중단 빈도: 체계적 문헌고찰 및 메타분석 (2024)",
+    "Walking breaks, energy, mood and cerebral blood flow": "걷기 휴식, 활력, 기분과 뇌혈류",
+    "In a 2018 crossover study of 15 adults, Carter and colleagues found that two-minute walking breaks every 30 minutes prevented the reduction in cerebral blood flow seen during four hours of uninterrupted sitting. This does not establish that breaks prevent dementia or improve cognition in everyone.": "Carter 등의 2018년 성인 15명 교차연구에서 30분마다 2분 걷기는 4시간 연속 앉을 때 나타난 뇌혈류 감소를 막았습니다. 치매 예방이나 모든 사람의 인지 개선을 입증하지는 않습니다.",
+    "A 2016 randomized crossover study of 30 sedentary adults also examined short hourly walking bouts and reported improvements in self-perceived energy and mood compared with prolonged sitting. Individual responses and real-world routines can differ from laboratory conditions.": "2016년 좌식 생활 성인 30명의 무작위 교차시험도 매시간 짧은 걷기를 연구해 오래 앉기보다 주관적 활력과 기분의 개선을 보고했습니다. 개인 반응과 일상은 실험실과 다를 수 있습니다.",
+    "Use Breaks to notice long recorded work sessions and plan regular pauses. A higher BRS has not been shown to lower disease risk. Reminders complement overall physical activity, appropriate ergonomics and individual medical care.": "Breaks로 기록된 긴 세션을 알아차리고 규칙적인 휴식을 계획하세요. 높은 BRS가 질병 위험을 낮춘다는 근거는 없습니다. 알림은 신체 활동, 적절한 인체공학, 개인 의료를 보완합니다.",
+    "Carter et al. — Walking breaks and cerebral blood flow (2018)": "Carter 등 — 걷기 휴식과 뇌혈류 (2018)",
+    "Bergouignan et al. — Activity breaks, energy and mood (2016)": "Bergouignan 등 — 활동 휴식, 활력과 기분 (2016)",
+    "Ask AI about your break statistics on Mac": "Mac 휴식 통계를 AI에게 물어보세요",
+    "Use LaunchMe AskAI in the Notch or Dock to explore your Breaks statistics in everyday language. Ask how many breaks you took today, how long you worked or rested, or what your Break Rhythm Score looks like this week. Get answers about your recorded work and rest without searching through each chart.": "Notch나 Dock의 LaunchMe AskAI에서 일상 언어로 Breaks를 물어보세요. 오늘 휴식 횟수, 작업·휴식 시간, 이번 주 BRS 등 그래프를 하나씩 찾지 않고 기록된 시간을 확인할 수 있습니다.",
+    "Go beyond daily totals: compare this week’s breaks with last week’s, review skipped breaks and ask when you tend to miss a pause. AskAI helps you explore patterns in your Breaks history and consider practical ways to build a more consistent work and rest rhythm. Answers reflect the time LaunchMe has recorded, so you can use them alongside your timeline, BRS and detailed statistics.": "이번 주와 지난주를 비교하고 건너뛴 휴식이나 자주 놓치는 시간대를 물어보세요. AskAI는 이력의 패턴과 더 규칙적인 리듬을 위한 방법을 살펴보도록 돕습니다. 답변은 LaunchMe 기록 시간에 기반하므로 타임라인, BRS, 상세 통계와 함께 사용하세요.",
+    "Not sure where to start? Try these questions in LaunchMe AskAI:": "어디서 시작할까요? LaunchMe AskAI에서 다음 질문을 시도하세요:",
+    "LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks": "Notch의 LaunchMe AskAI에 표시된 BRS, 컴퓨터 시간, 휴식 횟수·길이와 건너뛴 휴식",
+    "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.": "Notch나 Dock에서 일일 합계부터 주간 패턴까지 작업과 휴식을 물어보세요.",
+    "A closer look at what Breaks for Mac brings to your Mac workspace.": "Breaks가 Mac 작업 공간에 제공하는 기능을 자세히 알아보세요.",
+    "Your own work and rest plan.": "나만의 작업·휴식 계획.",
+    "Customize work, short breaks and long breaks. Start with 30 minutes of work and 5 minutes of rest, with a longer pause after every fourth session.": "작업, 짧은 휴식과 긴 휴식을 설정하세요. 작업 30분, 휴식 5분, 네 번째 세션마다 긴 휴식으로 시작합니다.",
+    "A schedule that fits your hours.": "작업 시간에 맞는 일정.",
+    "Choose working days, overnight shifts and a lunch interval. Resume manually outside the schedule and get a reminder when your workday ends.": "요일, 야간 근무, 점심을 선택하세요. 일정 밖에서 수동 재개하고 업무 종료 알림을 받으세요.",
+    "Three Dock widget sizes.": "세 가지 Dock 위젯 크기.",
+    "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.": "작은 타이머 또는 일일 합계, BRS, 진행 링과 제어를 위한 공간. 보라색 작업, 청록색 휴식.",
+    "Your day on a timeline.": "타임라인으로 보는 하루.",
+    "Compare planned periods with recorded activity. Scroll, use Command + scroll to zoom and hover for the details of each segment.": "계획과 기록을 비교하세요. 스크롤, Command 확대·축소, 포인터로 구간 상세를 확인합니다.",
+    "Live in your Notch and Island.": "Notch와 Island에서 실시간으로.",
+    "Follow time and progress beside your Notch or Dynamic Island, even while music stays in the center. Open the activity for controls.": "음악은 가운데 두고 Notch나 Dynamic Island 옆에서 시간과 진행을 보세요. 활동을 열어 제어합니다.",
+    "Full-screen time to unwind.": "전체 화면으로 쉬는 시간.",
+    "Slow waves, stars and a countdown on your connected displays. Step away, snooze, skip or return to work when you are ready.": "연결된 화면에 느린 파도, 별과 카운트다운. 잠시 떨어지거나 미루고 건너뛰거나 준비되면 돌아오세요.",
+    "Flexible reminders.": "유연한 알림.",
+    "Choose a warning 5–120 seconds ahead, optional sounds and automatic or confirmed rest. Snooze for 5 or 15 minutes, or pause tracking for 30 minutes.": "5–120초 전 알림, 선택적 소리, 자동 또는 확인 후 휴식. 5·15분 미루기나 30분 기록 일시 정지도 가능합니다.",
+    "Understand your break habits.": "휴식 습관 이해하기.",
+    "Explore work, rest, skipped breaks and your longest session across days, weeks, months and years. BRS measures recorded break habits, not health.": "일·주·월·년별 작업, 휴식, 건너뜀과 최장 세션을 살펴보세요. BRS는 기록 습관 지표이며 건강 측정이 아닙니다.",
+    "One timer with Pomodoro.": "Pomodoro와 하나의 타이머.",
+    "Link Breaks and LaunchMe Pomodoro for shared work, short rest and long rest periods, with controls that stay in sync.": "Breaks와 LaunchMe Pomodoro를 연결해 작업, 짧은·긴 휴식을 공유하고 제어를 동기화하세요.",
+    "Your history stays on your Mac.": "이력은 내 Mac에.",
+    "Keep your history locally with no time limit until you delete it. Export JSON or clear history while keeping your settings. No automatic cloud sync.": "삭제할 때까지 무기한 로컬 저장. JSON 내보내기나 설정을 유지한 이력 삭제가 가능합니다. 자동 클라우드 동기화는 없습니다.",
+    "Breaks FAQ": "Breaks 자주 묻는 질문",
+    "When does Breaks track my time?": "Breaks는 언제 시간을 기록하나요?",
+    "Tracking works while the Breaks widget is in the enabled LaunchMe Dock. Your schedule can pause automatic tracking outside working hours, and you can start or resume manually at any time.": "위젯이 활성 LaunchMe Dock에 있을 때입니다. 일정 밖 자동 기록은 멈출 수 있지만 언제든 수동 시작·재개할 수 있습니다.",
+    "Does BRS measure health or physical activity?": "BRS는 건강이나 신체 활동을 측정하나요?",
+    "No. Break Rhythm Score describes the regularity and volume of recorded breaks. It does not assess health, detect walking or sitting, or confirm that you moved away from your Mac. Days without data are not treated as zero.": "아니요. 기록된 휴식의 규칙성과 양을 설명합니다. 건강 평가, 앉기·걷기 감지, Mac에서 떨어졌는지 확인하지 않습니다. 데이터 없는 날은 0점이 아닙니다.",
+    "Does inactivity automatically count as rest?": "입력이 없으면 자동으로 휴식인가요?",
+    "No. Reading, video, calls, games and no input do not stop work tracking by themselves. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded; unknown intervals are not filled in.": "아니요. 읽기, 영상, 통화, 게임, 입력 없음은 작업을 멈추지 않습니다. 휴식 중 입력은 작업입니다. 잠자기와 잠금은 제외하고 알 수 없는 시간은 채우지 않습니다.",
+    "Can I postpone a break or start one early?": "휴식을 미루거나 일찍 시작할 수 있나요?",
+    "Yes. Start rest early, skip a break, snooze for 5 or 15 minutes, or return to work. You can pause tracking manually or for 30 minutes. After planned rest ends, extra time appears with a + sign until you confirm your return to work.": "네. 일찍 시작, 건너뛰기, 5·15분 미루기 또는 작업 복귀가 가능합니다. 기록은 수동 또는 30분간 멈출 수 있습니다. 예정 휴식 뒤에는 복귀 확인까지 +로 추가 시간이 표시됩니다.",
+    "Can Breaks work with Pomodoro?": "Pomodoro와 함께 사용할 수 있나요?",
+    "Yes. Link it to LaunchMe Pomodoro to use a shared timer and coordinated work, short rest and long rest periods. Controls synchronize between both features.": "네. LaunchMe Pomodoro와 연결해 공통 타이머, 조율된 작업과 짧은·긴 휴식, 동기화된 제어를 사용하세요.",
+    "Where is my history stored?": "이력은 어디에 저장되나요?",
+    "On this Mac, with no time limit until you delete it, without automatic cloud synchronization. Export it as JSON or delete the history; your schedule and reminder settings are kept.": "삭제할 때까지 기한 없이 이 Mac에 저장되고 자동 클라우드 동기화는 없습니다. JSON으로 내보내거나 이력을 지워도 일정과 알림 설정은 남습니다.",
+    "of work and rest.": "일과 휴식 사이에서.",
+    "Breaks for Mac: Work & Rest Reminders | LaunchMe": "Mac 휴식·작업 알림: Breaks | LaunchMe",
+    "WHO: Physical activity and sedentary behaviour": "WHO: 신체 활동과 좌식 행동",
+    "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo 등: 좌식 행동과 심혈관 결과, JACC (2024)",
+    "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran 등: 장시간 앉기 중단: 무작위 교차시험 (2023)",
+    "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin 등: 앉기 중단 빈도: 체계적 문헌고찰 및 메타분석 (2024)",
+    "Carter et al.: Walking breaks and cerebral blood flow (2018)": "Carter 등: 걷기 휴식과 뇌혈류 (2018)",
+    "Bergouignan et al.: Activity breaks, energy and mood (2016)": "Bergouignan 등: 활동 휴식, 활력과 기분 (2016)"
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10484,6 +10594,62 @@
       "text:01868": {
         "source": "The",
         "translation": "당시"
+      }
+    },
+    "features/index.html": {
+      "attribute:00106": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00107": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "attribute:00193": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00194": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      }
+    },
+    "features/breaks/index.html": {
+      "text:00000": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac 휴식·작업 알림: Breaks | LaunchMe"
+      },
+      "attribute:00002": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac 휴식·작업 알림: Breaks | LaunchMe"
+      },
+      "json:00004": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Mac 휴식·작업 알림: Breaks | LaunchMe"
+      },
+      "text:00072": {
+        "source": "WHO: Physical activity and sedentary behaviour",
+        "translation": "WHO: 신체 활동과 좌식 행동"
+      },
+      "text:00073": {
+        "source": "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)",
+        "translation": "Ajufo 등: 좌식 행동과 심혈관 결과, JACC (2024)"
+      },
+      "text:00077": {
+        "source": "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)",
+        "translation": "Duran 등: 장시간 앉기 중단: 무작위 교차시험 (2023)"
+      },
+      "text:00078": {
+        "source": "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)",
+        "translation": "Yin 등: 앉기 중단 빈도: 체계적 문헌고찰 및 메타분석 (2024)"
+      },
+      "text:00083": {
+        "source": "Carter et al.: Walking breaks and cerebral blood flow (2018)",
+        "translation": "Carter 등: 걷기 휴식과 뇌혈류 (2018)"
+      },
+      "text:00084": {
+        "source": "Bergouignan et al.: Activity breaks, energy and mood (2016)",
+        "translation": "Bergouignan 등: 활동 휴식, 활력과 기분 (2016)"
       }
     }
   }

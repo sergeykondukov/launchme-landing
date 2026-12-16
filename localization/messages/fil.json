@@ -10272,7 +10272,117 @@
     "These are general capabilities, without a finite built-in list of ready-made prompts. Image creation opens Image Playground. File and image support depends on the selected model and mode.": "Mga pangkalahatang kakayahan ito na walang takdang listahan ng handang prompt. Binubuksan ng paggawa ng larawan ang Image Playground. Nakadepende ang suporta sa file at larawan sa napiling model at mode.",
     "© 2026 LaunchMe - All rights reserved": "© 2026 LaunchMe - Nakalaan ang lahat ng karapatan",
     "Find your rhythm": "Hanapin ang ritmo mo",
-    "Of work and rest": "sa trabaho at pahinga"
+    "Of work and rest": "sa trabaho at pahinga",
+    "Breaks for Mac — Work & Rest Reminders | LaunchMe": "Breaks para sa Mac — paalala sa trabaho at pahinga | LaunchMe",
+    "Find your rhythm of work and rest with LaunchMe Breaks. Keep timers in your Dock and Notch, schedule breaks, enjoy full-screen rest and explore your habits.": "Hanapin ang ritmo mo sa LaunchMe Breaks: timer sa Dock at Notch, iskedyul ng pahinga, full-screen na pahinga at estadistika ng mga nakagawian.",
+    "Breaks for Mac": "Breaks para sa Mac",
+    "Find your rhythm of work and rest. Breaks reminds you to pause, keeps your timer in the Dock and Notch, and helps you notice long work sessions. Set your schedule, take a quiet full-screen break and see your habits over time.": "Hanapin ang ritmo mo sa trabaho at pahinga. Nagpapaalala ang Breaks na huminto, nagpapakita ng timer sa Dock at Notch, at tumutulong mapansin ang mahahabang sesyon. Itakda ang iskedyul, magpahinga sa full screen, at tingnan ang mga nakagawian mo.",
+    "Breaks for Mac preview in a MacBook Pro": "Preview ng Breaks para sa Mac sa MacBook Pro",
+    "LaunchMe Breaks preview showing the work and rest interface on Mac": "Interface ng trabaho at pahinga ng LaunchMe Breaks sa Mac",
+    "Breaks for Mac screen recording": "Screen recording ng Breaks para sa Mac",
+    "Make room for regular breaks": "Maglaan ng oras para sa regular na pahinga",
+    "Start with a simple rhythm: 30 minutes of work, 5 minutes of rest and a 15-minute long break after every fourth work session. Or build your own plan with 5–120 minutes of work, 2–30 minutes of short rest and 5–60 minutes of long rest. Schedule a long break every 2–12 sessions, or turn long breaks off.": "Magsimula sa 30 minutong trabaho, 5 minutong pahinga at 15 minutong mahabang pahinga tuwing ikaapat na sesyon. Maaari ring itakda ang trabaho sa 5–120 minuto, maikling pahinga sa 2–30 at mahaba sa 5–60. Piliin ang mahabang pahinga tuwing 2–12 sesyon o i-off ito.",
+    "Choose your working days, start and finish times, and a separate lunch interval. Overnight shifts are supported too. Automatic tracking pauses outside your schedule, but you can start or resume work manually whenever you need to. You can also disable the schedule and enable an end-of-day reminder.": "Piliin ang mga araw, simula at pagtatapos ng trabaho at hiwalay na tanghalian. Puwede ang shift na lampas hatinggabi. Humihinto ang awtomatikong tala sa labas ng iskedyul, pero puwedeng magsimula o magpatuloy nang mano-mano anumang oras. Puwedeng i-off ang iskedyul at i-on ang paalala sa pagtatapos ng araw.",
+    "Breaks work schedule settings with weekdays, working hours and a lunch interval": "Iskedyul ng Breaks na may araw, oras ng trabaho at tanghalian",
+    "Set your work and rest rhythm, then choose when Breaks follows your schedule.": "Itakda ang ritmo at kung kailan susunod ang Breaks sa iskedyul mo.",
+    "Your timer, right where you work": "Timer mismo sa lugar ng trabaho mo",
+    "Choose a small, medium or large Dock widget. Depending on its size and state, it shows the current timer, Break Rhythm Score, daily work and rest totals, two daily progress rings and quick controls. Purple means work; turquoise means rest.": "Pumili ng maliit, katamtaman o malaking Dock widget. Depende sa laki at estado, ipinapakita nito ang timer, Break Rhythm Score, kabuuang trabaho at pahinga ngayong araw, dalawang progress ring at mga kontrol. Lila para sa trabaho, turkesa para sa pahinga.",
+    "Keep the timer and progress beside your Notch or Dynamic Island. Breaks can appear alongside music, with music in the center and the break activity at the sides. Hover to enlarge the elements or open the activity to reach its controls.": "Tingnan ang oras at progreso sa tabi ng Notch o Dynamic Island. Maaaring manatili ang musika sa gitna at Breaks sa mga gilid. Itapat ang pointer para palakihin o buksan ang aktibidad para sa kontrol.",
+    "Breaks tracking runs while its widget is in the enabled LaunchMe Dock. Keep the widget there to record your work and rest rhythm.": "Gumagana ang pagtatala habang nasa naka-on na LaunchMe Dock ang Breaks widget. Panatilihin ito roon para maitala ang ritmo ng trabaho at pahinga.",
+    "Break widget in the dock in three sizes": "Breaks widget sa Dock sa tatlong laki",
+    "Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline": "Breaks Dock widget na may BRS, kabuuang trabaho at pahinga, timer at timeline ng araw",
+    "Follow your timer in the Dock without leaving your work.": "Sundan ang timer sa Dock habang nagtatrabaho.",
+    "Break live activity in the notch and dynamic island": "Live activity ng Breaks sa Notch at Dynamic Island",
+    "Purple Breaks work timer and progress beside the music activity in Dynamic Island": "Lilang timer ng trabaho at progreso ng Breaks sa tabi ng musika sa Dynamic Island",
+    "Keep your work timer beside music in the Notch and Dynamic Island.": "Timer ng trabaho kasama ng musika sa Notch at Dynamic Island.",
+    "Open live activity to have more control": "Buksan ang live activity para sa dagdag na kontrol",
+    "Expanded turquoise short rest timer with pause, snooze and skip controls in Dynamic Island": "Pinalawak na turkesang timer ng maikling pahinga na may pause, snooze at skip sa Dynamic Island",
+    "Open the activity to pause, snooze or skip a break.": "Buksan ang aktibidad para ihinto sandali, ipagpaliban o laktawan ang pahinga.",
+    "A pause that fits your day": "Pahingang akma sa araw mo",
+    "Start a break early, skip it, return to work or snooze the reminder for 5 or 15 minutes. Pause tracking manually, pause for 30 minutes, resume or turn it off. Choose a warning 5–120 seconds before a break and enable sounds separately. Breaks can start rest automatically or wait for your confirmation.": "Magsimula nang maaga, lumaktaw, bumalik sa trabaho o ipagpaliban ang paalala nang 5 o 15 minuto. Ihinto ang tala nang mano-mano o 30 minuto, ipagpatuloy o i-off. Itakda ang babala 5–120 segundo bago ang pahinga at ang tunog nang hiwalay. Awtomatiko o may kumpirmasyon ang pagsisimula.",
+    "When planned rest ends, the timer shows extra time with a + sign. Confirm your return to work with a button, so finishing the countdown does not automatically mean you are working again.": "Pagkatapos ng nakaplanong pahinga, may + ang dagdag na oras sa timer. Kumpirmahin ang pagbalik gamit ang button; hindi awtomatikong trabaho ang pagtatapos ng countdown.",
+    "For a quieter pause, open full-screen rest on your connected displays. Slow waves, twinkling stars, Liquid Glass controls, the clock and a countdown accompany a reminder to step away and move a little. The Dock hides during rest. Snooze, skip, return to work or close the screen with Escape.": "Buksan ang full-screen na pahinga sa mga nakakonektang display: mababagal na alon, bituin, Liquid Glass, orasan at countdown ang paalala para lumayo at gumalaw. Nakatago ang Dock. Ipagpaliban, laktawan, bumalik sa trabaho o isara gamit ang Escape.",
+    "Full-screen Breaks rest view with stars, waves, a countdown and break controls": "Full-screen na pahinga ng Breaks na may bituin, alon, countdown at kontrol",
+    "A quiet full-screen reminder to step away from your Mac.": "Tahimik na full-screen na paalala para lumayo muna sa Mac.",
+    "See the rhythm behind your working hours": "Kilalanin ang ritmo ng oras ng trabaho",
+    "The large widget combines your planned day with recorded work and rest on a scrollable timeline. Hold Command while scrolling to zoom between one and four visible hours. Hover over a segment for its type, start, finish and duration; after browsing, the timeline returns to the current period.": "Pinagsasama ng malaking widget ang plano at naitalang trabaho at pahinga sa nai-scroll na timeline. Command + scroll para makita ang isa hanggang apat na oras. Itapat ang pointer para sa uri, simula, dulo at tagal; pagkatapos ay babalik sa kasalukuyang oras.",
+    "Explore daily, weekly, monthly and yearly statistics, including earlier periods. Switch between BRS, time at the computer, counted breaks, total rest, skipped breaks, longest work session and tracked time. Charts and articles help you understand your recorded habits.": "Tingnan ang estadistika sa araw, linggo, buwan at taon, pati nakaraan: BRS, oras sa computer, bilang ng pahinga, kabuuang pahinga, nalaktawang pahinga, pinakamahabang sesyon at naitalang oras. Tumutulong ang mga graph at artikulo sa pag-unawa sa nakagawian.",
+    "Break Rhythm Score is LaunchMe’s 0–100 measure of break habits: regularity contributes 70% and rest volume 30%. One long rest does not make up for every extended work session. Short rests contribute by duration, but only a break of at least two minutes interrupts a continuous work session in the regularity calculation. Days without data are not scored as zero.": "Ang Break Rhythm Score ay 0–100: pagiging regular 70%, dami ng pahinga 30%. Hindi nababawi ng isang mahabang pahinga ang lahat ng mahabang sesyon. Nadadagdag ang maiikling pahinga sa tagal, pero dalawang minuto pataas lang ang pumuputol sa tuloy-tuloy na sesyon sa kalkulasyon ng regularidad. Hindi zero ang araw na walang datos.",
+    "BRS describes recorded break habits, not health or your whole day. LaunchMe does not determine whether you are sitting or walking and does not verify physical activity.": "Inilalarawan ng BRS ang naitalang gawi, hindi kalusugan o buong araw. Hindi natutukoy ng LaunchMe kung nakaupo o naglalakad ka at hindi nito pinatutunayan ang pisikal na aktibidad.",
+    "Breaks statistics window with computer time chart and work and rest metrics above the Dock": "Estadistika ng Breaks na may graph ng oras sa computer at sukatan ng trabaho at pahinga sa ibabaw ng Dock",
+    "Compare your planned day with recorded activity and explore your break habits.": "Ihambing ang plano sa naitalang aktibidad at kilalanin ang gawi mo sa pahinga.",
+    "A history grounded in recorded activity": "History batay sa naitalang aktibidad",
+    "Reading, watching videos, calls, games and a lack of keyboard input do not stop work tracking on their own. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded, and unknown intervals are not added to work or rest.": "Hindi kusang humihinto ang tala ng trabaho dahil sa pagbabasa, video, tawag, laro o kawalan ng input. Habang may pahinga, trabaho ang input sa keyboard o mouse. Hindi kasama ang sleep at system lock; hindi dinadagdagan ang hindi alam na pagitan.",
+    "Link Breaks with LaunchMe Pomodoro to share one timer, coordinated work and rest periods, and synchronized controls. Your history stays locally on this Mac with no time limit until you delete it. Export it as JSON or delete it while preserving your schedule and reminder settings. There is no automatic cloud sync.": "Iugnay ang Breaks sa LaunchMe Pomodoro para sa iisang timer, magkatugmang yugto at sabayang kontrol. Nananatili ang history sa Mac na ito nang walang takdang panahon hanggang burahin mo. I-export bilang JSON o burahin habang pinapanatili ang iskedyul at paalala. Walang awtomatikong cloud sync.",
+    "Choose system, light or dark panel appearance. Breaks supports 18 interface languages. For screenshots and videos, a demo mode supplies work, rest or paused values in every widget size while real tracking continues separately. Enable it from the context menu or with Shift–Command–T while hovering over the widget; it resets when you quit LaunchMe.": "Pumili ng system, light o dark na tema. May 18 wika ang Breaks. Para sa mga kuha, ipinapakita ng demo mode ang trabaho, pahinga o pause sa lahat ng laki habang hiwalay na nagpapatuloy ang tunay na tala. I-on sa context menu o Shift–Command–T habang nakatapat sa widget; nare-reset sa pag-exit ng LaunchMe.",
+    "What is BRS? Break Rhythm Score explained": "Ano ang BRS? Unawain ang Break Rhythm Score",
+    "BRS is a 0–100 habit score created by LaunchMe to make your recorded work and break rhythm easier to understand. It combines the length of work sessions between qualifying breaks with the amount of rest relative to computer work. Regularity contributes 70% of the score, and rest volume contributes 30%.": "Ang BRS ay 0–100 na marka ng gawi na ginawa ng LaunchMe. Pinagsasama nito ang tagal ng sesyon sa pagitan ng angkop na pahinga at dami ng pahinga kaugnay ng trabaho sa computer. Regularidad 70%, dami 30%.",
+    "One long rest does not replace regular pauses throughout the day in this calculation. Breaks shorter than two minutes contribute to rest duration but do not reset a continuous work session for regularity. Use BRS alongside tracked time, your longest work session and the individual work and rest metrics. Days without data are not counted as zero.": "Hindi pamalit sa regular na paghinto ang isang mahabang pahinga sa kalkulasyong ito. Nadadagdag ang wala pang dalawang minuto pero hindi nito nire-reset ang tuloy-tuloy na sesyon para sa regularidad. Gamitin ang BRS kasama ng oras, pinakamahabang sesyon at iba pang sukatan. Hindi zero ang araw na walang datos.",
+    "BRS is an approximate LaunchMe habit score. It has not undergone clinical validation and does not measure blood pressure, disease risk or overall health. Computer activity cannot establish whether you are sitting, standing or walking.": "Tinatayang marka ng gawi ang BRS ng LaunchMe, na walang klinikal na pagpapatunay. Hindi nito sinusukat ang presyon ng dugo, panganib ng sakit o pangkalahatang kalusugan. Hindi masasabi ng aktibidad sa computer kung nakaupo, nakatayo o naglalakad ka.",
+    "Why take movement breaks during computer work?": "Bakit gumalaw sa mga pahinga sa computer?",
+    "A break reminder for Mac can help you make room for movement during a busy day. WHO recommends limiting sedentary time and replacing it with physical activity of any intensity. LaunchMe Breaks provides reminders and recorded-time feedback; it cannot verify what you do during a pause.": "Makakatulong ang paalala sa Mac na maglaan ng oras para gumalaw. Inirerekomenda ng WHO na bawasan ang oras na hindi gumagalaw at palitan ng aktibidad sa anumang tindi. Nagpapaalala at nagpapakita ng naitalang oras ang Breaks, pero hindi sinusuri ang ginagawa mo sa pahinga.",
+    "A large 2024 observational study in JACC associated greater sedentary time with higher risks of heart failure and cardiovascular mortality, including among people meeting recommended exercise levels. An association does not prove that a particular desk routine causes disease, or that a break timer prevents it.": "Iniugnay ng malaking obserbasyonal na pag-aaral sa JACC noong 2024 ang mas matagal na hindi paggalaw sa mas mataas na panganib ng heart failure at cardiovascular na pagkamatay, kahit sa sapat mag-ehersisyo. Hindi patunay ang ugnayan na sakit ang dulot ng isang routine o na naiiwasan ito ng timer.",
+    "WHO — Physical activity and sedentary behaviour": "WHO — pisikal na aktibidad at sedentaryong asal",
+    "Ajufo et al. — Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo at mga kasama — hindi paggalaw at cardiovascular na resulta, JACC (2024)",
+    "What research says about short, frequent walking breaks": "Ano ang sabi ng pag-aaral sa maikli at madalas na paglalakad?",
+    "In a small randomized crossover trial with 11 adults, Duran and colleagues tested several walking-break patterns. Five minutes of walking every 30 minutes improved the post-meal glucose response compared with uninterrupted sitting; several tested patterns reduced systolic blood pressure. These were short-term laboratory results, not evidence of long-term disease prevention.": "Sinubukan nina Duran ang mga pahinga sa paglalakad sa maliit na randomized crossover trial sa 11 adulto. Limang minuto bawat 30 minuto ang nagpabuti ng tugon ng glucose matapos kumain kumpara sa tuloy-tuloy na upo; ilang pattern ang nagpababa ng systolic na presyon. Panandaliang resulta sa laboratoryo ito, hindi patunay ng pangmatagalang pag-iwas sa sakit.",
+    "A 2024 systematic review by Yin and colleagues examined how often sitting should be interrupted. The authors noted that precise conclusions about the optimal frequency remain poorly defined. Breaks lets you customize your schedule; its default timer is not a clinically established prescription.": "Sinuri ng sistematikong review nina Yin noong 2024 ang dalas ng paghinto sa pag-upo. Hindi pa tiyak ang pinakamainam na dalas. Nababago ang iskedyul ng Breaks; hindi klinikal na reseta ang default na timer.",
+    "Duran et al. — Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran at mga kasama — paghinto sa matagal na upo: randomized crossover trial (2023)",
+    "Yin et al. — Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin at mga kasama — dalas ng paghinto sa upo: sistematikong review at meta-analysis (2024)",
+    "Walking breaks, energy, mood and cerebral blood flow": "Paglalakad, sigla, mood at daloy ng dugo sa utak",
+    "In a 2018 crossover study of 15 adults, Carter and colleagues found that two-minute walking breaks every 30 minutes prevented the reduction in cerebral blood flow seen during four hours of uninterrupted sitting. This does not establish that breaks prevent dementia or improve cognition in everyone.": "Sa crossover na pag-aaral sa 15 adulto noong 2018, nakita nina Carter na dalawang minutong lakad bawat 30 minuto ang pumigil sa pagbaba ng daloy ng dugo sa utak sa apat na oras na tuloy-tuloy na upo. Hindi nito pinatutunayan ang pag-iwas sa dementia o mas mahusay na pag-iisip para sa lahat.",
+    "A 2016 randomized crossover study of 30 sedentary adults also examined short hourly walking bouts and reported improvements in self-perceived energy and mood compared with prolonged sitting. Individual responses and real-world routines can differ from laboratory conditions.": "Sinuri rin ng randomized crossover trial sa 30 sedentaryong adulto noong 2016 ang maiikling lakad bawat oras at iniulat ang mas mabuting sariling pagtataya ng sigla at mood kaysa sa matagal na upo. Maaaring iba ang personal na tugon at araw-araw na buhay sa laboratoryo.",
+    "Use Breaks to notice long recorded work sessions and plan regular pauses. A higher BRS has not been shown to lower disease risk. Reminders complement overall physical activity, appropriate ergonomics and individual medical care.": "Gamitin ang Breaks para mapansin ang mahahabang naitalang sesyon at magplano ng pahinga. Hindi napatunayang nagpapababa ng panganib ng sakit ang mataas na BRS. Dagdag ang paalala sa paggalaw, wastong ergonomiya at indibidwal na pangangalagang medikal.",
+    "Carter et al. — Walking breaks and cerebral blood flow (2018)": "Carter at mga kasama — pahingang lakad at daloy ng dugo sa utak (2018)",
+    "Bergouignan et al. — Activity breaks, energy and mood (2016)": "Bergouignan at mga kasama — aktibong pahinga, sigla at mood (2016)",
+    "Ask AI about your break statistics on Mac": "Itanong sa AI ang estadistika ng pahinga sa Mac",
+    "Use LaunchMe AskAI in the Notch or Dock to explore your Breaks statistics in everyday language. Ask how many breaks you took today, how long you worked or rested, or what your Break Rhythm Score looks like this week. Get answers about your recorded work and rest without searching through each chart.": "Gamitin ang LaunchMe AskAI sa Notch o Dock para magtanong tungkol sa Breaks sa karaniwang salita: ilang pahinga ngayon, gaano katagal ang trabaho o pahinga, ano ang BRS ngayong linggo? Makakuha ng sagot sa naitalang oras nang hindi hinahanap ang bawat graph.",
+    "Go beyond daily totals: compare this week’s breaks with last week’s, review skipped breaks and ask when you tend to miss a pause. AskAI helps you explore patterns in your Breaks history and consider practical ways to build a more consistent work and rest rhythm. Answers reflect the time LaunchMe has recorded, so you can use them alongside your timeline, BRS and detailed statistics.": "Ihambing ang linggong ito sa nakaraan, tingnan ang nalaktawang pahinga at itanong kung kailan ito madalas mangyari. Tumutulong ang AskAI na tuklasin ang pattern sa history at mga paraan sa mas regular na ritmo. Batay ang sagot sa naitalang oras ng LaunchMe at kasama nitong gamitin ang timeline, BRS at detalyadong estadistika.",
+    "Not sure where to start? Try these questions in LaunchMe AskAI:": "Hindi alam kung saan magsisimula? Subukan ang mga tanong na ito sa LaunchMe AskAI:",
+    "LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks": "LaunchMe AskAI sa Notch na may BRS, oras sa computer, bilang at tagal ng pahinga at mga nalaktawan",
+    "Ask about your work and rest in the Notch or Dock, from today’s totals to weekly break patterns.": "Itanong ang trabaho at pahinga sa Notch o Dock, mula sa kabuuan ng araw hanggang sa pattern ng linggo.",
+    "A closer look at what Breaks for Mac brings to your Mac workspace.": "Kilalanin ang mga tampok ng Breaks para sa workspace mo sa Mac.",
+    "Your own work and rest plan.": "Sarili mong plano ng trabaho at pahinga.",
+    "Customize work, short breaks and long breaks. Start with 30 minutes of work and 5 minutes of rest, with a longer pause after every fourth session.": "Iangkop ang trabaho at maikli at mahabang pahinga. Magsimula sa 30 minutong trabaho, 5 minutong pahinga at mas mahabang pahinga tuwing ikaapat na sesyon.",
+    "A schedule that fits your hours.": "Iskedyul na akma sa oras mo.",
+    "Choose working days, overnight shifts and a lunch interval. Resume manually outside the schedule and get a reminder when your workday ends.": "Piliin ang araw, night shift at tanghalian. Magpatuloy nang mano-mano sa labas ng iskedyul at tumanggap ng paalala sa pagtatapos.",
+    "Three Dock widget sizes.": "Tatlong laki ng Dock widget.",
+    "Keep a compact timer or make room for daily totals, BRS, progress rings and controls. Purple for work, turquoise for rest.": "Compact na timer o espasyo para sa kabuuan, BRS, progress ring at kontrol. Lila para sa trabaho, turkesa para sa pahinga.",
+    "Your day on a timeline.": "Araw mo sa isang timeline.",
+    "Compare planned periods with recorded activity. Scroll, use Command + scroll to zoom and hover for the details of each segment.": "Ihambing ang plano at tala. Mag-scroll, mag-zoom gamit ang Command at itapat ang pointer para sa detalye.",
+    "Live in your Notch and Island.": "Live sa Notch at Island.",
+    "Follow time and progress beside your Notch or Dynamic Island, even while music stays in the center. Open the activity for controls.": "Sundan ang oras at progreso sa tabi ng Notch o Dynamic Island habang nasa gitna ang musika. Buksan para sa kontrol.",
+    "Full-screen time to unwind.": "Full-screen na oras para magpahinga.",
+    "Slow waves, stars and a countdown on your connected displays. Step away, snooze, skip or return to work when you are ready.": "Mabagal na alon, bituin at countdown sa nakakonektang display. Lumayo, ipagpaliban, laktawan o bumalik kapag handa.",
+    "Flexible reminders.": "Naiaangkop na mga paalala.",
+    "Choose a warning 5–120 seconds ahead, optional sounds and automatic or confirmed rest. Snooze for 5 or 15 minutes, or pause tracking for 30 minutes.": "Babala 5–120 segundo bago, opsyonal na tunog, awtomatiko o kumpirmadong pahinga. Ipagpaliban nang 5 o 15 minuto o ihinto ang tala nang 30.",
+    "Understand your break habits.": "Unawain ang gawi mo sa pahinga.",
+    "Explore work, rest, skipped breaks and your longest session across days, weeks, months and years. BRS measures recorded break habits, not health.": "Trabaho, pahinga, mga nalaktawan at pinakamahabang sesyon ayon sa araw, linggo, buwan at taon. Naitalang gawi ang BRS, hindi kalusugan.",
+    "One timer with Pomodoro.": "Iisang timer kasama ng Pomodoro.",
+    "Link Breaks and LaunchMe Pomodoro for shared work, short rest and long rest periods, with controls that stay in sync.": "Iugnay ang Breaks at LaunchMe Pomodoro para sa parehong trabaho, maikli at mahabang pahinga at sabayang kontrol.",
+    "Your history stays on your Mac.": "Nasa Mac mo ang history.",
+    "Keep your history locally with no time limit until you delete it. Export JSON or clear history while keeping your settings. No automatic cloud sync.": "Lokal na imbakan na walang takdang panahon hanggang burahin. I-export ang JSON o burahin ang history nang pinapanatili ang setting. Walang awtomatikong cloud sync.",
+    "Breaks FAQ": "Mga tanong tungkol sa Breaks",
+    "When does Breaks track my time?": "Kailan nagtatala ng oras ang Breaks?",
+    "Tracking works while the Breaks widget is in the enabled LaunchMe Dock. Your schedule can pause automatic tracking outside working hours, and you can start or resume manually at any time.": "Habang nasa naka-on na LaunchMe Dock ang widget. Maaaring ihinto ng iskedyul ang awtomatikong tala sa labas ng trabaho; puwedeng magsimula o magpatuloy nang mano-mano anumang oras.",
+    "Does BRS measure health or physical activity?": "Sinusukat ba ng BRS ang kalusugan o pisikal na aktibidad?",
+    "No. Break Rhythm Score describes the regularity and volume of recorded breaks. It does not assess health, detect walking or sitting, or confirm that you moved away from your Mac. Days without data are not treated as zero.": "Hindi. Regularidad at dami ng naitalang pahinga ang inilalarawan nito, hindi kalusugan, paglakad o pag-upo, o patunay na lumayo ka sa Mac. Hindi zero ang araw na walang datos.",
+    "Does inactivity automatically count as rest?": "Awtomatiko bang pahinga ang kawalan ng aktibidad?",
+    "No. Reading, video, calls, games and no input do not stop work tracking by themselves. During a running break, keyboard or mouse input counts as work. Sleep and system lock are excluded; unknown intervals are not filled in.": "Hindi. Hindi humihinto ang trabaho dahil sa pagbasa, video, tawag, laro o walang input. Trabaho ang input habang nagpapahinga. Hindi kasama ang sleep at system lock; hindi pinupunan ang hindi alam na pagitan.",
+    "Can I postpone a break or start one early?": "Puwede bang ipagpaliban o simulan nang maaga ang pahinga?",
+    "Yes. Start rest early, skip a break, snooze for 5 or 15 minutes, or return to work. You can pause tracking manually or for 30 minutes. After planned rest ends, extra time appears with a + sign until you confirm your return to work.": "Oo. Magsimula nang maaga, lumaktaw, ipagpaliban nang 5 o 15 minuto o bumalik sa trabaho. Ihinto ang tala nang mano-mano o 30 minuto. May + ang oras matapos ang planadong pahinga hanggang kumpirmahin ang pagbalik.",
+    "Can Breaks work with Pomodoro?": "Gumagana ba ang Breaks kasama ng Pomodoro?",
+    "Yes. Link it to LaunchMe Pomodoro to use a shared timer and coordinated work, short rest and long rest periods. Controls synchronize between both features.": "Oo. Iugnay sa LaunchMe Pomodoro para sa iisang timer, magkatugmang trabaho at maikli at mahabang pahinga at sabayang kontrol.",
+    "Where is my history stored?": "Saan nakaimbak ang history?",
+    "On this Mac, with no time limit until you delete it, without automatic cloud synchronization. Export it as JSON or delete the history; your schedule and reminder settings are kept.": "Sa Mac na ito nang walang takdang panahon hanggang burahin mo, walang awtomatikong cloud sync. I-export ang JSON o burahin ang history; nananatili ang iskedyul at paalala.",
+    "of work and rest.": "sa trabaho at pahinga.",
+    "Breaks for Mac: Work & Rest Reminders | LaunchMe": "Breaks para sa Mac: paalala sa trabaho at pahinga | LaunchMe",
+    "WHO: Physical activity and sedentary behaviour": "WHO: pisikal na aktibidad at sedentaryong asal",
+    "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)": "Ajufo at mga kasama: hindi paggalaw at cardiovascular na resulta, JACC (2024)",
+    "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)": "Duran at mga kasama: paghinto sa matagal na upo: randomized crossover trial (2023)",
+    "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)": "Yin at mga kasama: dalas ng paghinto sa upo: sistematikong review at meta-analysis (2024)",
+    "Carter et al.: Walking breaks and cerebral blood flow (2018)": "Carter at mga kasama: pahingang lakad at daloy ng dugo sa utak (2018)",
+    "Bergouignan et al.: Activity breaks, energy and mood (2016)": "Bergouignan at mga kasama: aktibong pahinga, sigla at mood (2016)"
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10436,6 +10546,62 @@
       "text:01868": {
         "source": "The",
         "translation": "Ang"
+      }
+    },
+    "features/index.html": {
+      "attribute:00106": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00107": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "attribute:00193": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      },
+      "text:00194": {
+        "source": "Breaks",
+        "translation": "Breaks"
+      }
+    },
+    "features/breaks/index.html": {
+      "text:00000": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks para sa Mac: paalala sa trabaho at pahinga | LaunchMe"
+      },
+      "attribute:00002": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks para sa Mac: paalala sa trabaho at pahinga | LaunchMe"
+      },
+      "json:00004": {
+        "source": "Breaks for Mac: Work & Rest Reminders | LaunchMe",
+        "translation": "Breaks para sa Mac: paalala sa trabaho at pahinga | LaunchMe"
+      },
+      "text:00072": {
+        "source": "WHO: Physical activity and sedentary behaviour",
+        "translation": "WHO: pisikal na aktibidad at sedentaryong asal"
+      },
+      "text:00073": {
+        "source": "Ajufo et al.: Sedentary behavior and cardiovascular outcomes, JACC (2024)",
+        "translation": "Ajufo at mga kasama: hindi paggalaw at cardiovascular na resulta, JACC (2024)"
+      },
+      "text:00077": {
+        "source": "Duran et al.: Breaking up prolonged sitting: randomized crossover trial (2023)",
+        "translation": "Duran at mga kasama: paghinto sa matagal na upo: randomized crossover trial (2023)"
+      },
+      "text:00078": {
+        "source": "Yin et al.: Frequency of sitting interruptions: systematic review and meta-analysis (2024)",
+        "translation": "Yin at mga kasama: dalas ng paghinto sa upo: sistematikong review at meta-analysis (2024)"
+      },
+      "text:00083": {
+        "source": "Carter et al.: Walking breaks and cerebral blood flow (2018)",
+        "translation": "Carter at mga kasama: pahingang lakad at daloy ng dugo sa utak (2018)"
+      },
+      "text:00084": {
+        "source": "Bergouignan et al.: Activity breaks, energy and mood (2016)",
+        "translation": "Bergouignan at mga kasama: aktibong pahinga, sigla at mood (2016)"
       }
     }
   }

@@ -1,11 +1,7 @@
 {
   "de": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -21,12 +17,8 @@
     }
   },
   "es": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -42,12 +34,8 @@
     }
   },
   "pt-BR": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -63,12 +51,8 @@
     }
   },
   "tr": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -84,12 +68,8 @@
     }
   },
   "fr": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -105,12 +85,8 @@
     }
   },
   "pt-PT": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -126,12 +102,8 @@
     }
   },
   "ko": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -147,12 +119,8 @@
     }
   },
   "zh-Hans": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -168,12 +136,8 @@
     }
   },
   "ja": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -189,12 +153,8 @@
     }
   },
   "hi": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -210,12 +170,8 @@
     }
   },
   "ru": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -231,12 +187,8 @@
     }
   },
   "it": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -252,12 +204,8 @@
     }
   },
   "vi": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -273,12 +221,8 @@
     }
   },
   "id": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -294,12 +238,8 @@
     }
   },
   "uk": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -315,12 +255,8 @@
     }
   },
   "fil": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
@@ -336,12 +272,8 @@
     }
   },
   "pl": {
-    "completeDraftPages": 165,
+    "completeDraftPages": 166,
     "missingPages": {
-      "features/breaks/index.html": {
-        "missingUnits": 101,
-        "totalUnits": 150
-      },
       "privacy/index.html": {
         "missingUnits": 132,
         "totalUnits": 152
