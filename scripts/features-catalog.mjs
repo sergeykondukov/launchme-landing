@@ -11,9 +11,15 @@ const breaksCard = {
 export const categories = [
   {
     id: 'ai', title: 'AI', source: 'ask-ai/index.html',
-    description: 'Connect AI to LaunchMe to manage its settings and create beautiful icons for any app.',
+    description: 'Ask on-device AI or choose Apple Cloud or a ChatGPT model without any API keys. Connect AI to LaunchMe with the plugin to manage its settings and create beautiful icons for any app.',
     cards: [],
     extraCards: [{
+      id: 'askai', title: 'AskAI', plan: 'PRO', eyebrow: 'AskAI',
+      headline: ['Just ask', 'LaunchMe has answers.'], lightText: true,
+      image: '/images/features-own-page/features-askai-card.png',
+      description: 'AskAI', tags: ['AI', 'AskAI', 'assistant'],
+      href: '/ask-ai/', linked: true,
+    }, {
       id: 'chatgpt-plugin', title: 'ChatGPT Plugin', plan: 'PRO', eyebrow: 'MCP Plugin',
       headline: ['Connect ChatGPT', 'Customize LaunchMe'], lightText: true,
       image: '/images/features-own-page/chatgpt-plugin/features-cards-chatgpt-plugin.png',

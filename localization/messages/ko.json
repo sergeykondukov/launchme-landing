@@ -10460,7 +10460,10 @@
     "MCP Plugin": "MCP 플러그인",
     "Connect ChatGPT": "ChatGPT 연결",
     "Customize LaunchMe": "LaunchMe 꾸미기",
-    "Learn more about ChatGPT Plugin": "ChatGPT 플러그인 알아보기"
+    "Learn more about ChatGPT Plugin": "ChatGPT 플러그인 알아보기",
+    "Learn more about AskAI": "AskAI 알아보기",
+    "AskAI": "AskAI",
+    "Ask on-device AI or choose Apple Cloud or a ChatGPT model without any API keys. Connect AI to LaunchMe with the plugin to manage its settings and create beautiful icons for any app.": "기기 내 AI에 질문하거나 API 키 없이 Apple Cloud 또는 ChatGPT 모델을 선택하세요. 플러그인으로 AI를 LaunchMe에 연결해 설정을 관리하고 원하는 앱에 멋진 아이콘을 만들어 보세요."
   },
   "pageOverrides": {
     "pricing/index.html": {
@@ -10675,19 +10678,19 @@
       }
     },
     "features/index.html": {
-      "attribute:00106": {
+      "attribute:00123": {
         "source": "Breaks",
         "translation": "Breaks"
       },
-      "text:00107": {
+      "text:00124": {
         "source": "Breaks",
         "translation": "Breaks"
       },
-      "attribute:00193": {
+      "attribute:00210": {
         "source": "Breaks",
         "translation": "Breaks"
       },
-      "text:00194": {
+      "text:00211": {
         "source": "Breaks",
         "translation": "Breaks"
       }
