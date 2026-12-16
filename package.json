@@ -15,6 +15,7 @@
     "start": "serve .",
     "start:ipv4": "serve . -l tcp://127.0.0.1:3000",
     "test:spaces": "node scripts/test-spaces.mjs",
+    "test:features": "node --test scripts/test-feature-cards.mjs",
     "build:changelog": "node scripts/build-changelog.mjs",
     "optimize:dock-images": "python3 scripts/optimize-dock-images.py && node scripts/build-dock.mjs",
     "build:faq": "python3 scripts/build-faq.py",
