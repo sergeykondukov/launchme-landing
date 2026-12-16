@@ -18,6 +18,7 @@ def replace_footer(source, footer):
     return FOOTER_RE.sub(lambda _: indented, source, count=1)
 
 def page_digest(source):
+    from blog_catalog import without_generated
     # Shared component edits do not invalidate translations of independent page copy.
-    body=FOOTER_RE.sub('<!-- SHARED_SITE_FOOTER -->',source)
+    body=FOOTER_RE.sub('<!-- SHARED_SITE_FOOTER -->',without_generated(source))
     return hashlib.sha256(body.encode()).hexdigest()

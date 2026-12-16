@@ -24,6 +24,7 @@ class Inventory(HTMLParser):
     def __init__(self, source, skip_footer=False):
         super().__init__(convert_charrefs=False)
         self.skip_footer = skip_footer
+        self.generated = False
         self.in_footer = False
         self.source = source
         self.offsets = [0]
@@ -58,6 +59,11 @@ class Inventory(HTMLParser):
 
     def handle_comment(self, value):
         self.flush_text()
+        marker = value.strip()
+        if marker in ('BLOG_CARDS START', 'BLOG_SIDEBAR START'):
+            self.generated = True
+        elif marker in ('BLOG_CARDS END', 'BLOG_SIDEBAR END'):
+            self.generated = False
 
     def handle_decl(self, value):
         self.flush_text()
@@ -68,6 +74,7 @@ class Inventory(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         self.flush_text()
+        if self.generated: return
         a = dict(attrs)
         if tag == 'footer' and 'site-footer' in a.get('class', '').split():self.in_footer = True
         if tag in ('script', 'style'):
@@ -90,12 +97,13 @@ class Inventory(HTMLParser):
 
     def handle_endtag(self, tag):
         self.flush_text()
+        if self.generated: return
         if tag == 'footer':self.in_footer = False
         if self.hidden and self.hidden[-1] == tag:
             self.hidden.pop()
 
     def text_part(self, raw):
-        if self.hidden:
+        if self.hidden or self.generated:
             return
         start = self.position_offset()
         if self.pending is not None and self.pending[1] == start:

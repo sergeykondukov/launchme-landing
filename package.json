@@ -2,7 +2,9 @@
   "name": "launchme-landing",
   "private": true,
   "scripts": {
-    "build": "pnpm run build:download-file && pnpm run build:dock && pnpm run build:features && pnpm run build:changelog && pnpm run build:download-badges && pnpm run build:ask-ai && pnpm run build:home-ai && pnpm run build:chatgpt-plugin && pnpm run build:headers && pnpm run build:footers && pnpm run build:spaces && pnpm run build:account && pnpm run build:paddle && pnpm run build:cookie-consent && pnpm run build:faq && pnpm run build:help && pnpm run build:social-previews",
+    "build": "pnpm run build:download-file && pnpm run build:dock && pnpm run build:features && pnpm run build:changelog && pnpm run build:download-badges && pnpm run build:ask-ai && pnpm run build:home-ai && pnpm run build:chatgpt-plugin && pnpm run build:headers && pnpm run build:footers && pnpm run build:spaces && pnpm run build:account && pnpm run build:paddle && pnpm run build:cookie-consent && pnpm run build:faq && pnpm run build:help && pnpm run build:social-previews && pnpm run build:blog",
+    "build:blog": "python3 scripts/blog_catalog.py",
+    "test:blog": "python3 -m unittest discover -s scripts -p \"test_blog_catalog.py\"",
     "build:features": "node scripts/build-feature-pages.mjs && node scripts/build-features.mjs",
     "build:cookie-consent": "node scripts/build-cookie-consent.mjs",
     "build:dock": "node scripts/build-dock.mjs",

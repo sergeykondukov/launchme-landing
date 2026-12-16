@@ -84,6 +84,28 @@ class PublishBuildTests(unittest.TestCase):
         self.assertIn(f'Sitemap: {ORIGIN}/sitemaps/index.xml', robots)
         self.assertIn(f'Sitemap: {ORIGIN}/sitemap.xml', robots)
 
+    def test_blog_catalogs_cover_all_articles_in_each_language(self):
+        import json
+        from blog_catalog import articles, validate_catalogs
+        import build
+        files = {p.relative_to(self.out).as_posix(): p.read_text() for p in self.out.rglob('*.html') if '/blog/' in '/' + p.relative_to(self.out).as_posix()}
+        locales = json.loads((ROOT / 'localization/locales.json').read_text())['locales']
+        prefixes = [l['prefix'] + '/' if l['prefix'] else '' for l in locales]
+        validate_catalogs(files, prefixes)
+        english_count = len(articles(files))
+        self.assertGreaterEqual(english_count, 83)
+        _, _, translations = build.load_inputs(False)
+        for locale, prefix in zip(locales, prefixes):
+            with self.subTest(prefix=prefix):
+                expected = english_count if not prefix else sum(
+                    code == locale['locale'] and rel.startswith('blog/') and rel != 'blog/index.html'
+                    for code, rel in translations)
+                self.assertEqual(len(articles(files, prefix)), expected)
+                source = files[prefix + 'blog/index.html']
+                self.assertEqual(source.count('class="blog-card"'), expected)
+                self.assertIn('href="/' + prefix + 'blog/launchme-vs-alfred.html"', source)
+                self.assertNotIn('comparison-drafts.html', source)
+
 
 if __name__ == '__main__':
     unittest.main()
