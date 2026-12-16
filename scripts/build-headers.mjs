@@ -28,7 +28,7 @@ function loadPartial(name) {
   return fs.readFileSync(p, 'utf8');
 }
 
-function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria, dockAria, notchAria, featuresAria, downloadGa }) {
+function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria, askAiAria, dockAria, notchAria, featuresAria, downloadGa }) {
   // On the home page nav anchors are same-page (#features); elsewhere they jump home (/#features).
   const navPrefix = homeHref.startsWith('#') ? '' : '/';
   return template
@@ -38,6 +38,7 @@ function applyMarketing(template, { homeHref, pricingAria, spacesAria, musicAria
     .replaceAll('__PRICING_ARIA__', pricingAria ? ' aria-current="page"' : '')
     .replaceAll('__DOCK_ARIA__', dockAria ? ' aria-current="page"' : '')
     .replaceAll('__NOTCH_ARIA__', notchAria ? ' aria-current="page"' : '')
+    .replaceAll('__ASK_AI_ARIA__', askAiAria ? ' aria-current="page"' : '')
     .replaceAll('__MUSIC_ARIA__', musicAria ? ' aria-current="page"' : '')
     .replaceAll('__SPACES_ARIA__', spacesAria ? ' aria-current="page"' : '')
     .replaceAll('__DOWNLOAD_GA_AREA__', downloadGa)
@@ -81,6 +82,7 @@ const PAGE_HEADERS = {
   'features/stripe-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'stripe-widget-header' },
   'features/dodo-payments-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'dodo-payments-widget-header' },
   'features/revenuecat-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'revenuecat-widget-header' },
+  'features/breaks/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'breaks-header' },
   'features/paddle-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'paddle-widget-header' },
   'features/index.html': { variant: 'marketing', homeHref: '/', featuresAria: true, downloadGa: 'features-header' },
   // Marketing bar
@@ -88,6 +90,8 @@ const PAGE_HEADERS = {
   'index.html': { variant: 'marketing', homeHref: '#top', pricingAria: false, downloadGa: 'header' },
   'dock/index.html': { variant: 'marketing', homeHref: '/', dockAria: true, downloadGa: 'dock-header' },
   'notch/index.html': { variant: 'marketing', homeHref: '/', notchAria: true, downloadGa: 'notch-header' },
+  'features/chatgpt-plugin/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'chatgpt-plugin-header' },
+  'ask-ai/index.html': { variant: 'marketing', homeHref: '/', askAiAria: true, downloadGa: 'ask-ai-header' },
   'music/index.html': { variant: 'marketing', homeHref: '/', musicAria: true, downloadGa: 'music-header' },
   'pricing/index.html': {
     variant: 'marketing',
@@ -129,6 +133,70 @@ const PAGE_HEADERS = {
   'blog/launchme-vs-apphub.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-buho-launchpad.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-droppy.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-notchnook.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-boring-notch.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-alcove.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dynamiclake.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-atoll.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-ubar.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-paybar.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-activedock.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dockdoor.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dockfix.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-launchnext.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-launchingpad.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-mrrdock.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-notch-revenue.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-ottertally.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-totals.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-indiebar.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-catbar.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-notchy.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-seam.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-halo.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dynamicnotch.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-sapphire.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-docky.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-sidebar.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-infynidock.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-extradock.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-cooldock.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-udock.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-cubbypad.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-alfred.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-stripe-dashboard.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-paddle-dashboard.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-polar-dashboard.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dodo-payments-dashboard.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-revenuecat-dashboard.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-summer-money.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-rc-menu-stats.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-revenue-bar.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-revstash.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-notchdrop.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-mediamate.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-lynx-notch.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-vibe-island.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-crest.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-notchflow.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-meowdoro.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-tabbi.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dockgroups.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dockflow.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dockmate.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dockpops.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-dockspace.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-launchpad-plus.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-apppad.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-folder-peek.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-widgets-for-stripe.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-revenuehub.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-notchbox.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-perch.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-launchly.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-bevy.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-myrevenue.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
+  'blog/launchme-vs-stripe-mrr-widget.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-folderx.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-hotlaunch.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },
   'blog/launchme-vs-launchie.html': { variant: 'marketing', homeHref: '/', pricingAria: false, downloadGa: 'blog-header' },

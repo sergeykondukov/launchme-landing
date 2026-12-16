@@ -26,6 +26,16 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://launchmeapp.com/features/chatgpt-plugin/</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://launchmeapp.com/features/breaks/</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://launchmeapp.com/features/paddle-widget/</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
@@ -92,97 +102,145 @@
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-droppy.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://launchmeapp.com/blog/launchme-vs-notchnook.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://launchmeapp.com/blog/launchme-vs-boring-notch.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://launchmeapp.com/blog/launchme-vs-alcove.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://launchmeapp.com/blog/launchme-vs-dynamiclake.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://launchmeapp.com/blog/launchme-vs-atoll.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://launchmeapp.com/blog/launchme-vs-ubar.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/macbook-pro-dynamic-island-vs-launchme.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-macos-dock.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-macos-apps.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-update-3-03.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-update-3-0-dock.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-update-2-0-notch.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-update-1-118.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-update-1-111.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/how-to-get-launchpad-back-on-macos-26-tahoe.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-buho-launchpad.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-qal-pro.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-apphub.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-folderx.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-hotlaunch.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-launchos.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-appgrid.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-launchie.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
@@ -204,6 +262,7 @@
   </url>
   <url>
     <loc>https://launchmeapp.com/blog/launchme-vs-raycast.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
@@ -211,5 +270,8 @@
     <loc>https://launchmeapp.com/landing/</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://launchmeapp.com/ask-ai/</loc>
   </url>
 </urlset>

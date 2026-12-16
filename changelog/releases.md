@@ -1,3 +1,53 @@
+# 4.0 | 2026-12-16
+
+![AskAi: quick facts and longer conversations.](/images/changelog/4.0/chagelog-4-0-0.png)
+![AskAi business overview with Paddle and Polar revenue, MRR and orders](/images/changelog/4.0/chagelog-4-0-1.png)
+![AskAi: instant answers](/images/changelog/4.0/chagelog-4-0-2.png)
+![Image Playground in AskAi creating a frog illustration](/images/changelog/4.0/chagelog-4-0-3.png)
+![Business chat and metrics in AskAi](/images/changelog/4.0/chagelog-4-0-4.png)
+![AskAi in the Notch and Dock on Mac](/images/changelog/4.0/chagelog-4-0-5.png)
+![ChatGPT Plugin for Mac preview in a MacBook Pro](/images/changelog/4.0/chagelog-4-0-6.png)
+![LaunchMe AI settings showing the MCP Plugin panel, Connect ChatGPT button and enabled Allow assistants to access LaunchMe option](/images/changelog/4.0/chagelog-4-0-7.png)
+![LaunchMe app grid with matching festive custom icons for Chess, Home, Preview, Maps and other apps](/images/changelog/4.0/chagelog-4-0-8.png)
+![ChatGPT conversation with a figurine photo, a request using LaunchMe and the generated 3D Finder icon without a background](/images/changelog/4.0/chagelog-4-0-9.png)
+![LaunchMe launcher with festive custom app icons and a context menu highlighting Reset icon below Customize icon](/images/changelog/4.0/chagelog-4-0-10.png)
+![LaunchMe Breaks preview showing the work and rest interface on Mac](/images/changelog/4.0/chagelog-4-0-11.png)
+![Breaks work schedule settings with weekdays, working hours and a lunch interval](/images/changelog/4.0/chagelog-4-0-12.png)
+![Breaks Dock widget showing BRS, work and rest totals, a timer and daily timeline](/images/changelog/4.0/chagelog-4-0-13.png)
+![Full-screen Breaks rest view with stars, waves, a countdown and break controls](/images/changelog/4.0/chagelog-4-0-14.png)
+![Breaks statistics window with computer time chart and work and rest metrics above the Dock](/images/changelog/4.0/chagelog-4-0-15.png)
+![Breaks for Mac](/images/changelog/4.0/chagelog-4-0-16.png)
+![LaunchMe AskAI in the Notch displaying Breaks statistics including BRS, computer time, break count, rest duration and skipped breaks](/images/changelog/4.0/chagelog-4-0-17.png)
+![Your own work and rest plan.](/images/changelog/4.0/chagelog-4-0-18.png)
+![Breaks: keep your work and rest in view.](/images/changelog/4.0/chagelog-4-0-19.png)
+
+## New Features
+- Ask AI: Chat with ChatGPT, Apple Cloud, Apple Cloud Pro, or Apple On-Device from the launcher, Dock, notch, or a dedicated window. Includes voice dictation, follow-up questions, and support for 18 languages.
+- Full chat workspace: Local chat history, search, pinned chats, color tags, custom sections, bulk deletion, and context usage tracking with conversation summarization.
+- File and image support: Attach documents and images, extract text from scanned PDFs and photos, and create images with Image Playground.
+- Instant answers: Ask about Mac storage, memory, CPU usage, temperatures, fans, and unused apps; check calendar events or prepare a new event from a sentence.
+- Business and Breaks insights: Get metric cards and AI analysis based on connected revenue services and your work and rest history.
+- Smarter search tools: Natural-language calculations, percentages, unit and currency conversions, cryptocurrency prices, date calculations, multilingual file search, and translation.
+- AI app icons: Generate custom app icons and apply them directly in LaunchMe.
+- ChatGPT integration: Connect the ChatGPT desktop app to customize individual app icons or create matching icon sets for the active LaunchMe Space.
+- Breaks: Enable work and rest tracking with schedules, manual overrides, statistics, Break Rhythm Score, demo mode, and interactive notch controls alongside music.
+- Mirror widget: Use your camera as a mirror in the notch.
+- Revenue notifications: Receive notch alerts for payments and free-trial activity, with RevenueCat chart-based event detection.
+- Free-trial metrics: Track active trials, new trials, and trial conversion in Business widgets.
+
+## Improvements
+- Apple Notes search now keeps a persistent index, refreshes changed notes, and works without opening Notes.
+- Added outlines to large notch notifications and improved notch border visibility.
+- Unified compact notch activity layouts for music, timers, Pomodoro, breaks, and downloads.
+- Updated the LaunchMe app icon.
+
+## Bug Fixes
+- Fixed dragging clipboard items out of the notch when an invisible window intercepted the drag.
+- Fixed click handling for compact notch activities and controls.
+- Fixed download indicator layout in the notch.
+- Fixed compact calendar dates and text clipping in some locales.
+- Fixed launcher dismissal when opening separate windows.
+
 # 3.04.1 | 2026-12-07
 
 ## New Features

@@ -98,15 +98,22 @@ def load_inputs(include_translated=False):
 def language_path(locale, route):
     return '/' + locale['prefix'] + route if locale['prefix'] else route
 
-def build(out, include_translated=False):
+def build(out, include_translated=False, page_filter=None):
     out = out.resolve()
     if out == ROOT.resolve() or out in ROOT.resolve().parents:
         raise ValueError('Preview cannot overwrite the project or its parents')
     locales, sources, translations = load_inputs(include_translated)
+    selected = set(page_filter) if page_filter else set(sources)
+    if selected - set(sources):
+        raise ValueError(f'Unknown selected pages: {sorted(selected - set(sources))}')
     locale_map = {l['locale']: l for l in locales}
     output = {}
     footer_cache = {}
+    message_cache = {}
+    runtime_cache = {}
     for rel, (route, source, parser) in sources.items():
+        if rel not in selected:
+            continue
         available = [l for l in locales if l['locale'] == 'en' or (l['locale'], rel) in translations]
         alternates = '\n'.join(f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{ORIGIN}{language_path(l, route)}">' for l in available)
         alternates += f'\n<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route}">'
@@ -124,14 +131,21 @@ def build(out, include_translated=False):
                                     if (code, other_rel) in translations}
                 if FOOTER_RE.search(source):
                     if code not in footer_cache:
-                        shared_messages=json.loads((ROOT / f'localization/messages/{code}.json').read_text())['messages']
+                        if code not in message_cache:
+                            message_cache[code] = json.loads((ROOT / f'localization/messages/{code}.json').read_text())['messages']
+                        shared_messages = message_cache[code]
                         footer_cache[code]=translated_footer(footer_markup(),code,shared_messages)
                     result=replace_footer(result,footer_cache[code])
                 result = URLRenderer(result, route, language_path(locale, route), localized_routes, code).render()
                 message_file = ROOT / f'localization/messages/{code}.json'
                 if message_file.exists():
-                    messages = json.loads(message_file.read_text())['messages']
-                    generated_runtime = runtime_assets(code, messages, paths={p.lstrip('/') for p in parser.scripts})
+                    if code not in message_cache:
+                        message_cache[code] = json.loads(message_file.read_text())['messages']
+                    paths = frozenset(p.lstrip('/') for p in parser.scripts)
+                    cache_key = (code, paths)
+                    if cache_key not in runtime_cache:
+                        runtime_cache[cache_key] = runtime_assets(code, message_cache[code], paths=paths)
+                    generated_runtime = runtime_cache[cache_key]
                     for asset_path, content in generated_runtime.items():
                         output[asset_path] = content
                         original = '/' + asset_path.split('/', 2)[2]
@@ -149,6 +163,9 @@ def build(out, include_translated=False):
             switcher = switcher_markup(locales, locale, {l['locale'] for l in available}, route)
             result = insert_switcher(result, switcher)
             result = result.replace('</head>', ('' if include_translated else alternates) + '\n<link rel="stylesheet" href="/css/site-languages.css">\n<script src="/js/site-languages.js" defer></script>\n</head>', 1)
+            # Each translated page shares its language with its social preview.
+            if code != 'en':
+                result = result.replace('/images/social-previews/en/', f'/images/social-previews/{code}/')
             assert_business_unchanged(source, result, route)
             path = (locale['prefix'] + '/' if locale['prefix'] else '') + rel
             output[path] = result
@@ -166,23 +183,24 @@ def build(out, include_translated=False):
         target = out / rel
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(source)
-    urls = [ORIGIN + route for route, _, _ in sources.values()]
-    urls += [ORIGIN + language_path(locale_map[code], sources[rel][0]) for (code, rel), entry in translations.items() if entry['status'] == 'published']
+    urls = [ORIGIN + sources[rel][0] for rel in selected]
+    urls += [ORIGIN + language_path(locale_map[code], sources[rel][0]) for (code, rel), entry in translations.items() if entry['status'] == 'published' and rel in selected]
     if include_translated:
         urls = []  # Preview is never an indexable publication.
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join('<url><loc>' + html.escape(url) + '</loc></url>' for url in sorted(set(urls))) + '\n</urlset>\n'
     (out / 'sitemap.xml').write_text(sitemap)
-    manifest.write_text(json.dumps({'files': sorted(output), 'translatedPages': len(translations), 'previewOnly': include_translated}, indent=2) + '\n')
-    print(f'Preview: {sum(path.endswith(".html") for path in output)} pages; {len(translations)} selected translations. Production untouched.')
+    manifest.write_text(json.dumps({'files': sorted(output), 'translatedPages': sum(rel in selected for code, rel in translations), 'previewOnly': include_translated}, indent=2) + '\n')
+    print(f'Preview: {sum(path.endswith(".html") for path in output)} pages; {sum(rel in selected for code, rel in translations)} selected translations. Production untouched.')
 
 if __name__ == '__main__':
     args = argparse.ArgumentParser()
     args.add_argument('--validate', action='store_true')
     args.add_argument('--include-translated', action='store_true', help='Preview complete unreviewed translations with noindex; never production')
+    args.add_argument('--page', action='append', help='Build only this English source page; repeat for multiple pages')
     args.add_argument('--output', type=Path, default=ROOT / '.localization-build')
     options = args.parse_args()
     if options.validate:
         locales, sources, translations = load_inputs(options.include_translated)
         print(f'Valid: {len(locales)} locales, {len(sources)} source pages, {len(translations)} selected complete translations.')
     else:
-        build(options.output, options.include_translated)
+        build(options.output, options.include_translated, options.page)

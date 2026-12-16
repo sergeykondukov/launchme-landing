@@ -22,7 +22,7 @@ class PublishBuildTests(unittest.TestCase):
     def test_sitemap_index_lists_each_language_and_files_exist(self):
         index = ElementTree.parse(self.out / 'sitemaps/index.xml').getroot()
         locs = [e.text for e in index.findall('s:sitemap/s:loc', NS)]
-        self.assertEqual(len(locs), 17)
+        self.assertEqual(len(locs), 18)
         for loc in locs:
             self.assertTrue(loc.startswith(ORIGIN + '/sitemaps/sitemap-'))
             self.assertTrue((self.out / loc[len(ORIGIN) + 1:]).is_file(), loc)
@@ -30,6 +30,8 @@ class PublishBuildTests(unittest.TestCase):
     def test_sitemaps_contain_only_published_localized_pages(self):
         urls = []
         for file in (self.out / 'sitemaps').glob('sitemap-*.xml'):
+            if file.name == 'sitemap-en.xml':
+                continue
             urls += [e.text for e in ElementTree.parse(file).getroot().findall('s:url/s:loc', NS)]
         self.assertEqual(len(urls), len(set(urls)))
         self.assertGreater(len(urls), 1500)
@@ -38,6 +40,13 @@ class PublishBuildTests(unittest.TestCase):
             self.assertRegex(path, r'^/[a-z-]+/')           # always under a language prefix
             self.assertTrue((self.out / path.lstrip('/') / 'index.html').is_file() or (self.out / path.lstrip('/')).is_file(), url)
             self.assertNotRegex(path, r'/(privacy|terms|refunds|paddle|account)/')  # legal/checkout stay English-only
+
+    def test_english_sitemap_covers_every_canonical_source(self):
+        import build
+        _, sources, _ = build.load_inputs()
+        urls = {e.text for e in ElementTree.parse(self.out / 'sitemaps/sitemap-en.xml').getroot().findall('s:url/s:loc', NS)}
+        self.assertEqual(urls, {ORIGIN + route for route, _, _ in sources.values()})
+        self.assertIn(ORIGIN + '/blog/launchme-vs-alfred.html', urls)
 
     def test_localized_page_seo(self):
         page = (self.out / 'de/pricing/index.html').read_text()

@@ -575,6 +575,15 @@
         "fil": null,
         "pl": null
       }
+    },
+    {
+      "term": "Features",
+      "category": "navigation-and-product-terminology",
+      "source": "Owner correction, 2026-12-15: Features in Russian is «Функции».",
+      "status": "owner-confirmed-ru",
+      "translations": {
+        "ru": "Функции"
+      }
     }
   ]
 }

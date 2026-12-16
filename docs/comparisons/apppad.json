@@ -1,0 +1,136 @@
+{
+  "sections": [
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "B3",
+    "B29",
+    "B32",
+    "B33",
+    "B37",
+    "B54"
+  ],
+  "_about": "AppPad: documented source comparison checked 2026-12-11. Undocumented features render as No; see article caveats. Build: python3 scripts/build-comparison-table.py apppad",
+  "name": "AppPad",
+  "column": "AppPad",
+  "article": "blog/launchme-vs-apppad.html",
+  "sources": {
+    "primary": "https://fineusing.com/apppad.html",
+    "launch": "https://www.producthunt.com/products/apppad-launchpad"
+  },
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "primary",
+      "text": "Plan access not specified"
+    },
+    "A2": {
+      "state": "yes",
+      "source": "primary",
+      "text": "Plan access not specified"
+    },
+    "A9": {
+      "state": "yes",
+      "source": "primary",
+      "text": "Plan access not specified"
+    },
+    "A34": {
+      "state": "yes",
+      "source": "primary",
+      "text": "Plan access not specified"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "primary",
+      "text": "Plan access not specified"
+    },
+    "A68": {
+      "state": "yes",
+      "source": "primary",
+      "text": "Plan access not specified"
+    },
+    "A68a": {
+      "state": "yes",
+      "source": "primary",
+      "text": "Plan access not specified"
+    }
+  },
+  "extra": {
+    "group": "Only in AppPad",
+    "rows": []
+  }
+}

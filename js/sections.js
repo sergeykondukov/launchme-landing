@@ -111,13 +111,22 @@
         // ---- 3) Apple-style scroll reveal: fade + slide up on enter ----
         (function () {
             var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            var sel = '.eyebrow, .section-kicker, .section-title, .section-sub, .lm-card,'
+            var sel = '.ask-page .ask-section > .ask-media, .ask-page .ask-places article, .ask-page .ask-lead, .ask-page .ask-requirements, .ask-page .ask-plugin-link,'
+                + ' .eyebrow, .section-kicker, .section-title, .section-sub, .lm-card,'
                 + ' .lm-feature-tile, .language-item, .accordion-item, .guides-list li, .cta-pill,'
                 + ' .ai-explore__title, .ai-vi__eyebrow, .ai-vi__title, .ai-vi__sub, .vi-card, .music-style,'
                 + ' .dock-page main h1, .dock-page main h2, .dock-plan h3,'
                 + ' .dock-hero__brand, .dock-hero__title, .dock-hero__subtitle, .dock-hero__copy > p, .dock-heading > p, .dock-home__cta .lp-btn,'
                 + ' .dock-big-screen p, .dock-pricing__heading > p, .dock-workspace-caption,'
                 + ' .music-intro__brand, .music-intro h1, .music-intro__title, .music-intro__description, .music-home .lp-btn';
+            // Dedicated feature pages use the same reveal and stagger as the main pages.
+            sel += ', .feature-page .feature-hero > *,'
+                + ' .feature-page .feature-copy section > h2, .feature-page .feature-copy section > p,'
+                + ' .feature-page .feature-copy section > ul, .feature-page .feature-copy section > aside,'
+                + ' .feature-page .feature-copy .feature-copy__figure, .feature-page .feature-detail,'
+                + ' .feature-page .feature-section-heading > *, .feature-page .feature-setup > *,'
+                + ' .feature-page .feature-metrics > h2, .feature-page .feature-metrics__intro,'
+                + ' .feature-page .feature-metrics__grid > article';
             var els = [].slice.call(document.querySelectorAll(sel));
             if (!els.length) return;
             // Add the hook class from JS so content stays visible if JS/anim is off.

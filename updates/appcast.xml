@@ -7,30 +7,50 @@
     <language>en</language>
     <!-- Newest release first (Sparkle reads the feed and picks the latest matching item). -->
     <item>
-      <title>Version 3.04.1</title>
-      <pubDate>Sun, 06 Dec 2026 17:22:16 +0000</pubDate>
-      <sparkle:version>187</sparkle:version>
-      <sparkle:shortVersionString>3.04.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <title>Version 4.00.0</title>
+      <pubDate>Wed, 16 Dec 2026 12:59:53 +0000</pubDate>
+      <sparkle:version>189</sparkle:version>
+      <sparkle:shortVersionString>4.00.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
       <description><![CDATA[
-          <h3>New Features</h3>
-          <ul>
-            <li>Payment notifications in the Notch: new sales, renewals, and refunds from your connected payment services (Paddle, Polar, Stripe, Dodo Payments, RevenueCat) now appear as Notch notifications. Similar events are grouped together.</li>
-            <li>Free-trial tracking: business widgets now show new trials, active trials, and conversion rate. The Notch notifies you when a trial starts, converts, or is canceled. Canceled-trial alerts can be turned on and off separately.</li>
-            <li>RevenueCat notifications: purchases, refunds, and trials are detected from RevenueCat chart changes.</li>
-            <li>"Sales &amp; Refunds" toggle in Notch notification settings. It's on by default and is disabled when the LaunchMe Notch is turned off.</li>
-          </ul>
+      <h2>What's New in LaunchMe 4.0</h2>
 
-          <h3>Bug Fixes</h3>
-          <ul>
-            <li>Business widgets now match the Dock's background, with text and controls that adapt to it.</li>
-            <li>Improved floating Music Player and small issue fixes.</li>
-          </ul>
+      <ul>
+        <li><strong>Ask AI:</strong> Chat with ChatGPT, Apple Cloud, Apple Cloud Pro, or Apple On-Device from the launcher, Dock, notch, or a dedicated window. Includes voice dictation, follow-up questions, and support for 18 languages.</li>
+        <li><strong>Full chat workspace:</strong> Local chat history, search, pinned chats, color tags, custom sections, bulk deletion, and context usage tracking with conversation summarization.</li>
+        <li><strong>Files and images:</strong> Attach documents and images, extract text from scanned PDFs and photos, and create images with Image Playground.</li>
+        <li><strong>Instant answers:</strong> Check Mac storage, memory, CPU usage, temperatures, fans, and unused apps. Look up calendar events or prepare a new event from a sentence.</li>
+        <li><strong>Business and Breaks insights:</strong> Get metric cards and AI analysis based on connected revenue services and your work and rest history.</li>
+        <li><strong>Smarter search tools:</strong> Natural-language calculations, percentages, unit and currency conversions, cryptocurrency prices, date calculations, multilingual file search, and translation.</li>
+        <li><strong>AI app icons:</strong> Generate custom app icons and apply them directly in LaunchMe.</li>
+        <li><strong>ChatGPT integration:</strong> Connect the ChatGPT desktop app to customize individual app icons or create matching icon sets for your active LaunchMe Space.</li>
+        <li><strong>Breaks:</strong> Track work and rest with schedules, manual overrides, statistics, Break Rhythm Score, demo mode, and interactive notch controls alongside music.</li>
+        <li><strong>Mirror widget:</strong> Use your camera as a mirror in the notch.</li>
+        <li><strong>Revenue notifications:</strong> Receive notch alerts for payments and free-trial activity, with RevenueCat chart-based event detection.</li>
+        <li><strong>Free-trial metrics:</strong> Track active trials, new trials, and trial conversion in Business widgets.</li>
+      </ul>
+
+      <h3>Improvements</h3>
+      <ul>
+        <li>Apple Notes search now keeps a persistent index, refreshes changed notes, and works without opening Notes.</li>
+        <li>Added outlines to large notch notifications and improved notch border visibility.</li>
+        <li>Unified compact notch activity layouts for music, timers, Pomodoro, breaks, and downloads.</li>
+        <li>Updated the LaunchMe app icon.</li>
+      </ul>
+
+      <h3>Bug Fixes</h3>
+      <ul>
+        <li>Fixed dragging clipboard items out of the notch when an invisible window intercepted the drag.</li>
+        <li>Fixed click handling for compact notch activities and controls.</li>
+        <li>Fixed download indicator layout in the notch.</li>
+        <li>Fixed compact calendar dates and text clipping in some locales.</li>
+        <li>Fixed launcher dismissal when opening separate windows.</li>
+      </ul>
       ]]></description>
         <enclosure
-          url="https://launchmeapp.com/updates/LaunchMeDirect-3.04.1.dmg"
-          sparkle:edSignature="5lDLp1PoTSioKF17jVj/Guz/fr7OXYhNXr/OX1TgEPX9VmJ/jBgSa7GYp2PLWauwSviJl559HOQVy+HU7jWnBA=="
-          length="53124865"
+          url="https://launchmeapp.com/updates/LaunchMeDirect-4.00.0.dmg"
+          sparkle:edSignature="MzsvD28fxGEbTxU68VOCN8gYt59/dWHv97J0TF1KzqMPF2tf/9DPUD3Mi6LTgnGt2BZzL5gJBKwhzBuN5Vc7Cg=="
+          length="57610673"
           type="application/x-apple-diskimage"/>
       </item>
   </channel>

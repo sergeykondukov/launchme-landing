@@ -1,0 +1,14 @@
+/* Same stage, selector width and responsive treatment as Notch's Pocket section. */
+.workflow-showcase .dock-workflow__stage { min-height: 0; aspect-ratio: 1121 / 754; }
+.workflow-showcase .dock-workflow__items { width: 29%; }
+.workflow-showcase__placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 30px 30px 30px 36%; color: #595960; text-align: center; background: #e5e5e7; }
+.workflow-showcase__placeholder p { max-width: 520px; font-size: 15px; line-height: 1.6; }
+.workflow-showcase .dock-heading h2 { background: linear-gradient(100deg,#062d45 25%,#488bb4 78%); background-clip: text; -webkit-background-clip: text; color: transparent; }
+.workflow-showcase .dock-heading .dock-eyebrow { color: #1d1d1f; font-weight: 600; }
+@media (max-width:767px) {
+ .workflow-showcase .dock-workflow__items { width: 36%; }
+ .workflow-showcase .dock-workflow__stage { aspect-ratio: 1121 / 754; }
+ .workflow-showcase .dock-workflow__item.is-active .dock-workflow__button { font-size: clamp(7px,2.1cqw,12px); padding: 9px; }
+ .workflow-showcase__placeholder { padding: 16px 16px 16px 42%; }
+ .workflow-showcase__placeholder p { font-size: 11px; }
+}

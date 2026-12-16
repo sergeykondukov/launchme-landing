@@ -1,0 +1,270 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-boring-notch.html: Boring Notch 2.7.3 (stable) and 2.8 beta by TheBoredTeam, a free open-source app, as described in its GitHub README and release notes on 2026-12-10. Boring Notch is free, so its features get a Free chip. Features only in the 2.8 beta say so in the note. Any LaunchMe feature not listed in 'values' is shown as a red No. Build: python3 scripts/build-comparison-table.py boring-notch",
+  "name": "Boring Notch",
+  "column": "Boring Notch",
+  "article": "blog/launchme-vs-boring-notch.html",
+  "sources": {
+    "github": "https://github.com/TheBoredTeam/boring.notch",
+    "releases": "https://github.com/TheBoredTeam/boring.notch/releases",
+    "site": "https://theboring.name/"
+  },
+  "sections": [
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "C1": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free"
+    },
+    "C2": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Sizing for displays without a notch"
+    },
+    "C3": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Choose a display or follow the active one"
+    },
+    "C7": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free"
+    },
+    "C11": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Notch sizing"
+    },
+    "C12": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Notch sizing"
+    },
+    "C14": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Hover"
+    },
+    "C19": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Playback live activity"
+    },
+    "C31": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free"
+    },
+    "C33": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free"
+    },
+    "C52": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Shelf"
+    },
+    "C59": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free"
+    },
+    "C61": {
+      "state": "partial",
+      "source": "releases",
+      "plan": "Free",
+      "text": "Mirrored notifications, 2.8 beta"
+    },
+    "C68": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free"
+    },
+    "C69": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free"
+    },
+    "C70": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free"
+    },
+    "C71": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Charging and percentage"
+    },
+    "C79": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Calendar and reminders"
+    },
+    "A110": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "Visualizer"
+    },
+    "A114": {
+      "state": "yes",
+      "source": "releases",
+      "plan": "Free",
+      "text": "In the notch"
+    },
+    "A119": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "github",
+      "plan": "Free",
+      "text": "macOS 14 or later, Intel too"
+    }
+  },
+  "extra": {
+    "group": "Only in Boring Notch",
+    "rows": [
+      {
+        "label": "Camera mirror",
+        "desc": "Check how you look before a call",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "github"
+      },
+      {
+        "label": "Reminders in the notch",
+        "desc": "Your reminders next to the calendar",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "github"
+      },
+      {
+        "label": "Audio output switcher",
+        "desc": "Pick speakers, AirPods or headphones from the notch",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "releases"
+      },
+      {
+        "label": "Intel Macs",
+        "desc": "Runs on Intel as well as Apple silicon",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "github"
+      },
+      {
+        "label": "Open source",
+        "desc": "The code is on GitHub",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "github"
+      }
+    ]
+  }
+}

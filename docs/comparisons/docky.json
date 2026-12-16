@@ -1,0 +1,208 @@
+{
+  "sections": [
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "B3",
+    "B29",
+    "B32",
+    "B33",
+    "B37",
+    "B54"
+  ],
+  "_about": "Docky: documented source comparison checked 2026-12-11. Undocumented features render as No; see article caveats. Build: python3 scripts/build-comparison-table.py docky",
+  "name": "Docky",
+  "column": "Docky",
+  "article": "blog/launchme-vs-docky.html",
+  "sources": {
+    "primary": "https://github.com/josejuanqm/docky"
+  },
+  "values": {
+    "A1": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "A45": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B1": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B4": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B5": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B7": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B9": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B12": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B17a": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B53": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B68": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B71": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B74": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B77": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B79": {
+      "state": "yes",
+      "source": "primary",
+      "plan": "Free"
+    },
+    "B56": {
+      "state": "partial",
+      "source": "primary",
+      "plan": "Free",
+      "text": "Profiles or scripted actions; different implementation"
+    },
+    "B65": {
+      "state": "partial",
+      "source": "primary",
+      "plan": "Free",
+      "text": "Profiles or scripted actions; different implementation"
+    }
+  },
+  "extra": {
+    "group": "Only in Docky",
+    "rows": [
+      {
+        "label": "Smart Stacks and community widget bundles",
+        "desc": "Smart Stacks and community widget bundles",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "primary"
+      },
+      {
+        "label": "Global live window switcher",
+        "desc": "Global live window switcher",
+        "competitor": {
+          "state": "yes",
+          "plan": "Free"
+        },
+        "launchme": "Will be added soon",
+        "source": "primary"
+      }
+    ]
+  }
+}

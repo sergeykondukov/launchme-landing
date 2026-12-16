@@ -1,0 +1,127 @@
+{
+  "sourcePages": 170,
+  "publishedTranslations": 2839,
+  "outdated": 0,
+  "drafts": 0,
+  "locales": [
+    {
+      "locale": "de",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "es",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "pt-BR",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "tr",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "fr",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "pt-PT",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "ko",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "zh-Hans",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "ja",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "hi",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "ru",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "it",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "vi",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "id",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "uk",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "fil",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    },
+    {
+      "locale": "pl",
+      "published": 167,
+      "outdated": 0,
+      "draft": 0,
+      "changelogHash": "1e2eb470adbb54bf773c0a0de732a55da68694ba7e4d89770df79e4ec4551080"
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "template": "comparison-cover-template.jpg",
+  "method": "Deterministic compositing, explicitly requested by the owner; original icons only.",
+  "icons": [
+    {
+      "slug": "activedock",
+      "name": "ActiveDock 2",
+      "label": "ActiveDock 2",
+      "file": "images/blog/compares/icons/activedock.png",
+      "source": "https://noteifyapp.com/wp-content/uploads/2026/12/ActiveDock-3-Icon-600.png",
+      "sourcePage": "https://noteifyapp.com/activedock/",
+      "originalDimensions": [
+        600,
+        600
+      ]
+    },
+    {
+      "slug": "dockdoor",
+      "name": "DockDoor / DockDoor Pro",
+      "label": "DockDoor",
+      "file": "images/blog/compares/icons/dockdoor.png",
+      "source": "https://dockdoor.net/resources/web/icon-320.webp",
+      "sourcePage": "https://dockdoor.net/",
+      "originalDimensions": [
+        320,
+        320
+      ]
+    },
+    {
+      "slug": "dockfix",
+      "name": "DockFix",
+      "label": "DockFix",
+      "file": "images/blog/compares/icons/dockfix.png",
+      "source": "https://www.dockfix.app/brand/app-icon.png",
+      "sourcePage": "https://www.dockfix.app/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "launchingpad",
+      "name": "LaunchingPad",
+      "label": "LaunchingPad",
+      "file": "images/blog/compares/icons/launchingpad.png",
+      "source": "https://launchingpad.app/assets/launchingpad-icon.png",
+      "sourcePage": "https://launchingpad.app/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "notch-revenue",
+      "name": "Notch Revenue",
+      "label": "Notch Revenue",
+      "file": "images/blog/compares/icons/notch-revenue.png",
+      "source": "https://notchrevenue.com/apple-touch-icon.png?v=e1",
+      "sourcePage": "https://notchrevenue.com/",
+      "originalDimensions": [
+        180,
+        180
+      ]
+    },
+    {
+      "slug": "ottertally",
+      "name": "OtterTally",
+      "label": "OtterTally",
+      "file": "images/blog/compares/icons/ottertally.png",
+      "source": "https://www.ottertally.app/ottertally-3d-icon.png",
+      "sourcePage": "https://ottertally.app/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "totals",
+      "name": "Totals",
+      "label": "Totals",
+      "file": "images/blog/compares/icons/totals.png",
+      "source": "https://totalsapp.com/images/icon-app.svg",
+      "sourcePage": "https://totalsapp.com/",
+      "originalDimensions": [
+        0,
+        0
+      ]
+    },
+    {
+      "slug": "indiebar",
+      "name": "IndieBar",
+      "label": "IndieBar",
+      "file": "images/blog/compares/icons/indiebar.png",
+      "source": "https://indiebar.app/icon.svg",
+      "sourcePage": "https://indiebar.app/",
+      "originalDimensions": [
+        0,
+        0
+      ]
+    },
+    {
+      "slug": "paybar",
+      "name": "PayBar",
+      "label": "PayBar",
+      "file": "images/blog/compares/icons/paybar.png",
+      "source": "https://jasperstudios.io/assets/paybar-icon-640.webp",
+      "sourcePage": "https://jasperstudios.io/paybar/",
+      "originalDimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "slug": "catbar",
+      "name": "CatBar",
+      "label": "CatBar",
+      "file": "images/blog/compares/icons/catbar.png",
+      "source": "https://www.catbar.app/apple-icon.png?apple-icon.60dc9ff3.png",
+      "sourcePage": "https://www.catbar.app/",
+      "originalDimensions": [
+        180,
+        180
+      ]
+    },
+    {
+      "slug": "notchy",
+      "name": "Notchy",
+      "label": "Notchy",
+      "file": "images/blog/compares/icons/notchy.png",
+      "source": "https://notchy.dev/apple-icon.png?1240eb74421a4d9e",
+      "sourcePage": "https://notchy.dev/",
+      "originalDimensions": [
+        180,
+        180
+      ]
+    },
+    {
+      "slug": "seam",
+      "name": "Seam",
+      "label": "Seam",
+      "file": "images/blog/compares/icons/seam.png",
+      "source": "https://getseam.app/app-icon-256.png",
+      "sourcePage": "https://getseam.app/",
+      "originalDimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "slug": "halo",
+      "name": "Halo",
+      "label": "Halo",
+      "file": "images/blog/compares/icons/halo.png",
+      "source": "https://halo-mac.com/assets/icon-400.png",
+      "sourcePage": "https://halo-mac.com/",
+      "originalDimensions": [
+        400,
+        400
+      ]
+    },
+    {
+      "slug": "dynamicnotch",
+      "name": "DynamicNotch",
+      "label": "DynamicNotch",
+      "file": "images/blog/compares/icons/dynamicnotch.png",
+      "source": "https://github.com/jackson-storm/DynamicNotch/raw/main/DynamicNotch/Resources/Assets.xcassets/AppIcon.appiconset/logo512.png",
+      "sourcePage": "https://github.com/jackson-storm/DynamicNotch",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "sapphire",
+      "name": "Sapphire",
+      "label": "Sapphire",
+      "file": "images/blog/compares/icons/sapphire.png",
+      "source": "https://sapphire-app.tech/sapphire-light.png",
+      "sourcePage": "https://sapphire-app.tech/",
+      "originalDimensions": [
+        630,
+        630
+      ]
+    },
+    {
+      "slug": "docky",
+      "name": "Docky",
+      "label": "Docky",
+      "file": "images/blog/compares/icons/docky.png",
+      "source": "https://github.com/josejuanqm/docky/raw/main/docs/images/logo.png",
+      "sourcePage": "https://github.com/josejuanqm/docky",
+      "originalDimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "slug": "sidebar",
+      "name": "Sidebar",
+      "label": "Sidebar",
+      "file": "images/blog/compares/icons/sidebar.png",
+      "source": "https://sidebarapp.net/logo.webp",
+      "sourcePage": "https://sidebarapp.net/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "extradock",
+      "name": "ExtraDock",
+      "label": "ExtraDock",
+      "file": "images/blog/compares/icons/extradock.png",
+      "source": "https://extradock.app/images/new-v5-page/Logo New.png",
+      "sourcePage": "https://extradock.app/",
+      "originalDimensions": [
+        1920,
+        1920
+      ]
+    },
+    {
+      "slug": "cooldock",
+      "name": "CoolDock",
+      "label": "CoolDock",
+      "file": "images/blog/compares/icons/cooldock.png",
+      "source": "https://cooldock.app/favicon.png?v=cooldock-1",
+      "sourcePage": "https://cooldock.app/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "udock",
+      "name": "uDock",
+      "label": "uDock",
+      "file": "images/blog/compares/icons/udock.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/80/c3/0380c343-5fe8-8a46-b65c-8eb7c191d592/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "sourcePage": "https://apps.apple.com/us/app/udock/id1563545181?mt=12",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "cubbypad",
+      "name": "CubbyPad",
+      "label": "CubbyPad",
+      "file": "images/blog/compares/icons/cubbypad.png",
+      "source": "https://cubbypad.com/icon.png",
+      "sourcePage": "https://cubbypad.com/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "alfred",
+      "name": "Alfred",
+      "label": "Alfred",
+      "file": "images/blog/compares/icons/alfred.png",
+      "source": "https://www.alfredapp.com/media/logo4.png",
+      "sourcePage": "https://www.alfredapp.com/",
+      "originalDimensions": [
+        425,
+        352
+      ]
+    },
+    {
+      "slug": "stripe-dashboard",
+      "name": "Stripe Dashboard",
+      "label": "Stripe",
+      "file": "images/blog/compares/icons/stripe-dashboard.png",
+      "source": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg",
+      "sourcePage": "https://stripe.com/",
+      "originalDimensions": [
+        0,
+        0
+      ]
+    },
+    {
+      "slug": "polar-dashboard",
+      "name": "Polar Dashboard",
+      "label": "Polar",
+      "file": "images/blog/compares/icons/polar-dashboard.png",
+      "source": "https://polar.sh/favicon.png",
+      "sourcePage": "https://polar.sh/",
+      "originalDimensions": [
+        128,
+        128
+      ]
+    },
+    {
+      "slug": "revenuecat-dashboard",
+      "name": "RevenueCat Dashboard",
+      "label": "RevenueCat",
+      "file": "images/blog/compares/icons/revenuecat-dashboard.png",
+      "source": "https://www.revenuecat.com/favicon/favicon-512x512.png",
+      "sourcePage": "https://www.revenuecat.com/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "rc-menu-stats",
+      "name": "RC Menu Stats",
+      "label": "RC Menu Stats",
+      "file": "images/blog/compares/icons/rc-menu-stats.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/e0/bb/02e0bbd1-e96e-472f-0fcc-f3d1d91ecf40/AppIcon-0-0-85-220-0-4-0-2x.png/512x512bb.png",
+      "sourcePage": "https://apps.apple.com/nz/app/rc-menu-stats/id6503290463?mt=12",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "revstash",
+      "name": "RevStash",
+      "label": "RevStash",
+      "file": "images/blog/compares/icons/revstash.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/cf/6b/67cf6bd3-8a0a-84b2-1a3a-69da68ef633c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "sourcePage": "https://apps.apple.com/us/app/revstash-saas-mrr-tracker/id6744170434?platform=watch",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "notchdrop",
+      "name": "NotchDrop",
+      "label": "NotchDrop",
+      "file": "images/blog/compares/icons/notchdrop.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/ab/d0/55abd0c8-fe01-5620-3caa-f497a465bf05/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "sourcePage": "https://apps.apple.com/us/app/notchdrop/id6529528324?mt=12",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "lynx-notch",
+      "name": "Lynx Notch",
+      "label": "Lynx Notch",
+      "file": "images/blog/compares/icons/lynx-notch.png",
+      "source": "https://www.lynxdownloadmanager.com/favicon.svg",
+      "sourcePage": "https://www.lynxdownloadmanager.com/notch",
+      "originalDimensions": [
+        0,
+        0
+      ]
+    },
+    {
+      "slug": "vibe-island",
+      "name": "Vibe Island",
+      "label": "Vibe Island",
+      "file": "images/blog/compares/icons/vibe-island.png",
+      "source": "https://vibeisland.app/apple-touch-icon.png",
+      "sourcePage": "https://vibeisland.app/",
+      "originalDimensions": [
+        180,
+        180
+      ]
+    },
+    {
+      "slug": "crest",
+      "name": "Crest",
+      "label": "Crest",
+      "file": "images/blog/compares/icons/crest.png",
+      "source": "https://crestnotch.app/apple-touch-icon.244284f2.png",
+      "sourcePage": "https://crestnotch.app/",
+      "originalDimensions": [
+        180,
+        180
+      ]
+    },
+    {
+      "slug": "notchflow",
+      "name": "NotchFlow",
+      "label": "NotchFlow",
+      "file": "images/blog/compares/icons/notchflow.png",
+      "source": "https://framerusercontent.com/images/XPL0bm19fvPE3DwdvrxTVYTzWY0.png",
+      "sourcePage": "https://notchflow.app/",
+      "originalDimensions": [
+        128,
+        128
+      ]
+    },
+    {
+      "slug": "meowdoro",
+      "name": "Meowdoro",
+      "label": "Meowdoro",
+      "file": "images/blog/compares/icons/meowdoro.png",
+      "source": "https://meowdoro.com/assets/apple-touch-icon.png",
+      "sourcePage": "https://meowdoro.com/",
+      "originalDimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "slug": "tabbi",
+      "name": "Tabbi",
+      "label": "Tabbi",
+      "file": "images/blog/compares/icons/tabbi.png",
+      "source": "https://tabbinotch.com/img/icon-256.49abb268.webp",
+      "sourcePage": "https://tabbinotch.com/",
+      "originalDimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "slug": "dockgroups",
+      "name": "DockGroups",
+      "label": "DockGroups",
+      "file": "images/blog/compares/icons/dockgroups.png",
+      "source": "https://dockgroups.com/app-icon.png",
+      "sourcePage": "https://dockgroups.com/",
+      "originalDimensions": [
+        512,
+        341
+      ]
+    },
+    {
+      "slug": "dockflow",
+      "name": "DockFlow",
+      "label": "DockFlow",
+      "file": "images/blog/compares/icons/dockflow.png",
+      "source": "https://assets.appitstudio.com/dockflow/dockflow-logo.png",
+      "sourcePage": "https://dockflowapp.io/",
+      "originalDimensions": [
+        372,
+        372
+      ]
+    },
+    {
+      "slug": "dockpops",
+      "name": "DockPops",
+      "label": "DockPops",
+      "file": "images/blog/compares/icons/dockpops.png",
+      "source": "https://dockpops.app/icon.png?912f5dea5d142126",
+      "sourcePage": "https://dockpops.app/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "dockspace",
+      "name": "Dockspace",
+      "label": "Dockspace",
+      "file": "images/blog/compares/icons/dockspace.png",
+      "source": "https://s4.getdockspace.app/assets/logo.png",
+      "sourcePage": "https://getdockspace.app/",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "apppad",
+      "name": "AppPad",
+      "label": "AppPad",
+      "file": "images/blog/compares/icons/apppad.png",
+      "source": "https://fineusing.com/img/apppad-logo.png",
+      "sourcePage": "https://fineusing.com/apppad.html",
+      "originalDimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "slug": "widgets-for-stripe",
+      "name": "Widgets for Stripe",
+      "label": "Widgets for Stripe",
+      "file": "images/blog/compares/icons/widgets-for-stripe.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/b6/3a/61b63a89-efbd-a636-8c92-68efff3743cc/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "sourcePage": "https://apps.apple.com/us/app/widgets-for-stripe-stats/id6736368594",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "revenuehub",
+      "name": "RevenueHub",
+      "label": "RevenueHub",
+      "file": "images/blog/compares/icons/revenuehub.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/44/02/e6440296-8ec9-dd31-7a26-aee26f0f8f3b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "sourcePage": "https://apps.apple.com/us/app/revenuehub-app-revenue/id6768026980",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "notchbox",
+      "name": "NotchBox",
+      "label": "NotchBox",
+      "file": "images/blog/compares/icons/notchbox.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/d5/4f/41d54f3f-374c-dfb4-9fdc-061d3f0ce360/AppIcon-0-0-85-220-0-0-6-0-2x-sRGB.png/512x512bb.png",
+      "sourcePage": "https://apps.apple.com/pt/app/notchbox-arraste-e-solte/id6737410946?mt=12",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "perch",
+      "name": "Perch",
+      "label": "Perch",
+      "file": "images/blog/compares/icons/perch.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/c0/73/58c07393-67f7-fb7a-67e3-ec85930ee37a/PerchLogo-0-0-85-220-0-0-6-0-2x-sRGB-0-0-0.png/512x512bb.png",
+      "sourcePage": "https://apps.apple.com/br/app/dynamic-notch-island-perch/id6742724228?mt=12",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "launchly",
+      "name": "Launchly",
+      "label": "Launchly",
+      "file": "images/blog/compares/icons/launchly.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/24/8a/b5248ae1-dd74-cd3b-da58-07f3f75cca5d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "sourcePage": "https://apps.apple.com/au/app/launchly-stripe-widget-app/id6748566630",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "mrrdock",
+      "name": "MRRDock",
+      "label": "MRRDock",
+      "file": "images/blog/compares/icons/mrrdock.png",
+      "source": "https://raw.githubusercontent.com/simonsruggi/MRRDock/HEAD/icon/icon_1024.png",
+      "sourcePage": "https://github.com/simonsruggi/MRRDock",
+      "originalDimensions": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "slug": "launchpad-plus",
+      "name": "LaunchPad+",
+      "label": "LaunchPad+",
+      "file": "images/blog/compares/icons/launchpad-plus.png",
+      "source": "https://raw.githubusercontent.com/launchpadplus/launchpadplus/HEAD/LaunchPadPlus/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "sourcePage": "https://launchpadplus.net/",
+      "originalDimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slug": "folder-peek",
+      "name": "Folder Peek",
+      "label": "Folder Peek",
+      "file": "images/blog/compares/icons/folder-peek.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/f1/7a/8df17aaa-5c9d-e7d5-e999-2ebb1f63ee5d/AppIcon-0-0-85-220-0-6-0-2x-sRGB.png/512x512bb.png",
+      "sourcePage": "https://sindresorhus.com/folder-peek",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "infynidock",
+      "name": "InfyniDock",
+      "label": "InfyniDock",
+      "file": "images/blog/compares/icons/infynidock.png",
+      "source": "https://infyniclick.com/infynidock-icon-new.png",
+      "sourcePage": "https://infyniclick.com/download-infynidock",
+      "originalDimensions": [
+        128,
+        128
+      ]
+    },
+    {
+      "slug": "paddle-dashboard",
+      "name": "Paddle Dashboard",
+      "label": "Paddle",
+      "file": "images/blog/compares/icons/paddle-dashboard.png",
+      "source": "https://www.paddle.com/icon4.png",
+      "sourcePage": "https://www.paddle.com/",
+      "originalDimensions": [
+        310,
+        310
+      ]
+    },
+    {
+      "slug": "dodo-payments-dashboard",
+      "name": "Dodo Payments Dashboard",
+      "label": "Dodo Payments",
+      "file": "images/blog/compares/icons/dodo-payments-dashboard.png",
+      "source": "https://dodopayments.com/logo/logo.webp",
+      "sourcePage": "https://dodopayments.com/",
+      "originalDimensions": [
+        1024,
+        1001
+      ]
+    },
+    {
+      "slug": "dockmate",
+      "name": "DockMate",
+      "label": "DockMate",
+      "file": "images/blog/compares/icons/dockmate.png",
+      "source": "https://www.macenhance.com/assets/img/apps/dockmate/icon11.png",
+      "sourcePage": "https://www.macenhance.com/dockmate",
+      "originalDimensions": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "slug": "bevy",
+      "name": "Bevy",
+      "label": "Bevy",
+      "file": "images/blog/compares/icons/bevy.png",
+      "source": "https://static.macupdate.com/products/31375/m/bevy-logo.png?v=1568303886",
+      "sourcePage": "http://bergdesign.com/bevy/",
+      "originalDimensions": [
+        192,
+        192
+      ]
+    },
+    {
+      "slug": "mediamate",
+      "name": "MediaMate",
+      "label": "MediaMate",
+      "file": "images/blog/compares/icons/mediamate.png",
+      "source": "https://static.macupdate.com/products/64490/m/phpiv8s88-logo.png?v=1696591279",
+      "sourcePage": "https://github.com/Wouter01/MediaMate-Releases",
+      "originalDimensions": [
+        192,
+        192
+      ],
+      "cropBounds": [
+        19,
+        19,
+        173,
+        173
+      ]
+    },
+    {
+      "slug": "launchnext",
+      "name": "LaunchNext",
+      "label": "LaunchNext",
+      "file": "images/blog/compares/icons/launchnext.png",
+      "source": "https://github.com/RoversX/LaunchNext/releases/download/2.4.2/LaunchNext2.4.2.zip",
+      "sourcePage": "https://github.com/RoversX/LaunchNext",
+      "originalDimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "slug": "revenue-bar",
+      "name": "Revenue Bar",
+      "label": "Revenue Bar",
+      "file": "images/blog/compares/icons/revenue-bar.png",
+      "source": "https://ph-files.imgix.net/0884206b-592b-4b49-a1bc-e8b3aef9be42.png",
+      "sourcePage": "https://www.producthunt.com/products/revenue-bar",
+      "originalDimensions": [
+        512,
+        512
+      ]
+    }
+  ],
+  "pending": [
+    "summer-money",
+    "myrevenue",
+    "stripe-mrr-widget"
+  ]
+}

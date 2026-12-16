@@ -1,12 +1,13 @@
 /**
- * Single source of truth for the LaunchMe Direct DMG used across:
- * - Sparkle appcast (bump manually in updates/appcast.xml to match)
+ * Stable LaunchMe website download used across:
  * - Header partials (via build-headers.mjs)
  * - Hero + article download badges (via build-download-badges.mjs)
  *
- * Bump DMG_FILENAME when you ship a new website-hosted build.
+ * The current versioned file is selected only in updates/appcast.xml.
+ * build_download.py copies that signed payload to this stable URL during build.
+ * Release changes never require changing website links or translation hashes.
  */
-export const DMG_FILENAME = 'LaunchMeDirect-3.04.1.dmg';
+export const DMG_FILENAME = 'LaunchMe.dmg';
 export const DMG_PATH = `/updates/${DMG_FILENAME}`;
 export const SITE_ORIGIN = 'https://launchmeapp.com';
 export const DMG_ABS_URL = `${SITE_ORIGIN}${DMG_PATH}`;

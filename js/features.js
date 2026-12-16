@@ -35,7 +35,15 @@
     title.hidden = !active;
     empty.hidden = true;
     if (active) {
-      const found = cards.filter(card => terms.every(term => searchable.get(card).includes(term)));
+      const seen = new Set();
+      const found = cards.filter(card => {
+        if (!terms.every(term => searchable.get(card).includes(term))) return false;
+        const link = card.querySelector('.features-card__link');
+        const key = link ? `${card.getAttribute('aria-label')}|${link.getAttribute('href')}` : card.id;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
       found.forEach(card => results.append(card));
       title.textContent = `Found ${found.length} ${found.length === 1 ? 'Feature' : 'Features'}`;
       empty.hidden = found.length !== 0;

@@ -66,6 +66,7 @@
   const slides = [...hero.querySelectorAll('.dock-hero__slide')];
   const dots = [...hero.querySelectorAll('[data-dock-slide]')];
   const play = hero.querySelector('.dock-hero__play');
+  if (!play || !slides.length) return;
   let active = 0;
   let playing = !motion.matches;
   let visible = true;
@@ -275,8 +276,7 @@
 })();
 
 (() => {
-  const root = document.querySelector('.dock-workflow');
-  if (!root) return;
+  document.querySelectorAll('.dock-workflow').forEach(root => {
   const buttons = [...root.querySelectorAll('[data-workflow-select]')];
   const items = [...root.querySelectorAll('[data-workflow-item]')];
   const scenes = [...root.querySelectorAll('[data-workflow-scene]')];
@@ -320,7 +320,11 @@
       item.classList.toggle('is-active', selected);
 
     });
-    scenes.forEach(scene => scene.classList.toggle('is-active', scene.dataset.workflowScene === key));
+    scenes.forEach(scene => {
+      const selected = scene.dataset.workflowScene === key;
+      scene.classList.toggle('is-active', selected);
+      scene.setAttribute('aria-hidden', String(!selected));
+    });
     prepareText();
     const targets = buttons.map(geometry);
     if (!reduce.matches) buttons.forEach((button, i) => {
@@ -342,6 +346,7 @@
     });
   }
   buttons.forEach((button, index) => button.addEventListener('click', () => select(index)));
+  });
 })();
 
 // One moving selection capsule, sized to the active label.

@@ -1,0 +1,273 @@
+{
+  "_about": "Competitor column for blog/launchme-vs-dynamiclake.html: DynamicLake 2.2 by Aviorrok, as described on dynamiclake.com, its feature pages and changelog on 2026-12-10. DynamicLake is a paid app sold through Gumroad, so every feature it has gets a Pro chip. Any LaunchMe feature not listed in 'values' is shown as a red No. Build: python3 scripts/build-comparison-table.py dynamiclake",
+  "name": "DynamicLake",
+  "column": "DynamicLake",
+  "article": "blog/launchme-vs-dynamiclake.html",
+  "sources": {
+    "site": "https://www.dynamiclake.com/",
+    "changelog": "https://www.dynamiclake.com/changelog",
+    "music": "https://www.dynamiclake.com/dynamusic",
+    "notifications": "https://www.dynamiclake.com/notifications",
+    "dynadrop": "https://www.dynamiclake.com/dynadrop",
+    "dynaclip": "https://www.dynamiclake.com/dynaclip",
+    "timer": "https://www.dynamiclake.com/timer"
+  },
+  "sections": [
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "values": {
+    "C1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C2": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "miniLake and slim player"
+    },
+    "C3": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "External displays"
+    },
+    "C8": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Liquid Glass"
+    },
+    "C14": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "Sneak Peek on hover"
+    },
+    "C19": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C31": {
+      "state": "yes",
+      "source": "music",
+      "plan": "Pro",
+      "text": "Apple Music, Spotify, YouTube"
+    },
+    "C34": {
+      "state": "yes",
+      "source": "timer",
+      "plan": "Pro"
+    },
+    "C52": {
+      "state": "yes",
+      "source": "dynaclip",
+      "plan": "Pro",
+      "text": "DynaClip shelf"
+    },
+    "C55": {
+      "state": "yes",
+      "source": "dynadrop",
+      "plan": "Pro",
+      "text": "Audio, video and documents"
+    },
+    "C59": {
+      "state": "yes",
+      "source": "dynadrop",
+      "plan": "Pro"
+    },
+    "C60": {
+      "state": "partial",
+      "source": "dynaclip",
+      "plan": "Pro",
+      "text": "Compress and share"
+    },
+    "C61": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "iMessage, WhatsApp, Telegram, Slack"
+    },
+    "C62": {
+      "state": "yes",
+      "source": "notifications",
+      "plan": "Pro",
+      "text": "Quick reply"
+    },
+    "C63": {
+      "state": "partial",
+      "source": "notifications",
+      "plan": "Pro",
+      "text": "Play voice messages"
+    },
+    "C68": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C69": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro"
+    },
+    "C71": {
+      "state": "yes",
+      "source": "changelog",
+      "plan": "Pro",
+      "text": "Battery time remaining"
+    },
+    "C72": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Battery alerts"
+    },
+    "C79": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Calendar alerts and meetings"
+    },
+    "A119": {
+      "state": "yes",
+      "source": "music",
+      "plan": "Pro"
+    },
+    "E1": {
+      "state": "unknown"
+    }
+  },
+  "extra": {
+    "group": "Only in DynamicLake",
+    "rows": [
+      {
+        "label": "iPhone Live Activities on the Mac",
+        "desc": "Duolingo, Uber and other iPhone activities in the island",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      },
+      {
+        "label": "Plugins and marketplace",
+        "desc": "Install or build extensions",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      },
+      {
+        "label": "Calls with camera preview",
+        "desc": "DynaCall: check how you look, join meetings",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      },
+      {
+        "label": "Shareable links",
+        "desc": "Upload files to iCloud or Dropbox and share a link",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "dynadrop"
+      },
+      {
+        "label": "Music queue",
+        "desc": "Up next for Apple Music and Spotify",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "changelog"
+      }
+    ]
+  }
+}

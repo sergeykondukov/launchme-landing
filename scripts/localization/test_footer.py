@@ -47,7 +47,10 @@ class SharedFooterTests(unittest.TestCase):
     def test_generator_discovers_all_pages_without_mutating_source(self):
         result=subprocess.run(['node',str(ROOT/'scripts/build-footers.mjs'),'--check'],capture_output=True,text=True)
         self.assertEqual(result.returncode,0,result.stderr)
-        self.assertIn(f'checked {sum(1 for _ in pages())} file(s)',result.stdout)
+        # Noindex feature drafts also receive the shared footer, but are not in
+        # the canonical localization inventory.
+        checked=int(re.search(r'checked (\d+) file\(s\)',result.stdout).group(1))
+        self.assertGreaterEqual(checked,sum(1 for _ in pages()))
 
     def test_help_generator_consumes_same_footer_without_changing_english(self):
         with tempfile.TemporaryDirectory() as directory:

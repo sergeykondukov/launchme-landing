@@ -169,6 +169,11 @@
     "E1": {
       "state": "yes",
       "source": "site"
+    },
+    "A57b": {
+      "state": "partial",
+      "plan": "Pro",
+      "source": "pricing"
     }
   },
   "extra": {
@@ -205,8 +210,8 @@
         "source": "snippets"
       },
       {
-        "label": "Raycast AI",
-        "desc": "AI chat, AI commands and agents",
+        "label": "AI commands and agents",
+        "desc": "",
         "competitor": {
           "state": "yes",
           "plan": "Pro"

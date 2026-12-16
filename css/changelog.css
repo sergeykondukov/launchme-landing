@@ -23,7 +23,7 @@
 .release-slider-prev { left: 14px; }
 .release-slider-next { right: 14px; }
 .release-slider-btn[disabled] { opacity: .4; cursor: default; }
-.release-slider-dots { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+.release-slider-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 16px; }
 .release-slider-dot { width: 8px; height: 8px; padding: 0; border: none; border-radius: 50%; background: #c7ccca; cursor: pointer; transition: background .2s, transform .2s; }
 .release-slider-dot:hover { background: #9aa3a0; }
 .release-slider-dot[aria-current="true"] { background: #164c65; transform: scale(1.25); }

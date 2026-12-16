@@ -128,6 +128,8 @@
 | A55 | Clipboard favorites | Сохранять нужное в избранное | Free |
 | A56 | Clipboard screenshots | Скриншоты попадают в историю | Free |
 | A57 | Clipboard code | Категория и превью кода | Free |
+| A57a | AskAi: instant answers | Статистика Mac, календарь, расчёты и конвертация; macOS 27+ и Apple Intelligence | Free |
+| A57b | AskAi: AI chat | ChatGPT, Apple Cloud и офлайн Apple On-Device; macOS 27+ и Apple Intelligence. Notch и данные Business / Breaks требуют соответствующих Pro-функций | Free |
 
 ## A7. Внешний вид
 
@@ -366,9 +368,10 @@
 | B83 | Pomodoro settings | Длительность фокуса и перерывов, сессии до длинного перерыва, автостарт, звук, громкость, статистика за день | Pro |
 | B84 | Breaks widget | Напоминания о перерывах, размеры Small, Medium, Large | Pro |
 | B85 | Breaks schedule | Рабочие часы, обед, дни недели, автоплан | Pro |
-| B86 | Breaks smart deferral | Не мешает во время звонков, записи экрана, видео, полноэкранных приложений и Focus | Pro |
+| B86 | Breaks reminders and full-screen rest | Настраиваемые напоминания, отложить или пропустить; полноэкранный отдых на подключённых дисплеях | Pro |
 | B87 | Breaks statistics | Break Rhythm Score, время за компьютером, число и длительность перерывов, пропущенные; день, неделя, месяц, год; экспорт | Pro |
 | B88 | Breaks + Pomodoro sync | Синхронизация с Pomodoro | Pro |
+| B88a | Breaks in AskAi | Статистика за неделю и советы для улучшения BRS; карточки в Notch и Dynamic Island | Pro |
 | B89 | Background sounds | 16 звуков: шумы, Ocean, Rain, Stream, Fire, Night, Train, Rain on Roof и другие, громкость | Pro |
 | B90 | Wallpaper widget: Dynamic | Обои рабочего стола Light, Abstract (17 стилей) и Rings, Auto каждый час или вручную, яркость, интенсивность | Pro |
 | B91 | Glowing collections | Light, Abstract (17 стилей), Rings | Pro |
@@ -601,7 +604,6 @@
 | Feature | Статус |
 |---|---|
 | iCloud Sync | Soon |
-| Ask AI | Soon |
 | AI-generated affirmations | Soon |
 | Knock to launch | В коде есть, но выключено |
 

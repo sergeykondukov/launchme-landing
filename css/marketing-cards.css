@@ -1,0 +1,31 @@
+/* Shared marketing cards; .lm-card owns the desktop radius and reveal animation. */
+.marketing-card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.marketing-card { background: #e5e5e7; }
+.marketing-card--vertical { aspect-ratio: 508 / 806; }
+.marketing-card--square { aspect-ratio: 1; }
+.marketing-card--horizontal { aspect-ratio: 1046 / 475; grid-column: 1 / -1; }
+.marketing-card__artwork, .marketing-card__placeholder { position: absolute; inset: 0; width: 100%; height: 100%; }
+.marketing-card__artwork { overflow: hidden; }
+.marketing-card__image { position: absolute; display: block; max-width: none; left: calc(-100% * var(--card-image-inset) / var(--card-canvas-width)); top: calc(-100% * var(--card-image-inset) / var(--card-canvas-height)); width: calc(100% * var(--card-image-width) / var(--card-canvas-width)); height: calc(100% * var(--card-image-height) / var(--card-canvas-height)); }
+.marketing-card__placeholder { display: grid; place-items: center; padding: 160px 36px 36px; color: #595960; text-align: center; }
+.marketing-card__placeholder p { max-width: 620px; margin: 0; font-size: 15px; line-height: 1.6; }
+.marketing-card .lm-card__content { padding: 40px 20px 18px; }
+.marketing-card .lm-card__title { font-size: 13px; margin: 0; }
+.marketing-card .lm-card__subtitle { font-size: clamp(20px, 2.1vw, 28px); }
+.marketing-card--light .lm-card__title, .marketing-card--light .lm-card__subtitle { color: #fff; }
+.marketing-card--dark .lm-card__title { color: #55555d; }
+.marketing-card--dark .lm-card__subtitle { color: var(--text); }
+/* Horizontal artwork defines its own height; copy overlays the full image. */
+.marketing-card--horizontal.marketing-card--has-image { aspect-ratio: auto; }
+.marketing-card--horizontal > .marketing-card__artwork { position: relative; aspect-ratio: var(--card-canvas-width) / var(--card-canvas-height); }
+.marketing-card--horizontal > .lm-card__content { position: absolute; inset: 0 0 auto; }
+@media (max-width: 767px) {
+ .marketing-card-grid { grid-template-columns: 1fr; gap: 16px; }
+ .marketing-card { border-radius: 24px; }
+ .marketing-card .lm-card__content { padding: 18px 8px; }
+ .marketing-card .lm-card__title { font-size: 11px; }
+ .marketing-card .lm-card__subtitle { font-size: clamp(20px, 5vw, 28px); }
+ .marketing-card--horizontal .lm-card__title { font-size: 8px; }
+ .marketing-card--horizontal .lm-card__subtitle { font-size: clamp(12px, 3.1vw, 20px); }
+ .marketing-card__placeholder { padding: 140px 24px 24px; }
+}

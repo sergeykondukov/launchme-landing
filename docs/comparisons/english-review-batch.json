@@ -1,0 +1,1868 @@
+{
+  "checked": "2026-12-11",
+  "status": "Complete: 58 English comparisons and contextual translations into all 17 target locales; no machine translation services or sub-agents used for committed translations.",
+  "articles": [
+    {
+      "slug": "activedock",
+      "name": "ActiveDock 2",
+      "category": "Dock",
+      "title": "LaunchMe vs ActiveDock 2: Dock and Launcher for Mac",
+      "description": "LaunchMe vs ActiveDock 2: compare Dock features, pricing and app launching. LaunchMe adds a full-screen launcher, Pro widgets, a Dynamic Island and music."
+    },
+    {
+      "slug": "dockdoor",
+      "name": "DockDoor / DockDoor Pro",
+      "category": "Dock",
+      "url": "https://dockdoor.net/",
+      "summary": "DockDoor adds window previews and keyboard window switching to the system Dock. DockDoor Pro is a separate replacement Dock.",
+      "features": [
+        "Free DockDoor: hover previews and Alt+Tab window switching",
+        "Folder Pop, music controls and a desktop player in the free app",
+        "Pro: replacement Dock, per-display layouts, profiles and nearly 50 widgets"
+      ],
+      "pricing": "$20 once for DockDoor Pro on up to three Macs. DockDoor itself is free and open source.",
+      "plan": "Free",
+      "values": "B17a B68 B70 B77",
+      "extra": [
+        "Alt+Tab window switcher",
+        "Title-bar swipe gestures"
+      ],
+      "platform": "DockDoor: macOS 13+, Apple silicon and Intel. Pro: macOS 14.6+.",
+      "note": "",
+      "sources": {
+        "pro": "https://pro.dockdoor.net/"
+      },
+      "title": "LaunchMe vs DockDoor / DockDoor Pro: Dock and Launcher for Mac",
+      "description": "LaunchMe vs DockDoor / DockDoor Pro: features, pricing and daily use compared. LaunchMe combines a launcher, Dock, Pro Notch, widgets and music for your Mac."
+    },
+    {
+      "slug": "dockfix",
+      "name": "DockFix",
+      "category": "Dock",
+      "url": "https://www.dockfix.app/",
+      "summary": "DockFix replaces the system Dock with a customizable panel.",
+      "features": [
+        "Window previews",
+        "Dock music and clock widgets",
+        "Custom app icons, colors, folders, website shortcuts and community presets"
+      ],
+      "pricing": "€14.99 once, with a seven-day trial.",
+      "plan": "Pro",
+      "values": "B1 B4 B5 B17a B22 B43 B53 B68 B71",
+      "extra": [
+        "Website shortcuts in the Dock"
+      ],
+      "platform": "macOS 14+, Apple silicon and Intel.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs DockFix: Dock and Launcher for Mac",
+      "description": "LaunchMe vs DockFix: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "launchnext",
+      "name": "LaunchNext",
+      "category": "Launchpad",
+      "url": "https://github.com/RoversX/LaunchNext",
+      "summary": "LaunchNext restores a Launchpad-style app grid and imports the old Launchpad database.",
+      "features": [
+        "Folders, custom icon sizes and hidden labels",
+        "Fuzzy app search and keyboard navigation",
+        "Hot corners, trackpad gestures and terminal tools"
+      ],
+      "pricing": "Free and open source under GPL-3.0.",
+      "plan": "Free",
+      "values": "A1 A2 A19 A24 A40 A42 A45 A66 A68",
+      "extra": [
+        "CLI and TUI layout tools"
+      ],
+      "platform": "macOS 26+, Apple silicon and Intel.",
+      "note": "The README says releases have been signed and notarized since 2.4.2; check the signing of the build you download.",
+      "sources": {},
+      "title": "LaunchMe vs LaunchNext: Launcher and Mac Workspace",
+      "description": "LaunchMe vs LaunchNext: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "launchingpad",
+      "name": "LaunchingPad",
+      "category": "Launchpad",
+      "url": "https://launchingpad.app/",
+      "summary": "LaunchingPad is a free app grid with full-screen and windowed modes.",
+      "features": [
+        "Nested folders, aliases and Smart Folders",
+        "App search, Recents, Most Used and update badges",
+        "Layout import, clean uninstall, pinch gestures and hot corners"
+      ],
+      "pricing": "Free, with no account or in-app purchase.",
+      "plan": "Free",
+      "values": "A1 A2 A19 A20 A22 A24 A34 A36 A40 A42 A43 A45 A68 A68a",
+      "extra": [
+        "Smart Folders with rules",
+        "App aliases in multiple locations",
+        "App update badges"
+      ],
+      "platform": "Version 4.6; macOS 26+, Apple silicon and Intel.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs LaunchingPad: Launcher and Mac Workspace",
+      "description": "LaunchMe vs LaunchingPad: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "mrrdock",
+      "name": "MRRDock",
+      "category": "Business",
+      "url": "https://github.com/simonsruggi/MRRDock",
+      "summary": "MRRDock totals recurring revenue in the macOS menu bar.",
+      "features": [
+        "Stripe, RevenueCat, Paddle, Polar, Dodo Payments, Lemon Squeezy and Gumroad sources",
+        "Currency conversion, MRR trends and per-source breakdowns",
+        "Read-only requests, local storage and Keychain credentials"
+      ],
+      "pricing": "Free and open source under MIT, with no paid tier.",
+      "plan": "Free",
+      "values": "D1 D2 D3 D4 D5 D6 D9 D10 D16 D22 D25",
+      "extra": [
+        "Custom HTTPS revenue endpoint",
+        "Slack and Discord MRR milestones"
+      ],
+      "platform": "macOS 14+, Apple silicon and Intel.",
+      "note": "Gumroad contributes sales revenue, not MRR. Provider coverage does not mean every provider exposes every metric.",
+      "sources": {},
+      "title": "LaunchMe vs MRRDock: Revenue on Your Mac",
+      "description": "LaunchMe vs MRRDock: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "notch-revenue",
+      "name": "Notch Revenue",
+      "category": "Business",
+      "url": "https://notchrevenue.com/",
+      "summary": "Notch Revenue displays Stripe payment totals around the Mac notch.",
+      "features": [
+        "Today and month-to-date Stripe revenue",
+        "Multiple Stripe accounts and separate settlement currencies",
+        "Read-only keys and optional new-payment confetti"
+      ],
+      "pricing": "$19.99 once, as reported by MacWorthy; verify the current amount on the official checkout.",
+      "plan": "Pro",
+      "values": "D2 D6 D7",
+      "extra": [],
+      "platform": "MacWorthy lists Apple silicon and macOS 14+.",
+      "note": "The launch link did not load. These product details come from MacWorthy, checked separately from the original launch listing.",
+      "sources": {
+        "review": "https://macworthy.com/apps/notch-revenue/"
+      },
+      "title": "LaunchMe vs Notch Revenue: Revenue on Your Mac",
+      "description": "LaunchMe vs Notch Revenue: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "ottertally",
+      "name": "OtterTally",
+      "category": "Business",
+      "url": "https://ottertally.app/",
+      "summary": "OtterTally puts Stripe and RevenueCat totals and comparisons in the menu bar.",
+      "features": [
+        "Multiple accounts and projects",
+        "Read-only reporting and cached offline views",
+        "Premium insights and purchase alerts"
+      ],
+      "pricing": "DiscoverLaunches lists a free basic version and Premium at $2.99/month, $9.99/year or $19.99 once. Confirm current terms with the developer.",
+      "plan": "Free",
+      "values": "D2 D5 D6 D7 D25",
+      "extra": [],
+      "platform": "The launch listing specifies macOS 14+, Intel and Apple silicon.",
+      "note": "The official site did not load during this check; pricing and plan details below are attributed to the launch listing.",
+      "sources": {
+        "launch": "https://discoverlaunches.com/product/ottertally"
+      },
+      "title": "LaunchMe vs OtterTally: Revenue on Your Mac",
+      "description": "LaunchMe vs OtterTally: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "totals",
+      "name": "Totals",
+      "category": "Business",
+      "url": "https://totalsapp.com/",
+      "summary": "Totals shows revenue updates in the Mac menu bar.",
+      "features": [
+        "Stripe, Paddle, Polar, Gumroad and Lemon Squeezy",
+        "Revenue-change notifications",
+        "Multiple accounts with local data storage"
+      ],
+      "pricing": "$19.99 once.",
+      "plan": "Pro",
+      "values": "D1 D2 D3 D7",
+      "extra": [
+        "Gumroad and Lemon Squeezy revenue sources"
+      ],
+      "platform": "macOS 13+; made by mighty.tools.",
+      "note": "",
+      "sources": {
+        "launch": "https://www.producthunt.com/products/totals-app"
+      },
+      "title": "LaunchMe vs Totals: Revenue on Your Mac",
+      "description": "LaunchMe vs Totals: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "indiebar",
+      "name": "IndieBar",
+      "category": "Business",
+      "url": "https://indiebar.app/",
+      "summary": "IndieBar displays revenue, subscriptions and traffic in the Mac menu bar.",
+      "features": [
+        "Stripe, RevenueCat and Google Analytics",
+        "MRR, revenue, churn, trials and live users",
+        "Business Pulse Score and project support"
+      ],
+      "pricing": "The official site lists launch prices of $19.99 for Solo and $59.99 for Team, paid once. Solo supports one project; Team supports multiple projects.",
+      "plan": "Pro",
+      "values": "D2 D5 D6 D7 D9 D10 D13 D16",
+      "extra": [
+        "Google Analytics traffic",
+        "Business Pulse Score"
+      ],
+      "platform": "",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs IndieBar: Revenue on Your Mac",
+      "description": "LaunchMe vs IndieBar: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "paybar",
+      "name": "PayBar",
+      "category": "Business",
+      "url": "https://jasperstudios.io/paybar/",
+      "summary": "PayBar tracks Stripe revenue, subscriptions, balances and payment risk from the Mac menu bar.",
+      "features": [
+        "Nineteen Stripe metrics, including gross and net sales, MRR, ARR, subscribers and trial conversion",
+        "Multiple Stripe accounts, combined supported totals and display-currency conversion",
+        "Read-only Stripe keys in macOS Keychain and an optional after-tax revenue estimate"
+      ],
+      "pricing": "€5 EUR once for one active Mac, with a transferable license and lifetime updates. Every feature is available in a seven-day trial that starts when Stripe is connected.",
+      "plan": "Pro",
+      "values": "D2 D6 D7 D9 D10 D14 D17 D18 D22",
+      "extra": [
+        "Dispute and high-risk-payment metrics",
+        "Manual after-tax revenue estimate"
+      ],
+      "platform": "The official download is PayBar 1.0.14. It requires Apple silicon and macOS 26 or later.",
+      "note": "The after-tax figure applies the percentage you enter to the display. It is an estimate, not tax filing or payment administration. PayBar does not move money or change Stripe payments.",
+      "sources": {},
+      "title": "LaunchMe vs PayBar: Revenue on Your Mac",
+      "description": "LaunchMe vs PayBar: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "catbar",
+      "name": "CatBar",
+      "category": "Business",
+      "url": "https://www.catbar.app/",
+      "summary": "CatBar tracks RevenueCat sales through a menu-bar cat and revenue popover.",
+      "features": [
+        "Free sale alerts and a cat that reflects the day",
+        "Revenue, MRR and subscriber totals",
+        "Pro adds transaction history, forecasts and morning recaps"
+      ],
+      "pricing": "Free basic app; Pro is $3.99/month or $17.99 once.",
+      "plan": "Free",
+      "values": "D5 D6 D7 D9 D10",
+      "extra": [
+        "Revenue-reactive menu-bar cat",
+        "Revenue forecasts"
+      ],
+      "platform": "macOS 15+.",
+      "note": "Sale alerts are free. Pro-only transaction details and forecasting are not presented as free features.",
+      "sources": {},
+      "title": "LaunchMe vs CatBar: Revenue on Your Mac",
+      "description": "LaunchMe vs CatBar: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "notchy",
+      "name": "Notchy",
+      "category": "Notch",
+      "url": "https://notchy.dev/",
+      "summary": "Notchy places music, files, timers and system tools in a notch or floating island.",
+      "features": [
+        "Now Playing, lyrics, floating player and audio controls",
+        "Clipboard history, file shelf, quick notes and calendar",
+        "Pomodoro, HUDs, AI usage and agent approvals"
+      ],
+      "pricing": "$24.99 once for one Mac, with a seven-day trial. The site labels this offer as ending December 25.",
+      "plan": "Pro",
+      "values": "C1 C2 C14 C19 C31 C32 C33 C34 C36 C47 C52 C68 C69 C71 C74 C79",
+      "extra": [
+        "AI usage and agent approvals",
+        "Camera-based Face Unlock",
+        "Per-app sound mixer"
+      ],
+      "platform": "macOS 13+.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs Notchy: Notch and Mac Workspace",
+      "description": "LaunchMe vs Notchy: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "seam",
+      "name": "Seam",
+      "category": "Notch",
+      "url": "https://getseam.app/",
+      "summary": "Seam combines music, focus and voice tools in an island at the top of the screen.",
+      "features": [
+        "Now Playing and an audio-device picker",
+        "Calendar, weather, battery and focus activities",
+        "Local voice transcription and translation"
+      ],
+      "pricing": "$19.90 once for up to two Macs; a 48-hour trial. The FAQ promises at least one year of updates.",
+      "plan": "Pro",
+      "values": "C1 C2 C19 C20 C31 C34 C36 C68 C69 C71 C74 C77 C79",
+      "extra": [
+        "Local voice transcription and translation"
+      ],
+      "platform": "The site lists version 1.19.1.",
+      "note": "The page also says all updates are included in a footer; the licensing FAQ gives the more specific promise of at least a year.",
+      "sources": {},
+      "title": "LaunchMe vs Seam: Notch and Mac Workspace",
+      "description": "LaunchMe vs Seam: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "halo",
+      "name": "Halo",
+      "category": "Notch",
+      "url": "https://halo-mac.com/",
+      "summary": "Halo shows music, notifications and coding-agent activity in a Mac island.",
+      "features": [
+        "Notifications from different apps",
+        "Voice dictation and coding-agent questions",
+        "Per-app volume controls and calendar tiles"
+      ],
+      "pricing": "$9.99 once for three Macs.",
+      "plan": "Pro",
+      "values": "C1 C2 C8 C23 C31 C61 C79",
+      "extra": [
+        "Per-app volume up to 200%",
+        "Coding-agent approvals",
+        "System-wide dictation"
+      ],
+      "platform": "Version 3.2; macOS 15+.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs Halo: Notch and Mac Workspace",
+      "description": "LaunchMe vs Halo: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "dynamicnotch",
+      "name": "DynamicNotch",
+      "category": "Notch",
+      "url": "https://github.com/jackson-storm/DynamicNotch",
+      "summary": "DynamicNotch is an open-source Dynamic Island for system and media activity.",
+      "features": [
+        "Now Playing, downloads, AirDrop and timers",
+        "Battery, Bluetooth, Wi-Fi, VPN and Focus alerts",
+        "Floating capsule mode on displays without a notch"
+      ],
+      "pricing": "Free and open source under GPL-3.0.",
+      "plan": "Free",
+      "values": "C1 C2 C19 C31 C34 C68 C69 C71 C72 C74 C75 C76 C77",
+      "extra": [
+        "VPN and Personal Hotspot activity"
+      ],
+      "platform": "",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs DynamicNotch: Notch and Mac Workspace",
+      "description": "LaunchMe vs DynamicNotch: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "sapphire",
+      "name": "Sapphire",
+      "category": "Notch",
+      "url": "https://sapphire-app.tech/",
+      "summary": "Sapphire combines notch utilities with optional paid AI tools.",
+      "features": [
+        "Free music, file shelf, clipboard, calendar and weather tools",
+        "Free audio mixer, window snapping and camera-based unlock",
+        "Paid Blip AI, Circle to Search, sports and market features"
+      ],
+      "pricing": "Free core; Basic $15.99/month, Pro $25.99/month and Ultra $30.99/month. Additional devices cost extra.",
+      "plan": "Free",
+      "values": "C1 C20 C31 C33 C47 C52 C79",
+      "extra": [
+        "Android Nearby Share",
+        "Camera-based unlock",
+        "Blip AI agent"
+      ],
+      "platform": "",
+      "note": "Sapphire’s free notch utilities overlap with LaunchMe Pro. The comparison is about the complete launcher, Dock, Notch and music workspace, not a claim that every notch utility is paid.",
+      "sources": {
+        "pricing": "https://sapphire-app.tech/subscribe"
+      },
+      "title": "LaunchMe vs Sapphire: Notch and Mac Workspace",
+      "description": "LaunchMe vs Sapphire: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "docky",
+      "name": "Docky",
+      "category": "Dock",
+      "url": "https://github.com/josejuanqm/docky",
+      "summary": "Docky is a free replacement Dock that also includes a full-screen app launcher.",
+      "features": [
+        "Hover previews and a global window switcher",
+        "Calendar, reminders, weather, system and Now Playing widgets",
+        "App folders, custom icons, themes, profiles and scripted actions"
+      ],
+      "pricing": "Free and open source under GPLv3, with no paid tier.",
+      "plan": "Free",
+      "values": "A1 A45 B1 B4 B5 B7 B9 B12 B17a B53 B68 B71 B74 B77 B79",
+      "extra": [
+        "Smart Stacks and community widget bundles",
+        "Global live window switcher"
+      ],
+      "platform": "macOS 14+, Apple silicon and Intel.",
+      "note": "Docky already covers both a Dock and a launcher. LaunchMe’s distinction here is its integrated Notch, music players and business widgets; it is not the only app in this comparison with a grid.",
+      "sources": {},
+      "title": "LaunchMe vs Docky: Dock and Launcher for Mac",
+      "description": "LaunchMe vs Docky: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "sidebar",
+      "name": "Sidebar",
+      "category": "Dock",
+      "url": "https://sidebarapp.net/",
+      "summary": "Sidebar replaces the Dock with window tools, workspaces and widgets.",
+      "features": [
+        "Multiple screens, previews, window switcher and snap layouts",
+        "Start Menu, stacks, folders and app launcher",
+        "Media controls, widgets and switchable pinned-app sets"
+      ],
+      "pricing": "€19.99 lifetime, €1.25/month or €12.50/year, for up to three Macs; seven-day trial.",
+      "plan": "Pro",
+      "values": "B1 B4 B5 B13 B17a B36 B68",
+      "extra": [
+        "Browser profiles as separate items",
+        "Start Menu and window snap layouts"
+      ],
+      "platform": "Version 2.3; macOS 13+.",
+      "note": "",
+      "sources": {
+        "pricing": "https://sidebarapp.net/buy/"
+      },
+      "title": "LaunchMe vs Sidebar: Dock and Launcher for Mac",
+      "description": "LaunchMe vs Sidebar: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "infynidock",
+      "name": "InfyniDock",
+      "category": "Dock",
+      "url": "https://infyniclick.com/download-infynidock",
+      "summary": "InfyniDock is a window-first Dock replacement with Full Dock, FloatDock and Notch Dock.",
+      "features": [
+        "Exact-window switching, previews and Window Search",
+        "Saved workspaces and Dock Profiles",
+        "Mini Window, plugins and controls across displays and Spaces"
+      ],
+      "pricing": "A 14-day trial and a one-time purchase are advertised. The accessible download page does not state the purchase amount; check the official pricing before buying.",
+      "plan": "Pro",
+      "values": "B1 B17a",
+      "extra": [
+        "FloatDock window switcher",
+        "Saved window workspaces",
+        "Mini Window"
+      ],
+      "platform": "Version 3.0.2; macOS 13+, Apple silicon and Intel.",
+      "note": "InfyniDock already uses the notch. Its Notch Dock is a window-access surface; this is different from claiming that it has no notch feature.",
+      "sources": {},
+      "title": "LaunchMe vs InfyniDock: Dock and Launcher for Mac",
+      "description": "LaunchMe vs InfyniDock: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "extradock",
+      "name": "ExtraDock",
+      "category": "Dock",
+      "url": "https://extradock.app/",
+      "summary": "ExtraDock creates multiple additional Docks with separate styling and display placement.",
+      "features": [
+        "Horizontal, vertical and floating panels",
+        "Clock, Shelf, app-folder and Live Dock widgets",
+        "Custom icons, auto-hide and collapse mode"
+      ],
+      "pricing": "The site lists $14.99 for one year on one Mac and a discounted $37.20 lifetime-access option for one Mac. Standard lifetime access includes one year of updates; update renewal is optional.",
+      "plan": "Pro",
+      "values": "B4 B5 B7 B22 B27 B28 B36 B43 B53 B71",
+      "extra": [
+        "Several simultaneous Dock panels",
+        "Collapse a Dock into one button"
+      ],
+      "platform": "ExtraDock 5 targets macOS Tahoe and Golden Gate; older builds are linked separately.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs ExtraDock: Dock and Launcher for Mac",
+      "description": "LaunchMe vs ExtraDock: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "cooldock",
+      "name": "CoolDock",
+      "category": "Dock",
+      "url": "https://cooldock.app/",
+      "summary": "CoolDock adds a second Dock with live widgets and quick-access tools.",
+      "features": [
+        "Apps, folders, file search and a file shelf",
+        "Music, weather, calendar, Pomodoro and system widgets",
+        "Clipboard, quick toggles, notes and reminders"
+      ],
+      "pricing": "The site lists $14.99 for one year and $34.99 for one-Mac lifetime access. Lifetime access includes one year of updates; the one-year license expires after 12 months.",
+      "plan": "Pro",
+      "values": "B4 B5 B7 B11 B68 B71 B74 B77 B79 B82",
+      "extra": [
+        "Hydration reminders",
+        "Reminders and mail widgets"
+      ],
+      "platform": "macOS 14+.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs CoolDock: Dock and Launcher for Mac",
+      "description": "LaunchMe vs CoolDock: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "udock",
+      "name": "uDock",
+      "category": "Dock",
+      "url": "https://apps.apple.com/us/app/udock/id1563545181?mt=12",
+      "summary": "uDock is a menu-bar launcher with tabs for apps, files, folders and other tools.",
+      "features": [
+        "Open with a shortcut or mouse hotspot",
+        "Hotkeys for apps, documents and folders",
+        "SFTP bookmarks, processes and mounted drives"
+      ],
+      "pricing": "Free download with a paid subscription or lifetime unlock. The listing describes a seven-day trial when starting a subscription.",
+      "plan": "Pro",
+      "values": "B4 B5 A43",
+      "extra": [
+        "SFTP server bookmarks",
+        "Mounted-drive and process tabs"
+      ],
+      "platform": "Made by Umaporn Staszczyk.",
+      "note": "The listing does not map its core functions to a permanent free tier, so confirmed functions are conservatively marked paid pending plan verification.",
+      "sources": {},
+      "title": "LaunchMe vs uDock: Dock and Launcher for Mac",
+      "description": "LaunchMe vs uDock: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "cubbypad",
+      "name": "CubbyPad",
+      "category": "Launchpad",
+      "url": "https://www.producthunt.com/products/cubbypad",
+      "summary": "CubbyPad restores a full-screen app grid with app-management and search tools.",
+      "features": [
+        "Pages, folders, F4, pinch gesture and hot corners",
+        "Search with calculations, System Settings and Shortcuts",
+        "Old-layout import, Focus-linked layouts and on-device app organization"
+      ],
+      "pricing": "A one-time purchase for two Macs. The maker describes launch-price steps from $5.99 to $9.99 and $15.99; the active checkout price was not available during this check.",
+      "plan": "Pro",
+      "values": "A1 A2 A19 A24 A40 A42 A43 A45 A50",
+      "extra": [
+        "Apple Intelligence app organization",
+        "Contextual app suggestions"
+      ],
+      "platform": "The launch is by Rudra Satani for macOS 26.",
+      "note": "The official site did not load; feature claims here are attributed to the maker’s Product Hunt launch. The price steps are not presented as a confirmed current offer.",
+      "sources": {},
+      "title": "LaunchMe vs CubbyPad: Launcher and Mac Workspace",
+      "description": "LaunchMe vs CubbyPad: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "alfred",
+      "name": "Alfred",
+      "category": "Launchpad",
+      "url": "https://www.alfredapp.com/",
+      "summary": "Alfred is a keyboard-driven launcher with a free search core and paid Powerpack tools.",
+      "features": [
+        "Free app and file search, calculator and system commands",
+        "Powerpack Clipboard History, snippets and file actions",
+        "Visual workflow editor, community workflows and Alfred UI toolkit"
+      ],
+      "pricing": "Free core. Alfred 6 Powerpack is £40 for a single-user v6 license or £70 for Mega Supporter with lifetime upgrades.",
+      "plan": "Free",
+      "values": "A45 A46 A50",
+      "extra": [
+        "Snippet text expansion",
+        "Workflow editor and Alfred UI toolkit"
+      ],
+      "platform": "Alfred 6 is the current version shown on the site.",
+      "note": "Alfred’s workflow system is not equivalent to LaunchMe’s Workflows. Powerpack Clipboard History is paid; LaunchMe’s launcher Clipboard is free.",
+      "sources": {
+        "powerpack": "https://www.alfredapp.com/powerpack/"
+      },
+      "title": "LaunchMe vs Alfred: Launcher and Mac Workspace",
+      "description": "LaunchMe vs Alfred: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "stripe-dashboard",
+      "name": "Stripe Dashboard",
+      "category": "Dashboard",
+      "url": "https://docs.stripe.com/dashboard",
+      "summary": "Stripe Dashboard is a browser-based business administration and reporting surface.",
+      "features": [
+        "Payment and customer administration",
+        "Business reports and balances",
+        "Developer logs, test tools and team access"
+      ],
+      "pricing": "Dashboard access is part of a Stripe account. Processing, Billing and other product fees depend on the account and country; they are not a standalone Mac-app license.",
+      "plan": "Pro",
+      "values": "D2",
+      "extra": [
+        "Provider-side administration and detailed reports"
+      ],
+      "platform": "",
+      "note": "LaunchMe reads provider data for monitoring. It does not replace the provider account, process payments or administer refunds. Choose LaunchMe for an at-a-glance Mac workspace; use the official dashboard for account operations.",
+      "sources": {},
+      "title": "LaunchMe vs Stripe Dashboard: Revenue on Your Mac",
+      "description": "LaunchMe vs Stripe Dashboard: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "paddle-dashboard",
+      "name": "Paddle Dashboard",
+      "category": "Dashboard",
+      "url": "https://www.paddle.com/billing/reporting",
+      "summary": "Paddle Dashboard is a browser-based business administration and reporting surface.",
+      "features": [
+        "Transaction, invoice and subscription reporting",
+        "Revenue and payment analytics",
+        "Billing administration and merchant-of-record operations"
+      ],
+      "pricing": "Dashboard reporting belongs to Paddle’s billing service. Its commercial fees pay for payment and merchant-of-record services, not a separate desktop utility.",
+      "plan": "Pro",
+      "values": "D1 D7",
+      "extra": [
+        "Provider-side administration and detailed reports"
+      ],
+      "platform": "",
+      "note": "LaunchMe reads provider data for monitoring. It does not replace the provider account, process payments or administer refunds. Choose LaunchMe for an at-a-glance Mac workspace; use the official dashboard for account operations.",
+      "sources": {},
+      "title": "LaunchMe vs Paddle Dashboard: Revenue on Your Mac",
+      "description": "LaunchMe vs Paddle Dashboard: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "polar-dashboard",
+      "name": "Polar Dashboard",
+      "category": "Dashboard",
+      "url": "https://polar.sh/",
+      "summary": "Polar Dashboard is a browser-based business administration and reporting surface.",
+      "features": [
+        "Usage metering and subscription billing",
+        "Payments, balances, fees and payouts",
+        "Products, benefits and pricing versions"
+      ],
+      "pricing": "Dashboard access is tied to a Polar organization. Platform and payment fees are separate from the cost of a Mac workspace app.",
+      "plan": "Pro",
+      "values": "D3",
+      "extra": [
+        "Provider-side administration and detailed reports"
+      ],
+      "platform": "",
+      "note": "LaunchMe reads provider data for monitoring. It does not replace the provider account, process payments or administer refunds. Choose LaunchMe for an at-a-glance Mac workspace; use the official dashboard for account operations.",
+      "sources": {},
+      "title": "LaunchMe vs Polar Dashboard: Revenue on Your Mac",
+      "description": "LaunchMe vs Polar Dashboard: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "dodo-payments-dashboard",
+      "name": "Dodo Payments Dashboard",
+      "category": "Dashboard",
+      "url": "https://dodopayments.com/",
+      "summary": "Dodo Payments Dashboard is a browser-based business administration and reporting surface.",
+      "features": [
+        "Revenue dashboards and transaction reporting",
+        "Subscriptions, credits and usage billing",
+        "Products, refunds and merchant-of-record operations"
+      ],
+      "pricing": "The official site lists a standard domestic US transaction rate of 4% + 40c, with enterprise pricing available. Other payment conditions can change the fee.",
+      "plan": "Pro",
+      "values": "D4 D7",
+      "extra": [
+        "Provider-side administration and detailed reports"
+      ],
+      "platform": "",
+      "note": "LaunchMe reads provider data for monitoring. It does not replace the provider account, process payments or administer refunds. Choose LaunchMe for an at-a-glance Mac workspace; use the official dashboard for account operations.",
+      "sources": {},
+      "title": "LaunchMe vs Dodo Payments Dashboard: Revenue on Your Mac",
+      "description": "LaunchMe vs Dodo Payments Dashboard: features, pricing and daily use compared. LaunchMe combines a launcher, Dock, Pro Notch, widgets and music for your Mac."
+    },
+    {
+      "slug": "revenuecat-dashboard",
+      "name": "RevenueCat Dashboard",
+      "category": "Dashboard",
+      "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts",
+      "summary": "RevenueCat Dashboard is a browser-based business administration and reporting surface.",
+      "features": [
+        "Revenue, MRR, subscription and trial charts",
+        "Cohorts, retention, churn, filters and segments",
+        "App-monetization analysis across connected stores"
+      ],
+      "pricing": "RevenueCat’s pricing page says the service is free up to $2,500 in monthly tracked revenue, then usage-based fees apply. This is platform pricing, not a Mac-app purchase.",
+      "plan": "Pro",
+      "values": "D5 D7 D9 D10 D16 D18 D23",
+      "extra": [
+        "Provider-side administration and detailed reports"
+      ],
+      "platform": "",
+      "note": "LaunchMe reads provider data for monitoring. It does not replace the provider account, process payments or administer refunds. Choose LaunchMe for an at-a-glance Mac workspace; use the official dashboard for account operations.",
+      "sources": {
+        "pricing": "https://www.revenuecat.com/pricing/"
+      },
+      "title": "LaunchMe vs RevenueCat Dashboard: Revenue on Your Mac",
+      "description": "LaunchMe vs RevenueCat Dashboard: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "summer-money",
+      "name": "Summer Money",
+      "category": "Business",
+      "url": "https://judemakes.com/summer-money",
+      "summary": "Summer Money tracks Stripe and manually entered recurring income in the menu bar.",
+      "features": [
+        "MRR, ARR, goals and payment history",
+        "Read-only Stripe sync with Keychain credentials",
+        "Manual retainers, subscriptions and sponsorships"
+      ],
+      "pricing": "$9 once to unlock after a free download.",
+      "plan": "Pro",
+      "values": "D2 D6 D7 D9 D22",
+      "extra": [
+        "Manual recurring-income sources",
+        "Goals with a pace line"
+      ],
+      "platform": "macOS 11+, Apple silicon and Intel.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs Summer Money: Revenue on Your Mac",
+      "description": "LaunchMe vs Summer Money: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "rc-menu-stats",
+      "name": "RC Menu Stats",
+      "category": "Business",
+      "url": "https://apps.apple.com/nz/app/rc-menu-stats/id6503290463?mt=12",
+      "summary": "RC Menu Stats shows RevenueCat subscription data in the macOS menu bar.",
+      "features": [
+        "Revenue updates in a status item",
+        "Subscription metrics and trends",
+        "Switching between RevenueCat projects"
+      ],
+      "pricing": "Free in the store listing checked.",
+      "plan": "Free",
+      "values": "D5 D7",
+      "extra": [],
+      "platform": "A Mac app by Azat Goktas.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs RC Menu Stats: Revenue on Your Mac",
+      "description": "LaunchMe vs RC Menu Stats: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "revenue-bar",
+      "name": "Revenue Bar",
+      "category": "Business",
+      "url": "https://www.producthunt.com/products/revenue-bar",
+      "summary": "Revenue Bar opens a RevenueCat dashboard from the menu bar.",
+      "features": [
+        "RevenueCat access from a menu-bar item",
+        "A single-click route to the dashboard"
+      ],
+      "pricing": "Product Hunt lists free options. A current paid-plan amount could not be verified.",
+      "plan": "Free",
+      "values": "D5",
+      "extra": [],
+      "platform": "",
+      "note": "The source is a 2024 launch listing. Current distribution and maintenance are not confirmed; do not assume modern macOS compatibility from the launch alone.",
+      "sources": {
+        "site": "https://revenuebar.framer.website"
+      },
+      "title": "LaunchMe vs Revenue Bar: Revenue on Your Mac",
+      "description": "LaunchMe vs Revenue Bar: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "revstash",
+      "name": "RevStash",
+      "category": "Business",
+      "url": "https://apps.apple.com/us/app/revstash-saas-mrr-tracker/id6744170434?platform=watch",
+      "summary": "RevStash organizes revenue sources and MRR by project in an iPhone and iPad app.",
+      "features": [
+        "RevenueCat, Stripe, Lemon Squeezy, Polar and Dodo Payments",
+        "Project totals, MRR and growth trends",
+        "Revenue widgets and optional Pro access"
+      ],
+      "pricing": "Free download with Pro purchases. The Serbian store lists €1.99/month, €19.99/year and €22.99 lifetime; regional prices may differ.",
+      "plan": "Pro",
+      "values": "D2 D3 D4 D5 D7 D9",
+      "extra": [
+        "Project-based mobile revenue views"
+      ],
+      "platform": "The compatibility field permits Apple M1 or later Macs on macOS 14+. The page says Designed for iPad and Not verified for macOS.",
+      "note": "Mac installation eligibility is confirmed, but this is not a verified native Mac menu-bar, Dock or notch app.",
+      "sources": {
+        "regional": "https://apps.apple.com/rs/app/revstash-saas-mrr-tracker/id6744170434?platform=mac"
+      },
+      "title": "LaunchMe vs RevStash: Revenue on Your Mac",
+      "description": "LaunchMe vs RevStash: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "notchdrop",
+      "name": "NotchDrop",
+      "category": "Notch",
+      "url": "https://apps.apple.com/us/app/notchdrop/id6529528324?mt=12",
+      "summary": "NotchDrop provides temporary file access and AirDrop from the notch.",
+      "features": [
+        "Drop files at the top of the screen",
+        "Configurable file retention",
+        "Open stored items and invoke AirDrop"
+      ],
+      "pricing": "Free; its store description says the project is open source.",
+      "plan": "Free",
+      "values": "C1 C52 C59",
+      "extra": [],
+      "platform": "A Mac app by 子衎 王.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs NotchDrop: Notch and Mac Workspace",
+      "description": "LaunchMe vs NotchDrop: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "mediamate",
+      "name": "MediaMate",
+      "category": "Notch",
+      "url": "https://github.com/Wouter01/MediaMate-Releases",
+      "summary": "MediaMate replaces volume and brightness HUDs and adds a Now Playing overlay.",
+      "features": [
+        "Media controls with scrubbing",
+        "Notch and separate-bubble layouts",
+        "Volume, display-brightness and keyboard-brightness HUDs"
+      ],
+      "pricing": "Seam’s November 2026 review reports €6.99 once for five devices and a demo mode. The supplied Gumroad page returned no readable pricing.",
+      "plan": "Pro",
+      "values": "C1 C31 C68 C69 C70",
+      "extra": [
+        "Audio output icons in the HUD"
+      ],
+      "platform": "MacUpdate lists version 3.8.4.",
+      "note": "Recent reports describe launch failures on macOS 27.2. Compatibility with that release is unresolved; this article does not present it as confirmed.",
+      "sources": {
+        "review": "https://getseam.app/blog/mediamate-mac-app",
+        "listing": "https://mediamate.macupdate.com/",
+        "purchase": "https://wouter01.gumroad.com/l/mediamate"
+      },
+      "title": "LaunchMe vs MediaMate: Notch and Mac Workspace",
+      "description": "LaunchMe vs MediaMate: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "lynx-notch",
+      "name": "Lynx Notch",
+      "category": "Notch",
+      "url": "https://www.lynxdownloadmanager.com/notch",
+      "summary": "Lynx Notch combines download management, music and file tools around the camera.",
+      "features": [
+        "Free live downloads, music with lyrics and agent requests",
+        "Free shelf for three files and five recent text copies",
+        "Pro expands video downloads, shelf actions and clipboard history"
+      ],
+      "pricing": "Free notch features, with a 14-day Pro trial. Check the linked Pro plans for the current purchase amount.",
+      "plan": "Free",
+      "values": "C1 C19 C31 C33 C47 C52 C59 C60 C76",
+      "extra": [
+        "Video downloads from copied links",
+        "Download Later and playlists"
+      ],
+      "platform": "",
+      "note": "Free limits matter: three shelf files, five text copies for a day and ten copied-link videos daily up to 1080p. Pro raises these limits.",
+      "sources": {},
+      "title": "LaunchMe vs Lynx Notch: Notch and Mac Workspace",
+      "description": "LaunchMe vs Lynx Notch: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "vibe-island",
+      "name": "Vibe Island",
+      "category": "Notch",
+      "url": "https://vibeisland.app/",
+      "summary": "Vibe Island is a notch interface for coding-agent sessions and approvals.",
+      "features": [
+        "Track Claude Code, Codex, Cursor and other agents",
+        "Approve tool calls and answer agent questions",
+        "Jump back to the relevant working session"
+      ],
+      "pricing": "A free download is offered, but the readable page did not expose a current license amount. Check its pricing before purchasing.",
+      "plan": "Pro",
+      "values": "C1",
+      "extra": [
+        "Coding-agent approvals and session navigation"
+      ],
+      "platform": "The site lists Intel and Apple silicon.",
+      "note": "The product specializes in coding agents. Music, a launcher and a replacement Dock are not part of the documented focus.",
+      "sources": {},
+      "title": "LaunchMe vs Vibe Island: Notch and Mac Workspace",
+      "description": "LaunchMe vs Vibe Island: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "crest",
+      "name": "Crest",
+      "category": "Notch",
+      "url": "https://crestnotch.app/",
+      "summary": "Crest combines agent requests, credentials, music and file tools in the notch.",
+      "features": [
+        "Claude Code and Codex questions and approvals",
+        "Authenticator codes, passwords and file Drop",
+        "Music, calendar, weather and optional Cloud services"
+      ],
+      "pricing": "$14.99 once for Crest Pro after a seven-day trial. Cloud services are separate; verify their terms if needed.",
+      "plan": "Pro",
+      "values": "C1 C20 C31 C52 C79",
+      "extra": [
+        "Authenticator and password tools",
+        "Cross-device file Drop"
+      ],
+      "platform": "Version 7.0.4, released December 9, 2026. The iPhone app is a public beta.",
+      "note": "Crest also advertises animated wallpapers. This comparison does not claim that wallpapers are exclusive to LaunchMe.",
+      "sources": {},
+      "title": "LaunchMe vs Crest: Notch and Mac Workspace",
+      "description": "LaunchMe vs Crest: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "notchflow",
+      "name": "NotchFlow",
+      "category": "Notch",
+      "url": "https://notchflow.app/",
+      "summary": "NotchFlow combines a notch Pomodoro timer with music controls and focus music.",
+      "features": [
+        "Pomodoro sessions and breaks",
+        "Apple Music and Spotify controls",
+        "Curated focus music"
+      ],
+      "pricing": "$20 lifetime or $3/month, with a three-day trial.",
+      "plan": "Pro",
+      "values": "C1 C2 C31 C36",
+      "extra": [
+        "Curated focus-music selection"
+      ],
+      "platform": "macOS 14+, Apple silicon only.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs NotchFlow: Notch and Mac Workspace",
+      "description": "LaunchMe vs NotchFlow: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "meowdoro",
+      "name": "Meowdoro",
+      "category": "Notch",
+      "url": "https://meowdoro.com/",
+      "summary": "Meowdoro is a cat Pomodoro timer with coding-agent session status in the notch.",
+      "features": [
+        "Configurable focus and break rounds",
+        "Claude Code and Codex session states",
+        "Break-time notification quieting and session statistics"
+      ],
+      "pricing": "Free for now, as stated on the official site. This is not a promise that future releases remain free.",
+      "plan": "Free",
+      "values": "C1 C36",
+      "extra": [
+        "Agent-aware breaks and context reminders"
+      ],
+      "platform": "Version 0.1.29; macOS 14+, Apple silicon and Intel.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs Meowdoro: Notch and Mac Workspace",
+      "description": "LaunchMe vs Meowdoro: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "tabbi",
+      "name": "Tabbi",
+      "category": "Notch",
+      "url": "https://tabbinotch.com/",
+      "summary": "Tabbi is a notch study companion with focus timers, music and a pixel pet.",
+      "features": [
+        "Study timers, focus sounds and daily tasks",
+        "Music, calendar and a pet with unlockable outfits",
+        "Optional Anki and AI-related tools"
+      ],
+      "pricing": "Reported as free and open source in the current study-app listings. Verify the current download terms on the official site.",
+      "plan": "Free",
+      "values": "C1 C31 C34 C36 C79",
+      "extra": [
+        "Anki study integration",
+        "Study parties and pet outfits"
+      ],
+      "platform": "Current listings specify macOS 14+.",
+      "note": "",
+      "sources": {
+        "listing": "https://myslop.shop/a/tabbi",
+        "review": "https://meowdoro.com/guides/free-notchnook-alternatives.html"
+      },
+      "title": "LaunchMe vs Tabbi: Notch and Mac Workspace",
+      "description": "LaunchMe vs Tabbi: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "dockgroups",
+      "name": "DockGroups",
+      "category": "Dock",
+      "url": "https://dockgroups.com/",
+      "summary": "DockGroups organizes apps into groups that open and close together.",
+      "features": [
+        "Named groups and custom group icons",
+        "Open All and Close All",
+        "Standalone group windows and Dock icons"
+      ],
+      "pricing": "Free to start; Pro is $9.99 once and adds unlimited groups.",
+      "plan": "Free",
+      "values": "B7",
+      "extra": [
+        "Standalone app-group instances"
+      ],
+      "platform": "The site lists macOS 14, 15 and 26.",
+      "note": "It is an app-group organizer, not a complete replacement Dock. Pro-only limits must not be represented as free unlimited groups.",
+      "sources": {},
+      "title": "LaunchMe vs DockGroups: Dock and Launcher for Mac",
+      "description": "LaunchMe vs DockGroups: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "dockflow",
+      "name": "DockFlow",
+      "category": "Dock",
+      "url": "https://dockflowapp.io/",
+      "summary": "DockFlow saves and switches layouts of the native macOS Dock.",
+      "features": [
+        "Named Dock presets with apps, folders, files and links",
+        "Hotkeys, Apple Shortcuts and Focus-mode switching",
+        "Spacers, app launch actions and display locking"
+      ],
+      "pricing": "A license purchase is required for activation. The accessible feature section does not give a current price; consult the official pricing section.",
+      "plan": "Pro",
+      "values": "B9",
+      "extra": [
+        "Native Dock preset switching",
+        "Focus-mode Dock automation"
+      ],
+      "platform": "",
+      "note": "DockFlow changes the native Dock. LaunchMe Dock Spaces switch layouts in LaunchMe’s own Dock; the table marks that overlap as partial.",
+      "sources": {},
+      "title": "LaunchMe vs DockFlow: Dock and Launcher for Mac",
+      "description": "LaunchMe vs DockFlow: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "dockmate",
+      "name": "DockMate",
+      "category": "Dock",
+      "url": "https://www.macenhance.com/dockmate",
+      "summary": "DockMate adds window previews and controls to the existing Dock.",
+      "features": [
+        "Hover previews and window actions",
+        "Calendar and Fantastical event previews",
+        "Music controls for Music, Podcasts and Spotify"
+      ],
+      "pricing": "Starting at $14.99, with a one-week trial.",
+      "plan": "Pro",
+      "values": "B17a B68 B77",
+      "extra": [
+        "Calendar and Fantastical hover views"
+      ],
+      "platform": "The official page lists version 0.8.7 from March 12, 2021 and macOS 10.14+.",
+      "note": "The page refers to Big Sur as the latest macOS. Current Tahoe and macOS 27 compatibility is not confirmed by that page.",
+      "sources": {},
+      "title": "LaunchMe vs DockMate: Dock and Launcher for Mac",
+      "description": "LaunchMe vs DockMate: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "dockpops",
+      "name": "DockPops",
+      "category": "Dock",
+      "url": "https://dockpops.app/",
+      "summary": "DockPops creates pop-up groups of apps, links, files and folders launched from Dock icons.",
+      "features": [
+        "Two free Pops with six apps or links each",
+        "Premium themes, files, folders and larger Pops",
+        "Quick Look and optional Apple Intelligence tools"
+      ],
+      "pricing": "Free tier; Premium is $3.99 once.",
+      "plan": "Free",
+      "values": "B7",
+      "extra": [
+        "PopFX animated group backgrounds",
+        "Apple Intelligence Pop assistant"
+      ],
+      "platform": "macOS 14+; some AI functions need macOS 26 or 27.",
+      "note": "Files and folders are Premium features. Free limits are two Pops and six apps or links per Pop.",
+      "sources": {},
+      "title": "LaunchMe vs DockPops: Dock and Launcher for Mac",
+      "description": "LaunchMe vs DockPops: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "dockspace",
+      "name": "Dockspace",
+      "category": "Dock",
+      "url": "https://getdockspace.app/",
+      "summary": "Dockspace adds live information and app collections to the Dock.",
+      "features": [
+        "Music controls for current audio",
+        "Weather, events, timers and stopwatches",
+        "App collections and customizable themes"
+      ],
+      "pricing": "$9.99 once after a free trial; no subscription.",
+      "plan": "Pro",
+      "values": "B7 B68 B74 B77",
+      "extra": [
+        "Dock stopwatch"
+      ],
+      "platform": "macOS 14+.",
+      "note": "",
+      "sources": {},
+      "title": "LaunchMe vs Dockspace: Dock and Launcher for Mac",
+      "description": "LaunchMe vs Dockspace: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "launchpad-plus",
+      "name": "LaunchPad+",
+      "category": "Launchpad",
+      "url": "https://launchpadplus.net/",
+      "summary": "LaunchPad+ restores a visual app grid with custom groups.",
+      "features": [
+        "App search",
+        "Drag-and-drop group organization",
+        "Local app layouts"
+      ],
+      "pricing": "The official site advertises a free download. Its GitHub repository describes a limited educational build separately from the official distribution.",
+      "plan": "Free",
+      "values": "A1 A24 A45",
+      "extra": [
+        "Educational source edition"
+      ],
+      "platform": "The official download page lists version 1.0.0, macOS 11+, Intel and Apple silicon.",
+      "note": "Do not confuse the educational repository’s session-only storage with the official app: the repository says the official version has persistent storage.",
+      "sources": {
+        "repo": "https://github.com/launchpadplus/launchpadplus",
+        "download": "https://launchpadplus.net/download"
+      },
+      "title": "LaunchMe vs LaunchPad+: Launcher and Mac Workspace",
+      "description": "LaunchMe vs LaunchPad+: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "apppad",
+      "name": "AppPad",
+      "category": "Launchpad",
+      "url": "https://fineusing.com/apppad.html",
+      "summary": "AppPad is a visual Launchpad replacement for macOS 26 and later.",
+      "features": [
+        "Full-screen and floating-window layouts",
+        "Custom scan directories, pages and fuzzy app search",
+        "Icon sizing and Deep Uninstall"
+      ],
+      "pricing": "The accessible product page does not state a current purchase amount or a permanent free-plan limit. Check the official download and licensing terms.",
+      "plan": "Pro",
+      "values": "A1 A2 A9 A34 A45 A68 A68a",
+      "extra": [],
+      "platform": "Made by Fineusing for macOS 26+.",
+      "note": "This is the Fineusing AppPad linked by Product Hunt, not the unrelated Flirc or token-launching products with the same name.",
+      "sources": {
+        "launch": "https://www.producthunt.com/products/apppad-launchpad"
+      },
+      "title": "LaunchMe vs AppPad: Launcher and Mac Workspace",
+      "description": "LaunchMe vs AppPad: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "folder-peek",
+      "name": "Folder Peek",
+      "category": "Launchpad",
+      "url": "https://sindresorhus.com/folder-peek",
+      "summary": "Folder Peek opens Finder folders through menu-bar menus and can launch apps from those folders.",
+      "features": [
+        "Multiple folders with separate styling and ordering",
+        "File previews and drag-and-drop",
+        "Global shortcuts and Shortcuts integration"
+      ],
+      "pricing": "$6 once.",
+      "plan": "Pro",
+      "values": "",
+      "extra": [
+        "Folder menus in the menu bar"
+      ],
+      "platform": "The current official page requires macOS 26.4+.",
+      "note": "Folder Peek is a menu-bar folder browser, not a full-screen Launchpad grid. Older builds have separate download links.",
+      "sources": {},
+      "title": "LaunchMe vs Folder Peek: Launcher and Mac Workspace",
+      "description": "LaunchMe vs Folder Peek: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "widgets-for-stripe",
+      "name": "Widgets for Stripe",
+      "category": "Business",
+      "url": "https://apps.apple.com/us/app/widgets-for-stripe-stats/id6736368594",
+      "summary": "Widgets for Stripe: Stats displays Stripe revenue and charts through iPhone and iPad widgets.",
+      "features": [
+        "One Stripe project and revenue widgets free",
+        "Premium MRR, chart, pie and contribution-grid widgets",
+        "Premium unlimited Stripe projects"
+      ],
+      "pricing": "Free core. The US listing includes Premium Monthly at $1.99 and $9.99, Annual at $12.99 and $24.99, and Lifetime at $59.99. The offer shown in the app determines the applicable purchase.",
+      "plan": "Free",
+      "values": "D2 D7",
+      "extra": [
+        "Contribution-grid revenue widgets"
+      ],
+      "platform": "Apple lists M1+ Macs with macOS 14+ but labels the app Designed for iPad and Not verified for macOS.",
+      "note": "Premium MRR and charts are not free. Mac eligibility does not make the app a native Dock or notch utility.",
+      "sources": {},
+      "title": "LaunchMe vs Widgets for Stripe: Revenue on Your Mac",
+      "description": "LaunchMe vs Widgets for Stripe: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "revenuehub",
+      "name": "RevenueHub",
+      "category": "Business",
+      "url": "https://apps.apple.com/us/app/revenuehub-app-revenue/id6768026980",
+      "summary": "RevenueHub combines mobile revenue sources, charts and widgets in an iPad-designed app.",
+      "features": [
+        "RevenueCat, AdMob, Paddle and Lemon Squeezy",
+        "Revenue charts, source breakdowns and heatmaps",
+        "MRR, subscriptions and trial funnels"
+      ],
+      "pricing": "Free download. US Pro purchases are $2.99/month, $17.99/year or $29.99 lifetime.",
+      "plan": "Pro",
+      "values": "D1 D5 D7 D9 D10 D16",
+      "extra": [
+        "AdMob revenue and mobile Home Screen widgets"
+      ],
+      "platform": "Version 1.0.3. Mac eligibility requires M1+ and macOS 15+; the listing says Not verified for macOS.",
+      "note": "This is an iPhone/iPad app eligible to install on some Macs, not a verified native Mac Dock or Notch app.",
+      "sources": {},
+      "title": "LaunchMe vs RevenueHub: Revenue on Your Mac",
+      "description": "LaunchMe vs RevenueHub: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "notchbox",
+      "name": "NotchBox",
+      "category": "Notch",
+      "url": "https://apps.apple.com/pt/app/notchbox-arraste-e-solte/id6737410946?mt=12",
+      "summary": "NotchBox places media, files and quick tools in the notch.",
+      "features": [
+        "Apple Music, Spotify and browser media",
+        "File shelf, AirDrop and clipboard history",
+        "Pomodoro, timers, camera mirror, calendar, notes and app shortcuts"
+      ],
+      "pricing": "Free download with in-app purchases. The feature description does not assign every function to a free or paid tier; verify the current upgrade offer in the app.",
+      "plan": "Pro",
+      "values": "C1 C26 C31 C34 C36 C47 C52 C59 C79",
+      "extra": [
+        "Camera mirror and hydration tools"
+      ],
+      "platform": "A Mac app by 裕涛 兰.",
+      "note": "Plan allocation could not be verified for each feature. Pro chips mean paid access may be needed; they do not assert that every listed function is paid.",
+      "sources": {},
+      "title": "LaunchMe vs NotchBox: Notch and Mac Workspace",
+      "description": "LaunchMe vs NotchBox: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "perch",
+      "name": "Perch",
+      "category": "Notch",
+      "url": "https://apps.apple.com/br/app/dynamic-notch-island-perch/id6742724228?mt=12",
+      "summary": "Perch, listed as Dynamic Notch Island, provides a shelf of media and productivity tools.",
+      "features": [
+        "Music, weather, camera and calendar",
+        "Timer, stopwatch and clipboard snippets",
+        "File Tray, notes and local AI chat"
+      ],
+      "pricing": "Free download with paid upgrades. The Brazilian store lists Monthly R$24.90, Annual R$99.90 and Lifetime R$149.90. Prices vary by region.",
+      "plan": "Pro",
+      "values": "C1 C2 C20 C31 C34 C47 C52 C79",
+      "extra": [
+        "Local Apple Intelligence chat",
+        "Camera mirror"
+      ],
+      "platform": "macOS 13+; made by Serkan Adiguzel.",
+      "note": "Free versus paid access is not specified for each tool in the readable description. Feature chips are conservative; the free download is not represented as unrestricted access.",
+      "sources": {},
+      "title": "LaunchMe vs Perch: Notch and Mac Workspace",
+      "description": "LaunchMe vs Perch: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "launchly",
+      "name": "Launchly",
+      "category": "Business",
+      "url": "https://apps.apple.com/au/app/launchly-stripe-widget-app/id6748566630",
+      "summary": "Launchly is an iPhone-designed Stripe widget app with RevenueCat added in its release notes.",
+      "features": [
+        "Free one-project Stripe view with 30 days of history",
+        "Plus adds currencies, projects, charts and goals",
+        "Home and Lock Screen widgets"
+      ],
+      "pricing": "Free core. The Australian listing shows A$99.99 Lifetime, A$49.99 Yearly, monthly products at A$9.99 and A$12.99, and weekly products at A$2.99 and A$5.99. Check the offer in the app.",
+      "plan": "Free",
+      "values": "D2 D7",
+      "extra": [
+        "Mobile revenue goals and Lock Screen widgets"
+      ],
+      "platform": "Apple permits M1+ Macs on macOS 14+, but labels it Designed for iPhone and Not verified for macOS.",
+      "note": "RevenueCat is mentioned in release notes; its plan entitlement is not clear. The table marks that provider overlap as partial rather than assuming it is free.",
+      "sources": {},
+      "title": "LaunchMe vs Launchly: Revenue on Your Mac",
+      "description": "LaunchMe vs Launchly: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "bevy",
+      "name": "Bevy",
+      "category": "Launchpad",
+      "url": "https://bevy.macupdate.com/",
+      "summary": "Bevy is a legacy visual app launcher that groups apps by their folders.",
+      "features": [
+        "App icons grouped in a single window",
+        "Global hotkey, menu-bar and Dock activation",
+        "Name highlighting and compatible-app highlighting for dropped files"
+      ],
+      "pricing": "MacUpdate lists $9.95. This is a third-party listing, not a verified current checkout.",
+      "plan": "Pro",
+      "values": "A9 A43",
+      "extra": [
+        "Highlight apps compatible with a dropped file"
+      ],
+      "platform": "The official Berg Design URL did not load during the check.",
+      "note": "Current availability, licensing and compatibility with modern macOS remain unverified. This is a comparison of the documented legacy design, not a recommendation to purchase an untested build.",
+      "sources": {
+        "legacy": "http://bergdesign.com/bevy/"
+      },
+      "title": "LaunchMe vs Bevy: Launcher and Mac Workspace",
+      "description": "LaunchMe vs Bevy: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "myrevenue",
+      "name": "MyRevenue",
+      "category": "Business",
+      "url": "https://www.orbl.app/blog/best-mrr-menu-bar-apps",
+      "summary": "MyRevenue is described in Orbl’s June 2026 roundup as a paid Stripe revenue glance in the menu bar.",
+      "features": [
+        "Stripe revenue display",
+        "Menu-bar access"
+      ],
+      "pricing": "The roundup describes it as paid but does not give an amount. The supplied official URL, myrevenue.app, did not load, so current licensing and pricing remain unverified.",
+      "plan": "Pro",
+      "values": "D2 D7",
+      "extra": [],
+      "platform": "",
+      "note": "This is the Stripe menu-bar product named in the supplied competitor list and Orbl’s roundup. It is not Ken Akao’s unrelated income-and-expense app. Current distribution and compatibility need confirmation before publication.",
+      "sources": {
+        "official": "https://myrevenue.app/"
+      },
+      "title": "LaunchMe vs MyRevenue: Revenue on Your Mac",
+      "description": "LaunchMe vs MyRevenue: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    },
+    {
+      "slug": "stripe-mrr-widget",
+      "name": "Stripe MRR – Widget",
+      "category": "Business",
+      "url": "https://www.reddit.com/r/iosapps/comments/1hbyrzk",
+      "summary": "Stripe MRR – Widget is a Stripe metric widget discussed in a December 2024 launch thread.",
+      "features": [
+        "Current MRR",
+        "Subscriber count",
+        "Balance or instant-payout amount"
+      ],
+      "pricing": "A current price could not be verified. The supplied store URL did not return a readable listing, so this draft does not reuse the old price from the competitor list.",
+      "plan": "Pro",
+      "values": "D2 D9 D10",
+      "extra": [],
+      "platform": "",
+      "note": "Only the historical launch discussion was accessible. Current Mac eligibility, pricing, maintenance and plan limits are unverified. This draft needs those details before publication.",
+      "sources": {
+        "official": "https://apps.apple.com/us/app/stripe-mrr-widget/id6739270990"
+      },
+      "title": "LaunchMe vs Stripe MRR – Widget: Revenue on Your Mac",
+      "description": "LaunchMe vs Stripe MRR – Widget: compare features, pricing and daily use. See how LaunchMe combines a launcher, Dock, Pro Notch, widgets and music on your Mac."
+    }
+  ],
+  "pending": [],
+  "registration": "Draft hub: blog/comparison-drafts.html. Existing Blog index/sidebar and production sitemap registration deferred to avoid invalidating published translations before review.",
+  "publicationCaveats": [
+    "Some current prices and plan entitlements could not be verified; they remain labeled in the drafts.",
+    "MyRevenue, Revenue Bar, Stripe MRR – Widget and Bevy retain historical-source, current availability or platform-compatibility caveats requiring confirmation before release."
+  ],
+  "paybarVerification": "Official website read directly in browser after the search tool could not access it. Price, 19 metrics, requirements and licensing confirmed.",
+  "validation": {
+    "articleAudit": "58 English files, review-hub links, generated tables, structured FAQ data and image attributes checked",
+    "build": "Passed final isolated build with all 58 articles",
+    "localizationTests": "53/53 passed in isolated copy before adding PayBar; PayBar checked separately with the same page template",
+    "existingTranslations": 1802,
+    "protectedPage": "Unchanged; a pre-existing source-baseline notice remains",
+    "registration": "Existing translated Blog index, sidebars and production sitemap remain unchanged until release. New article header configuration is ready.",
+    "localizationValidation": "18 locales, 167 source pages, 1802 existing complete translations",
+    "finalTranslationVerification": {
+      "updated": "2026-12-12",
+      "articles": 58,
+      "targetLocales": 17,
+      "newLocalizedPages": 986,
+      "comparisonPagesWithLocalizedUpdates": 1292,
+      "targetedTests": "7/7 passed",
+      "siteBuild": "Isolated sandbox-configured build passed",
+      "nativeReview": false,
+      "publication": "Not pushed or registered for release; product caveats preserved."
+    }
+  },
+  "translationProgress": {
+    "activedock": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "commit": "f8f3813d"
+    },
+    "dockdoor": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant. Machine-generated drafts discarded before publication or commit.",
+      "nativeReview": false,
+      "commit": "a916a1fd"
+    },
+    "dockfix": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed template matches reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "34740fa4"
+    },
+    "launchnext": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; reviewed wording reused only for exact contextual matches; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "2df5d726"
+    },
+    "launchingpad": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "a74ef87d"
+    },
+    "mrrdock": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "c7d74a04"
+    },
+    "notch-revenue": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "e3963cc8"
+    },
+    "ottertally": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "abcff71a"
+    },
+    "totals": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "345a4761"
+    },
+    "paybar": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "4966770a"
+    },
+    "indiebar": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "be3198f1"
+    },
+    "catbar": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "0458f638"
+    },
+    "notchy": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "c99f14d0"
+    },
+    "seam": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "7394feb6"
+    },
+    "halo": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "fffc34d4"
+    },
+    "perch": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "6513e522"
+    },
+    "notchbox": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "b8892ec1"
+    },
+    "dynamicnotch": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "42173517"
+    },
+    "sapphire": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "a00be3e4"
+    },
+    "docky": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "f483f613"
+    },
+    "sidebar": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "59947802"
+    },
+    "infynidock": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "c41273a0"
+    },
+    "extradock": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "24a851cd"
+    },
+    "cooldock": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "d0ae2dd4"
+    },
+    "udock": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "2a25b5c5"
+    },
+    "cubbypad": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "8283c244"
+    },
+    "alfred": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "410a90d5"
+    },
+    "stripe-dashboard": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "6e32c9b3"
+    },
+    "paddle-dashboard": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "054f4b60"
+    },
+    "polar-dashboard": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "003596d3"
+    },
+    "dodo-payments-dashboard": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "ffc7cc3e"
+    },
+    "revenuecat-dashboard": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "21da16d2"
+    },
+    "myrevenue": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "publicationCaveat": "Current distribution, compatibility and pricing remain unverified; caveat preserved from the English draft.",
+      "commit": "9544b649"
+    },
+    "summer-money": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "5b3b6fb2"
+    },
+    "rc-menu-stats": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "2a5c491a"
+    },
+    "revenue-bar": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "publicationCaveat": "Current distribution, maintenance, compatibility and paid-plan amount are not confirmed; historical-source caveat preserved.",
+      "commit": "53486b05"
+    },
+    "revstash": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "e818e2c2"
+    },
+    "notchdrop": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "3b3efa52"
+    },
+    "mediamate": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "c9faa057"
+    },
+    "lynx-notch": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "6d622601"
+    },
+    "vibe-island": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "5dcce51e"
+    },
+    "crest": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "0c76837a"
+    },
+    "notchflow": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "8a7db6e6"
+    },
+    "meowdoro": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "339a6aec"
+    },
+    "tabbi": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "cb119d6c"
+    },
+    "dockgroups": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "03f43067"
+    },
+    "dockflow": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "ad407d5f"
+    },
+    "dockmate": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "32fb312f"
+    },
+    "dockpops": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "55b28d11"
+    },
+    "dockspace": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "a9bbe444"
+    },
+    "launchpad-plus": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "35db7857"
+    },
+    "apppad": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "c966c6e1"
+    },
+    "folder-peek": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "18084b6f"
+    },
+    "bevy": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "publicationCaveat": "Current availability/licensing/modern-macOS compatibility remain unverified; historical-source caveat preserved.",
+      "commit": "fe1ea87b"
+    },
+    "stripe-mrr-widget": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "publicationCaveat": "Current Mac eligibility/pricing/maintenance/plan limits require confirmation before publication; preserved from English draft.",
+      "commit": "04a7edfa"
+    },
+    "widgets-for-stripe": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "acfe2789"
+    },
+    "launchly": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "e136dbf7"
+    },
+    "revenuehub": {
+      "status": "complete",
+      "locales": 17,
+      "updated": "2026-12-12",
+      "method": "Manual contextual translation and adaptation by primary assistant; exact reviewed wording reused; no machine translation services or sub-agents.",
+      "nativeReview": false,
+      "commit": "28ae2ed9"
+    }
+  }
+}

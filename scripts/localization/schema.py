@@ -6,6 +6,28 @@ TEXT_PROPERTIES = {'name', 'description', 'headline', 'text', 'caption', 'altern
 DECODER = json.JSONDecoder()
 
 
+def product_snippet_issues(value, path='$'):
+    """Find the missing alternatives reported by Google's Product snippets report.
+
+    This checks that particular requirement, not every rich-result rule.
+    Product nodes can also occur inside graphs, lists and article subjects.
+    """
+    issues = []
+    if isinstance(value, dict):
+        types = value.get('@type', [])
+        if isinstance(types, str):
+            types = [types]
+        product_types = {'Product', 'https://schema.org/Product', 'http://schema.org/Product', 'schema:Product'}
+        if any(t in product_types for t in types) and not any(value.get(k) for k in ('offers', 'review', 'aggregateRating')):
+            issues.append(path + ': Product requires offers, review or aggregateRating for product snippets')
+        for key, item in value.items():
+            issues.extend(product_snippet_issues(item, path + '.' + key))
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            issues.extend(product_snippet_issues(item, f'{path}[{index}]'))
+    return issues
+
+
 def text_spans(source):
     json.loads(source)  # Fail on invalid source schema rather than emitting broken data.
     result=[]

@@ -1,3 +1,5 @@
+import { chatgptPluginPage } from './chatgpt-plugin-feature-page.mjs';
+import { breaksPage } from './breaks-feature-page.mjs';
 import { createBusinessPages } from './business-feature-pages.mjs';
 // Verified against LaunchpadApp/Features/Dock/Business. Media remains optional.
 export const featurePages = [
@@ -97,3 +99,7 @@ export const featurePages = [
 featurePages[0].service = 'Paddle';
 featurePages[0].related = ['dock-polar-widget', 'dock-stripe-widget', 'dock-dodo-payments-widget', 'dock-revenuecat-widget'];
 featurePages.push(...createBusinessPages(featurePages[0]));
+
+featurePages.push(breaksPage);
+
+featurePages.push(chatgptPluginPage);

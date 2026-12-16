@@ -2,7 +2,7 @@
   "name": "launchme-landing",
   "private": true,
   "scripts": {
-    "build": "pnpm run build:dock && pnpm run build:features && pnpm run build:changelog && pnpm run build:download-badges && pnpm run build:headers && pnpm run build:footers && pnpm run build:spaces && pnpm run build:account && pnpm run build:paddle && pnpm run build:cookie-consent && pnpm run build:faq && pnpm run build:help",
+    "build": "pnpm run build:download-file && pnpm run build:dock && pnpm run build:features && pnpm run build:changelog && pnpm run build:download-badges && pnpm run build:ask-ai && pnpm run build:home-ai && pnpm run build:chatgpt-plugin && pnpm run build:headers && pnpm run build:footers && pnpm run build:spaces && pnpm run build:account && pnpm run build:paddle && pnpm run build:cookie-consent && pnpm run build:faq && pnpm run build:help && pnpm run build:social-previews",
     "build:features": "node scripts/build-feature-pages.mjs && node scripts/build-features.mjs",
     "build:cookie-consent": "node scripts/build-cookie-consent.mjs",
     "build:dock": "node scripts/build-dock.mjs",
@@ -24,7 +24,15 @@
     "localization:preview": "python3 scripts/localization/build.py --include-translated",
     "test:localization": "python3 -m unittest discover -s scripts/localization -p \"test_*.py\"",
     "localization:prepare": "python3 scripts/localization/prepare.py",
-    "localization:review": "python3 scripts/localization/serve.py"
+    "localization:review": "python3 scripts/localization/serve.py",
+    "build:social-previews": "node scripts/build-social-previews.mjs",
+    "build:home-ai": "node scripts/build-home-ai.mjs",
+    "build:ask-ai": "node scripts/build-ask-ai.mjs",
+    "build:chatgpt-plugin": "node scripts/build-chatgpt-plugin.mjs",
+    "build:download-file": "python3 scripts/build_download.py",
+    "test:download": "python3 -m unittest discover -s scripts -p \"test_download.py\"",
+    "build:pages": "python3 scripts/build_pages.py",
+    "test:pages": "python3 -m unittest discover -s scripts -p \"test_pages.py\""
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1"

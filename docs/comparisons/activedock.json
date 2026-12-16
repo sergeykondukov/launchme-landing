@@ -1,0 +1,196 @@
+{
+  "_about": "ActiveDock 2.884 by MacPlus Software, checked 2026-12-11. Paid licenses; confirmed features marked Pro. Undocumented features render as No. Build: python3 scripts/build-comparison-table.py activedock",
+  "name": "ActiveDock 2",
+  "column": "ActiveDock 2",
+  "article": "blog/launchme-vs-activedock.html",
+  "sources": {
+    "site": "https://noteifyapp.com/activedock/",
+    "docs": "https://noteifyapp.com/2020/06/18/activedock-documentation/",
+    "checkout": "https://sites.fastspring.com/noteifyapp/product/activedock2",
+    "macupdate": "https://activedock.macupdate.com/"
+  },
+  "sections": [
+    {
+      "title": "Dock",
+      "groups": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ]
+    },
+    {
+      "title": "Launcher",
+      "groups": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "title": "Notch and Dynamic Island",
+      "groups": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "title": "Music player",
+      "groups": [
+        "A10"
+      ]
+    },
+    {
+      "title": "Business widgets",
+      "groups": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "title": "Platform",
+      "groups": [
+        "E"
+      ]
+    }
+  ],
+  "exclude": [
+    "A12",
+    "A14",
+    "A133",
+    "A134",
+    "A135",
+    "A136",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "B3",
+    "B29",
+    "B32",
+    "B33",
+    "B37",
+    "B54"
+  ],
+  "values": {
+    "B1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Replacement Dock"
+    },
+    "B4": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro",
+      "text": "Keep in Dock"
+    },
+    "B5": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro",
+      "text": "Folder View"
+    },
+    "B7": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro",
+      "text": "Groups with app links"
+    },
+    "B15": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro",
+      "text": "Running applications; exclusions supported"
+    },
+    "B17a": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Window Preview panel"
+    },
+    "B28": {
+      "state": "partial",
+      "source": "macupdate",
+      "plan": "Pro",
+      "text": "Place the Dock on a screen edge"
+    },
+    "B36": {
+      "state": "partial",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Multiple-monitor support; no multiple panels"
+    },
+    "B42": {
+      "state": "partial",
+      "source": "docs",
+      "plan": "Pro",
+      "text": "Dock themes; not Liquid Glass"
+    },
+    "B44": {
+      "state": "yes",
+      "source": "docs",
+      "plan": "Pro",
+      "text": "background.png in a custom theme"
+    },
+    "B53": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "Custom app icons"
+    },
+    "E1": {
+      "state": "yes",
+      "source": "site",
+      "plan": "Pro",
+      "text": "macOS 14.6+; Tahoe supported"
+    }
+  },
+  "extra": {
+    "group": "Only in ActiveDock 2",
+    "rows": [
+      {
+        "label": "Start Menu",
+        "desc": "A menu for access to apps, files and folders",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "site"
+      },
+      {
+        "label": "Excluded Applications",
+        "desc": "Hide selected running apps from the panel",
+        "competitor": {
+          "state": "yes",
+          "plan": "Pro"
+        },
+        "launchme": "Will be added soon",
+        "source": "docs"
+      }
+    ]
+  }
+}

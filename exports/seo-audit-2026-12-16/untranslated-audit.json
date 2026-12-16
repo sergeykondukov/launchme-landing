@@ -1,0 +1,155 @@
+{
+  "tr": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "ja": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "de": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "ru": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "pl": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "uk": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "fil": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "pt-PT": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "it": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "zh-Hans": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "fr": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "hi": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "pt-BR": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "ko": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "vi": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "id": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  },
+  "es": {
+    "count": 1,
+    "examples": [
+      [
+        "blog/launchme-vs-macos-dock.html",
+        "defaults write com.apple.dock persistent-apps -array-add '{\"tile-type\"=\"spacer-tile\";}'; killall Dock"
+      ]
+    ]
+  }
+}
