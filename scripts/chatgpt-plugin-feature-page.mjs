@@ -1,7 +1,7 @@
 // Product facts: LaunchpadApp/docs/LOCAL_MCP.md and Features/MCP in the Direct app.
 export const chatgptPluginPage = {
   slug: 'chatgpt-plugin', title: 'ChatGPT Plugin for Mac', service: 'ChatGPT',
-  plan: 'PRO', trial: '7-day free trial', neutralScreen: true,
+  plan: 'PRO', trial: '7-day free trial', screenImage: '/images/features-own-page/chatgpt-plugin/chatgpt-macbook-image.png',
   metaTitle: 'Create Custom App Icons with ChatGPT for Mac | LaunchMe',
   metaDescription: 'Connect ChatGPT to LaunchMe and create custom app icons for one app or a matching set. Install them in your current Space with the LaunchMe MCP Plugin.',
   description: 'Ask ChatGPT to create an icon for any app in LaunchMe or a matching set for all your apps. The assistant generates the artwork, removes the background when requested and installs the icons automatically in your current Space.',
@@ -61,12 +61,12 @@ export const chatgptPluginPage = {
     ] },
   ],
   details: [
-    { title: 'Connect in Settings.', text: 'Open settings from Dock, Notch or the launcher Settings Panel and click Connect ChatGPT. Then mention @LaunchMe in a new local chat.', size: 'wide' },
-    { title: 'Customize one app.', text: 'Name any app in your LaunchMe catalog and describe its new look. ChatGPT creates the artwork and LaunchMe installs it automatically.', size: 'wide' },
-    { title: 'Create a coordinated set.', text: 'Request a shared style for selected apps or all your apps in the current Space. Icons are installed one at a time.', size: 'wide' },
-    { title: 'Keep your Space in focus.', text: 'Generated icons are saved with your current Space. Give each Space its own look; switching Spaces during installation stops the current operation.', size: 'wide' },
-    { title: 'Remove the background on request.', text: 'Ask for an isolated subject and LaunchMe removes the background locally. Without that request, it preserves the supplied transparency.', size: 'wide' },
-    { title: 'Reset an icon anytime.', text: 'Right-click the app in LaunchMe and choose Reset icon to remove its custom image. Your system app bundle stays unchanged.', size: 'wide' },
+    { title: 'Connect in Settings.', text: 'Open settings from Dock, Notch or the launcher Settings Panel and click Connect ChatGPT. Then mention @LaunchMe in a new local chat.', image: '/images/features-own-page/chatgpt-plugin/slides/chatgpt-plugin-slide-1.png', size: 'wide' },
+    { title: 'Customize one app.', text: 'Name any app in your LaunchMe catalog and describe its new look. ChatGPT creates the artwork and LaunchMe installs it automatically.', image: '/images/features-own-page/chatgpt-plugin/slides/chatgpt-plugin-slide-2.png', size: 'wide' },
+    { title: 'Create a coordinated set.', text: 'Request a shared style for selected apps or all your apps in the current Space. Icons are installed one at a time.', image: '/images/features-own-page/chatgpt-plugin/slides/chatgpt-plugin-slide-3.png', size: 'wide' },
+    { title: 'Keep your Space in focus.', text: 'Generated icons are saved with your current Space. Give each Space its own look; switching Spaces during installation stops the current operation.', image: '/images/features-own-page/chatgpt-plugin/slides/chatgpt-plugin-slide-4.png', size: 'wide' },
+    { title: 'Remove the background on request.', text: 'Ask for an isolated subject and LaunchMe removes the background locally. Without that request, it preserves the supplied transparency.', image: '/images/features-own-page/chatgpt-plugin/slides/chatgpt-plugin-slide-5.png', size: 'wide' },
+    { title: 'Reset an icon anytime.', text: 'Right-click the app in LaunchMe and choose Reset icon to remove its custom image. Your system app bundle stays unchanged.', image: '/images/features-own-page/chatgpt-plugin/slides/chatgpt-plugin-slide-6.png', size: 'wide' },
   ],
   setupTitle: 'How to connect ChatGPT to LaunchMe',
   setup: [

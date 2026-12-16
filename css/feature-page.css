@@ -149,3 +149,6 @@
 .feature-copy__screenshots--pair .feature-copy__placeholder { aspect-ratio: 1; min-height: 0; padding: clamp(20px, 3vw, 40px); box-sizing: border-box; }
 .feature-copy__screenshots--pair .feature-copy__figure > img { aspect-ratio: 1; object-fit: cover; }
 @media (max-width: 767px) { .feature-copy__screenshots--pair { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
+
+.feature-detail__media:has(> img[src^="/images/features-own-page/chatgpt-plugin/slides/"]) { height: auto; aspect-ratio: 1240 / 866; }
+.feature-detail__media > img[src^="/images/features-own-page/chatgpt-plugin/slides/"] { display: block; width: 100%; height: auto; object-fit: contain; }
