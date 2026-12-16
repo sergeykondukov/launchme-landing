@@ -56,6 +56,8 @@ jobs:
 
       - name: Verify localization safety and approved sales routes
         run: |
+          pnpm run test:download
+          pnpm run test:pages
           pnpm run test:localization
           pnpm run localization:validate
 
@@ -77,6 +79,7 @@ jobs:
           test -f js/account.bundle.js
           test -f js/paddle-config.js
           test -f spaces/catalog.json
+          test -f updates/LaunchMe.dmg
 
       # Generate the localized site from published translations AFTER the main build, so shared scripts
       # (cookie consent, dock, header) and English pages are final. Fails on invalid canonical/hreflang/
@@ -88,8 +91,8 @@ jobs:
           test -f de/index.html
 
       # Apply after localization so shared metadata never invalidates translation source hashes.
-      - name: Unify preview images across all pages and languages
-        run: python3 scripts/site-preview.py .
+      - name: Prepare public Pages artifact and unify preview images
+        run: pnpm run build:pages
 
       # The Pages artifact must be small; node_modules is huge and not served to visitors.
       - name: Remove node_modules before upload
@@ -98,7 +101,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: .pages-build
 
   deploy:
     needs: build

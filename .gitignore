@@ -22,3 +22,7 @@ __pycache__/
 
 # macOS Finder metadata
 .DS_Store
+
+# Stable public download, generated from updates/appcast.xml during build.
+/updates/LaunchMe.dmg
+/.pages-build/

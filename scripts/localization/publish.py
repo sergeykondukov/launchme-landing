@@ -23,6 +23,9 @@ import build
 from catalog import ROOT, ORIGIN
 from validate_output import validate
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from build_download import build_download
+
 
 def sitemaps(out, locales, translations, sources):
     locale_map = {l['locale']: l for l in locales}
@@ -50,6 +53,7 @@ def sitemaps(out, locales, translations, sources):
 
 
 def run(target):
+    build_download(ROOT)  # Shared payload for stable links, also for standalone/local builds.
     build.SKIP_OUTDATED = True
     stage = ROOT / '.localization-stage'
     if stage.exists():

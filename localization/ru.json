@@ -3,7 +3,7 @@
   "pages": {
     "support/index.html": {
       "status": "published",
-      "sourceHash": "e1a2dae1a0ab8a8481914dbc1ecf5fd2ddd463dc7fd34afdd3ca4187b0d43778",
+      "sourceHash": "8af88ee384dc698d9ef7b6df05b905b3cf11f20b38458aed33fde813894d3edc",
       "units": {
         "text:00000": "LaunchMe — Поддержка",
         "attribute:00001": "Поддержка LaunchMe: помощь с лаунчером приложений для Mac, решение проблем и обратная связь.",
@@ -42,7 +42,7 @@
     },
     "pricing/index.html": {
       "status": "published",
-      "sourceHash": "d45a5be63c92ae33622c1c1526ba48ddee4d7a6178925819c93d6730d1a283c3",
+      "sourceHash": "ea47cc764d5b3d9853fcad74c586e9ea45934d057311ad6783217872c18f11fc",
       "units": {
         "text:00000": "LaunchMe — Цены",
         "attribute:00001": "Цены LaunchMe: бесплатный лаунчер и LaunchMe Pro со Spaces, Workflows, виджетами и обоями. Подписка на месяц, год или пожизненная лицензия.",
@@ -201,7 +201,7 @@
     },
     "press-assets/index.html": {
       "status": "published",
-      "sourceHash": "0185fd14802065d88117ea703488ae41601a97d2387022716118b36604a4ad48",
+      "sourceHash": "f4f11263f08345a0f3c15e6c142f3023ef839681b1493802816a123ab61e4ea5",
       "units": {
         "text:00000": "Материалы для прессы — LaunchMe для Mac",
         "attribute:00001": "Скачайте материалы LaunchMe для прессы: иконки приложения, логотипы и скриншоты в PNG. Официальные материалы бренда для СМИ и публикаций.",
@@ -269,7 +269,7 @@
     },
     "music/index.html": {
       "status": "published",
-      "sourceHash": "1417f775f4eea136026f7ff5b4872ac55107f66743c043eb98afb8eaa572a8c1",
+      "sourceHash": "4e9d517a2fc375a91911eea8bb7de2ac240acc96f6858da9bba2e4356c6e6bec",
       "units": {
         "text:00000": "Музыкальные виджеты и полноэкранный плеер LaunchMe для Mac",
         "attribute:00001": "Музыкальные виджеты LaunchMe, полноэкранный плеер с анимированными обложками, виниловые стили и атмосферные музыкальные обои.",
@@ -388,7 +388,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "37ec74943b5b267fb0d40c832503b23abdb84f26797e964f6dcd45b1c289227d",
+      "sourceHash": "7e0198a1b7c5fbdc3c57c7a093d5211a4b6975d1b61153a2b20ef092ce5f109a",
       "units": {
         "text:00000": "LaunchMe — Настраиваемый лаунчер приложений для Mac",
         "attribute:00001": "LaunchMe — лучшая альтернатива Launchpad для Mac на macOS 26 Tahoe. Полноэкранный лаунчер, папки, обои, виджеты и многое другое.",
@@ -938,7 +938,7 @@
     },
     "spaces-themes/index.html": {
       "status": "published",
-      "sourceHash": "92b7bab37c83790cf39e4901c3b40e9138a3d3dcee571cb5b51e01028d6997a2",
+      "sourceHash": "eaa8b774cd968389f68261eeea02aa57694b26e82d97937a49038e62ec658abf",
       "units": {
         "text:00000": "LaunchMe — Темы Spaces",
         "attribute:00001": "Скачайте готовые Spaces для LaunchMe: рабочие пространства с обоями, виджетами, раскладкой и своими иконками. Установите Space одним кликом.",
@@ -1097,7 +1097,7 @@
     },
     "dock/index.html": {
       "status": "published",
-      "sourceHash": "32b2fe832cd4436e03f987ed062563a8145f562efe9d92eed04567ab8c1a43ec",
+      "sourceHash": "f21b45a8769c13fe56eec8892cda796b8211b4735175154d6434812c323afb0d",
       "units": {
         "text:00000": "LaunchMe Dock — Больше индивидуальности. Больше продуктивности.",
         "attribute:00001": "Сделайте Dock на Mac своим вместе с LaunchMe. Настраивайте раскладки, виджеты и Dock Spaces, создавайте отдельный Dock для каждого монитора.",
@@ -1426,7 +1426,7 @@
     },
     "notch/index.html": {
       "status": "published",
-      "sourceHash": "5086fa7bd28bf32380e932e69b8969d5a25e1a723cf09f341cb8c443d4e461ed",
+      "sourceHash": "bed9ae7b4e62aa9d3bc4c2dc0b33cd19684bfb44fb2230f223b3fd797a5b9f85",
       "units": {
         "text:00000": "LaunchMe Notch — Больше индивидуальности. Больше продуктивности.",
         "attribute:00001": "LaunchMe Notch и Dynamic Island для Mac: настраиваемые виджеты, уведомления, музыка с синхронными текстами песен, поиск в Notch, быстрые действия с файлами и Live Activities.",
@@ -1753,7 +1753,7 @@
     },
     "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
       "status": "published",
-      "sourceHash": "e7311692cdfc5a1222f1fb5c364b7d70f7f30f56fd0e35b42a620f764df6a168",
+      "sourceHash": "70a1fe11426c31851195ff7c160651b2cb1365935308025466d7d3b355f901ca",
       "units": {
         "text:00000": "Как вернуть Launchpad в macOS 26 Tahoe | LaunchMe",
         "attribute:00001": "Apple убрала Launchpad в macOS 26 Tahoe. Узнайте, как вернуть Launchpad в macOS 26 Tahoe и сделать его лучше с помощью лаунчера приложений LaunchMe для Mac.",
@@ -1878,7 +1878,7 @@
     },
     "blog/index.html": {
       "status": "published",
-      "sourceHash": "704d4d8a3037064ad67acf526dd2d1da11740625b0549431ecdd1a150ba5f5f6",
+      "sourceHash": "0a88758545bdeabcdc316a59284eddbee5309c703ef00df72e8f699e664357af",
       "units": {
         "text:00000": "Блог LaunchMe — новости, руководства и всё о лаунчерах приложений",
         "attribute:00001": "Блог LaunchMe: удаление Launchpad в macOS 26 Tahoe, сравнения лаунчеров приложений и продвинутое управление приложениями на Mac.",
@@ -2062,7 +2062,7 @@
     },
     "blog/launchme-update-1-111.html": {
       "status": "published",
-      "sourceHash": "39b66b8f458b3c8f65a5bde2ea2f2bb16c4a0280930a833fb603a3818a7d3913",
+      "sourceHash": "0c65a3e4d0c8055f1d083cc16bfa4041d32b020ecd7d22356b861108c138b290",
       "units": {
         "text:00000": "Что обновление 1.111 даёт пользователям LaunchMe | Блог LaunchMe",
         "attribute:00001": "LaunchMe 1.111: Spaces, Workflows, погодные и солнечные обои, поиск файлов, буфер обмена. Лаунчер нового поколения для macOS 26 Tahoe.",
@@ -2223,7 +2223,7 @@
     },
     "blog/launchme-update-1-118.html": {
       "status": "published",
-      "sourceHash": "d6df6ac14ddf25b555637b86fb7abfc69c684e6739baab3e618796f2423d4683",
+      "sourceHash": "c65556580d56093297b441a15064ac0b42760a9818ce1548fb4a216fc850e9d8",
       "units": {
         "text:00000": "Обновление LaunchMe 1.118: разбираем новые виджеты | Блог LaunchMe",
         "attribute:00001": "LaunchMe 1.118: виджеты «Музыка» и «Погода», Liquid Glass бесплатно, переименование приложений, вызов жестом и улучшения производительности для пользователей лаунчера на Mac.",
@@ -2408,7 +2408,7 @@
     },
     "blog/launchme-update-2-0-notch.html": {
       "status": "published",
-      "sourceHash": "64995a23c10ae1782a31a72f8470410c064dd42dcbcf5dc0935d98199b8071b6",
+      "sourceHash": "01c0f879748d3ce34238c9701fc5b9dc737a92b83dbe49824a95aa44306bffc5",
       "units": {
         "text:00000": "Обновление LaunchMe 2.0: Hello Notch | Блог LaunchMe",
         "attribute:00001": "LaunchMe 2.0 добавляет интеграцию с Notch: виджеты, синхронизация Spaces, буфер обмена, AirDrop, Pocket, таймер и компактный Notch для пользователей лаунчера на Mac.",
@@ -2533,7 +2533,7 @@
     },
     "help/index.html": {
       "status": "published",
-      "sourceHash": "de921060ee11939898260e9eafb7ae98ecc48ec31e1aada8d80bc7b7c8e5c847",
+      "sourceHash": "e86e0940e9188d91f588830803f4e1afcf67f8415d62401b0616e863b8546f87",
       "units": {
         "text:00000": "LaunchMe — Справочный центр | Поддержка и ответы",
         "attribute:00001": "Помощь по LaunchMe — лаунчеру приложений для Mac. Ответы на частые вопросы, инструкции, руководства по устранению неполадок и ресурсы поддержки.",
@@ -2735,7 +2735,7 @@
     },
     "help/direct/index.html": {
       "status": "published",
-      "sourceHash": "5ac3513a18ecb05a1e774793debb07650be38738ef0b01d94f050585eebe7636",
+      "sourceHash": "51aa24096ff8bda16a93af1a22dc52a3244df2b7578d1c2b0cd0164039eda876",
       "units": {
         "text:00000": "Справочный центр LaunchMe | Руководства по Launcher, Notch, Dock и Music",
         "attribute:00001": "Настройте LaunchMe в macOS 26 и 27. Руководства по полноэкранному лаунчеру, Notch, Dock, Music, виджетам, Spaces и разрешениям.",
@@ -2910,7 +2910,7 @@
     },
     "help/direct/dock/appearance/index.html": {
       "status": "published",
-      "sourceHash": "7f0d7e97fdbc36044c93957b021076d69e4dfe14a32862450dd099c1b098d063",
+      "sourceHash": "7a2e3dbc638f46018a0bd566aed50d324f8d497e8d05b376b34162c8d8c4bb29",
       "units": {
         "text:00000": "Оформление — Dock | Справка LaunchMe",
         "attribute:00001": "#### Пресеты",
@@ -3105,7 +3105,7 @@
     },
     "blog/launchme-update-3-0-dock.html": {
       "status": "published",
-      "sourceHash": "acee4d5d1331f5a116d5ff42200d7fc09c27dfacf5d947dc6a0bb8c65e8ec087",
+      "sourceHash": "3757b96ccbf9cdeef2c4b2b752d283615d2a57e7d2f892709d1a0d02b09c8ef8",
       "units": {
         "text:00000": "Обновление LaunchMe v3.0: Hello Dock | Блог LaunchMe",
         "attribute:00001": "Встречайте LaunchMe Dock в v3.0: настраиваемые виджеты Dock для Mac, Dock Spaces, папки Finder, музыка и раскладки для каждого дисплея. Сделайте Mac по-настоящему своим.",
@@ -3296,7 +3296,7 @@
     },
     "blog/launchme-update-3-03.html": {
       "status": "published",
-      "sourceHash": "a8b7216d7ae79ef64ff7f2c39baad3d3c65acae8aefe8e6869b72f3b0daf53d9",
+      "sourceHash": "112a1398ef27359a3946630fe89b35870c8e74fcb0daf2b062b67b9132f569dd",
       "units": {
         "text:00000": "Обновление LaunchMe 3.03: плавающий музыкальный плеер и синхронизированные тексты песен | Блог LaunchMe",
         "attribute:00001": "LaunchMe 3.03 добавляет плавающий музыкальный плеер для Mac, синхронизированные тексты песен в Notch, единый поиск в Notch и Dynamic Island с Apple Notes и многое другое.",
@@ -3501,7 +3501,7 @@
     },
     "blog/launchme-vs-appgrid.html": {
       "status": "published",
-      "sourceHash": "0164d17818fc84747c3538ab8e2d608cbe24bd06ff7a745c452361565518ba45",
+      "sourceHash": "16533f132c2be733ecf8af2f3afbccf279c95821155d5aa871fbf200dba21147",
       "units": {
         "text:00000": "LaunchMe vs AppGrid: замена Launchpad для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и AppGrid по каждой функции. Активные углы, жест щипка, множественный выбор, сохранённые раскладки и удаление приложений в AppGrid платные, а в LaunchMe бесплатные. LaunchMe также добавляет поиск файлов, Dock и Notch.",
@@ -5515,7 +5515,7 @@
     },
     "help/direct/dock/apps-and-folders/index.html": {
       "status": "published",
-      "sourceHash": "c241f6a14e568209bbd6bc0cfff58d0845583ae957ff84042b19e76c832f1ec6",
+      "sourceHash": "5787f7b890c80a8b1b337487fddfa36b690e752ee2861968ae76b85dd1d66f66",
       "units": {
         "text:00000": "Приложения и папки — Dock | Справка LaunchMe",
         "attribute:00001": "#### Добавление приложения",
@@ -5701,7 +5701,7 @@
     },
     "help/direct/dock/context-menus/index.html": {
       "status": "published",
-      "sourceHash": "dd6ad7d332cb26b8cd74420c92b114748a8877eda537acddec0948725102b192",
+      "sourceHash": "8abd315339dcfaf314ddde47d5f4c3d92ba8b5379bb0f4875eaa41f6898b577b",
       "units": {
         "text:00000": "Контекстные меню — Dock | Справка LaunchMe",
         "attribute:00001": "Правый клик по фону открывает **Добавить приложение…**, **Создать папку с приложениями**, **Добавить папку LaunchMe**, **Добавить папку Finder…**, **Создать Workflow**, **Добавить разделитель**, **Виджеты** и **Настройки Dock**.",
@@ -5833,7 +5833,7 @@
     },
     "help/direct/dock/displays/index.html": {
       "status": "published",
-      "sourceHash": "39871a02c89db00c1132c8c33b9c473a9ea991a98da15e24ddc8d4f23d55a795",
+      "sourceHash": "cfb0a6dc62e075ed8d300587226cdb90d69b408a322952142ccfa660014bf2fc",
       "units": {
         "text:00000": "Дисплеи — Dock | Справка LaunchMe",
         "attribute:00001": "#### Один дисплей или все дисплеи",
@@ -5959,7 +5959,7 @@
     },
     "help/direct/dock/finder-downloads-and-trash/index.html": {
       "status": "published",
-      "sourceHash": "879f2a64dc15b0beb7e1c37204746f30c5c582d60051751a4fc84e8311c5ff43",
+      "sourceHash": "0cb6546c3adec4be05d0464541ff9621cd809694ba7e68a11c4d49478c038235",
       "units": {
         "text:00000": "Finder, Загрузки и Корзина — Dock | Справка LaunchMe",
         "attribute:00001": "Эти системные элементы включаются независимо друг от друга в **Настройки Dock → Элементы Dock**. Их также можно перемещать в ряду Dock.",
@@ -6116,7 +6116,7 @@
     },
     "help/direct/dock/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "72b93a8f96bb754a4bda2c2d7d2bff24ee972c556d7ee46aaeedad6ce7c71bee",
+      "sourceHash": "df2cd5348eea19b6ed4ebf3bb83485bf27f1476c4bdce18fdfd397135b35e8b0",
       "units": {
         "text:00000": "Начало работы — Dock | Справка LaunchMe",
         "attribute:00001": "Откройте **строка меню LaunchMe → Настройки Dock → Основные** и включите Dock. Можно также включить **LaunchMe Dock** в основных настройках главного приложения.",
@@ -6238,7 +6238,7 @@
     },
     "help/direct/dock/glowing-wallpaper/index.html": {
       "status": "published",
-      "sourceHash": "43cdd39b682c8939de9cd1925c4eba2a8f482f424090de534ac1acd4c4b71951",
+      "sourceHash": "845df0c21b4ca87cd25aaee78113df9343c188490a7d3b8dfe04b94e1ce48c8b",
       "units": {
         "text:00000": "Светящиеся обои — Dock | Справка LaunchMe",
         "attribute:00001": "Добавьте **Обои → Светящиеся** из галереи виджетов. Этот виджет меняет **обои рабочего стола macOS**, а не только поверхность Dock.",
@@ -6409,7 +6409,7 @@
     },
     "help/direct/dock/layout/index.html": {
       "status": "published",
-      "sourceHash": "10eba9ee39ac594005a0a961b1de96569656cb9e1bb1a068e7bc9e41abf74a62",
+      "sourceHash": "f90bd8bd2480c36e11e10db68dcd0cf3c8083e26e6fd874b6e2fe143eb1c4ad4",
       "units": {
         "text:00000": "Раскладка — Dock | Справка LaunchMe",
         "attribute:00001": "#### Изменение порядка элементов",
@@ -6581,7 +6581,7 @@
     },
     "help/direct/dock/permissions/index.html": {
       "status": "published",
-      "sourceHash": "76ffb7dea4050635f99687ed225c691d7b31317aa8d3190e0dd2b45d4db3f145",
+      "sourceHash": "091554f7c53d3d5eb3ac1067ac3bd84e27f85be427142d9d776f19eb9054775a",
       "units": {
         "text:00000": "Разрешения — Dock | Справка LaunchMe",
         "attribute:00001": "**Настройки Dock → Разрешения** показывает разрешения, общие с Notch. Предоставьте те, что нужны для используемых функций.",
@@ -6700,7 +6700,7 @@
     },
     "help/direct/dock/shared-settings/index.html": {
       "status": "published",
-      "sourceHash": "f68dbeb42f2613638c70a48f5d2fb5cef1647d3f14b3a8e18762e83fe11d6f13",
+      "sourceHash": "c8c33a19cdbe3a383d3e66049ec4fd946b0268ab588fc6a07002a17893a5639c",
       "units": {
         "text:00000": "Общие настройки — Dock | Справка LaunchMe",
         "attribute:00001": "**Настройки Dock → Сочетания клавиш** редактирует те же сочетания для основной сетки, поиска в Notch и полноэкранной музыки, что и настройки Notch. Дважды нажмите на назначение, чтобы записать новое. См. [Сочетания клавиш и жесты](full-screen-launcher.en.md#shortcuts-and-gestures).",
@@ -6817,7 +6817,7 @@
     },
     "help/direct/dock/spaces/index.html": {
       "status": "published",
-      "sourceHash": "0e48f5ec041c82cf092de0ef71f63436270903caff8a8f6dfe5e2ce00d353f77",
+      "sourceHash": "6d522a4e92ec337a2c46e15107ecb6fc87cb9cd373dbb32a73b0db7e28e4e590",
       "units": {
         "text:00000": "Dock Spaces — Dock | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Dock → Dock Spaces** и включите **Включить Dock Spaces**. Для Dock Spaces нужен **Pro**.",
@@ -6961,7 +6961,7 @@
     },
     "help/direct/dock/the-macos-dock/index.html": {
       "status": "published",
-      "sourceHash": "b177be1a16b709f8066c6df89f3568ac57ca87d90d3a9dba7d4cf01dd5d22b8a",
+      "sourceHash": "7d4e59d67be496c7ad47107b2a7dd6c081d5a0bf629adc5f3c86d65bdde75f99",
       "units": {
         "text:00000": "Dock в macOS — Dock | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Dock → Основные → Системный Dock**, чтобы выбрать, как LaunchMe будет работать вместе с Dock от Apple.",
@@ -7087,7 +7087,7 @@
     },
     "help/direct/dock/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "bc60b362c209772e6587a314f9cc641fb0df96507333e182edaff72eceaf1c27",
+      "sourceHash": "007f2c36b28cf9cc92467940798cf9672aada3b839ed08ed22f5cc2e921912fd",
       "units": {
         "text:00000": "Устранение неполадок — Dock | Справка LaunchMe",
         "attribute:00001": "#### Dock не виден",
@@ -7220,7 +7220,7 @@
     },
     "help/direct/dock/widgets/index.html": {
       "status": "published",
-      "sourceHash": "ded480f241016aa4bc0de0ebc7184fe666a1de32b6bf8c41ae0d62589c82d7bb",
+      "sourceHash": "f874b0e6a74409183f72c50ee71bcaa0f60ffcb73c2ba627dc822456b2c19b6b",
       "units": {
         "text:00000": "Виджеты — Dock | Справка LaunchMe",
         "attribute:00001": "Нажмите правой кнопкой мыши на Dock и выберите **Виджеты**. Воспользуйтесь поиском по галерее или выберите категорию. Нажмите **Добавить** у виджета или **Применить**, если меняете стиль уже добавленного виджета, который может быть только в одном экземпляре.",
@@ -7517,7 +7517,7 @@
     },
     "help/direct/launcher/account-and-maintenance/index.html": {
       "status": "published",
-      "sourceHash": "26cb7ff6298e1d3c72585000fa6a006d533dbab9e923bb95ddefc6f1df654e3d",
+      "sourceHash": "464d6e61f859e914857cf1ed5e6f8764618868da540b84364bc8daa162a400a7",
       "units": {
         "text:00000": "Аккаунт и обслуживание — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Вход и лицензия",
@@ -7702,7 +7702,7 @@
     },
     "help/direct/launcher/appearance/index.html": {
       "status": "published",
-      "sourceHash": "6d9cfb480f9088ad864f47a38a9c75afaec7e6a57878b2d7deeedff6c0de021b",
+      "sourceHash": "4cab623a8c9e96365ed9725da5b28af92bb6d51f04613419062dbdb7da6632e4",
       "units": {
         "text:00000": "Оформление — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Светлое, тёмное и системное",
@@ -7914,7 +7914,7 @@
     },
     "help/direct/launcher/apps-and-layout/index.html": {
       "status": "published",
-      "sourceHash": "8529ad801754a63d49867b005a722ae9430e85e9a0be984348f18796bf862f48",
+      "sourceHash": "2572ee97bef149ccd839097fee5fa0d9efe1b7ab5c6d966c7dce94065c974c97",
       "units": {
         "text:00000": "Приложения и раскладка — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Перемещение приложений",
@@ -8081,7 +8081,7 @@
     },
     "help/direct/launcher/categories/index.html": {
       "status": "published",
-      "sourceHash": "414fec6bca5ae3047f74b0d88d7aa969763bbde75130bc9b4e4d4501b26da370",
+      "sourceHash": "7c8f595e3140898f482f46d29836b2e730e732c8f529bc54aeba5d61e19e82ea",
       "units": {
         "text:00000": "Категории — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки → Приложения**, чтобы настроить страницу категорий.",
@@ -8203,7 +8203,7 @@
     },
     "help/direct/launcher/clipboard/index.html": {
       "status": "published",
-      "sourceHash": "83258ecb8efbb84d82f3a6d31b729bfa91aebc0c6db9686c0aa573b6a99cefc1",
+      "sourceHash": "7c3cefa047df859f2c6be3870718e3b4dc6b9a6a96b1590e51a642774c849179",
       "units": {
         "text:00000": "Буфер обмена — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Копирование прежнего элемента",
@@ -8363,7 +8363,7 @@
     },
     "help/direct/launcher/folders/index.html": {
       "status": "published",
-      "sourceHash": "77ae982bc17a8f709b7802ab34941a039cb41d8b7f42a5f79617130b229a7751",
+      "sourceHash": "63d54e8e138816b37749e2772cf384887c63f439f5c294b74177e56eb164b61e",
       "units": {
         "text:00000": "Папки — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Создание папки",
@@ -8510,7 +8510,7 @@
     },
     "blog/launchme-vs-apphub.html": {
       "status": "published",
-      "sourceHash": "e1d851c76d2a30684ecd8d45ec4ecea3a72e603d61189f06d52c5cd60df3e4ba",
+      "sourceHash": "11afd81deddc0103ffbe6c4409222e0b13ab132bec1e5f0cc39f268937ee92ef",
       "units": {
         "text:00000": "LaunchMe vs AppHub: замена Launchpad для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и AppHub по каждой функции. AppHub — платный клон Launchpad; LaunchMe даёт активные углы, щипок, размер иконок, множественный выбор и раскладки бесплатно, а ещё поиск файлов, Dock и Notch.",
@@ -10528,7 +10528,7 @@
     },
     "blog/launchme-vs-buho-launchpad.html": {
       "status": "published",
-      "sourceHash": "81e5961e684b2e1cc1f26e9d771547c0b97269854169007d02df27e33e9d4617",
+      "sourceHash": "15208374b22021dd170d157301d73f9cbb2ad482a1fa7ff27e3a5c9b5b73d2be",
       "units": {
         "text:00000": "LaunchMe vs BuhoLaunchpad: замена Launchpad для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и BuhoLaunchpad по каждой функции. BuhoLaunchpad платный после 7-дневного пробного периода; LaunchMe даёт активные углы, щипок, размер иконок и сетки, поиск файлов и Dock бесплатно.",
@@ -12547,7 +12547,7 @@
     },
     "blog/launchme-vs-folderx.html": {
       "status": "published",
-      "sourceHash": "aeaf03dc55714f0cb2ae666ff6cb7b9326df69c634a9361be8d1ee8dc801f4b3",
+      "sourceHash": "ba1ba646cb3f159e39333e41da2c95c2f3f5857dff8731b1e6137e1da27a98ce",
       "units": {
         "text:00000": "LaunchMe vs FolderX: замена Launchpad для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и FolderX по каждой функции. FolderX выносит папки в строку меню и получил простой вид Launchpad; LaunchMe — полноценная бесплатная замена Launchpad с поиском файлов, Dock и Notch.",
@@ -14525,7 +14525,7 @@
     },
     "blog/launchme-vs-hotlaunch.html": {
       "status": "published",
-      "sourceHash": "bd7f79803c2a68de7ffc680dd86d0797bcea0345614f16faeee71894d01adccd",
+      "sourceHash": "610dcd45dc8b045396dc6ae357fecce9d451558964dc91453fe9780c331b8dc3",
       "units": {
         "text:00000": "LaunchMe vs HotLaunch: замена Launchpad для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и HotLaunch по каждой функции. HotLaunch — переключатель приложений с простым видом Launchpad; LaunchMe — полноценная бесплатная замена Launchpad с папками, поиском файлов, Dock и Notch.",
@@ -16499,7 +16499,7 @@
     },
     "blog/launchme-vs-launchie.html": {
       "status": "published",
-      "sourceHash": "bb749eb0e645da37532da9e792c1d77de56d5eb376d2a8d3aded3861ccd3e42d",
+      "sourceHash": "536df770ff5241f901c6af8251f13532bdb780e5164859b5314b11105a74a47f",
       "units": {
         "text:00000": "LaunchMe vs Launchie: замена Launchpad для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и Launchie по каждой функции. Активные углы, размер иконок и колонки сетки в Launchie платные, а в LaunchMe бесплатные. LaunchMe также добавляет поиск файлов, буфер обмена, Dock и Notch.",
@@ -18518,7 +18518,7 @@
     },
     "blog/launchme-vs-launchos.html": {
       "status": "published",
-      "sourceHash": "74ceb97167acc95408c886ab7496a0406f05c0ef1561b7eaa234dae69e3370e9",
+      "sourceHash": "e74730e04fe8cbcab1a04b8879f710766818dbc72c04e8d1c81b62cb5e3431d8",
       "units": {
         "text:00000": "LaunchMe vs LaunchOS: замена Launchpad для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и LaunchOS по каждой функции. Жест щипка, активные углы, раскладка сетки, множественный выбор, переименование и удаление приложений в LaunchOS платные, а в LaunchMe бесплатные. LaunchMe также добавляет поиск файлов, Dock и Notch.",
@@ -20529,7 +20529,7 @@
     },
     "help/direct/launcher/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "99395367ef532b016534ea3ca9d6905ff4f724cdb7df313507830e75dd2f97a3",
+      "sourceHash": "22550ee3f8b7c95457286e1f253a0e1979a4dc7c9ab6e86760d49bd6ef8dc32c",
       "units": {
         "text:00000": "Начало работы — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "Откройте LaunchMe из строки меню, нажмите на его иконку в Dock или нажмите **⌘4**. Нажмите на приложение, чтобы запустить его, или найдите его по названию через поиск.",
@@ -20666,7 +20666,7 @@
     },
     "help/direct/launcher/menus/index.html": {
       "status": "published",
-      "sourceHash": "06923357bb6a06101aa3645147a2330d20f6776e73e0c46dd1c6717f3b007b49",
+      "sourceHash": "077853505974c0ab38952382927d2e5d86279a396a0b267e874cad41d8339909",
       "units": {
         "text:00000": "Меню — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Строка меню",
@@ -20813,7 +20813,7 @@
     },
     "help/direct/launcher/search/index.html": {
       "status": "published",
-      "sourceHash": "bf32dcf26676e0a44796e67cfdd5cf29882e98e4fa767aee4ce03b9175cbc260",
+      "sourceHash": "b356ee2aeb9f1989f831558783b82ab463c4dd893fda46c27c42f404710abef8",
       "units": {
         "text:00000": "Поиск — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Режимы поиска",
@@ -20970,7 +20970,7 @@
     },
     "help/direct/launcher/shortcuts-and-gestures/index.html": {
       "status": "published",
-      "sourceHash": "62fd8e179a7a6d7870e034738b16b9ab4653b3ee422120db5a482d2377485fec",
+      "sourceHash": "dcc3f2b67a6b543755e0485a0e709d4471c76aebf19d71a41131ab0dd70f7e0e",
       "units": {
         "text:00000": "Сочетания клавиш и жесты — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Сочетание клавиш",
@@ -21141,7 +21141,7 @@
     },
     "help/direct/launcher/sorting-and-saved-layouts/index.html": {
       "status": "published",
-      "sourceHash": "64454cb4623c3491d112a6fffded89576357bca5576e441d3ef97d3830e8cb33",
+      "sourceHash": "b119aaed6903d4402a98ecdd4de78a97b4732375c6caa5e2f5fa51a8e5464f11",
       "units": {
         "text:00000": "Сортировка и сохранённые раскладки — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Сортировка А–Я",
@@ -21279,7 +21279,7 @@
     },
     "help/direct/launcher/spaces-and-themes/index.html": {
       "status": "published",
-      "sourceHash": "e54880a357dbf43a6b507abf52dcba9f87bbbd48e6161818ed644af1bed8ae44",
+      "sourceHash": "5026589808927559bedb3403f0aab7009a8e6df7574aa28ca2447e4b71ba1588",
       "units": {
         "text:00000": "Spaces и темы — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Создание Space",
@@ -21437,7 +21437,7 @@
     },
     "help/direct/launcher/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "ea5419ca1acf7447960275560b0a8b3d0b107ecc80074ced33bd27752b0f1d17",
+      "sourceHash": "3d85dd80c9f89d89b0245df0ae549c4a6699e254b2435903a73cf1b02a706b51",
       "units": {
         "text:00000": "Устранение неполадок — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Нет инструментов сетки",
@@ -21557,7 +21557,7 @@
     },
     "help/direct/launcher/widgets/index.html": {
       "status": "published",
-      "sourceHash": "6608d880a7631f424ea2424a84c182099d58004bf936baab9e5b9d2925c9a5fc",
+      "sourceHash": "aa56343ca06f2c757813627c801026cfebb9350ad843a7d90d6463d3d865f0e1",
       "units": {
         "text:00000": "Виджеты — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "Откройте инструменты лаунчера и выберите **Добавить виджет**. Выберите виджет и один из доступных размеров и добавьте его в сетку. Для редактирования или удаления используйте его контекстное меню. Для виджетов нужен **Pro**.",
@@ -21739,7 +21739,7 @@
     },
     "help/direct/launcher/window-behavior/index.html": {
       "status": "published",
-      "sourceHash": "d5cccb2b8c2a7d9a167df6c2319436be5484d583095a8bfa0dcb37533e486460",
+      "sourceHash": "3f7a9d1b2b4f34f27a5791aad22d8506aa0729e64f6ce0604d4ad79ffc2106a2",
       "units": {
         "text:00000": "Поведение окна — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Всегда включён",
@@ -21865,7 +21865,7 @@
     },
     "help/direct/launcher/workflows/index.html": {
       "status": "published",
-      "sourceHash": "55e693885d0ff95b0675782911fa4fefe1fdcaf703d2c0b752bdfdf77b49c410",
+      "sourceHash": "277f13ba5e08c382ee5ba90680f355981bcf4866ab346d57e67970ac2b64cbbb",
       "units": {
         "text:00000": "Workflows — Полноэкранный лаунчер | Справка LaunchMe",
         "attribute:00001": "#### Создание Workflow",
@@ -21986,7 +21986,7 @@
     },
     "help/direct/music/background-sounds/index.html": {
       "status": "published",
-      "sourceHash": "02cb27af82d377831ae6bee8657a3a08a52105235f73208416b5258fea52d1ab",
+      "sourceHash": "7435eac6a9353def0b85a10c2dc3b97aee13f7a264e18a98cfcadf81d9360073",
       "units": {
         "text:00000": "Фоновые звуки — Music | Справка LaunchMe",
         "attribute:00001": "Откройте **Dock → Виджеты → Осознанность** и добавьте **Фоновые звуки**. Выберите атмосферу в переключателе звуков и нажмите кнопку воспроизведения. Ползунок виджета регулирует громкость.",
@@ -22131,7 +22131,7 @@
     },
     "help/direct/music/connect-a-player/index.html": {
       "status": "published",
-      "sourceHash": "a1c80227befa3b93e014d8a4fafee7ce705d9b4ee36611457681cf8626e2b357",
+      "sourceHash": "f15108359cea4e5f73aa59a6a4affce51ee279f187c263dd3b28ee576863611e",
       "units": {
         "text:00000": "Подключение плеера — Music | Справка LaunchMe",
         "attribute:00001": "Начните воспроизведение в **Spotify** или **Apple Music**, затем откройте музыкальный виджет в LaunchMe, Notch или Dock. LaunchMe использует уже установленный плеер — снова входить в музыкальный сервис внутри LaunchMe не нужно.",
@@ -22255,7 +22255,7 @@
     },
     "help/direct/music/dock-players/index.html": {
       "status": "published",
-      "sourceHash": "0eb53df001dcd09adf1d2348f5229614ecb3b4e6591defeaa26c2d4efcffadcd",
+      "sourceHash": "946862051652e2563a87c5ba3fb0ca5f3d9956c47c58213711ebb933d2fa6855",
       "units": {
         "text:00000": "Плееры в Dock — Music | Справка LaunchMe",
         "attribute:00001": "Нажмите правой кнопкой мыши на Dock, выберите **Виджеты → Музыка** и выберите дизайн. Выбор другого музыкального дизайна обновляет музыкальный виджет Dock, а не добавляет второй независимый плеер.",
@@ -22391,7 +22391,7 @@
     },
     "help/direct/music/floating-desktop-player/index.html": {
       "status": "published",
-      "sourceHash": "628f92b5a72ef29a072c65c7cc1dcdb608881f976e38f9d5362033218b2e9eee",
+      "sourceHash": "af7e7d47bf6e4c1094b4b6f0638a2bf60728f85e1b829930c0223ba02e07f50a",
       "units": {
         "text:00000": "Плавающий плеер на рабочем столе — Music | Справка LaunchMe",
         "attribute:00001": "Нажмите правой кнопкой мыши на музыкальный виджет в основной сетке, Notch или Dock и выберите **Вынести на рабочий стол**. Можно также вытащить поддерживаемый музыкальный виджет из Notch или Dock на рабочий стол.",
@@ -22556,7 +22556,7 @@
     },
     "help/direct/music/full-screen-player/index.html": {
       "status": "published",
-      "sourceHash": "e74b53549365c5cc1f31c7da916d5d50ce184c9629918497576743a05690a5c1",
+      "sourceHash": "c90fe036e495a6cb56516b4a20cd91e40abacf5a6ffeded96584679f51718d8e",
       "units": {
         "text:00000": "Полноэкранный плеер — Music | Справка LaunchMe",
         "attribute:00001": "Нажмите **На весь экран** на музыкальном виджете лаунчера или Notch. В раскладках Dock с обложкой и винилом его также открывает нажатие на обложку или пластинку.",
@@ -22740,7 +22740,7 @@
     },
     "help/direct/music/launcher-and-notch-widgets/index.html": {
       "status": "published",
-      "sourceHash": "b54368ae7c3ffe2cc013c41c515e1fbbb767f466e61fda8817bc154687bb4c2a",
+      "sourceHash": "5c31adae18d4a623116360b527cb853cc2c6b82d17145c285b4473a46f1efe2e",
       "units": {
         "text:00000": "Виджеты лаунчера и Notch — Music | Справка LaunchMe",
         "attribute:00001": "Добавьте **Музыку** из окна выбора виджетов лаунчера или Notch. Нажмите на виджет правой кнопкой мыши, чтобы отредактировать его. Для музыкальных виджетов нужен **Pro**.",
@@ -22881,7 +22881,7 @@
     },
     "help/direct/music/lyrics/index.html": {
       "status": "published",
-      "sourceHash": "7c9044376f0dd03abf3fae2045561ecaaf9ddb7da236e752ffa268e2e3e6198c",
+      "sourceHash": "19afcedb0bf7b671e6aa74130021466a5d6be9efac9278433602f0a9e07ef497",
       "units": {
         "text:00000": "Тексты песен — Музыка | Справка LaunchMe",
         "attribute:00001": "Используйте **Тексты** в Notch или Dynamic Island, в контекстном меню плавающего плеера или в элементах управления полноэкранного плеера Vinyl. Тексты следуют общему текущему треку.",
@@ -23018,7 +23018,7 @@
     },
     "help/direct/music/music-wallpaper/index.html": {
       "status": "published",
-      "sourceHash": "07570e0da8d3c8a4614f90ced48a45bcbf483cc31dd6709533fca461f5c87501",
+      "sourceHash": "73ba4ee98764019af480b2eed3f39392b1b3d4209960c9b6dc4a7b647d2d859f",
       "units": {
         "text:00000": "Музыкальные обои — Музыка | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки → Внешний вид → Музыкальные обои** в полноэкранном лаунчере. Когда играет музыка, LaunchMe автоматически показывает обложку альбома за лаунчером. Когда воспроизведение приостанавливается или останавливается, возвращаются выбранные вами обои.",
@@ -23134,7 +23134,7 @@
     },
     "help/direct/music/playback-controls/index.html": {
       "status": "published",
-      "sourceHash": "b9cb6874e7f2df1cb07028b204d4d910daca48518bc147ea57cadc5fd69a8cb4",
+      "sourceHash": "3b9657d4e5e62db9db134ba9b5dc3af511e25e658e8b7893dcb1c93647c6f19a",
       "units": {
         "text:00000": "Управление воспроизведением — Музыка | Справка LaunchMe",
         "attribute:00001": "Используйте **Воспроизведение / Пауза**, **Предыдущий трек** и **Следующий трек** в виджете «Музыка». Элемент прогресса позволяет перематывать, если источник сообщает пригодную длительность трека и поддерживает эту команду.",
@@ -23257,7 +23257,7 @@
     },
     "help/direct/music/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "7c080230976615ba0f454a7ebc372e6b43473ceac46d22a1d43ef56f00a6a67a",
+      "sourceHash": "adf7e944c94f8b87084f5464bf38338540e77017e72db1e982074e518e92e909",
       "units": {
         "text:00000": "Устранение неполадок — Музыка | Справка LaunchMe",
         "attribute:00001": "#### «Включите что-нибудь в Музыке или Spotify»",
@@ -23390,7 +23390,7 @@
     },
     "help/direct/notch/appearance/index.html": {
       "status": "published",
-      "sourceHash": "0880e5f677733bd5ed194f6bbf8c283ffa1fc74641650da3f1ca72d13466fff2",
+      "sourceHash": "73f33f36794d6167b1fd4fb1cbb165e4cdc5d40b76cfb7f95a582fb29e0506a8",
       "units": {
         "text:00000": "Внешний вид — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Основные**, чтобы изменить сам Notch.",
@@ -23536,7 +23536,7 @@
     },
     "help/direct/notch/battery/index.html": {
       "status": "published",
-      "sourceHash": "f137ca11545bd42cf32438d219960dd08bad82f21c6e29ccca7075262cd9ee43",
+      "sourceHash": "03699dcb3aa6da60f4bb8be8d546d8d9095848d36bc903b3e338a813d9cd6164",
       "units": {
         "text:00000": "Батарея — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Батарея**, чтобы включить оповещения о зарядке, полной батарее и низком заряде.",
@@ -23658,7 +23658,7 @@
     },
     "help/direct/notch/calendar-events/index.html": {
       "status": "published",
-      "sourceHash": "6c60756d3090c03227ca23fc9e535c93cac287afb3cb1fd9399d581ce410c2da",
+      "sourceHash": "28b2eae50d1fa2a48a5d4f2daf2636b981e2ebb5385cc4bac419c45747ac90b5",
       "units": {
         "text:00000": "События календаря — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Календарь** и при необходимости предоставьте доступ к Календарю. Выберите, какие календари включить. Тот же выбор действует для виджетов событий в Notch, Dock и главном окне, и его можно изменить также в настройках Dock.",
@@ -23774,7 +23774,7 @@
     },
     "help/direct/notch/clipboard/index.html": {
       "status": "published",
-      "sourceHash": "17eb756e40d702d2022335f58bd55235d1fb987a471993a5513850b0549f53d4",
+      "sourceHash": "02a71374cc8997c082a2582db4fd75eb9b783035880d65afc1d101d1d371734c",
       "units": {
         "text:00000": "Буфер обмена — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Буфер обмена** на панели инструментов Notch. Это та же история, что используется в поиске по буферу обмена лаунчера.",
@@ -23913,7 +23913,7 @@
     },
     "help/direct/notch/connectivity/index.html": {
       "status": "published",
-      "sourceHash": "841ea5928f6dc58432be1cb76a11f0eeb39bd96b5698a4434c2737b84bdb75e4",
+      "sourceHash": "e4c74f892bebcd06f4b9b4cf04432a42a8affa78a859d1759480184daa8b586c",
       "units": {
         "text:00000": "Подключения — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Подключения**, чтобы включить оповещения о подключении и отключении Bluetooth и об изменении сети.",
@@ -24026,7 +24026,7 @@
     },
     "help/direct/notch/displays-and-visibility/index.html": {
       "status": "published",
-      "sourceHash": "4027f0ce90a4c68875c5b71ca218acb2072b7e65a7406c24953e63ea7c8572fb",
+      "sourceHash": "b2ef1f75448d43565ef0e277c28e07f6f44c9cad37eb45da3043667b2775b824",
       "units": {
         "text:00000": "Дисплеи и видимость — Notch | Справка LaunchMe",
         "attribute:00001": "#### Показывать на",
@@ -24150,7 +24150,7 @@
     },
     "help/direct/notch/focus/index.html": {
       "status": "published",
-      "sourceHash": "3b47604cced60a9ad202d5df9a8a80e0b0c37b0d77686b9f1224b6baf549af00",
+      "sourceHash": "1e83d8c4a2ee15630363b78911b3053282ed4efa8fe2494976c7a6b05abf9c3c",
       "units": {
         "text:00000": "Фокусирование — Notch | Справка LaunchMe",
         "attribute:00001": "Включите «Фокусирование» в **Настройки Notch → Фокусирование**, чтобы показывать изменения активного режима фокусирования macOS. Временный баннер использует название, символ и цвет режима. Задайте **Длительность** его показа.",
@@ -24275,7 +24275,7 @@
     },
     "help/direct/notch/getting-started/index.html": {
       "status": "published",
-      "sourceHash": "82b4432f4189e8ca60a58eceaacec53a3793ba82cf0ad58a816cb74f12f262c6",
+      "sourceHash": "5396e9d2c99d150f0044594db17d5c49b00d5fbd763acfae10e535b70a3b2ccb",
       "units": {
         "text:00000": "Начало работы — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки → Основные → LaunchMe Notch**, включите его и выполните настройку разрешений. Полный Notch требует **Pro**. Без Pro приветственный экран знакомит с функцией и предлагает обновление.",
@@ -24392,7 +24392,7 @@
     },
     "help/direct/notch/home-and-navigation/index.html": {
       "status": "published",
-      "sourceHash": "016419590b588adbdc9e281f78e65c876f1489023854c0db3951c623c4524e92",
+      "sourceHash": "ff18d1c96b1938de1ae6a7ef02f889ca57a4ff12d5f6e099f805059813f3ac3f",
       "units": {
         "text:00000": "Главная и навигация — Notch | Справка LaunchMe",
         "attribute:00001": "Развёрнутый Notch даёт доступ к **Главной**, **Pocket**, **Буферу обмена**, **Таймеру**, **Поиску**, **Текстам**, **Добавить виджеты** и **Настройкам**. Элементы управления музыкой зависят от текущего состояния воспроизведения.",
@@ -24544,7 +24544,7 @@
     },
     "help/direct/notch/messages/index.html": {
       "status": "published",
-      "sourceHash": "14be629d9cd9afc18dc4705478e23ff8e0b47aef452ef1be3346d7da25966dc5",
+      "sourceHash": "d5154bbe82289666286c4dce507d354c75acf71b1d0e7ef68b6f90865a3f2e37",
       "units": {
         "text:00000": "Сообщения — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Компактный Notch → iMessage → Показывать входящие iMessage**. Сообщения можно включить и в разделе **Уведомления**. Используется уже существующая учётная запись Сообщений на Mac и показываются новые входящие сообщения; включение не импортирует историю ваших переписок.",
@@ -24714,7 +24714,7 @@
     },
     "help/direct/notch/music/index.html": {
       "status": "published",
-      "sourceHash": "47f8fa1ae997edf40f4a4054c3c5b663a1f709f45484474f9c6e3ab45ac28f2c",
+      "sourceHash": "428158081f7fa4dc327b1caa7afdd1ef32fe0d04aba24dc32878a79023776ff8",
       "units": {
         "text:00000": "Музыка — Notch | Справка LaunchMe",
         "attribute:00001": "Компактный Notch может показывать обложку альбома и активность воспроизведения. Разверните его, чтобы получить элементы управления воспроизведением. Виджет «Музыка» на главном виде предлагает дополнительные стили и кнопку полноэкранного плеера.",
@@ -24839,7 +24839,7 @@
     },
     "help/direct/notch/notch-and-dynamic-island/index.html": {
       "status": "published",
-      "sourceHash": "481a9ac5d75dc4e7c98d10e5517fbc4d3cddc371f80b52d221d5abd1476bb496",
+      "sourceHash": "2c9c4dde84b9d6d3f068b100f2b634a0ddf49726fbca1da4f1540a7f020973c2",
       "units": {
         "text:00000": "Notch и Dynamic Island — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Основные → Notch / Dynamic Island**. Выберите **Notch** для оформления вокруг выреза камеры экрана или **Dynamic Island** для панели в форме таблетки. Dynamic Island работает и на экранах без физического выреза.",
@@ -24969,7 +24969,7 @@
     },
     "help/direct/notch/notifications-and-system-indicators/index.html": {
       "status": "published",
-      "sourceHash": "96db121a2c0127ed8e72498a505642925e7902d2292939d0fd32496b51a9ac78",
+      "sourceHash": "20efa4e7dac6b19d44e1756c1cad9a0b25b05d778dcaf663eba3689eba92c217",
       "units": {
         "text:00000": "Уведомления и системные индикаторы — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Уведомления**, чтобы выбрать, какие оповещения могут появляться в Notch или Dynamic Island. Среди переключателей: **Сообщения**, **Батарея и зарядка**, **Загрузки**, **Устройства Bluetooth**, **Wi-Fi и сеть**, **Фокусирование**, **Уведомления календаря**, **Приложение удалено** и **Таймер и Pomodoro**.",
@@ -25120,7 +25120,7 @@
     },
     "help/direct/notch/permissions/index.html": {
       "status": "published",
-      "sourceHash": "760e3379c30e532157a2b6fc6288207b684096a5c4d559bb3ed119e0b57c6ef2",
+      "sourceHash": "db48b202374c1e6734f8f04733d2be42dd1241e7fb29ee12053f3eb6b6b5a17e",
       "units": {
         "text:00000": "Разрешения — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Разрешения**. Предоставьте разрешения для функций, которыми пользуетесь:",
@@ -25260,7 +25260,7 @@
     },
     "help/direct/notch/pocket/index.html": {
       "status": "published",
-      "sourceHash": "826600c763e19b704f4b9ad15cf8c20610a74b38491894f6cac73c69312acda5",
+      "sourceHash": "7b924d7deb9903971c5e8f8ece602b5dce7d7d4491b7901dc7c29b31d55daf97",
       "units": {
         "text:00000": "Pocket — Notch | Справка LaunchMe",
         "attribute:00001": "Перетаскивайте файлы в **Pocket**, чтобы держать их под рукой во время работы. Notch разделяет файлы, ярлыки лаунчера и ярлыки папок по отдельным областям.",
@@ -25392,7 +25392,7 @@
     },
     "help/direct/notch/pomodoro/index.html": {
       "status": "published",
-      "sourceHash": "de47736df090d1793c2ba23ed68086d275fd82dcbd31bd4ad873f6359fde2d78",
+      "sourceHash": "e43d59818eed5dad21e6f1db9faebbed9beb2559083f23ba9c60c8698718f124",
       "units": {
         "text:00000": "Pomodoro — Notch | Справка LaunchMe",
         "attribute:00001": "Добавьте **Pomodoro** из выбора виджетов Notch. Нажмите **Старт**, чтобы начать сеанс фокусировки. **Пауза** сохраняет оставшееся время; **Продолжить** возобновляет его.",
@@ -25546,7 +25546,7 @@
     },
     "help/direct/notch/quick-file-actions/index.html": {
       "status": "published",
-      "sourceHash": "fd8e9818a017e5cce087799f21837eaf75376664b12175757bf9229d2240673a",
+      "sourceHash": "ec12f7fbd7ca6b63534dcae6184273fe9ccae9520a3c6531c0603f2baa3ea010",
       "units": {
         "text:00000": "Быстрые действия с файлами — Notch | Справка LaunchMe",
         "attribute:00001": "Перетащите файл из Finder, папки Dock или Pocket на Notch. В области действий доступны **Удалить фон**, **Конвертировать**, **AirDrop** и **Архивировать**. Отпустите файл на плитке, чтобы использовать её. Можно отпустить сразу несколько файлов.",
@@ -25718,7 +25718,7 @@
     },
     "help/direct/notch/search/index.html": {
       "status": "published",
-      "sourceHash": "8cedfc95e2b5835f2a1f29d71aa924cd7ef9545ed24b0f5d4d53346106a04cf5",
+      "sourceHash": "45350e8d78a4415481c096153d8676628fda1594eeb9d42939715ac2aae1d6e4",
       "units": {
         "text:00000": "Поиск — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте поиск из Notch или нажмите **⌘F**, если включён его глобальный ярлык. Тот же поиск доступен и в Dynamic Island. Вводите текст, чтобы искать приложения и проиндексированные файлы, вычислять выражение или находить Заметки Apple, когда включён поиск по Заметкам.",
@@ -25860,7 +25860,7 @@
     },
     "help/direct/notch/shared-settings-and-updates/index.html": {
       "status": "published",
-      "sourceHash": "a4789f0743586526c8532b42b9ad429d46b36609fc04ce3ab6563878ac0dd3f9",
+      "sourceHash": "ffa60d5d6c7329d247e02db70822fbcb4d26510b1fae61aaeaeb83fffb6b811c",
       "units": {
         "text:00000": "Общие настройки и обновления — Notch | Справка LaunchMe",
         "attribute:00001": "**Ярлыки** изменяют глобальные назначения для главной сетки, поиска Notch и полноэкранного музыкального плеера. **Музыка** управляет фоном плавающего плеера и тем, остаётся ли он над другими окнами. Обе страницы делят значения с настройками Dock.",
@@ -25975,7 +25975,7 @@
     },
     "help/direct/notch/spaces/index.html": {
       "status": "published",
-      "sourceHash": "38a13d20477a9faca17449fe6d473bd9734f1953c8d90e7464031b3303fc500d",
+      "sourceHash": "10ad8736d39b244de3b6276c1aa8235ecfbb5274ac1b8da2624e078c02aebc5b",
       "units": {
         "text:00000": "Spaces — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Настройки Notch → Spaces**, чтобы выбрать, будут ли Spaces LaunchMe использовать одну раскладку Notch.",
@@ -26090,7 +26090,7 @@
     },
     "help/direct/notch/timer/index.html": {
       "status": "published",
-      "sourceHash": "4c63144d19403f326bc9e76d62feabb5d63b8f15f447dcc935f6644d04da689a",
+      "sourceHash": "b0587575c79044ee3ad74a46305b7d1889dd61918d7409e2ef1b86b6a6f9d562",
       "units": {
         "text:00000": "Таймер — Notch | Справка LaunchMe",
         "attribute:00001": "Откройте **Таймер** на панели инструментов Notch. Выберите пресет или задайте длительность, затем нажмите **Запустить таймер**. При необходимости используйте паузу, возобновление и отмену идущего обратного отсчёта.",
@@ -26217,7 +26217,7 @@
     },
     "help/direct/notch/troubleshooting/index.html": {
       "status": "published",
-      "sourceHash": "5418e06aaa89eb90286cdb65ef7a6ead8861fcdd634ce6fc5ae14255c51d206f",
+      "sourceHash": "a8b1380cca03a37200f938da8cf59051aa37243122a2047d53d2481fa476b612",
       "units": {
         "text:00000": "Устранение неполадок — Notch | Справка LaunchMe",
         "attribute:00001": "#### Notch не появляется",
@@ -26353,7 +26353,7 @@
     },
     "help/direct/notch/widgets-and-shortcuts/index.html": {
       "status": "published",
-      "sourceHash": "f6c5389fb8855ae967167b5ae86e3a8b0fb0ef477496947c116b73d78f63f809",
+      "sourceHash": "82c81b0422455382b40fd2c6bcb090faada11d5391bf53416496c7eca3c20bcb",
       "units": {
         "text:00000": "Виджеты и ярлыки — Notch | Справка LaunchMe",
         "attribute:00001": "#### Добавление виджетов",
@@ -26488,7 +26488,7 @@
     },
     "changelog/index.html": {
       "status": "published",
-      "sourceHash": "2477d68fece5e3f50b99ad1094276cb395ee56c2ac66b8be4cd008ff44ce65a1",
+      "sourceHash": "abdd53e6928e30147aa64b51638ef32921942e27f78ee8c5035edf642cb64e43",
       "units": {
         "text:00000": "Список изменений — LaunchMe",
         "attribute:00001": "Узнайте, что нового в LaunchMe: заметки о выпуске, новые функции, исправления и улучшения лаунчера для Mac, скачанного с нашего сайта.",
@@ -27005,7 +27005,7 @@
     },
     "blog/launchme-vs-raycast.html": {
       "status": "published",
-      "sourceHash": "990782787b867d35bcb9773a58fefe28846da5a6533b7405f97c103efd6a680f",
+      "sourceHash": "4179de9bc2f44c7b3f1842726d076b35bfaa25347b55b5bb73e16d77ab25bc6d",
       "units": {
         "text:00000": "LaunchMe vs Raycast: визуальный лаунчер или командная строка для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и Raycast по каждой функции. Raycast — командная строка для клавиатуры; LaunchMe заменяет Launchpad визуальной сеткой, добавляет Dock и Dynamic Island, а ещё бесплатно ищет файлы, хранит буфер обмена и считает.",
@@ -28985,7 +28985,7 @@
     },
     "blog/launchme-vs-qal-pro.html": {
       "status": "published",
-      "sourceHash": "14c76d40d14774627cee8fd2a69933e2b4ed6b8775836a00a0ddc2b75f8aab51",
+      "sourceHash": "57ea9df1574f688b57771ea892c6ee9fe2621598b545e0d1c86a450db1abe297",
       "units": {
         "text:00000": "LaunchMe vs QAL Pro: замена Launchpad для macOS Tahoe | LaunchMe",
         "attribute:00001": "Сравнение LaunchMe и Quick App Launcher (QAL) Pro по каждой функции. QAL — минималистичный клавиатурный лаунчер с тегами; LaunchMe — полноценная бесплатная замена Launchpad с папками, жестами, поиском файлов, Dock и Notch.",
@@ -30966,7 +30966,7 @@
     },
     "features/index.html": {
       "status": "published",
-      "sourceHash": "6d3ef78a96ca9860bb87222b2c785644c7fb60470cfeb0156066ddfed10a1840",
+      "sourceHash": "6f5e2aa0dd045cd4524b42f7e425375088459256dc3024545ed56852abb65787",
       "units": {
         "text:00000": "Функции LaunchMe — Notch, Dock, лаунчер приложений и музыка для Mac",
         "attribute:00001": "Откройте функции LaunchMe для Mac: Notch и Dynamic Island, настраиваемый Dock, полноэкранный лаунчер приложений и музыкальные виджеты. Ищите бесплатные и PRO-функции.",
@@ -31292,7 +31292,7 @@
     },
     "features/dodo-payments-widget/index.html": {
       "status": "published",
-      "sourceHash": "5357dea0e8353f3c804fdc4413bba953b923d3fa2f8823e9fff4795bd6bc0781",
+      "sourceHash": "f6877a9185a17f9fb7464dc9c2cdbc21d67aeab94d7447ef1c1b96e7b150f777",
       "units": {
         "text:00000": "Трекер продаж Dodo Payments для Mac и уведомления о платежах | LaunchMe",
         "attribute:00001": "Следите за продажами, возвратами, MRR и подписками Dodo Payments прямо в Dock на Mac. Получайте уведомления о платежах, продлениях и возвратах в вырезе MacBook с LaunchMe.",
@@ -31473,7 +31473,7 @@
     },
     "features/paddle-widget/index.html": {
       "status": "published",
-      "sourceHash": "b985874c579780676c7536aacab360615dbe18ff3099ca8ee883cd9817cfd568",
+      "sourceHash": "ba10630a6ec96774eec4c67bff6ab4b7fdcc28339288cc0c93582c492fbfacac",
       "units": {
         "text:00000": "Трекер выручки Paddle для Mac и уведомления о продажах | LaunchMe",
         "attribute:00001": "Следите за выручкой, продажами и MRR в Paddle Billing прямо в Dock на Mac, не открывая панель Paddle. Получайте уведомления о продажах, продлениях и возвратах в вырезе MacBook.",
@@ -31653,7 +31653,7 @@
     },
     "features/polar-widget/index.html": {
       "status": "published",
-      "sourceHash": "e3ded7129032f9efbccaf0b52e0fd3edf9f4ec6d338cb03fe82a93c97f0023a6",
+      "sourceHash": "95136e1bf6f612ac599c4731fb12a6034ecc57afc3a4b0700b54169cd12dc6ee",
       "units": {
         "text:00000": "Трекер выручки Polar.sh для Mac — виджет MRR | LaunchMe",
         "attribute:00001": "Следите за выручкой, заказами и MRR в Polar.sh прямо в Dock на Mac с ежедневными графиками. Получайте уведомления о новых продажах, продлениях и возвратах Polar в вырезе MacBook.",
@@ -31836,7 +31836,7 @@
     },
     "features/revenuecat-widget/index.html": {
       "status": "published",
-      "sourceHash": "2f810acca3344e38327de88f50bc99cae6ccd89cae55de1d158bfdb4a2689f1c",
+      "sourceHash": "ea4e4efeda66614f169311cd465a9ff06a3caa9d34b102666c05fdfc70708f84",
       "units": {
         "text:00000": "Аналитика подписок RevenueCat для Mac | LaunchMe",
         "attribute:00001": "Следите за выручкой приложений для iOS и Android, MRR, подписками и пробными периодами из RevenueCat в Dock на Mac. Уведомления о продажах в App Store и Google Play — в вырезе.",
@@ -32015,7 +32015,7 @@
     },
     "features/stripe-widget/index.html": {
       "status": "published",
-      "sourceHash": "908003e51424bda6972544fd5e3e45cc170262c99d63d874d5a47ac7ee5d4c42",
+      "sourceHash": "91b37d3710fc42dcef7c1c935ad83aaecf26d31d6da488c78617b40300d2f01b",
       "units": {
         "text:00000": "Трекер выручки Stripe для Mac и уведомления о платежах | LaunchMe",
         "attribute:00001": "Следите за выручкой, платежами и MRR в Stripe прямо в Dock на Mac. Получайте уведомления о новых платежах, продлениях и возвратах Stripe в вырезе MacBook с LaunchMe.",
@@ -32198,7 +32198,7 @@
     },
     "blog/launchme-vs-macos-apps.html": {
       "status": "published",
-      "sourceHash": "12f93019513df22d96987b527ad4675b4376692c057c49909120256df7734012",
+      "sourceHash": "3f9095b44ba655874c22c61500ba83d5cefa67742508f1cda666188759af2259",
       "units": {
         "text:00000": "LaunchMe и Apps в macOS Tahoe: замена Launchpad | LaunchMe",
         "attribute:00001": "Apps заменило Launchpad в macOS 26 Tahoe, но это окно Spotlight без папок и настройки внешнего вида. Сравните все функции и узнайте, как находить, упорядочивать и удалять приложения.",
@@ -34233,7 +34233,7 @@
     },
     "blog/launchme-vs-macos-dock.html": {
       "status": "published",
-      "sourceHash": "7a5b8bdc1e2d2dc55f24fae808f15346d8cddf88dc7ee73c046b0066aaca273c",
+      "sourceHash": "d8d6c1ff340ebd3ed304b356fc74df60e2492bd6fc052b9f9273374923c4a1b8",
       "units": {
         "text:00000": "Dock в macOS vs LaunchMe Dock: как настроить Dock на Mac | LaunchMe",
         "attribute:00001": "Как настроить Dock в macOS: добавить и удалить приложения, добавить папки и пробелы, поменять иконки, скрыть Dock. А также каждая функция LaunchMe Dock в сравнении с Dock macOS.",
@@ -36332,7 +36332,7 @@
     },
     "blog/macbook-pro-dynamic-island-vs-launchme.html": {
       "status": "published",
-      "sourceHash": "93e89dadf533a9c2149239dfc7975e77707b4357b944c6166dedf022fda881da",
+      "sourceHash": "05283d3e0011bbbbb73781bb29067a2cbf2d187b8b150a3470af8d0092e2a10b",
       "units": {
         "text:00000": "Dynamic Island в MacBook Pro vs LaunchMe: что умеет новый Dynamic Island на Mac | LaunchMe",
         "attribute:00001": "У нового MacBook Pro с дисплеем PROLED XDR есть Dynamic Island. На каких Mac он есть, что умеет и чего не умеет, и как LaunchMe добавляет Dynamic Island с виджетами, буфером обмена и ответами на сообщения на любой Mac.",
@@ -38363,7 +38363,7 @@
     },
     "blog/launchme-vs-droppy.html": {
       "status": "published",
-      "sourceHash": "4d1dba577079e17daa5d8dfcc9a88394be5d314dffe979f2034cea5922746d3d",
+      "sourceHash": "d3e5468dde090ccacd3ecccd86bb7a768605114d81eb4d7092cb432ebd6fb637",
       "units": {
         "text:00000": "LaunchMe vs Droppy: приложение для нотча, Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe и Droppy: сравнение по каждой функции. Оба превращают нотч в Dynamic Island, но только LaunchMe добавляет полноэкранный лаунчер, собственный Dock, виджеты, живые обои и полноэкранный музыкальный плеер.",
@@ -40483,7 +40483,7 @@
     },
     "blog/launchme-vs-alcove.html": {
       "status": "published",
-      "sourceHash": "49c649f3a3cc5b4ebd8e550677668d309ccd5df0e9385a74ab56f35f6f830809",
+      "sourceHash": "f407bd942ddbf8847ecdf21c7ef3df3acbf4cd63a1709a0d236d67cc20c8e3c6",
       "units": {
         "text:00000": "LaunchMe vs Alcove: Dynamic Island, Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "Оба приносят Dynamic Island на Mac. Все функции LaunchMe в сравнении с Alcove и то, что есть только в LaunchMe: Pocket для файлов, буфер обмена, поиск, полноэкранный лаунчер, собственный Dock, виджеты и полноэкранный музыкальный плеер.",
@@ -42476,7 +42476,7 @@
     },
     "blog/launchme-vs-atoll.html": {
       "status": "published",
-      "sourceHash": "d049c7ca5d160cf78ac716ddce2a98e6aa9fc6d0a4b1a23d2e56e1683bf1fc7e",
+      "sourceHash": "c8b380f57b6fb6f24851cd3d8e5e5609e8efc6ea4c98109a44f137965aefe47a",
       "units": {
         "text:00000": "LaunchMe vs Atoll: приложение для нотча, Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "Оба превращают нотч в Dynamic Island. Все функции LaunchMe в сравнении с Atoll и то, что есть только в LaunchMe: полноэкранный лаунчер, собственный Dock, виджеты, живые обои и полноэкранный музыкальный плеер.",
@@ -44532,7 +44532,7 @@
     },
     "blog/launchme-vs-boring-notch.html": {
       "status": "published",
-      "sourceHash": "42abfe5aba62602c4608dc5029fa96b3523285f3d7e1691e23376feeda7b77a9",
+      "sourceHash": "e935e54fa87f1728708ca01bab47cb73c610a3af2a901fe2d59136939d2b1179",
       "units": {
         "text:00000": "LaunchMe vs Boring Notch: приложение для нотча, Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "Оба превращают нотч в Dynamic Island. Все функции LaunchMe в сравнении с Boring Notch и то, что есть только в LaunchMe: полноэкранный лаунчер, собственный Dock, виджеты, живые обои и полноэкранный музыкальный плеер.",
@@ -46558,7 +46558,7 @@
     },
     "blog/launchme-vs-dynamiclake.html": {
       "status": "published",
-      "sourceHash": "1ec985fbc7084d21c8f83197063d9078019993ea7b0f0ad135180d1c8267ba4d",
+      "sourceHash": "78efa4e073d8cc797a55ac647142e0838ceec8ec61a728af68f5b6f255c90fae",
       "units": {
         "text:00000": "LaunchMe vs DynamicLake: Dynamic Island, Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "Оба приносят Dynamic Island на Mac. Все функции LaunchMe в сравнении с DynamicLake и то, что есть только в LaunchMe: полноэкранный лаунчер, собственный Dock, виджеты, живые обои и полноэкранный музыкальный плеер.",
@@ -48587,7 +48587,7 @@
     },
     "blog/launchme-vs-notchnook.html": {
       "status": "published",
-      "sourceHash": "c7347f30d35ba4310617d7349f5043db38f11619253cab1606438f5620eaa9a8",
+      "sourceHash": "475d716f565e14dbbfda31d62d85ab52500ad17dde5ab7121f405e09c2e706d7",
       "units": {
         "text:00000": "LaunchMe vs NotchNook: приложение для нотча, Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "Оба превращают нотч в Dynamic Island. Все функции LaunchMe в сравнении с NotchNook и то, что есть только в LaunchMe: полноэкранный лаунчер, собственный Dock, виджеты, живые обои и полноэкранный музыкальный плеер.",
@@ -50643,7 +50643,7 @@
     },
     "blog/launchme-vs-ubar.html": {
       "status": "published",
-      "sourceHash": "2f7c5ea271c19f83ae174a3578f03570d21cc3a2c0f3ee4e2f9c3a452ddce58d",
+      "sourceHash": "89f165fa7ac405af437243198cbcc5a3f1f5d8c9d44b1c91b98b4bed45a36334",
       "units": {
         "text:00000": "LaunchMe vs uBar: замена Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "Оба заменяют Dock в macOS. Все функции LaunchMe в сравнении с uBar и то, что есть только в LaunchMe: виджеты в Dock, полноэкранный лаунчер, Dynamic Island и полноэкранный музыкальный плеер.",
@@ -52651,7 +52651,7 @@
     },
     "blog/launchme-vs-activedock.html": {
       "status": "published",
-      "sourceHash": "aef2fbd32c099c7b0b18875998d0229d25ea1dadbcbb9f5e50f9acfe0c9ebb77",
+      "sourceHash": "2863678c011da34f9f81edf3d2d41e03e8030646ef0692b4f06bcb224eacca36",
       "units": {
         "text:00000": "LaunchMe vs ActiveDock 2: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs ActiveDock 2: сравнение Dock, цен и запуска приложений. LaunchMe добавляет полноэкранный лаунчер, виджеты Pro, Dynamic Island и музыку.",
@@ -54685,7 +54685,7 @@
     },
     "blog/launchme-vs-dockdoor.html": {
       "status": "published",
-      "sourceHash": "3c1e105182d35f48a85db49f2d245b05134fe921170a92b28cb82e9129d11a02",
+      "sourceHash": "313533a46328699583fc9860c71dfb1d56163669699d2b8fa487287be055d5c3",
       "units": {
         "text:00000": "LaunchMe vs DockDoor / DockDoor Pro: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs DockDoor / DockDoor Pro: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку.",
@@ -56683,7 +56683,7 @@
     },
     "blog/launchme-vs-dockfix.html": {
       "status": "published",
-      "sourceHash": "f0996974e8e1ad76b4379bd17d590d61c13def0e2ba0223bc5613311ff3a569a",
+      "sourceHash": "0c45c5f2cbd6885e9c9684d74bfea112668e1f02535c200d18154d9c9f7808da",
       "units": {
         "text:00000": "LaunchMe vs DockFix: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs DockFix: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -58659,7 +58659,7 @@
     },
     "blog/launchme-vs-launchnext.html": {
       "status": "published",
-      "sourceHash": "01611a5db7aad7f3d2fa863a0119729550589bd91a704bc5c5acc79dbb5fd4bc",
+      "sourceHash": "115fc6386d868bbede685d60d5c4ba11fe0a53511aa75528926d924d2368c85c",
       "units": {
         "text:00000": "LaunchMe vs LaunchNext: лаунчер и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs LaunchNext: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -60636,7 +60636,7 @@
     },
     "blog/launchme-vs-launchingpad.html": {
       "status": "published",
-      "sourceHash": "47dd1b520b8f45402ab0cff843152aa634950a85bcd71ff34e952eef3b781a35",
+      "sourceHash": "6140c5229d3e5bf3691ce634416e1bd9679ca07be640b2efabb05b1bb3972dc9",
       "units": {
         "text:00000": "LaunchMe vs LaunchingPad: лаунчер и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs LaunchingPad: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -62629,7 +62629,7 @@
     },
     "blog/launchme-vs-mrrdock.html": {
       "status": "published",
-      "sourceHash": "bdb7b8645d10477052229da902182c573b16841e59d34aeb031b731afb003306",
+      "sourceHash": "7ef591a5e4c770fc20416b9d0f26c5009a33256b7546b978ad772449a9f5f170",
       "units": {
         "text:00000": "LaunchMe vs MRRDock: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs MRRDock: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -64615,7 +64615,7 @@
     },
     "blog/launchme-vs-notch-revenue.html": {
       "status": "published",
-      "sourceHash": "d2dbd6487f6b97fda345084c25365c9285977aec3cdb4f09125b6b90e650596a",
+      "sourceHash": "59d3944155ec091d67a5663f01cf717d15035b70a523e10c178eb572aaa90a92",
       "units": {
         "text:00000": "LaunchMe vs Notch Revenue: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Notch Revenue: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -66581,7 +66581,7 @@
     },
     "blog/launchme-vs-ottertally.html": {
       "status": "published",
-      "sourceHash": "65ed6579af367950cc338bd6a1a7a186dd232e945b55030ee3e983f65aeea248",
+      "sourceHash": "69b6b0c5f06665229be26ee348c70fcbeadedbe8448dcc9ed795d9ab0bdcc6f8",
       "units": {
         "text:00000": "LaunchMe vs OtterTally: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs OtterTally: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -68550,7 +68550,7 @@
     },
     "blog/launchme-vs-totals.html": {
       "status": "published",
-      "sourceHash": "eeb397bbc6d0b393102f2479b9ea2763f5a16c950e6a437b257286c34c1b0d4e",
+      "sourceHash": "2a9e3429899476c58e5d07f7f8f50fc4fa7c2b7f0ac2c7f5e04bae4be193ffe2",
       "units": {
         "text:00000": "LaunchMe vs Totals: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Totals: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -70524,7 +70524,7 @@
     },
     "blog/launchme-vs-paybar.html": {
       "status": "published",
-      "sourceHash": "89c05b2b47a22ccf11b6d56cbb5ac321c2018f107b71b84626020391fa4b7850",
+      "sourceHash": "297aff5b44db2f1e5d3ed98920819adab405787b196459d009f40c7af3d495f8",
       "units": {
         "text:00000": "LaunchMe vs PayBar: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs PayBar: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -72501,7 +72501,7 @@
     },
     "blog/launchme-vs-indiebar.html": {
       "status": "published",
-      "sourceHash": "9cc082c4b995c858b06dea45a8767682d17915bd30840c87f587cd656b147dff",
+      "sourceHash": "bf9fc149e8e8e07aa62bbf708364cc0d9f62a70d7e90b376bb86a7eb55d5644d",
       "units": {
         "text:00000": "LaunchMe vs IndieBar: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs IndieBar: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -74479,7 +74479,7 @@
     },
     "blog/launchme-vs-catbar.html": {
       "status": "published",
-      "sourceHash": "d06eb77256a9a2da6e8b5ad70089cf9dc18d11dabfee2dbfa720cd321a50ddf5",
+      "sourceHash": "8fd4c155ba5dbfc46fa12d7f37b99874c5a4ad5178baa439f6e6b67206de97d0",
       "units": {
         "text:00000": "LaunchMe vs CatBar: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs CatBar: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -76456,7 +76456,7 @@
     },
     "blog/launchme-vs-notchy.html": {
       "status": "published",
-      "sourceHash": "676a484197f7fd896191e19e6de2c76916ca184904bf175fe49cdd6ade377cc6",
+      "sourceHash": "fff501373b83d7c537191620c409e3ebab45dc3c508b17006d886d7e93a246f6",
       "units": {
         "text:00000": "LaunchMe vs Notchy: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Notchy: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -78451,7 +78451,7 @@
     },
     "blog/launchme-vs-seam.html": {
       "status": "published",
-      "sourceHash": "07e087ab76f8a42f157405e444524f9c7b9e4425ad0fecc37e2eee1e618bcb65",
+      "sourceHash": "3075444c596b0320b5883325b3936e344d8cab35f94b898f960f605bca8c584a",
       "units": {
         "text:00000": "LaunchMe vs Seam: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Seam: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -80432,7 +80432,7 @@
     },
     "blog/launchme-vs-halo.html": {
       "status": "published",
-      "sourceHash": "b230853b31b8e4023f1c42656252ed596f0d6a6b4af0ea247c904b6f58eb7601",
+      "sourceHash": "cd008914e0ec13e85fc269c66c1e4a071588e6990e245630987785f99dfd54fa",
       "units": {
         "text:00000": "LaunchMe vs Halo: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Halo: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -82418,7 +82418,7 @@
     },
     "blog/launchme-vs-perch.html": {
       "status": "published",
-      "sourceHash": "22b5415371f0983fb5a98f8b7a341e9c599af5e821e831395caa29a1ef593845",
+      "sourceHash": "6b6e9200dbb1881a6e1886f1597cb322376ca60c90fc08c290bd9165c4a6f3d5",
       "units": {
         "text:00000": "LaunchMe vs Perch: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Perch: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -84398,7 +84398,7 @@
     },
     "blog/launchme-vs-notchbox.html": {
       "status": "published",
-      "sourceHash": "5d61dc84ab0ef9107725fe34d161c4feff2aa4703dc0c5704256ff7415bed5f8",
+      "sourceHash": "7a19a11ddacdc6ec1029f65d2ab8d7e665cdf27477412599e683625939da9503",
       "units": {
         "text:00000": "LaunchMe vs NotchBox: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs NotchBox: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -86374,7 +86374,7 @@
     },
     "blog/launchme-vs-dynamicnotch.html": {
       "status": "published",
-      "sourceHash": "be3cbc2dc4714c6752be0b755e3cea06f8221285f172649fbcf46401385719a5",
+      "sourceHash": "706401e79c5a68a054b0cd2bc9f1fa4a7104ec98328c52888836c1c9e6336c21",
       "units": {
         "text:00000": "LaunchMe vs DynamicNotch: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs DynamicNotch: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -88353,7 +88353,7 @@
     },
     "blog/launchme-vs-sapphire.html": {
       "status": "published",
-      "sourceHash": "97d60aaba45c7d26cca17965f6b332f6a71cf30e773e14e7e937dca373321a75",
+      "sourceHash": "c64d93133b686f4fc69c18b0e849198db90973e2397835b658e5e6c7a707aef3",
       "units": {
         "text:00000": "LaunchMe vs Sapphire: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Sapphire: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -90340,7 +90340,7 @@
     },
     "blog/launchme-vs-docky.html": {
       "status": "published",
-      "sourceHash": "d5c5f0192928fd10705aa0649fb51b8847b5905dbc60df04688310608dbc57bb",
+      "sourceHash": "db157e31e5e327bcbcf926e48ad9690e67255b971cac1843d75220894cf9c746",
       "units": {
         "text:00000": "LaunchMe vs Docky: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Docky: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -92333,7 +92333,7 @@
     },
     "blog/launchme-vs-sidebar.html": {
       "status": "published",
-      "sourceHash": "1132a759c592fdd6fcaf38d2039b402dcc455194947025887ad6f1c8cb1fab3a",
+      "sourceHash": "eacfbf4cb69f4ed1df2cf5990fb74a3570b13e5c07e2083ef0d308a29e0f1212",
       "units": {
         "text:00000": "LaunchMe vs Sidebar: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Sidebar: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -94314,7 +94314,7 @@
     },
     "blog/launchme-vs-infynidock.html": {
       "status": "published",
-      "sourceHash": "4c0bc72f1ff65b97f76f933165fd984a3d453db3b4ebebc3d27a9d913985a7c3",
+      "sourceHash": "9d14dde36cf3e4c6aecc2685cd928823bc97f211ded9414ba1c08982afce6e8b",
       "units": {
         "text:00000": "LaunchMe vs InfyniDock: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs InfyniDock: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -96296,7 +96296,7 @@
     },
     "blog/launchme-vs-extradock.html": {
       "status": "published",
-      "sourceHash": "97848356e83fca0b3399e382e4296619fbf2871437b221ab926ab80266170bdb",
+      "sourceHash": "aa58bc1b7fccd22c4689660eead6ee1b66bd3ff56a06876f5d59c937752dd5cb",
       "units": {
         "text:00000": "LaunchMe vs ExtraDock: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs ExtraDock: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -98279,7 +98279,7 @@
     },
     "blog/launchme-vs-cooldock.html": {
       "status": "published",
-      "sourceHash": "c7d4240ba62c98c6160942fd1f0f7e4d649637a0a828b62cd8b4f865de07a08b",
+      "sourceHash": "c1ffeece40b5d18426b556d1a4425b1d85fdbdb40ac01444bfc736174ebac5a0",
       "units": {
         "text:00000": "LaunchMe vs CoolDock: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs CoolDock: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -100262,7 +100262,7 @@
     },
     "blog/launchme-vs-udock.html": {
       "status": "published",
-      "sourceHash": "67ddf97eb07f38c686419f3468e0ee6c1e76aafc381967da08e235f9062c8d2e",
+      "sourceHash": "e804c5f956d654caab47c1e79ddcbbf1b409ed9c1f04e02f194db48fd6dc20e8",
       "units": {
         "text:00000": "LaunchMe vs uDock: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs uDock: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -102237,7 +102237,7 @@
     },
     "blog/launchme-vs-cubbypad.html": {
       "status": "published",
-      "sourceHash": "17d6cf3d4fd19d1429f351157250739f79a5ef01d2df4b5ea3329feebd96e895",
+      "sourceHash": "1f6e2492d38192d5de59f0695ff9b4c481bbbc3d6547a7f01a1cafd1d4422646",
       "units": {
         "text:00000": "LaunchMe vs CubbyPad: лаунчер и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs CubbyPad: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -104220,7 +104220,7 @@
     },
     "blog/launchme-vs-alfred.html": {
       "status": "published",
-      "sourceHash": "0b7cc2f90f9a1ade2b8359ab3932af415280c6e8e8e6e6da5f79da17b083a1a2",
+      "sourceHash": "8d1a3d6e167fd6c3f30b34f64b293c3fcb8afd0f9282926cf1bceb88513534bc",
       "units": {
         "text:00000": "LaunchMe vs Alfred: лаунчер и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Alfred: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -106204,7 +106204,7 @@
     },
     "blog/launchme-vs-stripe-dashboard.html": {
       "status": "published",
-      "sourceHash": "b0984d663023bfe4eb475957dd6f26a3d3a7a34d6898e03e3c7836c4c4e997c5",
+      "sourceHash": "61a0c2d7dc0d94521540f1fcdf728a9f19f2c6ba18a61c4994adf94a8aa1eb19",
       "units": {
         "text:00000": "LaunchMe vs Stripe Dashboard: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Stripe Dashboard: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -108173,7 +108173,7 @@
     },
     "blog/launchme-vs-paddle-dashboard.html": {
       "status": "published",
-      "sourceHash": "3b4288a08035cadff6e5d05bdf6724feb43a3718797b95e22ecab482ede21dfe",
+      "sourceHash": "ec840c3ef0253d9457b9cd295889b97629570f74e8cd00ee3f6c9d043af85477",
       "units": {
         "text:00000": "LaunchMe vs Paddle Dashboard: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Paddle Dashboard: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -110142,7 +110142,7 @@
     },
     "blog/launchme-vs-polar-dashboard.html": {
       "status": "published",
-      "sourceHash": "258ce125e28a1011356cf577c0ec0c32fcb7045fb03e8eb9b00edce7948aff22",
+      "sourceHash": "e6e355b3e2e680a78a3d39bcb85bcad146dd769046175928874f7c46c74e081a",
       "units": {
         "text:00000": "LaunchMe vs Polar Dashboard: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Polar Dashboard: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -112111,7 +112111,7 @@
     },
     "blog/launchme-vs-dodo-payments-dashboard.html": {
       "status": "published",
-      "sourceHash": "eccf8d4d8ccb8d7c8191d71d173d4f73533d944abb3a2d1e01c9ea4b77641865",
+      "sourceHash": "11c287d36112ba7f628ef191c2249637e948e56ebad15d354f133db6f129257e",
       "units": {
         "text:00000": "LaunchMe vs Dodo Payments Dashboard: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Dodo Payments Dashboard: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку.",
@@ -114080,7 +114080,7 @@
     },
     "blog/launchme-vs-revenuecat-dashboard.html": {
       "status": "published",
-      "sourceHash": "b2a50b4c70baa699b2618db310f37288ee5121b754e996b687129956fdd82233",
+      "sourceHash": "ca209a8feb0de915caefc8d68e0b846d5c320c4a4a5e5c7401c1bf05211d3a37",
       "units": {
         "text:00000": "LaunchMe vs RevenueCat Dashboard: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs RevenueCat Dashboard: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -116051,7 +116051,7 @@
     },
     "blog/launchme-vs-myrevenue.html": {
       "status": "published",
-      "sourceHash": "c573722795ad6056a8c7c135dff8f31e0935e519151e682c049aaf5b1ec3d9da",
+      "sourceHash": "c79c2a9ad54ca60de7de5b6224d0a6a11d73eac9929827fed83c36bfc4305081",
       "units": {
         "text:00000": "LaunchMe vs MyRevenue: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs MyRevenue: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -118013,7 +118013,7 @@
     },
     "blog/launchme-vs-summer-money.html": {
       "status": "published",
-      "sourceHash": "d38930dc8d7fbcd0a38f525086a202aac303a8c135868315a56975fc9bc3bae9",
+      "sourceHash": "a84ca08bd3b6eec40b2b4f316983bd228e669f49de078387b374c677093f47de",
       "units": {
         "text:00000": "LaunchMe vs Summer Money: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Summer Money: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -119989,7 +119989,7 @@
     },
     "blog/launchme-vs-rc-menu-stats.html": {
       "status": "published",
-      "sourceHash": "728c5e7022712688088da608fd11cc63d98cd239317d84df912521c0058d2bda",
+      "sourceHash": "3dcf65524930e017ce45505e869a472415338226220ec05b179912f1705046cd",
       "units": {
         "text:00000": "LaunchMe vs RC Menu Stats: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs RC Menu Stats: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -121952,7 +121952,7 @@
     },
     "blog/launchme-vs-revenue-bar.html": {
       "status": "published",
-      "sourceHash": "ee907a75811cfce3c2cd09de052316a8460597ff2ac2bcce6cee55257193b302",
+      "sourceHash": "6ad24d8e245d25ebac7b80c97d0368f7451e5d954df766f750870ebdf5fb01b0",
       "units": {
         "text:00000": "LaunchMe vs Revenue Bar: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Revenue Bar: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -123914,7 +123914,7 @@
     },
     "blog/launchme-vs-revstash.html": {
       "status": "published",
-      "sourceHash": "de1376f550fda1aadca4a976557509f5e57c2e7295f678ba1127c386acab2d4e",
+      "sourceHash": "99c2db5d343551774e5937729b7245dcd74f8c770bc1aafb7ac97987ed459a5e",
       "units": {
         "text:00000": "LaunchMe vs RevStash: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs RevStash: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -125886,7 +125886,7 @@
     },
     "blog/launchme-vs-notchdrop.html": {
       "status": "published",
-      "sourceHash": "16ae9e7a2875e2424a27c4b0e271add5a5e3e9609b7cb32c67006f96e401a2b6",
+      "sourceHash": "def4375218f4b7cf284811af5c7503d15cb90c8ea4de1c77f77f832cefb0f12a",
       "units": {
         "text:00000": "LaunchMe vs NotchDrop: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs NotchDrop: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -127850,7 +127850,7 @@
     },
     "blog/launchme-vs-mediamate.html": {
       "status": "published",
-      "sourceHash": "1b28dda3b050f65e4f76de108897f749537101b875a5bc04a29f175247be455e",
+      "sourceHash": "3a1eee6db50f7de931d73d2ca767881043f17d76b0ea85b4ed9415fdddabfa14",
       "units": {
         "text:00000": "LaunchMe vs MediaMate: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs MediaMate: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -129826,7 +129826,7 @@
     },
     "blog/launchme-vs-lynx-notch.html": {
       "status": "published",
-      "sourceHash": "e42ba445ea738b40613da3dcbc763c9348cf44bedd68f262fd2455da216aa6db",
+      "sourceHash": "6fadf1dc0b1327f51def3f9fe13712cee17f89b4f71137e16deb7342db226326",
       "units": {
         "text:00000": "LaunchMe vs Lynx Notch: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Lynx Notch: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -131808,7 +131808,7 @@
     },
     "blog/launchme-vs-vibe-island.html": {
       "status": "published",
-      "sourceHash": "61fcb012c2e7cc18290e6292e6eb91df6236ddd67a61c88bf22dec91eb05304a",
+      "sourceHash": "0c1efaddf24b70837f7a789c7b3c464693fd98125d97965b761ba245a69fab0d",
       "units": {
         "text:00000": "LaunchMe vs Vibe Island: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Vibe Island: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -133777,7 +133777,7 @@
     },
     "blog/launchme-vs-crest.html": {
       "status": "published",
-      "sourceHash": "d2aa44dff7dcf959c11bb2439039eb92475fea3167e3c87f7089f56f2c46a05e",
+      "sourceHash": "e91605a3d5a22d66c2ec797908a42c14e9fa54e9af7d81c206d2de60edd85c34",
       "units": {
         "text:00000": "LaunchMe vs Crest: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Crest: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -135756,7 +135756,7 @@
     },
     "blog/launchme-vs-notchflow.html": {
       "status": "published",
-      "sourceHash": "6367b2cb11bb31de13a1ef163e23b861cc80a217d9f7376b60f77ef2ac2b3b99",
+      "sourceHash": "2732ef04fbf7fdb0523988a0cf0804e751c117e44b4c734331f22df991453446",
       "units": {
         "text:00000": "LaunchMe vs NotchFlow: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs NotchFlow: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -137727,7 +137727,7 @@
     },
     "blog/launchme-vs-meowdoro.html": {
       "status": "published",
-      "sourceHash": "8e3d6405c2cecc4441dc492987baa18e8d32a9953493bd06111f66f3058e16c3",
+      "sourceHash": "a00742a47fb0c834c7a49e00959664618add66b11ced92f8787fe924a5d7ff0d",
       "units": {
         "text:00000": "LaunchMe vs Meowdoro: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Meowdoro: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -139696,7 +139696,7 @@
     },
     "blog/launchme-vs-tabbi.html": {
       "status": "published",
-      "sourceHash": "af64ad15e60e199ccfce3b5b7c865f30d3a368679f5634319d07d3fb546100bc",
+      "sourceHash": "4dff07e9e2cddfff510c1ed95abfff9824a8f00f0363471f5e4caa796395613e",
       "units": {
         "text:00000": "LaunchMe vs Tabbi: Notch и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Tabbi: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -141676,7 +141676,7 @@
     },
     "blog/launchme-vs-dockgroups.html": {
       "status": "published",
-      "sourceHash": "641462dc6d17d9dfa63129dd5c36f151659ef917b327caee5d56dc1d15b67dd5",
+      "sourceHash": "94bcc00d8a39d5400b734a7f3954766e4ecfc66df3b1412e500dd80f1e57334e",
       "units": {
         "text:00000": "LaunchMe vs DockGroups: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs DockGroups: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -143645,7 +143645,7 @@
     },
     "blog/launchme-vs-dockflow.html": {
       "status": "published",
-      "sourceHash": "60e4f948f324bf8da2c496419584e6266e765ce89abb4daffda18393760d613f",
+      "sourceHash": "0d65fcb3ce999a8b0917f75abebd9b51ae6fcaa74c65e428ade8d0c2e7b6c8ff",
       "units": {
         "text:00000": "LaunchMe vs DockFlow: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs DockFlow: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -145621,7 +145621,7 @@
     },
     "blog/launchme-vs-dockmate.html": {
       "status": "published",
-      "sourceHash": "f16c21bce0932d42adabc8e27b56495de20823808dc90ffa02f5e55564ef0439",
+      "sourceHash": "2b68724717aed3ce532f50feac3b73837b7df45338cb350677bb3a400cef4e56",
       "units": {
         "text:00000": "LaunchMe vs DockMate: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs DockMate: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -147592,7 +147592,7 @@
     },
     "blog/launchme-vs-dockpops.html": {
       "status": "published",
-      "sourceHash": "5445b6726d2a256b61673b14f1531afed1183cf4657c3352a3c4f5f108077b86",
+      "sourceHash": "151ebe4f4d0fb21b7d358e9a4d28d70c09476dd827eedc998ed4bbcf7b7333f6",
       "units": {
         "text:00000": "LaunchMe vs DockPops: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs DockPops: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -149567,7 +149567,7 @@
     },
     "blog/launchme-vs-dockspace.html": {
       "status": "published",
-      "sourceHash": "ff7efe2926b4be5d39a6a63997333424e49ce450f359c2cc900036fbd3a08fc0",
+      "sourceHash": "881a55dc3feaf9338371519c6dc6a81df4dd708cc57aafdc31c93f87610c5043",
       "units": {
         "text:00000": "LaunchMe vs Dockspace: Dock и лаунчер для Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Dockspace: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -151538,7 +151538,7 @@
     },
     "blog/launchme-vs-launchpad-plus.html": {
       "status": "published",
-      "sourceHash": "08f33b065a04360ce26a546886a0d78cdb2efdeb92ae740b4db97046c7eb7fd0",
+      "sourceHash": "b587a483ea3cac34a8a2f6ce307552a000507d73a8152ee68cd4fe36c6e1144b",
       "units": {
         "text:00000": "LaunchMe vs LaunchPad+: лаунчер и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs LaunchPad+: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -153511,7 +153511,7 @@
     },
     "blog/launchme-vs-apppad.html": {
       "status": "published",
-      "sourceHash": "9aa1bef85a36827981163f458287a63b0697ef984f5d73c69f095396d26fb299",
+      "sourceHash": "d2547c23ffc02b4ce492eb072cac3ec5adbb31657e55bf947fde8094afd9a634",
       "units": {
         "text:00000": "LaunchMe vs AppPad: лаунчер и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs AppPad: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -155481,7 +155481,7 @@
     },
     "blog/launchme-vs-folder-peek.html": {
       "status": "published",
-      "sourceHash": "7dcdccd12f2771ddbc45682818d76ebd7146d098e2696837c7103b679a71319c",
+      "sourceHash": "ee9e73d22c1714cdcd9189503b19e0100c6445ab04dc5624421e65ffe776a4be",
       "units": {
         "text:00000": "LaunchMe vs Folder Peek: лаунчер и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Folder Peek: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -157449,7 +157449,7 @@
     },
     "blog/launchme-vs-bevy.html": {
       "status": "published",
-      "sourceHash": "8bc1a33154fefc72126ae7f217b530778ca6aec30f947ed2dbdf23ad32504508",
+      "sourceHash": "8690ab8892dfbca25d5d78d55441153f0f2e27d455cdc39446c259d4f0566333",
       "units": {
         "text:00000": "LaunchMe vs Bevy: лаунчер и рабочее пространство Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Bevy: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -159420,7 +159420,7 @@
     },
     "blog/launchme-vs-stripe-mrr-widget.html": {
       "status": "published",
-      "sourceHash": "f7a62626e9f1884bde47bc6edd673fa39540acbdb026a40e8f23a321f55437ba",
+      "sourceHash": "478d562852ffc588f0524510113cf7bac6423380730b418cb70e6f87f035fde4",
       "units": {
         "text:00000": "LaunchMe vs Stripe MRR – Widget: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Stripe MRR – Widget: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -161383,7 +161383,7 @@
     },
     "blog/launchme-vs-widgets-for-stripe.html": {
       "status": "published",
-      "sourceHash": "8b78f273436aaf31b07cf103464d92a72fe9f5665887b27d2ee731564471c7f7",
+      "sourceHash": "9143882b6b570ac84737f8eead835ff0fff1bc771c1b4319756d718c69ce1f6f",
       "units": {
         "text:00000": "LaunchMe vs Widgets for Stripe: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Widgets for Stripe: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -163353,7 +163353,7 @@
     },
     "blog/launchme-vs-launchly.html": {
       "status": "published",
-      "sourceHash": "d58cd5d36cb7b520d1c46ca0713d838a9c29b4384cf0312acae09084d7639a05",
+      "sourceHash": "3998530cc0a0fc93ec3b7c9fffdd52f0acb62b1fe86108afff950bd9df996b1e",
       "units": {
         "text:00000": "LaunchMe vs Launchly: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs Launchly: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -165325,7 +165325,7 @@
     },
     "blog/launchme-vs-revenuehub.html": {
       "status": "published",
-      "sourceHash": "b665dd51e76d424fc9aa86084322c4543296b7d72000f772d9f2f743b1bec9bd",
+      "sourceHash": "32bf79b86409c93237af53e4ea0ed04f792b5912483c605d53e5559b2fff0b25",
       "units": {
         "text:00000": "LaunchMe vs RevenueHub: выручка на Mac | LaunchMe",
         "attribute:00001": "LaunchMe vs RevenueHub: сравнение функций, цен и повседневного использования. LaunchMe объединяет лаунчер, Dock, Notch Pro, виджеты и музыку на Mac.",
@@ -167294,7 +167294,7 @@
     },
     "ask-ai/index.html": {
       "status": "published",
-      "sourceHash": "19619917e5f17e71685d22b84df423684b456e862542d9686766d9b184db0acb",
+      "sourceHash": "9e568c7091a812cd3c205b559c54a2343ead950f3d647ab7c26012ab2cd0c8ac",
       "units": {
         "text:00000": "AskAi для Mac: мгновенные ответы и чат с ИИ | LaunchMe",
         "attribute:00001": "AskAi в LaunchMe объединяет мгновенные ответы о Mac, календаре и бизнесе с чатом с ИИ, файлами и изображениями в Notch, Dock или отдельном окне.",
@@ -167699,7 +167699,7 @@
     },
     "features/breaks/index.html": {
       "status": "published",
-      "sourceHash": "d8e1946f63581bd9a5c57e1d16921087a9714fda803aba0724d6d34b03f87a10",
+      "sourceHash": "32a1e686fe425520af33bb9297715c78b3bfcfa07c67578b33373ff8316f58c3",
       "units": {
         "text:00000": "Breaks для Mac: напоминания о работе и отдыхе | LaunchMe",
         "attribute:00001": "Найдите свой ритм с LaunchMe Breaks: таймеры в Dock и Notch, расписание перерывов, полноэкранный отдых и статистика привычек.",
@@ -167887,7 +167887,7 @@
     },
     "features/chatgpt-plugin/index.html": {
       "status": "published",
-      "sourceHash": "f26451b6ab0fc55b1886c091bc8d619f8c78a7726986c71ddfdb379222f5bb1e",
+      "sourceHash": "f1f43acd6e8488162abe7349e0ffe57c54e7bf958cf1121753ced79a78900d78",
       "units": {
         "text:00000": "Создавайте иконки приложений с ChatGPT на Mac | LaunchMe",
         "attribute:00001": "Подключите ChatGPT к LaunchMe и создавайте иконки для одного приложения или целого набора. Плагин MCP установит их в текущем Space.",
