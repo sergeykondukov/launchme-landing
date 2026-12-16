@@ -363,3 +363,27 @@ existing Russian, German and French), including metadata, feature copy, FAQ answ
 matching JSON-LD and runtime controls. Coverage tests require Dock and Notch for every
 locale. Validation: 122 complete translated drafts; 40 tests pass. Still noindex preview
 only; native review pending.
+
+
+## Automatic blog catalogs
+
+`pnpm run build:blog` discovers indexable canonical article pages directly in
+`blog/*.html` and rebuilds the English cards and sidebar. It runs at the end of
+`pnpm run build`. A page with `noindex` is excluded. Articles require a heading,
+description, publication/update dates and visible date metadata. Titles use the
+Article headline, falling back to the visible heading. Cover images use
+Article structured data, Open Graph, the first main-content image or the shared
+site preview, in that order. Articles sort by publication date, newest first.
+
+Localization rebuilds each catalog from that locale's actual generated article
+pages. Titles, descriptions and visible date/read-time labels reuse the article's
+translations; the shell's read label remains translated separately. A missing or
+unpublished translation is not linked as an English fallback. No browser-side
+translation or JavaScript is needed to see the complete catalog.
+
+`BLOG_CARDS` and `BLOG_SIDEBAR` comment regions are generated. They are excluded
+from shell translation units and source hashes, so adding or translating an
+article does not invalidate every blog index. Edit the article and its translation
+resources, then build; do not manually edit catalog cards. The build validates
+that both generated regions contain exactly one link to every available article.
+Regression checks: `pnpm run test:blog` and the production localization tests.

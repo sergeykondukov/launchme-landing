@@ -59,6 +59,7 @@ jobs:
           pnpm run test:download
           pnpm run test:pages
           pnpm run test:features
+          pnpm run test:blog
           pnpm run test:localization
           pnpm run localization:validate
 

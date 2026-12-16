@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urljoin
 from xml.etree import ElementTree
 from catalog import ROOT, ORIGIN
+from blog_catalog import validate_catalogs
 
 class Metadata(HTMLParser):
     def __init__(self, source):
@@ -73,7 +74,11 @@ def validate(out):
         rel=parsed.path.lstrip('/')
         if not rel or rel.endswith('/'):rel+='index.html'
         if not (out/rel).is_file() and not (ROOT/rel).is_file():raise ValueError(f'Sitemap target missing: {url}')
-    print(f'Validated {len(metadata)} generated pages, assets, hreflang and sitemap.')
+    blog_files = {rel: (out / rel).read_text() for rel in manifest['files']
+                  if rel.endswith('.html') and ('/blog/' in '/' + rel)}
+    prefixes = {rel[:-len('blog/index.html')] for rel in blog_files if rel.endswith('blog/index.html')}
+    validate_catalogs(blog_files, prefixes, preview=manifest.get('previewOnly', False))
+    print(f'Validated {len(metadata)} generated pages, assets, hreflang, sitemap and blog catalogs.')
     return len(metadata)
 
 if __name__=='__main__':

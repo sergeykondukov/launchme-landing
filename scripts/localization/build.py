@@ -12,6 +12,7 @@ from business import assert_business_unchanged
 from switcher import markup as switcher_markup, insert as insert_switcher
 from footer import translated_footer, footer_markup, replace_footer, FOOTER_RE
 from features import localize_search
+from blog_catalog import generate as generate_blog, validate_catalogs
 
 STATUSES = {'missing', 'draft', 'translated', 'reviewed', 'published', 'outdated'}
 
@@ -170,6 +171,9 @@ def build(out, include_translated=False, page_filter=None):
             path = (locale['prefix'] + '/' if locale['prefix'] else '') + rel
             output[path] = result
     localize_search(output)
+    prefixes = [l['prefix'] + '/' if l['prefix'] else '' for l in locales]
+    generate_blog(output, prefixes, preview=include_translated)
+    validate_catalogs(output, prefixes, preview=include_translated)
     out.mkdir(parents=True, exist_ok=True)
     # Only remove files created by our previous build.
     manifest = out / 'manifest.json'
