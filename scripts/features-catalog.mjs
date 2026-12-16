@@ -1,7 +1,27 @@
 // Cards are reused from the marketing pages. Change href when a dedicated
 // feature landing page is ready; every current destination is a live help page.
 const help = (category, topic) => `/help/direct/${category}/${topic}/`;
+const breaksCard = {
+  id: 'breaks', title: 'Breaks', plan: 'PRO', eyebrow: 'Breaks',
+  headline: ['Find your rhythm', 'of work and rest.'],
+  image: '/images/features-own-page/breaks/features-cards-break.png', lightText: true,
+  description: 'Break reminders, Dock and Notch timers, full-screen rest and work rhythm statistics.',
+  tags: ['break', 'rest', 'pomodoro', 'BRS', 'schedule'], href: '/features/breaks/',
+};
 export const categories = [
+  {
+    id: 'ai', title: 'AI', source: 'ask-ai/index.html',
+    description: 'Connect AI to LaunchMe to manage its settings and create beautiful icons for any app.',
+    cards: [],
+    extraCards: [{
+      id: 'chatgpt-plugin', title: 'ChatGPT Plugin', plan: 'PRO', eyebrow: 'MCP Plugin',
+      headline: ['Connect ChatGPT', 'Customize LaunchMe'], lightText: true,
+      image: '/images/features-own-page/chatgpt-plugin/features-cards-chatgpt-plugin.png',
+      description: 'Create custom app icons with ChatGPT for one app or a matching set in your current LaunchMe Space.',
+      tags: ['AI', 'ChatGPT', 'MCP', 'plugin', 'icons', 'customization'],
+      href: '/features/chatgpt-plugin/',
+    }],
+  },
   {
     id: 'notch', title: 'Notch & Dynamic Island', source: 'notch/index.html',
     description: 'Discover new ways to use your Mac Notch and Dynamic Island.',
@@ -28,6 +48,7 @@ export const categories = [
       ['code', 'Code clipboard previews', 'clipboard'],
       ['images', 'Image clipboard history', 'clipboard'],
     ].map(([id, title, topic], index) => ({ id, title, index, plan: 'PRO', href: help('notch', topic) })),
+    extraCards: [breaksCard],
   },
   {
     id: 'dock', title: 'Dock', source: 'dock/index.html',
@@ -54,12 +75,7 @@ export const categories = [
       headline: [`${service} Dock Widget`, service === 'RevenueCat' ? 'Revenue & Subscription Metrics' : 'And Notch Notifications'],
       image: `/images/features-own-page/${id === 'dodo-payments-widget' ? 'dodopayments-widget' : id}/features-cards-${id === 'dodo-payments-widget' ? 'dodopayments-widget' : id}.png`,
       description, tags: ['revenue'], href: `/features/${id}/`,
-    })).concat([{
-      id: 'breaks', title: 'Breaks', plan: 'PRO', eyebrow: 'Breaks',
-      headline: ['Find your rhythm', 'Of work and rest'],
-      description: 'Break reminders, Dock and Notch timers, full-screen rest and work rhythm statistics.',
-      tags: ['break', 'rest', 'pomodoro', 'BRS', 'schedule'], href: '/features/breaks/',
-    }]),
+    })).concat([breaksCard]),
   },
   {
     id: 'launcher', title: 'Full Screen Apps Launcher', source: 'index.html',

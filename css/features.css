@@ -103,3 +103,7 @@ html:has(.features-page) { scroll-behavior: smooth; }
   :is(.features-page, .feature-explore) .features-card, .features-card__link, .features-card__button, .features-plan { transition: none; }
   :is(.features-page, .feature-explore) .features-card--linked:is(:hover, :focus-within) { transform: none; }
 }
+
+.features-card--light-text > .lm-card__content .lm-card__title, .features-card--light-text > .lm-card__content .lm-card__subtitle { color: #fff; }
+
+.features-card--light-text > .lm-card__content .lm-card__title { text-transform: uppercase; }

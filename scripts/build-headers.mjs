@@ -82,6 +82,7 @@ const PAGE_HEADERS = {
   'features/stripe-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'stripe-widget-header' },
   'features/dodo-payments-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'dodo-payments-widget-header' },
   'features/revenuecat-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'revenuecat-widget-header' },
+  'features/breaks/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'breaks-header' },
   'features/paddle-widget/index.html': { variant: 'marketing', homeHref: '/', downloadGa: 'paddle-widget-header' },
   'features/index.html': { variant: 'marketing', homeHref: '/', featuresAria: true, downloadGa: 'features-header' },
   // Marketing bar
