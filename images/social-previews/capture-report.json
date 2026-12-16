@@ -1,0 +1,1592 @@
+{
+  "width": 1200,
+  "height": 630,
+  "header": false,
+  "downloadButton": false,
+  "pages": [
+    {
+      "locale": "en",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Breaks for Mac"
+    },
+    {
+      "locale": "en",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "ChatGPT Plugin for Mac"
+    },
+    {
+      "locale": "en",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Paddle Widget for Mac"
+    },
+    {
+      "locale": "en",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Polar Widget for Mac"
+    },
+    {
+      "locale": "en",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Stripe Widget for Mac"
+    },
+    {
+      "locale": "en",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Dodo Payments Widget for Mac"
+    },
+    {
+      "locale": "en",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "RevenueCat Widget for Mac"
+    },
+    {
+      "locale": "en",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Just ask.LaunchMe has answers."
+    },
+    {
+      "locale": "en",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Personal. Powerful.Seamlessly integrated"
+    },
+    {
+      "locale": "en",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Truly Your Dock.More Personal. More Productive"
+    },
+    {
+      "locale": "en",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "en",
+      "title": "Stunning designStunningly aesthetic"
+    },
+    {
+      "locale": "de",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Breaks für Mac"
+    },
+    {
+      "locale": "de",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "ChatGPT Plugin für Mac"
+    },
+    {
+      "locale": "de",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Paddle Widget für Mac"
+    },
+    {
+      "locale": "de",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Polar Widget für Mac"
+    },
+    {
+      "locale": "de",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Stripe Widget für Mac"
+    },
+    {
+      "locale": "de",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Dodo Payments Widget für Mac"
+    },
+    {
+      "locale": "de",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "RevenueCat Widget für Mac"
+    },
+    {
+      "locale": "de",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Frag einfach.LaunchMe hat Antworten."
+    },
+    {
+      "locale": "de",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Persönlich. Leistungsstark.Nahtlos integriert"
+    },
+    {
+      "locale": "de",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Dein ganz persönliches Dock.Persönlicher. Produktiver."
+    },
+    {
+      "locale": "de",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "de",
+      "title": "Beeindruckendes DesignBeeindruckend ästhetisch"
+    },
+    {
+      "locale": "es",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Breaks para Mac"
+    },
+    {
+      "locale": "es",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Plugin de ChatGPT para Mac"
+    },
+    {
+      "locale": "es",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Widget de Paddle para Mac"
+    },
+    {
+      "locale": "es",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Widget de Polar para Mac"
+    },
+    {
+      "locale": "es",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Widget de Stripe para Mac"
+    },
+    {
+      "locale": "es",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Widget de Dodo Payments para Mac"
+    },
+    {
+      "locale": "es",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Widget de RevenueCat para Mac"
+    },
+    {
+      "locale": "es",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Solo pregunta.LaunchMe tiene respuestas."
+    },
+    {
+      "locale": "es",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Personal. Potente.Integración perfecta"
+    },
+    {
+      "locale": "es",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Un Dock realmente tuyo.Más personal. Más productivo"
+    },
+    {
+      "locale": "es",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "es",
+      "title": "Un diseño espectacularUna estética impresionante"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Breaks para Mac"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Plugin do ChatGPT para Mac"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Widget do Paddle para Mac"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Widget do Polar para Mac"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Widget do Stripe para Mac"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Widget do Dodo Payments para Mac"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Widget do RevenueCat para Mac"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "É só perguntar.O LaunchMe tem as respostas."
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Pessoal. Poderoso.Integração perfeita"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Um Dock realmente seu.Mais pessoal. Mais produtivo"
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "pt-BR",
+      "title": "Design impressionanteUma estética encantadora"
+    },
+    {
+      "locale": "tr",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Mac için Breaks"
+    },
+    {
+      "locale": "tr",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Mac için ChatGPT Eklentisi"
+    },
+    {
+      "locale": "tr",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Mac için Paddle Widget"
+    },
+    {
+      "locale": "tr",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Mac için Polar Widget"
+    },
+    {
+      "locale": "tr",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Mac için Stripe Widget"
+    },
+    {
+      "locale": "tr",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Mac için Dodo Payments Widget"
+    },
+    {
+      "locale": "tr",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Mac için RevenueCat Widget"
+    },
+    {
+      "locale": "tr",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Sormanız yeterli.LaunchMe’de yanıtlar var."
+    },
+    {
+      "locale": "tr",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Kişisel. Güçlü.Kusursuz bütünleşme"
+    },
+    {
+      "locale": "tr",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Tamamen size ait bir Dock.Daha kişisel. Daha üretken"
+    },
+    {
+      "locale": "tr",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "tr",
+      "title": "Etkileyici tasarımGöz alıcı estetik"
+    },
+    {
+      "locale": "fr",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Breaks pour Mac"
+    },
+    {
+      "locale": "fr",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Plugin ChatGPT pour Mac"
+    },
+    {
+      "locale": "fr",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Widget Paddle pour Mac"
+    },
+    {
+      "locale": "fr",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Widget Polar pour Mac"
+    },
+    {
+      "locale": "fr",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Widget Stripe pour Mac"
+    },
+    {
+      "locale": "fr",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Widget Dodo Payments pour Mac"
+    },
+    {
+      "locale": "fr",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Widget RevenueCat pour Mac"
+    },
+    {
+      "locale": "fr",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Il suffit de demander.LaunchMe a les réponses."
+    },
+    {
+      "locale": "fr",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Personnel. Puissant.Parfaitement intégré"
+    },
+    {
+      "locale": "fr",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Un Dock vraiment à vous.Plus personnel. Plus productif."
+    },
+    {
+      "locale": "fr",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "fr",
+      "title": "Un design remarquableUne esthétique saisissante"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Breaks para Mac"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Plugin ChatGPT para Mac"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Widget do Paddle para Mac"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Widget do Polar para Mac"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Widget do Stripe para Mac"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Widget do Dodo Payments para Mac"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Widget do RevenueCat para Mac"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "É só perguntar.O LaunchMe tem as respostas."
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Pessoal. Poderoso.Integração perfeita"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Um Dock realmente seu.Mais pessoal. Mais produtivo"
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "pt-PT",
+      "title": "Design impressionanteUma estética deslumbrante"
+    },
+    {
+      "locale": "ko",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "Mac용 Breaks"
+    },
+    {
+      "locale": "ko",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "Mac용 ChatGPT 플러그인"
+    },
+    {
+      "locale": "ko",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "Mac용 Paddle 위젯"
+    },
+    {
+      "locale": "ko",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "Mac용 Polar 위젯"
+    },
+    {
+      "locale": "ko",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "Mac용 Stripe 위젯"
+    },
+    {
+      "locale": "ko",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "Mac용 Dodo Payments 위젯"
+    },
+    {
+      "locale": "ko",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "Mac용 RevenueCat 위젯"
+    },
+    {
+      "locale": "ko",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "그냥 물어보세요.LaunchMe가 답합니다."
+    },
+    {
+      "locale": "ko",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "나답게. 강력하게.매끄러운 연동"
+    },
+    {
+      "locale": "ko",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "진정한 나만의 Dock.더 나답게. 더 생산적으로"
+    },
+    {
+      "locale": "ko",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "ko",
+      "title": "아름다운 디자인눈길을 사로잡는 감각"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "Mac 版 Breaks"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "Mac 版 ChatGPT 插件"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "Mac 版 Paddle 小组件"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "Mac 版 Polar 小组件"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "Mac 版 Stripe 小组件"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "Mac 版 Dodo Payments 小组件"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "Mac 版 RevenueCat 小组件"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "尽管问。LaunchMe 有答案。"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "个性十足。实力强大。无缝集成"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "真正属于你的 Dock。更具个性，更高效率"
+    },
+    {
+      "locale": "zh-Hans",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "zh-Hans",
+      "title": "出众设计令人心动的美感"
+    },
+    {
+      "locale": "ja",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "Mac用Breaks"
+    },
+    {
+      "locale": "ja",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "Mac用ChatGPTプラグイン"
+    },
+    {
+      "locale": "ja",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "Mac 向け Paddle ウィジェット"
+    },
+    {
+      "locale": "ja",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "Mac 向け Polar ウィジェット"
+    },
+    {
+      "locale": "ja",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "Mac 向け Stripe ウィジェット"
+    },
+    {
+      "locale": "ja",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "Mac 向け Dodo Payments ウィジェット"
+    },
+    {
+      "locale": "ja",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "Mac 向け RevenueCat ウィジェット"
+    },
+    {
+      "locale": "ja",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "気軽に聞いてみよう。LaunchMeが答えます。"
+    },
+    {
+      "locale": "ja",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "自分らしく。パワフルに。シームレスに連携"
+    },
+    {
+      "locale": "ja",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "あなたらしいDockに。もっと自分らしく。もっと快適に"
+    },
+    {
+      "locale": "ja",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "ja",
+      "title": "美しいデザイン心をひかれる美しさ"
+    },
+    {
+      "locale": "hi",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "Mac के लिए Breaks"
+    },
+    {
+      "locale": "hi",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "Mac के लिए ChatGPT प्लगइन"
+    },
+    {
+      "locale": "hi",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "Mac के लिए Paddle विजेट"
+    },
+    {
+      "locale": "hi",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "Mac के लिए Polar विजेट"
+    },
+    {
+      "locale": "hi",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "Mac के लिए Stripe विजेट"
+    },
+    {
+      "locale": "hi",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "Mac के लिए Dodo Payments विजेट"
+    },
+    {
+      "locale": "hi",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "Mac के लिए RevenueCat विजेट"
+    },
+    {
+      "locale": "hi",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "बस पूछिए।LaunchMe के पास जवाब हैं।"
+    },
+    {
+      "locale": "hi",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "व्यक्तिगत। शक्तिशाली।सहज जुड़ाव"
+    },
+    {
+      "locale": "hi",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "सचमुच आपका अपना Dock।ज़्यादा व्यक्तिगत। ज़्यादा उत्पादक"
+    },
+    {
+      "locale": "hi",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "hi",
+      "title": "शानदार डिज़ाइनदिलकश खूबसूरती"
+    },
+    {
+      "locale": "ru",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Breaks для Mac"
+    },
+    {
+      "locale": "ru",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Плагин ChatGPT для Mac"
+    },
+    {
+      "locale": "ru",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Виджет Paddle для Mac"
+    },
+    {
+      "locale": "ru",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Виджет Polar для Mac"
+    },
+    {
+      "locale": "ru",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Виджет Stripe для Mac"
+    },
+    {
+      "locale": "ru",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Виджет Dodo Payments для Mac"
+    },
+    {
+      "locale": "ru",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Виджет RevenueCat для Mac"
+    },
+    {
+      "locale": "ru",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Просто спросите.У LaunchMe есть ответы."
+    },
+    {
+      "locale": "ru",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Индивидуальный. Мощный.Единое целое"
+    },
+    {
+      "locale": "ru",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "По-настоящему ваш Dock.Больше индивидуальности. Больше продуктивности"
+    },
+    {
+      "locale": "ru",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "ru",
+      "title": "Потрясающий дизайнВпечатляющая эстетика"
+    },
+    {
+      "locale": "it",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Breaks per Mac"
+    },
+    {
+      "locale": "it",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Plugin ChatGPT per Mac"
+    },
+    {
+      "locale": "it",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Widget Paddle per Mac"
+    },
+    {
+      "locale": "it",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Widget Polar per Mac"
+    },
+    {
+      "locale": "it",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Widget Stripe per Mac"
+    },
+    {
+      "locale": "it",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Widget Dodo Payments per Mac"
+    },
+    {
+      "locale": "it",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Widget RevenueCat per Mac"
+    },
+    {
+      "locale": "it",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Basta chiedere.LaunchMe ha le risposte."
+    },
+    {
+      "locale": "it",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Personale. Potente.Perfettamente integrato"
+    },
+    {
+      "locale": "it",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Il Dock davvero tuo.Più personale. Più produttivo"
+    },
+    {
+      "locale": "it",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "it",
+      "title": "Un design straordinarioUn’estetica sorprendente"
+    },
+    {
+      "locale": "vi",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Breaks cho Mac"
+    },
+    {
+      "locale": "vi",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Plugin ChatGPT cho Mac"
+    },
+    {
+      "locale": "vi",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Tiện ích Paddle cho Mac"
+    },
+    {
+      "locale": "vi",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Tiện ích Polar cho Mac"
+    },
+    {
+      "locale": "vi",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Tiện ích Stripe cho Mac"
+    },
+    {
+      "locale": "vi",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Tiện ích Dodo Payments cho Mac"
+    },
+    {
+      "locale": "vi",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Tiện ích RevenueCat cho Mac"
+    },
+    {
+      "locale": "vi",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Cứ hỏi thôi.LaunchMe có câu trả lời."
+    },
+    {
+      "locale": "vi",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Cá nhân. Mạnh mẽ.Tích hợp liền mạch"
+    },
+    {
+      "locale": "vi",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Dock thực sự của riêng bạn.Cá tính hơn. Hiệu quả hơn"
+    },
+    {
+      "locale": "vi",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "vi",
+      "title": "Thiết kế ấn tượngVẻ đẹp cuốn hút"
+    },
+    {
+      "locale": "id",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Breaks untuk Mac"
+    },
+    {
+      "locale": "id",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Plugin ChatGPT untuk Mac"
+    },
+    {
+      "locale": "id",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Widget Paddle untuk Mac"
+    },
+    {
+      "locale": "id",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Widget Polar untuk Mac"
+    },
+    {
+      "locale": "id",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Widget Stripe untuk Mac"
+    },
+    {
+      "locale": "id",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Widget Dodo Payments untuk Mac"
+    },
+    {
+      "locale": "id",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Widget RevenueCat untuk Mac"
+    },
+    {
+      "locale": "id",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Tinggal tanya.LaunchMe punya jawabannya."
+    },
+    {
+      "locale": "id",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Personal. Andal.Terintegrasi dengan mulus"
+    },
+    {
+      "locale": "id",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Dock yang benar-benar milik Anda.Lebih personal. Lebih produktif"
+    },
+    {
+      "locale": "id",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "id",
+      "title": "Desain memukauEstetika yang menawan"
+    },
+    {
+      "locale": "uk",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Breaks для Mac"
+    },
+    {
+      "locale": "uk",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Плагін ChatGPT для Mac"
+    },
+    {
+      "locale": "uk",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Віджет Paddle для Mac"
+    },
+    {
+      "locale": "uk",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Віджет Polar для Mac"
+    },
+    {
+      "locale": "uk",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Віджет Stripe для Mac"
+    },
+    {
+      "locale": "uk",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Віджет Dodo Payments для Mac"
+    },
+    {
+      "locale": "uk",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Віджет RevenueCat для Mac"
+    },
+    {
+      "locale": "uk",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Просто запитайте.LaunchMe має відповіді."
+    },
+    {
+      "locale": "uk",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Особистий. Потужний.Повна інтеграція"
+    },
+    {
+      "locale": "uk",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Справді ваш Dock.Більше індивідуальності. Більше продуктивності"
+    },
+    {
+      "locale": "uk",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "uk",
+      "title": "Вражаючий дизайнВиразна естетика"
+    },
+    {
+      "locale": "fil",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Breaks para sa Mac"
+    },
+    {
+      "locale": "fil",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "ChatGPT Plugin para sa Mac"
+    },
+    {
+      "locale": "fil",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Paddle widget para sa Mac"
+    },
+    {
+      "locale": "fil",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Polar widget para sa Mac"
+    },
+    {
+      "locale": "fil",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Stripe widget para sa Mac"
+    },
+    {
+      "locale": "fil",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Dodo Payments widget para sa Mac"
+    },
+    {
+      "locale": "fil",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "RevenueCat widget para sa Mac"
+    },
+    {
+      "locale": "fil",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Magtanong lang.May sagot ang LaunchMe."
+    },
+    {
+      "locale": "fil",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Personal. Makapangyarihan.Maayos na pagkakaugnay"
+    },
+    {
+      "locale": "fil",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Dock na tunay na iyo.Mas personal. Mas produktibo"
+    },
+    {
+      "locale": "fil",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "tl",
+      "title": "Kahanga-hangang disenyoNapakagandang estetika"
+    },
+    {
+      "locale": "pl",
+      "slug": "breaks",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Breaks na Maca"
+    },
+    {
+      "locale": "pl",
+      "slug": "chatgpt-plugin",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Wtyczka ChatGPT na Maca"
+    },
+    {
+      "locale": "pl",
+      "slug": "paddle-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Widżet Paddle na Maca"
+    },
+    {
+      "locale": "pl",
+      "slug": "polar-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Widżet Polar na Maca"
+    },
+    {
+      "locale": "pl",
+      "slug": "stripe-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Widżet Stripe na Maca"
+    },
+    {
+      "locale": "pl",
+      "slug": "dodo-payments-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Widżet Dodo Payments na Maca"
+    },
+    {
+      "locale": "pl",
+      "slug": "revenuecat-widget",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Widżet RevenueCat na Maca"
+    },
+    {
+      "locale": "pl",
+      "slug": "ask-ai",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Po prostu zapytaj.LaunchMe zna odpowiedzi."
+    },
+    {
+      "locale": "pl",
+      "slug": "notch",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Osobisty. Potężny.Płynna integracja"
+    },
+    {
+      "locale": "pl",
+      "slug": "dock",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Dock naprawdę po Twojemu.Bardziej osobisty. Bardziej produktywny"
+    },
+    {
+      "locale": "pl",
+      "slug": "music",
+      "download": false,
+      "header": "none",
+      "lang": "pl",
+      "title": "Zachwycający wyglądWyjątkowa estetyka"
+    }
+  ]
+}

@@ -119,6 +119,14 @@
                 + ' .dock-hero__brand, .dock-hero__title, .dock-hero__subtitle, .dock-hero__copy > p, .dock-heading > p, .dock-home__cta .lp-btn,'
                 + ' .dock-big-screen p, .dock-pricing__heading > p, .dock-workspace-caption,'
                 + ' .music-intro__brand, .music-intro h1, .music-intro__title, .music-intro__description, .music-home .lp-btn';
+            // Dedicated feature pages use the same reveal and stagger as the main pages.
+            sel += ', .feature-page .feature-hero > *,'
+                + ' .feature-page .feature-copy section > h2, .feature-page .feature-copy section > p,'
+                + ' .feature-page .feature-copy section > ul, .feature-page .feature-copy section > aside,'
+                + ' .feature-page .feature-copy .feature-copy__figure, .feature-page .feature-detail,'
+                + ' .feature-page .feature-section-heading > *, .feature-page .feature-setup > *,'
+                + ' .feature-page .feature-metrics > h2, .feature-page .feature-metrics__intro,'
+                + ' .feature-page .feature-metrics__grid > article';
             var els = [].slice.call(document.querySelectorAll(sel));
             if (!els.length) return;
             // Add the hook class from JS so content stays visible if JS/anim is off.

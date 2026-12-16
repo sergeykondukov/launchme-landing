@@ -163,6 +163,9 @@ def build(out, include_translated=False, page_filter=None):
             switcher = switcher_markup(locales, locale, {l['locale'] for l in available}, route)
             result = insert_switcher(result, switcher)
             result = result.replace('</head>', ('' if include_translated else alternates) + '\n<link rel="stylesheet" href="/css/site-languages.css">\n<script src="/js/site-languages.js" defer></script>\n</head>', 1)
+            # Each translated page shares its language with its social preview.
+            if code != 'en':
+                result = result.replace('/images/social-previews/en/', f'/images/social-previews/{code}/')
             assert_business_unchanged(source, result, route)
             path = (locale['prefix'] + '/' if locale['prefix'] else '') + rel
             output[path] = result
