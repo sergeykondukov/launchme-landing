@@ -1,9 +1,21 @@
 import json
 import unittest
-from schema import text_spans, encode_text, localize_page_metadata
+from schema import text_spans, encode_text, localize_page_metadata, product_snippet_issues
 from catalog import Inventory
 
 class SchemaTests(unittest.TestCase):
+    def test_product_snippet_error_inside_graph_and_multitype_nodes(self):
+        schema={'@graph':[{'@type':'Article','about':{'@type':['SoftwareApplication','Product'],'name':'Example'}}]}
+        errors=product_snippet_issues(schema)
+        self.assertEqual(len(errors),1)
+        self.assertIn('$.@graph[0].about',errors[0])
+        for field in ('offers','review','aggregateRating'):
+            with self.subTest(field=field):
+                valid={'@type':'https://schema.org/Product',field:{'@type':'Example'}}
+                self.assertEqual(product_snippet_issues(valid),[])
+        self.assertEqual(len(product_snippet_issues({'@type':'Product','offers':{}})),1)
+        self.assertEqual(product_snippet_issues({'@type':'SoftwareApplication'}),[])
+
     def test_extracts_nested_text_but_not_offer_identifiers(self):
         value={'@type':'SoftwareApplication','name':'LaunchMe','description':'A launcher','offers':{'price':'4.99','priceCurrency':'USD','url':'https://checkout.example.com/'},'featureList':['Widgets','Clipboard']}
         source=json.dumps(value)

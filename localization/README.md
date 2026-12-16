@@ -1,5 +1,12 @@
 # Localization infrastructure — implementation status
 
+Current release audit (2026-12-16): see [SEO and localization audit](../docs/seo-release-audit-2026-12-16.md).
+There are now 170 canonical English sources and 167 published entries per additional locale.
+All 167 entries per locale are current, including the December 16 changelog release.
+Ask AI, Breaks and ChatGPT plugin are published entries in all 17 target locales, with explicit owner waivers for native/layout review.
+Publishing also generates `sitemaps/sitemap-en.xml` from the current canonical source inventory.
+The older counts and stage descriptions below are historical milestones, not the current release verdict.
+
 **Ready to publish (owner decision 2026-12-04):** 90 of 93 pages are published in each of the 17 target locales (1,530 localized pages).
 Privacy Policy, Terms and Refunds stay English-only by decision, with no translated URLs. Translations were **not reviewed by native speakers**:
 `linguisticReview` and `layoutReview` carry an explicit `owner-waived-…` marker (never `true`), to be replaced after review.

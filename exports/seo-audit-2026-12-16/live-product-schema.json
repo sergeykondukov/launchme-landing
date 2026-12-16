@@ -1,0 +1,422 @@
+{
+  "checked": 1804,
+  "pagesWithProduct": 18,
+  "pagesWithInvalidProduct": 18,
+  "errors": 0,
+  "pages": [
+    {
+      "url": "https://launchmeapp.com/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro with PROLED XDR Display",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro with PROLED XDR Display",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/de/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro mit PROLED XDR Display",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro mit PROLED XDR Display",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/es/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro con pantalla PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro con pantalla PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/fil/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro with PROLED XDR Display",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro with PROLED XDR Display",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/fr/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro avec écran PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro avec écran PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/hi/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "PROLED XDR डिस्प्ले वाला MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "PROLED XDR डिस्प्ले वाला MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/id/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro dengan PROLED XDR Display",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro dengan PROLED XDR Display",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/it/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro con display PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro con display PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/ja/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "PROLED XDRディスプレイ搭載MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "PROLED XDRディスプレイ搭載MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/ko/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "PROLED XDR 디스플레이 탑재 MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "PROLED XDR 디스플레이 탑재 MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/pl/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro z ekranem PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro z ekranem PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/pt-br/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro com tela PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro com tela PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/pt-pt/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro com ecrã PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro com ecrã PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/ru/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro с дисплеем PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro с дисплеем PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/tr/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "PROLED XDR ekranlı MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "PROLED XDR ekranlı MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/uk/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro з дисплеєм PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro з дисплеєм PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/vi/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro với màn hình PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "MacBook Pro với màn hình PROLED XDR",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://launchmeapp.com/zh-hans/blog/macbook-pro-dynamic-island-vs-launchme.html",
+      "products": [
+        {
+          "@type": "Product",
+          "name": "配备 PROLED XDR 显示屏的 MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "@type": "Product",
+          "name": "配备 PROLED XDR 显示屏的 MacBook Pro",
+          "brand": {
+            "@type": "Brand",
+            "name": "Apple"
+          }
+        }
+      ]
+    }
+  ]
+}

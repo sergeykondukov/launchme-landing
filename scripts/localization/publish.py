@@ -26,7 +26,9 @@ from validate_output import validate
 
 def sitemaps(out, locales, translations, sources):
     locale_map = {l['locale']: l for l in locales}
-    by_locale = {}
+    # Inventory includes new English articles that the hand-maintained root
+    # sitemap may not yet contain. Advertise every canonical source on deploy.
+    by_locale = {'en': {ORIGIN + route for route, _, _ in sources.values()}}
     for (code, rel), entry in translations.items():
         if entry['status'] != 'published':
             continue
@@ -35,7 +37,7 @@ def sitemaps(out, locales, translations, sources):
     files = {}
     index = []
     for code in sorted(by_locale):
-        name = f"sitemaps/sitemap-{locale_map[code]['prefix']}.xml"
+        name = f"sitemaps/sitemap-{locale_map[code]['prefix'] or 'en'}.xml"
         body = '\n'.join('<url><loc>' + html.escape(u) + '</loc></url>' for u in sorted(by_locale[code]))
         files[name] = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n')
