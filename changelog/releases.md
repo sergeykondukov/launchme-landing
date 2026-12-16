@@ -1,3 +1,32 @@
+# 4.0 | 2026-12-16
+
+## New Features
+- Ask AI: Chat with ChatGPT, Apple Cloud, Apple Cloud Pro, or Apple On-Device from the launcher, Dock, notch, or a dedicated window. Includes voice dictation, follow-up questions, and support for 18 languages.
+- Full chat workspace: Local chat history, search, pinned chats, color tags, custom sections, bulk deletion, and context usage tracking with conversation summarization.
+- File and image support: Attach documents and images, extract text from scanned PDFs and photos, and create images with Image Playground.
+- Instant answers: Ask about Mac storage, memory, CPU usage, temperatures, fans, and unused apps; check calendar events or prepare a new event from a sentence.
+- Business and Breaks insights: Get metric cards and AI analysis based on connected revenue services and your work and rest history.
+- Smarter search tools: Natural-language calculations, percentages, unit and currency conversions, cryptocurrency prices, date calculations, multilingual file search, and translation.
+- AI app icons: Generate custom app icons and apply them directly in LaunchMe.
+- ChatGPT integration: Connect the ChatGPT desktop app to customize individual app icons or create matching icon sets for the active LaunchMe Space.
+- Breaks: Enable work and rest tracking with schedules, manual overrides, statistics, Break Rhythm Score, demo mode, and interactive notch controls alongside music.
+- Mirror widget: Use your camera as a mirror in the notch.
+- Revenue notifications: Receive notch alerts for payments and free-trial activity, with RevenueCat chart-based event detection.
+- Free-trial metrics: Track active trials, new trials, and trial conversion in Business widgets.
+
+## Improvements
+- Apple Notes search now keeps a persistent index, refreshes changed notes, and works without opening Notes.
+- Added outlines to large notch notifications and improved notch border visibility.
+- Unified compact notch activity layouts for music, timers, Pomodoro, breaks, and downloads.
+- Updated the LaunchMe app icon.
+
+## Bug Fixes
+- Fixed dragging clipboard items out of the notch when an invisible window intercepted the drag.
+- Fixed click handling for compact notch activities and controls.
+- Fixed download indicator layout in the notch.
+- Fixed compact calendar dates and text clipping in some locales.
+- Fixed launcher dismissal when opening separate windows.
+
 # 3.04.1 | 2026-12-07
 
 ## New Features
