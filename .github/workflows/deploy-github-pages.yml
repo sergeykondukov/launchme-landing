@@ -58,6 +58,7 @@ jobs:
         run: |
           pnpm run test:download
           pnpm run test:pages
+          pnpm run test:features
           pnpm run test:localization
           pnpm run localization:validate
 
@@ -80,6 +81,10 @@ jobs:
           test -f js/paddle-config.js
           test -f spaces/catalog.json
           test -f updates/LaunchMe.dmg
+
+      # Generators must preserve the English sources approved by each translation.
+      - name: Verify translation hashes after static generators
+        run: pnpm run localization:validate
 
       # Generate the localized site from published translations AFTER the main build, so shared scripts
       # (cookie consent, dock, header) and English pages are final. Fails on invalid canonical/hreflang/

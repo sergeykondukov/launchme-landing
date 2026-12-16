@@ -547,7 +547,7 @@
     },
     "dock/index.html": {
       "status": "published",
-      "sourceHash": "f21b45a8769c13fe56eec8892cda796b8211b4735175154d6434812c323afb0d",
+      "sourceHash": "82e071f9d95eb05000a356181f473e83d2794563ae58758fc9c3c4a9f4288735",
       "units": {
         "text:00000": "LaunchMe Dock — ज़्यादा व्यक्तिगत। ज़्यादा उत्पादक।",
         "attribute:00001": "LaunchMe से अपने Mac के Dock को अपना बनाएं। मनचाहे लेआउट, विजेट, Dock Spaces और हर मॉनिटर के लिए अलग Dock आज़माएं।",
@@ -1203,7 +1203,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "7e0198a1b7c5fbdc3c57c7a093d5211a4b6975d1b61153a2b20ef092ce5f109a",
+      "sourceHash": "056e72c87ee190141ca18cf6f9ccbbc6d9dbd5d198eb20e3694943bc79aa624c",
       "units": {
         "text:00000": "LaunchMe — Mac के लिए मनचाहा ऐप लॉन्चर",
         "attribute:00001": "LaunchMe, macOS 26 Tahoe पर Mac के लिए Launchpad का सबसे अच्छा विकल्प है। फ़ुल-स्क्रीन लॉन्चर, फ़ोल्डर, वॉलपेपर, विजेट और भी बहुत कुछ।",
@@ -1753,7 +1753,7 @@
     },
     "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
       "status": "published",
-      "sourceHash": "70a1fe11426c31851195ff7c160651b2cb1365935308025466d7d3b355f901ca",
+      "sourceHash": "daf89c434a643af38e8721c3591fb979c8c739dde490e33e50e440252785c2ab",
       "units": {
         "text:00000": "macOS 26 Tahoe पर Launchpad वापस कैसे पाएँ | LaunchMe",
         "attribute:00001": "Apple ने macOS 26 Tahoe में Launchpad हटा दिया। जानें कि macOS 26 Tahoe पर Launchpad वापस कैसे पाएँ और Mac के लिए LaunchMe ऐप लॉन्चर से उसे बेहतर कैसे बनाएँ।",
@@ -2062,7 +2062,7 @@
     },
     "blog/launchme-update-1-111.html": {
       "status": "published",
-      "sourceHash": "0c65a3e4d0c8055f1d083cc16bfa4041d32b020ecd7d22356b861108c138b290",
+      "sourceHash": "db590ca8d32837801513cf1d6aae9db46a61d2debdbf7105eca1d9c699304b35",
       "units": {
         "text:00000": "अपडेट 1.111 LaunchMe उपयोगकर्ताओं के लिए क्या लाया है | LaunchMe ब्लॉग",
         "attribute:00001": "LaunchMe 1.111: Spaces, Workflows, मौसम और सूरज वॉलपेपर, फ़ाइल खोज, Clipboard। macOS 26 Tahoe के लिए नई पीढ़ी का लॉन्चर।",
@@ -2223,7 +2223,7 @@
     },
     "blog/launchme-update-1-118.html": {
       "status": "published",
-      "sourceHash": "c65556580d56093297b441a15064ac0b42760a9818ce1548fb4a216fc850e9d8",
+      "sourceHash": "26f8c119487532622256c7b69ab13dfe2ead7761da84564caa38fcd66ace36ae",
       "units": {
         "text:00000": "LaunchMe अपडेट 1.118: नए विजेट की पूरी जानकारी | LaunchMe ब्लॉग",
         "attribute:00001": "LaunchMe 1.118: संगीत और मौसम विजेट, मुफ़्त Liquid Glass, ऐप का नाम बदलना, जेस्चर से खोलना और Mac ऐप लॉन्चर उपयोगकर्ताओं के लिए प्रदर्शन सुधार।",
@@ -2408,7 +2408,7 @@
     },
     "blog/launchme-update-2-0-notch.html": {
       "status": "published",
-      "sourceHash": "01c0f879748d3ce34238c9701fc5b9dc737a92b83dbe49824a95aa44306bffc5",
+      "sourceHash": "621633d56b128b0d61aa51caf4a79acac43e72b2ec2280f6d3537dbb09ab0ada",
       "units": {
         "text:00000": "LaunchMe अपडेट 2.0: Hello Notch | LaunchMe ब्लॉग",
         "attribute:00001": "LaunchMe 2.0 लाया Notch इंटीग्रेशन: विजेट, Spaces सिंक, Clipboard, AirDrop, Pocket, टाइमर और Mac ऐप लॉन्चर उपयोगकर्ताओं के लिए कॉम्पैक्ट Notch।",
@@ -4290,7 +4290,7 @@
     },
     "blog/launchme-update-3-0-dock.html": {
       "status": "published",
-      "sourceHash": "3757b96ccbf9cdeef2c4b2b752d283615d2a57e7d2f892709d1a0d02b09c8ef8",
+      "sourceHash": "f9600acd98a15120d318b8ce3bd8895bfa93218686088587a84d9b28fe8959c2",
       "units": {
         "text:00000": "LaunchMe अपडेट v3.0: Hello Dock | LaunchMe ब्लॉग",
         "attribute:00001": "v3.0 में मिलिए LaunchMe Dock से: Mac के लिए मनचाहे Dock विजेट, Dock Spaces, Finder फ़ोल्डर, संगीत और हर डिस्प्ले के लिए लेआउट। अपने Mac को सच में अपना बनाएँ।",
@@ -12250,7 +12250,7 @@
     },
     "blog/launchme-update-3-03.html": {
       "status": "published",
-      "sourceHash": "112a1398ef27359a3946630fe89b35870c8e74fcb0daf2b062b67b9132f569dd",
+      "sourceHash": "ba271d2f0e6068de7e0d72a52cbd694b055ebceac0b1216e171ae7b0213b9a8a",
       "units": {
         "text:00000": "LaunchMe अपडेट 3.03: फ़्लोटिंग म्यूज़िक प्लेयर और सिंक किए गए बोल | LaunchMe ब्लॉग",
         "attribute:00001": "LaunchMe 3.03 में Mac के लिए फ़्लोटिंग म्यूज़िक प्लेयर, Notch में सिंक किए गए बोल, Apple Notes के साथ Notch और Dynamic Island की एकीकृत खोज और भी बहुत कुछ।",
@@ -30966,7 +30966,7 @@
     },
     "features/index.html": {
       "status": "published",
-      "sourceHash": "6f5e2aa0dd045cd4524b42f7e425375088459256dc3024545ed56852abb65787",
+      "sourceHash": "a9c54cbb575b471b7c5b8f2980a711b719020563222eb7a86958bebf80d476d5",
       "units": {
         "text:00000": "LaunchMe फ़ीचर — Mac के लिए Notch, Dock, ऐप लॉन्चर और संगीत",
         "attribute:00001": "Mac के लिए LaunchMe के फ़ीचर जानें: Notch और Dynamic Island, कस्टमाइज़ करने योग्य Dock, फ़ुलस्क्रीन ऐप लॉन्चर और संगीत विजेट। मुफ़्त और PRO फ़ीचर खोजें।",
@@ -31292,7 +31292,7 @@
     },
     "features/dodo-payments-widget/index.html": {
       "status": "published",
-      "sourceHash": "f6877a9185a17f9fb7464dc9c2cdbc21d67aeab94d7447ef1c1b96e7b150f777",
+      "sourceHash": "723ade1c3ba5fc1531e59edc96422c4550293aa656bae95d235af602700c486d",
       "units": {
         "text:00000": "Mac के लिए Dodo Payments सेल्स ट्रैकर और भुगतान अलर्ट | LaunchMe",
         "attribute:00001": "Dodo Payments की बिक्री, रिफंड, MRR और सब्सक्रिप्शन अपने Mac के Dock में ट्रैक करें। LaunchMe के साथ भुगतान, रिन्यूअल और रिफंड के अलर्ट अपने MacBook के नॉच में पाएँ।",
@@ -31473,7 +31473,7 @@
     },
     "features/paddle-widget/index.html": {
       "status": "published",
-      "sourceHash": "ba10630a6ec96774eec4c67bff6ab4b7fdcc28339288cc0c93582c492fbfacac",
+      "sourceHash": "4733b6fb496d1bfb08398a894f11a0030d14d565cc9bb9f5c1c5d07bc8ecfec9",
       "units": {
         "text:00000": "Mac के लिए Paddle रेवेन्यू ट्रैकर और बिक्री अलर्ट | LaunchMe",
         "attribute:00001": "Paddle डैशबोर्ड खोले बिना Paddle Billing का राजस्व, बिक्री और MRR अपने Mac के Dock में ट्रैक करें। बिक्री, रिन्यूअल और रिफंड के अलर्ट अपने MacBook के नॉच में पाएँ।",
@@ -31653,7 +31653,7 @@
     },
     "features/polar-widget/index.html": {
       "status": "published",
-      "sourceHash": "95136e1bf6f612ac599c4731fb12a6034ecc57afc3a4b0700b54169cd12dc6ee",
+      "sourceHash": "ed01adeec5617651c43666ce2cb26c3345bdbbedb67d6061ceab8cce0b971275",
       "units": {
         "text:00000": "Mac के लिए Polar.sh रेवेन्यू ट्रैकर — MRR विजेट | LaunchMe",
         "attribute:00001": "दैनिक चार्ट के साथ Polar.sh राजस्व, ऑर्डर और MRR अपने Mac के Dock में ट्रैक करें। नई Polar बिक्री, रिन्यूअल और रिफंड के अलर्ट अपने MacBook के नॉच में पाएँ।",
@@ -31836,7 +31836,7 @@
     },
     "features/revenuecat-widget/index.html": {
       "status": "published",
-      "sourceHash": "ea4e4efeda66614f169311cd465a9ff06a3caa9d34b102666c05fdfc70708f84",
+      "sourceHash": "7c58e1c187ad2bb904e70fc31d69b282e9d49689bd084fb73422bdd4c76eb3e3",
       "units": {
         "text:00000": "Mac के लिए RevenueCat सब्सक्रिप्शन एनालिटिक्स | LaunchMe",
         "attribute:00001": "RevenueCat से iOS और Android ऐप राजस्व, MRR, सब्सक्रिप्शन और ट्रायल अपने Mac के Dock में ट्रैक करें। App Store और Google Play बिक्री अलर्ट नॉच में पाएँ।",
@@ -32015,7 +32015,7 @@
     },
     "features/stripe-widget/index.html": {
       "status": "published",
-      "sourceHash": "91b37d3710fc42dcef7c1c935ad83aaecf26d31d6da488c78617b40300d2f01b",
+      "sourceHash": "cbb4152fb5d84cf506674d1f00a49f20d98f0da329520a32585046da22c8730b",
       "units": {
         "text:00000": "Mac के लिए Stripe रेवेन्यू ट्रैकर और भुगतान अलर्ट | LaunchMe",
         "attribute:00001": "Stripe राजस्व, भुगतान और MRR अपने Mac के Dock में ट्रैक करें। LaunchMe के साथ नए Stripe भुगतान, रिन्यूअल और रिफंड के अलर्ट अपने MacBook के नॉच में पाएँ।",
@@ -167294,7 +167294,7 @@
     },
     "ask-ai/index.html": {
       "status": "published",
-      "sourceHash": "9e568c7091a812cd3c205b559c54a2343ead950f3d647ab7c26012ab2cd0c8ac",
+      "sourceHash": "ab4f59e6144bb78cc631ff016576eb0f23cb6ada1904237423d3497e5ad91e9b",
       "units": {
         "text:00000": "Mac के लिए AskAi: तुरंत जवाब और AI चैट | LaunchMe",
         "attribute:00001": "LaunchMe का AskAi, Mac, कैलेंडर और कारोबार के तुरंत जवाबों को AI चैट, फ़ाइलों और तस्वीरों के साथ Notch, Dock या अलग विंडो में लाता है।",
@@ -167699,7 +167699,7 @@
     },
     "features/breaks/index.html": {
       "status": "published",
-      "sourceHash": "32a1e686fe425520af33bb9297715c78b3bfcfa07c67578b33373ff8316f58c3",
+      "sourceHash": "6c471813cfbb3ab1a39e516ede8211b4e58656262b30607fc405eafce44d3d13",
       "units": {
         "text:00000": "Mac के लिए Breaks: काम और आराम के रिमाइंडर | LaunchMe",
         "attribute:00001": "LaunchMe Breaks के साथ अपनी लय पाएँ: Dock और Notch में टाइमर, तय ब्रेक, फ़ुल-स्क्रीन आराम और आदतों के आँकड़े।",
@@ -167887,7 +167887,7 @@
     },
     "features/chatgpt-plugin/index.html": {
       "status": "published",
-      "sourceHash": "f1f43acd6e8488162abe7349e0ffe57c54e7bf958cf1121753ced79a78900d78",
+      "sourceHash": "faca00b2af21884318facaf31b9a9c2fd55a6db7f6371a7ed4a98ced7cbf3cbb",
       "units": {
         "text:00000": "Mac पर ChatGPT से ऐप आइकन बनाएँ | LaunchMe",
         "attribute:00001": "ChatGPT को LaunchMe से जोड़कर एक आइकन या एक जैसी शैली वाला पूरा सेट बनाएँ। MCP प्लगइन इन्हें मौजूदा Space में इंस्टॉल करता है।",

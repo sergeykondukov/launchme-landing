@@ -547,7 +547,7 @@
     },
     "dock/index.html": {
       "status": "published",
-      "sourceHash": "f21b45a8769c13fe56eec8892cda796b8211b4735175154d6434812c323afb0d",
+      "sourceHash": "82e071f9d95eb05000a356181f473e83d2794563ae58758fc9c3c4a9f4288735",
       "units": {
         "text:00000": "LaunchMe Dock — 더 나답게. 더 생산적으로.",
         "attribute:00001": "LaunchMe로 Mac의 Dock을 나만의 공간으로 만드세요. 맞춤 레이아웃, 위젯, Dock Spaces, 모니터마다 다른 Dock을 만나보세요.",
@@ -1203,7 +1203,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "7e0198a1b7c5fbdc3c57c7a093d5211a4b6975d1b61153a2b20ef092ce5f109a",
+      "sourceHash": "056e72c87ee190141ca18cf6f9ccbbc6d9dbd5d198eb20e3694943bc79aa624c",
       "units": {
         "text:00000": "LaunchMe — Mac용 맞춤형 앱 런처",
         "attribute:00001": "LaunchMe는 macOS 26 Tahoe를 위한 최고의 Mac용 Launchpad 대안입니다. 전체 화면 런처, 폴더, 배경화면, 위젯 등을 제공합니다.",
@@ -1753,7 +1753,7 @@
     },
     "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
       "status": "published",
-      "sourceHash": "70a1fe11426c31851195ff7c160651b2cb1365935308025466d7d3b355f901ca",
+      "sourceHash": "daf89c434a643af38e8721c3591fb979c8c739dde490e33e50e440252785c2ab",
       "units": {
         "text:00000": "macOS 26 Tahoe에서 Launchpad를 되찾는 방법 | LaunchMe",
         "attribute:00001": "Apple이 macOS 26 Tahoe에서 Launchpad를 제거했습니다. macOS 26 Tahoe에서 Launchpad를 되찾고 Mac용 앱 런처 LaunchMe로 한 단계 업그레이드하는 방법을 알아보세요.",
@@ -2439,7 +2439,7 @@
     },
     "blog/launchme-update-1-111.html": {
       "status": "published",
-      "sourceHash": "0c65a3e4d0c8055f1d083cc16bfa4041d32b020ecd7d22356b861108c138b290",
+      "sourceHash": "db590ca8d32837801513cf1d6aae9db46a61d2debdbf7105eca1d9c699304b35",
       "units": {
         "text:00000": "업데이트 1.111이 LaunchMe 사용자에게 가져온 변화 | LaunchMe 블로그",
         "attribute:00001": "LaunchMe 1.111: Spaces, Workflows, 날씨 및 태양 배경화면, 파일 검색, 클립보드. macOS 26 Tahoe를 위한 차세대 런처.",
@@ -2600,7 +2600,7 @@
     },
     "blog/launchme-update-1-118.html": {
       "status": "published",
-      "sourceHash": "c65556580d56093297b441a15064ac0b42760a9818ce1548fb4a216fc850e9d8",
+      "sourceHash": "26f8c119487532622256c7b69ab13dfe2ead7761da84564caa38fcd66ace36ae",
       "units": {
         "text:00000": "LaunchMe 업데이트 1.118: 새로운 위젯 살펴보기 | LaunchMe 블로그",
         "attribute:00001": "LaunchMe 1.118: 음악 및 날씨 위젯, 무료 Liquid Glass, 앱 이름 변경, 제스처 호출, 그리고 Mac 앱 런처 사용자를 위한 성능 개선.",
@@ -2785,7 +2785,7 @@
     },
     "blog/launchme-update-2-0-notch.html": {
       "status": "published",
-      "sourceHash": "01c0f879748d3ce34238c9701fc5b9dc737a92b83dbe49824a95aa44306bffc5",
+      "sourceHash": "621633d56b128b0d61aa51caf4a79acac43e72b2ec2280f6d3537dbb09ab0ada",
       "units": {
         "text:00000": "LaunchMe 업데이트 2.0: Hello Notch | LaunchMe 블로그",
         "attribute:00001": "LaunchMe 2.0은 Notch 통합을 제공합니다: Mac 앱 런처 사용자를 위한 위젯, Spaces 동기화, 클립보드, AirDrop, Pocket, 타이머, 소형 Notch.",
@@ -4810,7 +4810,7 @@
     },
     "blog/launchme-update-3-0-dock.html": {
       "status": "published",
-      "sourceHash": "3757b96ccbf9cdeef2c4b2b752d283615d2a57e7d2f892709d1a0d02b09c8ef8",
+      "sourceHash": "f9600acd98a15120d318b8ce3bd8895bfa93218686088587a84d9b28fe8959c2",
       "units": {
         "text:00000": "LaunchMe 업데이트 v3.0: Hello Dock | LaunchMe 블로그",
         "attribute:00001": "v3.0의 LaunchMe Dock을 만나 보세요: 맞춤형 Mac Dock 위젯, Dock Spaces, Finder 폴더, 음악, 그리고 디스플레이별 레이아웃. Mac을 나만의 것으로 만드세요.",
@@ -5001,7 +5001,7 @@
     },
     "blog/launchme-update-3-03.html": {
       "status": "published",
-      "sourceHash": "112a1398ef27359a3946630fe89b35870c8e74fcb0daf2b062b67b9132f569dd",
+      "sourceHash": "ba271d2f0e6068de7e0d72a52cbd694b055ebceac0b1216e171ae7b0213b9a8a",
       "units": {
         "text:00000": "11가지 스타일의 시계 위젯.",
         "attribute:00001": "업데이트된 캘린더 위젯.",
@@ -30966,7 +30966,7 @@
     },
     "features/index.html": {
       "status": "published",
-      "sourceHash": "6f5e2aa0dd045cd4524b42f7e425375088459256dc3024545ed56852abb65787",
+      "sourceHash": "a9c54cbb575b471b7c5b8f2980a711b719020563222eb7a86958bebf80d476d5",
       "units": {
         "text:00000": "LaunchMe 기능 — Mac용 Notch, Dock, 앱 런처, 음악",
         "attribute:00001": "Mac용 LaunchMe 기능을 살펴보세요. Notch와 Dynamic Island, 맞춤형 Dock, 전체 화면 앱 런처, 음악 위젯. 무료 및 PRO 기능을 검색하세요.",
@@ -31292,7 +31292,7 @@
     },
     "features/dodo-payments-widget/index.html": {
       "status": "published",
-      "sourceHash": "f6877a9185a17f9fb7464dc9c2cdbc21d67aeab94d7447ef1c1b96e7b150f777",
+      "sourceHash": "723ade1c3ba5fc1531e59edc96422c4550293aa656bae95d235af602700c486d",
       "units": {
         "text:00000": "Mac용 Dodo Payments 판매 트래커 및 결제 알림 | LaunchMe",
         "attribute:00001": "Dodo Payments 판매, 환불, MRR, 구독을 Mac Dock에서 확인하세요. LaunchMe로 결제, 갱신, 환불 알림을 MacBook 노치에서 받을 수 있습니다.",
@@ -31473,7 +31473,7 @@
     },
     "features/paddle-widget/index.html": {
       "status": "published",
-      "sourceHash": "ba10630a6ec96774eec4c67bff6ab4b7fdcc28339288cc0c93582c492fbfacac",
+      "sourceHash": "4733b6fb496d1bfb08398a894f11a0030d14d565cc9bb9f5c1c5d07bc8ecfec9",
       "units": {
         "text:00000": "Mac용 Paddle 수익 트래커 및 판매 알림 | LaunchMe",
         "attribute:00001": "Paddle 대시보드를 열지 않고 Paddle Billing 수익, 판매, MRR을 Mac Dock에서 확인하세요. 판매, 갱신, 환불 알림을 MacBook 노치에서 받을 수 있습니다.",
@@ -31653,7 +31653,7 @@
     },
     "features/polar-widget/index.html": {
       "status": "published",
-      "sourceHash": "95136e1bf6f612ac599c4731fb12a6034ecc57afc3a4b0700b54169cd12dc6ee",
+      "sourceHash": "ed01adeec5617651c43666ce2cb26c3345bdbbedb67d6061ceab8cce0b971275",
       "units": {
         "text:00000": "Mac용 Polar.sh 수익 트래커 — MRR 위젯 | LaunchMe",
         "attribute:00001": "Polar.sh 수익, 주문, MRR을 일별 차트와 함께 Mac Dock에서 확인하세요. 새 Polar 판매, 갱신, 환불 알림을 MacBook 노치에서 받을 수 있습니다.",
@@ -31836,7 +31836,7 @@
     },
     "features/revenuecat-widget/index.html": {
       "status": "published",
-      "sourceHash": "ea4e4efeda66614f169311cd465a9ff06a3caa9d34b102666c05fdfc70708f84",
+      "sourceHash": "7c58e1c187ad2bb904e70fc31d69b282e9d49689bd084fb73422bdd4c76eb3e3",
       "units": {
         "text:00000": "Mac용 RevenueCat 구독 분석 | LaunchMe",
         "attribute:00001": "iOS 및 Android 앱 수익, MRR, 구독, 체험을 RevenueCat에서 가져와 Mac Dock에서 확인하세요. App Store 및 Google Play 판매 알림은 노치에서.",
@@ -32015,7 +32015,7 @@
     },
     "features/stripe-widget/index.html": {
       "status": "published",
-      "sourceHash": "91b37d3710fc42dcef7c1c935ad83aaecf26d31d6da488c78617b40300d2f01b",
+      "sourceHash": "cbb4152fb5d84cf506674d1f00a49f20d98f0da329520a32585046da22c8730b",
       "units": {
         "text:00000": "Mac용 Stripe 수익 트래커 및 결제 알림 | LaunchMe",
         "attribute:00001": "Stripe 수익, 결제, MRR을 Mac Dock에서 확인하세요. LaunchMe로 새 Stripe 결제, 갱신, 환불 알림을 MacBook 노치에서 받을 수 있습니다.",
@@ -167294,7 +167294,7 @@
     },
     "ask-ai/index.html": {
       "status": "published",
-      "sourceHash": "9e568c7091a812cd3c205b559c54a2343ead950f3d647ab7c26012ab2cd0c8ac",
+      "sourceHash": "ab4f59e6144bb78cc631ff016576eb0f23cb6ada1904237423d3497e5ad91e9b",
       "units": {
         "text:00000": "Mac용 AskAi: 즉시 답변과 AI 채팅 | LaunchMe",
         "attribute:00001": "LaunchMe의 AskAi는 Mac, 캘린더, 비즈니스 즉시 답변과 AI 채팅, 파일, 이미지를 Notch, Dock, 전용 창에서 제공합니다.",
@@ -167699,7 +167699,7 @@
     },
     "features/breaks/index.html": {
       "status": "published",
-      "sourceHash": "32a1e686fe425520af33bb9297715c78b3bfcfa07c67578b33373ff8316f58c3",
+      "sourceHash": "6c471813cfbb3ab1a39e516ede8211b4e58656262b30607fc405eafce44d3d13",
       "units": {
         "text:00000": "Mac 휴식·작업 알림: Breaks | LaunchMe",
         "attribute:00001": "LaunchMe Breaks로 나만의 리듬을 찾으세요. Dock과 Notch 타이머, 휴식 일정, 전체 화면 휴식, 습관 통계를 제공합니다.",
@@ -167887,7 +167887,7 @@
     },
     "features/chatgpt-plugin/index.html": {
       "status": "published",
-      "sourceHash": "f1f43acd6e8488162abe7349e0ffe57c54e7bf958cf1121753ced79a78900d78",
+      "sourceHash": "faca00b2af21884318facaf31b9a9c2fd55a6db7f6371a7ed4a98ced7cbf3cbb",
       "units": {
         "text:00000": "ChatGPT로 Mac 앱 아이콘 만들기 | LaunchMe",
         "attribute:00001": "ChatGPT를 LaunchMe에 연결해 앱 아이콘 하나부터 통일된 세트까지 만들어 보세요. MCP 플러그인이 현재 Space에 설치합니다.",

@@ -1,5 +1,11 @@
 const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 
+// Home AI cards belong to their own category, not the launcher's indexed cards.
+export function sourceCardMarkup(html) {
+  const source = html.replace(/<!-- HOME AI START -->[\s\S]*?<!-- HOME AI END -->/g, '');
+  return [...source.matchAll(/<article\b[^>]*class="[^"]*\blm-card\b[^"]*"[^>]*>[\s\S]*?<\/article>/g)].map(match => match[0]);
+}
+
 // Business cards use the same top-aligned copy and image surface as the Dock cards.
 export function extraCardMarkup(card) {
   if (card.eyebrow) {

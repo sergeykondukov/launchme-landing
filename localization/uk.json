@@ -547,7 +547,7 @@
     },
     "dock/index.html": {
       "status": "published",
-      "sourceHash": "f21b45a8769c13fe56eec8892cda796b8211b4735175154d6434812c323afb0d",
+      "sourceHash": "82e071f9d95eb05000a356181f473e83d2794563ae58758fc9c3c4a9f4288735",
       "units": {
         "text:00000": "LaunchMe Dock — Більше індивідуальності. Більше продуктивності.",
         "attribute:00001": "Зробіть Dock на Mac своїм із LaunchMe. Налаштовуйте розташування, віджети, Dock Spaces та окремий Dock для кожного монітора.",
@@ -1203,7 +1203,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "7e0198a1b7c5fbdc3c57c7a093d5211a4b6975d1b61153a2b20ef092ce5f109a",
+      "sourceHash": "056e72c87ee190141ca18cf6f9ccbbc6d9dbd5d198eb20e3694943bc79aa624c",
       "units": {
         "text:00000": "LaunchMe — налаштовуваний лаунчер застосунків для Mac",
         "attribute:00001": "LaunchMe — найкраща альтернатива Launchpad для Mac на macOS 26 Tahoe. Повноекранний лаунчер, папки, шпалери, віджети та багато іншого.",
@@ -1753,7 +1753,7 @@
     },
     "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
       "status": "published",
-      "sourceHash": "70a1fe11426c31851195ff7c160651b2cb1365935308025466d7d3b355f901ca",
+      "sourceHash": "daf89c434a643af38e8721c3591fb979c8c739dde490e33e50e440252785c2ab",
       "units": {
         "text:00000": "Як повернути Launchpad у macOS 26 Tahoe | LaunchMe",
         "attribute:00001": "Apple прибрала Launchpad у macOS 26 Tahoe. Дізнайтеся, як повернути Launchpad у macOS 26 Tahoe і покращити його за допомогою лаунчера застосунків LaunchMe для Mac.",
@@ -3357,7 +3357,7 @@
     },
     "blog/launchme-update-1-111.html": {
       "status": "published",
-      "sourceHash": "0c65a3e4d0c8055f1d083cc16bfa4041d32b020ecd7d22356b861108c138b290",
+      "sourceHash": "db590ca8d32837801513cf1d6aae9db46a61d2debdbf7105eca1d9c699304b35",
       "units": {
         "text:00000": "Що оновлення 1.111 дає користувачам LaunchMe | Блог LaunchMe",
         "attribute:00001": "LaunchMe 1.111: Spaces, Workflows, погодні та сонячні шпалери, пошук файлів, буфер обміну. Лаунчер нового покоління для macOS 26 Tahoe.",
@@ -3518,7 +3518,7 @@
     },
     "blog/launchme-update-1-118.html": {
       "status": "published",
-      "sourceHash": "c65556580d56093297b441a15064ac0b42760a9818ce1548fb4a216fc850e9d8",
+      "sourceHash": "26f8c119487532622256c7b69ab13dfe2ead7761da84564caa38fcd66ace36ae",
       "units": {
         "text:00000": "Оновлення LaunchMe 1.111",
         "attribute:00001": "Оновлення LaunchMe 1.118: огляд нових віджетів | Блог LaunchMe",
@@ -3703,7 +3703,7 @@
     },
     "blog/launchme-update-2-0-notch.html": {
       "status": "published",
-      "sourceHash": "01c0f879748d3ce34238c9701fc5b9dc737a92b83dbe49824a95aa44306bffc5",
+      "sourceHash": "621633d56b128b0d61aa51caf4a79acac43e72b2ec2280f6d3537dbb09ab0ada",
       "units": {
         "text:00000": "Оновлення LaunchMe 2.0: Hello Notch | Блог LaunchMe",
         "attribute:00001": "LaunchMe 2.0 додає інтеграцію з Notch: віджети, синхронізацію Spaces, буфер обміну, AirDrop, Pocket, таймер і компактний Notch для користувачів лаунчера застосунків на Mac.",
@@ -3828,7 +3828,7 @@
     },
     "blog/launchme-update-3-0-dock.html": {
       "status": "published",
-      "sourceHash": "3757b96ccbf9cdeef2c4b2b752d283615d2a57e7d2f892709d1a0d02b09c8ef8",
+      "sourceHash": "f9600acd98a15120d318b8ce3bd8895bfa93218686088587a84d9b28fe8959c2",
       "units": {
         "text:00000": "Оновлення LaunchMe v3.0: Hello Dock | Блог LaunchMe",
         "attribute:00001": "Знайомтеся з LaunchMe Dock у v3.0: налаштовувані віджети Dock для Mac, Dock Spaces, папки Finder, музика й макети для кожного дисплея. Зробіть свій Mac по-справжньому своїм.",
@@ -6144,7 +6144,7 @@
     },
     "blog/launchme-update-3-03.html": {
       "status": "published",
-      "sourceHash": "112a1398ef27359a3946630fe89b35870c8e74fcb0daf2b062b67b9132f569dd",
+      "sourceHash": "ba271d2f0e6068de7e0d72a52cbd694b055ebceac0b1216e171ae7b0213b9a8a",
       "units": {
         "text:00000": "Оновлення LaunchMe 3.03: плаваючий музичний плеєр і синхронізовані тексти пісень | Блог LaunchMe",
         "attribute:00001": "LaunchMe 3.03 додає плаваючий музичний плеєр для Mac, синхронізовані тексти пісень у Notch, єдиний пошук у Notch і Dynamic Island з Apple Notes та багато іншого.",
@@ -30966,7 +30966,7 @@
     },
     "features/index.html": {
       "status": "published",
-      "sourceHash": "6f5e2aa0dd045cd4524b42f7e425375088459256dc3024545ed56852abb65787",
+      "sourceHash": "a9c54cbb575b471b7c5b8f2980a711b719020563222eb7a86958bebf80d476d5",
       "units": {
         "text:00000": "Функції LaunchMe — Notch, Dock, лаунчер застосунків і музика для Mac",
         "attribute:00001": "Ознайомтеся з функціями LaunchMe для Mac: Notch і Dynamic Island, налаштовуваний Dock, повноекранний лаунчер застосунків і музичні віджети. Шукайте безплатні та PRO-функції.",
@@ -31292,7 +31292,7 @@
     },
     "features/dodo-payments-widget/index.html": {
       "status": "published",
-      "sourceHash": "f6877a9185a17f9fb7464dc9c2cdbc21d67aeab94d7447ef1c1b96e7b150f777",
+      "sourceHash": "723ade1c3ba5fc1531e59edc96422c4550293aa656bae95d235af602700c486d",
       "units": {
         "text:00000": "Трекер продажів Dodo Payments для Mac і сповіщення про платежі | LaunchMe",
         "attribute:00001": "Стежте за продажами, поверненнями, MRR і підписками Dodo Payments просто в Dock на Mac. Отримуйте сповіщення про платежі, продовження та повернення у вирізі MacBook з LaunchMe.",
@@ -31473,7 +31473,7 @@
     },
     "features/paddle-widget/index.html": {
       "status": "published",
-      "sourceHash": "ba10630a6ec96774eec4c67bff6ab4b7fdcc28339288cc0c93582c492fbfacac",
+      "sourceHash": "4733b6fb496d1bfb08398a894f11a0030d14d565cc9bb9f5c1c5d07bc8ecfec9",
       "units": {
         "text:00000": "Трекер доходу Paddle для Mac і сповіщення про продажі | LaunchMe",
         "attribute:00001": "Стежте за доходом, продажами та MRR у Paddle Billing просто в Dock на Mac, не відкриваючи панель Paddle. Отримуйте сповіщення про продажі, продовження та повернення у вирізі MacBook.",
@@ -31653,7 +31653,7 @@
     },
     "features/polar-widget/index.html": {
       "status": "published",
-      "sourceHash": "95136e1bf6f612ac599c4731fb12a6034ecc57afc3a4b0700b54169cd12dc6ee",
+      "sourceHash": "ed01adeec5617651c43666ce2cb26c3345bdbbedb67d6061ceab8cce0b971275",
       "units": {
         "text:00000": "Трекер доходу Polar.sh для Mac — віджет MRR | LaunchMe",
         "attribute:00001": "Стежте за доходом, замовленнями та MRR у Polar.sh просто в Dock на Mac зі щоденними графіками. Отримуйте сповіщення про нові продажі, продовження та повернення Polar у вирізі MacBook.",
@@ -31836,7 +31836,7 @@
     },
     "features/revenuecat-widget/index.html": {
       "status": "published",
-      "sourceHash": "ea4e4efeda66614f169311cd465a9ff06a3caa9d34b102666c05fdfc70708f84",
+      "sourceHash": "7c58e1c187ad2bb904e70fc31d69b282e9d49689bd084fb73422bdd4c76eb3e3",
       "units": {
         "text:00000": "Аналітика підписок RevenueCat для Mac | LaunchMe",
         "attribute:00001": "Стежте за доходом застосунків для iOS та Android, MRR, підписками й пробними періодами з RevenueCat у Dock на Mac. Сповіщення про продажі в App Store і Google Play — у вирізі.",
@@ -32015,7 +32015,7 @@
     },
     "features/stripe-widget/index.html": {
       "status": "published",
-      "sourceHash": "91b37d3710fc42dcef7c1c935ad83aaecf26d31d6da488c78617b40300d2f01b",
+      "sourceHash": "cbb4152fb5d84cf506674d1f00a49f20d98f0da329520a32585046da22c8730b",
       "units": {
         "text:00000": "Трекер доходу Stripe для Mac і сповіщення про платежі | LaunchMe",
         "attribute:00001": "Стежте за доходом, платежами та MRR у Stripe просто в Dock на Mac. Отримуйте сповіщення про нові платежі, продовження та повернення Stripe у вирізі MacBook з LaunchMe.",
@@ -167294,7 +167294,7 @@
     },
     "ask-ai/index.html": {
       "status": "published",
-      "sourceHash": "9e568c7091a812cd3c205b559c54a2343ead950f3d647ab7c26012ab2cd0c8ac",
+      "sourceHash": "ab4f59e6144bb78cc631ff016576eb0f23cb6ada1904237423d3497e5ad91e9b",
       "units": {
         "text:00000": "AskAi для Mac: миттєві відповіді та чат зі ШІ | LaunchMe",
         "attribute:00001": "AskAi у LaunchMe поєднує миттєві відповіді про Mac, календар і бізнес із чатом зі ШІ, файлами та зображеннями в Notch, Dock або окремому вікні.",
@@ -167699,7 +167699,7 @@
     },
     "features/breaks/index.html": {
       "status": "published",
-      "sourceHash": "32a1e686fe425520af33bb9297715c78b3bfcfa07c67578b33373ff8316f58c3",
+      "sourceHash": "6c471813cfbb3ab1a39e516ede8211b4e58656262b30607fc405eafce44d3d13",
       "units": {
         "text:00000": "Breaks для Mac: нагадування про роботу й відпочинок | LaunchMe",
         "attribute:00001": "Знайдіть свій ритм із LaunchMe Breaks: таймери в Dock і Notch, розклад перерв, повноекранний відпочинок і статистика звичок.",
@@ -167887,7 +167887,7 @@
     },
     "features/chatgpt-plugin/index.html": {
       "status": "published",
-      "sourceHash": "f1f43acd6e8488162abe7349e0ffe57c54e7bf958cf1121753ced79a78900d78",
+      "sourceHash": "faca00b2af21884318facaf31b9a9c2fd55a6db7f6371a7ed4a98ced7cbf3cbb",
       "units": {
         "text:00000": "Створюйте іконки застосунків із ChatGPT на Mac | LaunchMe",
         "attribute:00001": "Підключіть ChatGPT до LaunchMe та створюйте окремі іконки або цілі набори. Плагін MCP встановить їх у поточному Space.",

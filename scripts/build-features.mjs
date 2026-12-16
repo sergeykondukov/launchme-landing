@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { categories } from './features-catalog.mjs';
-import { extraCardMarkup } from './feature-card-markup.mjs';
+import { extraCardMarkup, sourceCardMarkup } from './feature-card-markup.mjs';
 import { getFooterMarkup } from './shared-footer.mjs';
 import { DMG_PATH } from './site-config.mjs';
 
@@ -11,7 +11,6 @@ const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const plain = html => html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 const indent = markup => markup.trim().split('\n').map(line => line.trim() ? `    ${line}` : '').join('\n');
-const articlePattern = /<article\b[^>]*class="[^"]*\blm-card\b[^"]*"[^>]*>[\s\S]*?<\/article>/g;
 const pageSearchCache = new Map();
 
 function linkedPageText(href) {
@@ -66,7 +65,7 @@ function renderCard(card, category, original) {
 }
 
 const sections = categories.map(category => {
-  const originals = [...read(category.source).matchAll(articlePattern)].map(match => match[0]);
+  const originals = sourceCardMarkup(read(category.source));
   const cards = category.cards.map(card => {
     if (!originals[card.index]) throw new Error(`Source card ${category.source}:${card.index} missing`);
     return renderCard(card, category, originals[card.index]);

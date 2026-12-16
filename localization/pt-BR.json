@@ -547,7 +547,7 @@
     },
     "dock/index.html": {
       "status": "published",
-      "sourceHash": "f21b45a8769c13fe56eec8892cda796b8211b4735175154d6434812c323afb0d",
+      "sourceHash": "82e071f9d95eb05000a356181f473e83d2794563ae58758fc9c3c4a9f4288735",
       "units": {
         "text:00000": "LaunchMe Dock — Mais pessoal. Mais produtivo.",
         "attribute:00001": "Deixe o Dock do seu Mac com a sua cara com o LaunchMe. Explore layouts personalizáveis, widgets, Dock Spaces e um Dock diferente para cada monitor.",
@@ -1203,7 +1203,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "7e0198a1b7c5fbdc3c57c7a093d5211a4b6975d1b61153a2b20ef092ce5f109a",
+      "sourceHash": "056e72c87ee190141ca18cf6f9ccbbc6d9dbd5d198eb20e3694943bc79aa624c",
       "units": {
         "text:00000": "LaunchMe — Lançador de apps personalizável para Mac",
         "attribute:00001": "O LaunchMe é a melhor alternativa ao Launchpad para Mac no macOS 26 Tahoe. Lançador em tela cheia, pastas, papéis de parede, widgets e muito mais.",
@@ -1753,7 +1753,7 @@
     },
     "blog/how-to-get-launchpad-back-on-macos-26-tahoe.html": {
       "status": "published",
-      "sourceHash": "70a1fe11426c31851195ff7c160651b2cb1365935308025466d7d3b355f901ca",
+      "sourceHash": "daf89c434a643af38e8721c3591fb979c8c739dde490e33e50e440252785c2ab",
       "units": {
         "text:00000": "Como recuperar o Launchpad no macOS 26 Tahoe | LaunchMe",
         "attribute:00001": "A Apple removeu o Launchpad no macOS 26 Tahoe. Saiba como recuperar o Launchpad no macOS 26 Tahoe e deixá-lo ainda melhor com o LaunchMe, lançador de apps para Mac.",
@@ -2634,7 +2634,7 @@
     },
     "blog/launchme-update-1-111.html": {
       "status": "published",
-      "sourceHash": "0c65a3e4d0c8055f1d083cc16bfa4041d32b020ecd7d22356b861108c138b290",
+      "sourceHash": "db590ca8d32837801513cf1d6aae9db46a61d2debdbf7105eca1d9c699304b35",
       "units": {
         "text:00000": "O que a atualização 1.111 traz para os usuários do LaunchMe | Blog do LaunchMe",
         "attribute:00001": "LaunchMe 1.111: Spaces, Workflows, papéis de parede de clima e sol, busca de arquivos, área de transferência. Lançador de nova geração para o macOS 26 Tahoe.",
@@ -2795,7 +2795,7 @@
     },
     "blog/launchme-update-1-118.html": {
       "status": "published",
-      "sourceHash": "c65556580d56093297b441a15064ac0b42760a9818ce1548fb4a216fc850e9d8",
+      "sourceHash": "26f8c119487532622256c7b69ab13dfe2ead7761da84564caa38fcd66ace36ae",
       "units": {
         "text:00000": "Atualização 1.118 do LaunchMe: conhecendo os novos widgets | Blog do LaunchMe",
         "attribute:00001": "LaunchMe 1.118: widgets de música e clima, Liquid Glass de graça, renomear apps, abertura por gesto e correções de desempenho para quem usa o lançador de apps no Mac.",
@@ -2980,7 +2980,7 @@
     },
     "blog/launchme-update-2-0-notch.html": {
       "status": "published",
-      "sourceHash": "01c0f879748d3ce34238c9701fc5b9dc737a92b83dbe49824a95aa44306bffc5",
+      "sourceHash": "621633d56b128b0d61aa51caf4a79acac43e72b2ec2280f6d3537dbb09ab0ada",
       "units": {
         "text:00000": "Atualização 2.0 do LaunchMe: Olá, Notch | Blog do LaunchMe",
         "attribute:00001": "O LaunchMe 2.0 traz a integração com o Notch: widgets, sincronização de Spaces, área de transferência, AirDrop, Pocket, temporizador e Notch compacto para quem usa o lançador de apps no Mac.",
@@ -5504,7 +5504,7 @@
     },
     "blog/launchme-update-3-0-dock.html": {
       "status": "published",
-      "sourceHash": "3757b96ccbf9cdeef2c4b2b752d283615d2a57e7d2f892709d1a0d02b09c8ef8",
+      "sourceHash": "f9600acd98a15120d318b8ce3bd8895bfa93218686088587a84d9b28fe8959c2",
       "units": {
         "text:00000": "Atualização v3.0 do LaunchMe: Olá, Dock | Blog do LaunchMe",
         "attribute:00001": "Conheça o LaunchMe Dock na v3.0: widgets personalizáveis no Dock do Mac, Dock Spaces, pastas do Finder, música e disposições para cada monitor. Deixe seu Mac com a sua cara.",
@@ -5695,7 +5695,7 @@
     },
     "blog/launchme-update-3-03.html": {
       "status": "published",
-      "sourceHash": "112a1398ef27359a3946630fe89b35870c8e74fcb0daf2b062b67b9132f569dd",
+      "sourceHash": "ba271d2f0e6068de7e0d72a52cbd694b055ebceac0b1216e171ae7b0213b9a8a",
       "units": {
         "text:00000": "Atualização 3.03 do LaunchMe: player de música flutuante e letras sincronizadas | Blog do LaunchMe",
         "attribute:00001": "O LaunchMe 3.03 traz um player de música flutuante para Mac, letras sincronizadas no Notch, busca unificada no Notch e na Dynamic Island com o Apple Notas e muito mais.",
@@ -30966,7 +30966,7 @@
     },
     "features/index.html": {
       "status": "published",
-      "sourceHash": "6f5e2aa0dd045cd4524b42f7e425375088459256dc3024545ed56852abb65787",
+      "sourceHash": "a9c54cbb575b471b7c5b8f2980a711b719020563222eb7a86958bebf80d476d5",
       "units": {
         "text:00000": "Recursos do LaunchMe — Notch, Dock, lançador de apps e música para Mac",
         "attribute:00001": "Conheça os recursos do LaunchMe para Mac: Notch e Dynamic Island, um Dock personalizável, lançador de apps em tela cheia e widgets de música. Pesquise recursos gratuitos e PRO.",
@@ -31292,7 +31292,7 @@
     },
     "features/dodo-payments-widget/index.html": {
       "status": "published",
-      "sourceHash": "f6877a9185a17f9fb7464dc9c2cdbc21d67aeab94d7447ef1c1b96e7b150f777",
+      "sourceHash": "723ade1c3ba5fc1531e59edc96422c4550293aa656bae95d235af602700c486d",
       "units": {
         "text:00000": "Rastreador de vendas do Dodo Payments para Mac e alertas de pagamento | LaunchMe",
         "attribute:00001": "Acompanhe vendas, reembolsos, MRR e assinaturas do Dodo Payments no Dock do seu Mac. Receba com o LaunchMe alertas de pagamentos, renovações e reembolsos no notch do seu MacBook.",
@@ -31473,7 +31473,7 @@
     },
     "features/paddle-widget/index.html": {
       "status": "published",
-      "sourceHash": "ba10630a6ec96774eec4c67bff6ab4b7fdcc28339288cc0c93582c492fbfacac",
+      "sourceHash": "4733b6fb496d1bfb08398a894f11a0030d14d565cc9bb9f5c1c5d07bc8ecfec9",
       "units": {
         "text:00000": "Rastreador de receita do Paddle para Mac e alertas de vendas | LaunchMe",
         "attribute:00001": "Acompanhe a receita, as vendas e o MRR do Paddle Billing no Dock do seu Mac sem abrir o painel do Paddle. Receba alertas de vendas, renovações e reembolsos no notch do seu MacBook.",
@@ -31653,7 +31653,7 @@
     },
     "features/polar-widget/index.html": {
       "status": "published",
-      "sourceHash": "95136e1bf6f612ac599c4731fb12a6034ecc57afc3a4b0700b54169cd12dc6ee",
+      "sourceHash": "ed01adeec5617651c43666ce2cb26c3345bdbbedb67d6061ceab8cce0b971275",
       "units": {
         "text:00000": "Rastreador de receita do Polar.sh para Mac — widget de MRR | LaunchMe",
         "attribute:00001": "Acompanhe a receita, os pedidos e o MRR do Polar.sh no Dock do seu Mac com gráficos diários. Receba alertas de novas vendas, renovações e reembolsos do Polar no notch do seu MacBook.",
@@ -31836,7 +31836,7 @@
     },
     "features/revenuecat-widget/index.html": {
       "status": "published",
-      "sourceHash": "ea4e4efeda66614f169311cd465a9ff06a3caa9d34b102666c05fdfc70708f84",
+      "sourceHash": "7c58e1c187ad2bb904e70fc31d69b282e9d49689bd084fb73422bdd4c76eb3e3",
       "units": {
         "text:00000": "Análise de assinaturas do RevenueCat para Mac | LaunchMe",
         "attribute:00001": "Acompanhe a receita dos seus apps iOS e Android, MRR, assinaturas e testes do RevenueCat no Dock do seu Mac. Alertas de vendas da App Store e do Google Play no notch.",
@@ -32015,7 +32015,7 @@
     },
     "features/stripe-widget/index.html": {
       "status": "published",
-      "sourceHash": "91b37d3710fc42dcef7c1c935ad83aaecf26d31d6da488c78617b40300d2f01b",
+      "sourceHash": "cbb4152fb5d84cf506674d1f00a49f20d98f0da329520a32585046da22c8730b",
       "units": {
         "text:00000": "Rastreador de receita do Stripe para Mac e alertas de pagamento | LaunchMe",
         "attribute:00001": "Acompanhe a receita, os pagamentos e o MRR do Stripe no Dock do seu Mac. Receba com o LaunchMe alertas de novos pagamentos, renovações e reembolsos do Stripe no notch do seu MacBook.",
@@ -167294,7 +167294,7 @@
     },
     "ask-ai/index.html": {
       "status": "published",
-      "sourceHash": "9e568c7091a812cd3c205b559c54a2343ead950f3d647ab7c26012ab2cd0c8ac",
+      "sourceHash": "ab4f59e6144bb78cc631ff016576eb0f23cb6ada1904237423d3497e5ad91e9b",
       "units": {
         "text:00000": "AskAi para Mac: respostas instantâneas e chat com IA | LaunchMe",
         "attribute:00001": "O AskAi no LaunchMe reúne respostas sobre Mac, calendário e negócios com chat de IA, arquivos e imagens no Notch, Dock ou em uma janela própria.",
@@ -167699,7 +167699,7 @@
     },
     "features/breaks/index.html": {
       "status": "published",
-      "sourceHash": "32a1e686fe425520af33bb9297715c78b3bfcfa07c67578b33373ff8316f58c3",
+      "sourceHash": "6c471813cfbb3ab1a39e516ede8211b4e58656262b30607fc405eafce44d3d13",
       "units": {
         "text:00000": "Breaks para Mac: lembretes de trabalho e descanso | LaunchMe",
         "attribute:00001": "Encontre seu ritmo com LaunchMe Breaks: timers no Dock e Notch, pausas programadas, descanso em tela cheia e estatísticas dos seus hábitos.",
@@ -167887,7 +167887,7 @@
     },
     "features/chatgpt-plugin/index.html": {
       "status": "published",
-      "sourceHash": "f1f43acd6e8488162abe7349e0ffe57c54e7bf958cf1121753ced79a78900d78",
+      "sourceHash": "faca00b2af21884318facaf31b9a9c2fd55a6db7f6371a7ed4a98ced7cbf3cbb",
       "units": {
         "text:00000": "Crie ícones de apps com ChatGPT no Mac | LaunchMe",
         "attribute:00001": "Conecte o ChatGPT ao LaunchMe e crie um ícone ou um conjunto no mesmo estilo. O plugin MCP instala tudo no seu Space atual.",
