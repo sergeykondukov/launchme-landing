@@ -7,10 +7,10 @@
     <language>en</language>
     <!-- Newest release first (Sparkle reads the feed and picks the latest matching item). -->
     <item>
-      <title>Version 4.00.0</title>
-      <pubDate>Wed, 16 Dec 2026 12:59:53 +0000</pubDate>
-      <sparkle:version>189</sparkle:version>
-      <sparkle:shortVersionString>4.00.0</sparkle:shortVersionString>
+      <title>Version 4.01.0</title>
+      <pubDate>Fri, 18 Dec 2026 10:51:36 +0000</pubDate>
+      <sparkle:version>190</sparkle:version>
+      <sparkle:shortVersionString>4.01.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
       <description><![CDATA[
       <h2>What's New in LaunchMe 4.0</h2>
@@ -48,9 +48,9 @@
       </ul>
       ]]></description>
         <enclosure
-          url="https://launchmeapp.com/updates/LaunchMeDirect-4.00.0.dmg"
-          sparkle:edSignature="MzsvD28fxGEbTxU68VOCN8gYt59/dWHv97J0TF1KzqMPF2tf/9DPUD3Mi6LTgnGt2BZzL5gJBKwhzBuN5Vc7Cg=="
-          length="57610673"
+          url="https://launchmeapp.com/updates/LaunchMeDirect-4.01.0.dmg"
+          sparkle:edSignature="5ZUv+Fnhf7CTw4EVq9FeVpgfECw9M7f9/B2pFGc3LcHIbPbXnHrAxpahH+w5Xo0wGn8kcUaA3qhQ1PgszweJDw=="
+          length="57767284"
           type="application/x-apple-diskimage"/>
       </item>
   </channel>

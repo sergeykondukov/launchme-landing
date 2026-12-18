@@ -1,3 +1,9 @@
+# 4.01.0 | 2026-12-18
+
+## New Features
+- Color picker: Use the True Tone sensor to pick colors in the Colors category of Notch Clipboard.
+- Clipboard history: Clear the entire history or only the selected category.
+
 # 4.0 | 2026-12-16
 
 ![AskAi: quick facts and longer conversations.](/images/changelog/4.0/chagelog-4-0-0.png)
