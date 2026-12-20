@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Install the shared consent gate and remove analytics that bypass it.
 import fs from 'node:fs';
+import { shouldBuildPage } from './build-targets.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -10,7 +11,7 @@ function walk(directory) {
     if (entry.name.startsWith('.') || ['node_modules', 'partials'].includes(entry.name)) continue;
     const file = path.join(directory, entry.name);
     if (entry.isDirectory()) { walk(file); continue; }
-    if (!entry.name.endsWith('.html')) continue;
+    if (!entry.name.endsWith('.html') || !shouldBuildPage(path.relative(root,file))) continue;
     let html = fs.readFileSync(file, 'utf8');
     if (!/<\/head>/i.test(html) || !/<body\b/i.test(html) ||
         !/(?:lp-header|site-footer|googletagmanager)/.test(html)) continue;

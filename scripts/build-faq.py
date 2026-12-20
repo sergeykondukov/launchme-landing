@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import json
 import re
+import os
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ('index.html', 'dock/index.html', 'landing/index.html', 'notch/index.html', 'blog/launchme-update-3-0-dock.html', 'blog/launchme-update-3-03.html')
@@ -53,7 +54,9 @@ class Parser(HTMLParser):
 def normalize(node):
     return ' '.join(node.text().split())
 
+scope=json.loads(os.environ['SITE_BUILD_PAGES']) if 'SITE_BUILD_PAGES' in os.environ else None
 for name in PAGES:
+    if scope is not None and name not in scope: continue;
     path = ROOT / name
     html = path.read_text()
     parser = Parser()

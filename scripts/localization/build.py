@@ -13,6 +13,8 @@ from switcher import markup as switcher_markup, insert as insert_switcher
 from footer import translated_footer, footer_markup, replace_footer, FOOTER_RE
 from features import localize_search
 from blog_catalog import generate as generate_blog, validate_catalogs
+from build_cache import fingerprint
+from cache_dependencies import page_key, finish
 
 STATUSES = {'missing', 'draft', 'translated', 'reviewed', 'published', 'outdated'}
 
@@ -55,7 +57,8 @@ def review_passed(entry, check):
     # Owner may publish before a native/layout review; the waiver is explicit and auditable in the JSON.
     return check in ('linguisticReview', 'layoutReview') and isinstance(value, str) and value.startswith(WAIVER_PREFIX)
 
-def load_inputs(include_translated=False):
+def load_inputs(include_translated=False, cache=None):
+    OUTDATED.clear()
     locales = json.loads((ROOT / 'localization/locales.json').read_text())['locales']
     validate_locales(locales)
     sources = {rel: (route, source, parser) for rel, route, source, parser in pages()}
@@ -80,6 +83,10 @@ def load_inputs(include_translated=False):
                     OUTDATED.append((code, rel))
                     continue
                 raise ValueError(f'Outdated source: {code}/{rel}')
+            proof = fingerprint([cache.engine, entry, page_digest(source)]) if cache else None
+            if cache and cache.get_value('translation-check', code + '/' + rel, proof) is True:
+                translations[(code, rel)] = entry
+                continue
             units = entry.get('units', {})
             if units.keys() != parser.units.keys():
                 raise ValueError(f'Missing or extra translation keys: {code}/{rel}')
@@ -94,16 +101,18 @@ def load_inputs(include_translated=False):
                 if entry['status'] == 'published' and not review_passed(entry, check):
                     raise ValueError(f'Missing {check}: {code}/{rel}')
             translations[(code, rel)] = entry
+            if cache:
+                cache.put_value('translation-check', code + '/' + rel, proof, True)
     return locales, sources, translations
 
 def language_path(locale, route):
     return '/' + locale['prefix'] + route if locale['prefix'] else route
 
-def build(out, include_translated=False, page_filter=None):
+def build(out, include_translated=False, page_filter=None, cache=None, inputs=None):
     out = out.resolve()
     if out == ROOT.resolve() or out in ROOT.resolve().parents:
         raise ValueError('Preview cannot overwrite the project or its parents')
-    locales, sources, translations = load_inputs(include_translated)
+    locales, sources, translations = inputs or load_inputs(include_translated, cache=cache)
     selected = set(page_filter) if page_filter else set(sources)
     if selected - set(sources):
         raise ValueError(f'Unknown selected pages: {sorted(selected - set(sources))}')
@@ -120,6 +129,36 @@ def build(out, include_translated=False, page_filter=None):
         alternates += f'\n<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route}">'
         for locale in available:
             code = locale['locale']
+            path = (locale['prefix'] + '/' if locale['prefix'] else '') + rel
+            generated_runtime = {}
+            localized_routes = {other_route: language_path(locale, other_route)
+                                for other_rel, (other_route, _, _) in sources.items()
+                                if (code, other_rel) in translations}
+            footer = footer_markup() if FOOTER_RE.search(source) else ''
+            if code != 'en':
+                message_file = ROOT / f'localization/messages/{code}.json'
+                if message_file.exists() and code not in message_cache:
+                    message_cache[code] = json.loads(message_file.read_text())['messages']
+                if footer:
+                    if code not in footer_cache:
+                        footer_cache[code] = translated_footer(footer, code, message_cache.get(code, {}))
+                    footer = footer_cache[code]
+                if message_file.exists():
+                    paths = frozenset(p.lstrip('/') for p in parser.scripts)
+                    cache_key = (code, paths)
+                    if cache_key not in runtime_cache:
+                        runtime_cache[cache_key] = runtime_assets(code, message_cache[code], paths=paths)
+                    generated_runtime = runtime_cache[cache_key]
+                    output.update(generated_runtime)
+            render_key = page_key(cache, source, route, translations.get((code, rel)), locales,
+                           available, footer, generated_runtime, localized_routes,identity=path) if cache else None
+            if cache:
+                render_key = fingerprint([render_key, include_translated])
+            reused = cache.get('pages', path, render_key) if cache else None
+            if reused is not None:
+                output[path] = reused
+                cache.stats['reused'] += 1
+                continue
             result = source
             if code != 'en':
                 entry = translations[(code, rel)]
@@ -170,10 +209,10 @@ def build(out, include_translated=False, page_filter=None):
             assert_business_unchanged(source, result, route)
             path = (locale['prefix'] + '/' if locale['prefix'] else '') + rel
             output[path] = result
-    localize_search(output)
-    prefixes = [l['prefix'] + '/' if l['prefix'] else '' for l in locales]
-    generate_blog(output, prefixes, preview=include_translated)
-    validate_catalogs(output, prefixes, preview=include_translated)
+            if cache:
+                cache.put('pages', path, render_key, result)
+                cache.stats['rendered'] += 1
+    finish(output, locales, include_translated, cache, localize_search, generate_blog, validate_catalogs)
     out.mkdir(parents=True, exist_ok=True)
     # Only remove files created by our previous build.
     manifest = out / 'manifest.json'

@@ -7,6 +7,7 @@
  * marketing footer). DMG path comes from scripts/site-config.mjs.
  */
 import fs from 'node:fs';
+import { shouldBuildPage } from './build-targets.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -25,7 +26,7 @@ function footerPages(dir = ROOT) {
     if (dir === ROOT && ['account', 'paddle', 'spaces'].includes(entry.name)) continue;
     const file = path.join(dir, entry.name);
     if (entry.isDirectory()) result.push(...footerPages(file));
-    else if (entry.name.endsWith('.html') && FOOTER_RE.test(fs.readFileSync(file, 'utf8'))) result.push(file);
+    else if (entry.name.endsWith('.html') && shouldBuildPage(path.relative(ROOT,file)) && FOOTER_RE.test(fs.readFileSync(file, 'utf8'))) result.push(file);
   }
   return result;
 }

@@ -26,3 +26,6 @@ __pycache__/
 # Stable public download, generated from updates/appcast.xml during build.
 /updates/LaunchMe.dmg
 /.pages-build/
+
+# Disposable incremental build results and validation records.
+/.site-cache/

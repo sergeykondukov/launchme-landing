@@ -6,6 +6,7 @@
  * Source of truth for the DMG file name: scripts/site-config.mjs (also used by build-headers.mjs).
  */
 import fs from 'node:fs';
+import { shouldBuildPage } from './build-targets.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -156,6 +157,7 @@ function polishFaqLinkLabels(html) {
 
 function processFile(absPath) {
   const rel = path.relative(ROOT, absPath).split(path.sep).join('/');
+  if (!shouldBuildPage(rel)) return 0;
   let html = fs.readFileSync(absPath, 'utf8');
   const before = html;
 
