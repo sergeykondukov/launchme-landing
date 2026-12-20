@@ -8,6 +8,7 @@ from urllib.parse import urlsplit, urljoin
 from xml.etree import ElementTree
 from catalog import ROOT, ORIGIN
 from blog_catalog import validate_catalogs
+from build_cache import fingerprint
 
 class Metadata(HTMLParser):
     def __init__(self, source):
@@ -30,22 +31,45 @@ class Metadata(HTMLParser):
     def handle_data(self,value):
         if self.in_title:self.title+=value
 
-def validate(out):
+def validate(out, cache=None):
     manifest=json.loads((out/'manifest.json').read_text())
     metadata={}
+    page_hashes={}
     for rel in manifest['files']:
         file=out/rel
         if not file.is_file():raise ValueError(f'Missing generated output: {rel}')
         if not rel.endswith('.html'):continue
-        m=Metadata(file.read_text())
+        digest=cache.file_hash(file) if cache else None
+        previous=cache.get_value('metadata',rel,fingerprint([cache.engine,digest])) if cache else None
+        # Recheck pages if a dependency changed or disappeared, even when their HTML did not.
+        required={'lang','canonical','description','alternates','robots','title','assets'}
+        if (isinstance(previous,dict) and isinstance(previous.get('data'),dict)
+                and required<=previous['data'].keys() and isinstance(previous.get('assets'),dict)):
+            assets={p:cache.file_hash((out if p.startswith('output/') else ROOT)/p.split('/',1)[1])
+                    for p in previous['assets']}
+            if assets==previous['assets']:
+                m=Metadata.__new__(Metadata)
+                m.__dict__.update(previous['data'])
+                cache.stats['validationReused']+=1
+            else:
+                previous=None
+        else:
+            previous=None
+        if previous is None:
+            m=Metadata(file.read_text())
+            if cache:cache.stats['validated']+=1
+        if cache:page_hashes[rel]=digest
         route='/' + (str(Path(rel).parent)+'/' if rel.endswith('/index.html') else '' if rel=='index.html' else rel)
         if not m.lang or not m.title.strip() or len(m.description)!=1 or not m.description[0]:
             raise ValueError(f'Missing language/title/description: {rel}')
         if m.canonical!=[ORIGIN+route]:raise ValueError(f'Non-self canonical: {rel}')
+        if 'fil' in m.alternates or (rel.startswith('fil/') and m.lang!='tl'):
+            raise ValueError(f'Invalid Filipino language annotation: {rel}')
         if manifest.get('previewOnly') and not any('noindex' in r for r in m.robots):
             raise ValueError(f'Indexable draft: {rel}')
         if not manifest.get('previewOnly') and any('noindex' in r for r in m.robots):
             raise ValueError(f'Accidental noindex: {rel}')
+        dependencies={}
         for asset in m.assets:
             parsed=urlsplit(asset)
             if parsed.scheme or parsed.netloc:continue
@@ -53,7 +77,14 @@ def validate(out):
             path=urlsplit(urljoin(ORIGIN+route,asset)).path.lstrip('/')
             if not (out/path).is_file() and not (ROOT/path).is_file():
                 raise ValueError(f'Missing dependency: {rel}: {asset}')
+            if cache:
+                # Track both candidates: an output asset can disappear and fall back to the root.
+                for name,candidate in (('output/'+path,out/path),('source/'+path,ROOT/path)):
+                    dependencies[name]=cache.file_hash(candidate)
         metadata[ORIGIN+route]=m
+        if cache and previous is None:
+            fields={k:getattr(m,k) for k in ('lang','canonical','description','alternates','robots','title','assets')}
+            cache.put_value('metadata',rel,fingerprint([cache.engine,digest]),{'data':fields,'assets':dependencies})
     for url,m in metadata.items():
         if manifest.get('previewOnly'):
             if m.alternates:raise ValueError('Preview drafts must not advertise hreflang')
@@ -74,10 +105,15 @@ def validate(out):
         rel=parsed.path.lstrip('/')
         if not rel or rel.endswith('/'):rel+='index.html'
         if not (out/rel).is_file() and not (ROOT/rel).is_file():raise ValueError(f'Sitemap target missing: {url}')
-    blog_files = {rel: (out / rel).read_text() for rel in manifest['files']
-                  if rel.endswith('.html') and ('/blog/' in '/' + rel)}
-    prefixes = {rel[:-len('blog/index.html')] for rel in blog_files if rel.endswith('blog/index.html')}
-    validate_catalogs(blog_files, prefixes, preview=manifest.get('previewOnly', False))
+    blog_paths = [rel for rel in manifest['files'] if rel.endswith('.html') and '/blog/' in '/'+rel]
+    prefixes = {rel[:-len('blog/index.html')] for rel in blog_paths if rel.endswith('blog/index.html')}
+    for prefix in prefixes:
+        paths=[p for p in blog_paths if p.startswith(prefix+'blog/')]
+        key=fingerprint([cache.engine,manifest.get('previewOnly'),[(p,page_hashes[p]) for p in sorted(paths)]]) if cache else None
+        if not cache or cache.get_value('blog-check',prefix,key) is not True:
+            blog_files={p:(out/p).read_text() for p in paths}
+            validate_catalogs(blog_files,[prefix],preview=manifest.get('previewOnly',False))
+            if cache:cache.put_value('blog-check',prefix,key,True)
     print(f'Validated {len(metadata)} generated pages, assets, hreflang, sitemap and blog catalogs.')
     return len(metadata)
 

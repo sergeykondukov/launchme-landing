@@ -10527,7 +10527,25 @@
     "Last updated: Dec 16, 2026 · 9 min read": "最后更新：2026年12月16日 · 阅读约 9 分钟",
     "Color picker: Use the True Tone sensor to pick colors in the Colors category of Notch Clipboard.": "取色器：在刘海剪贴板的“颜色”分类中，使用 True Tone 传感器选取颜色。",
     "Clipboard history: Clear the entire history or only the selected category.": "剪贴板历史记录：可清除全部历史记录，也可仅清除所选分类。",
-    "December 18, 2026": "2026年12月18日"
+    "December 18, 2026": "2026年12月18日",
+    "December 20, 2026": "2026年12月20日",
+    "Animated app icons: Set animated icons using MP4, MOV, M4V, or GIF files.": "动态应用图标：使用 MP4、MOV、M4V 或 GIF 文件设置动态图标。",
+    "ChatGPT plugin: Generate and apply animated app icons created with code, such as 2D graphics.": "ChatGPT 插件：生成并应用通过代码创建的动态应用图标，例如 2D 图形。",
+    "Color picker: Automatically scan colors with the True Tone sensor in an updated interface.": "取色器：在更新后的界面中，使用 True Tone 传感器自动扫描颜色。",
+    "Pocket: Drag and drop images from your browser into Pocket.": "Pocket：将浏览器中的图片拖放到 Pocket。",
+    "Pocket: Copy and paste with Cmd+C and Cmd+V.": "Pocket：使用 Cmd+C 和 Cmd+V 进行复制和粘贴。",
+    "Fixed long delays when preparing image previews in Clipboard.": "修复了剪贴板中图片预览准备时间过长的问题。",
+    "New screenshots are prepared in Clipboard without delays.": "新截图可在剪贴板中立即准备就绪，不再延迟。",
+    "Create animated app icons": "创建动态应用图标",
+    "The ChatGPT Plugin can also generate and apply animated app icons. Ask for animations that can be created with code, such as looping 2D graphics. LaunchMe supports MP4, MOV, M4V and GIF files for animated app icons.": "ChatGPT 插件还可以生成并应用动态应用图标。你可以请求通过代码创建的动画，例如循环播放的 2D 图形。LaunchMe 支持使用 MP4、MOV、M4V 和 GIF 文件作为动态应用图标。",
+    "ChatGPT Plugin animated app icon demonstration": "使用 ChatGPT 插件创建动态应用图标的演示",
+    "Create an animated icon with ChatGPT and apply it to Finder in LaunchMe.": "使用 ChatGPT 创建动态图标，并在 LaunchMe 中将其应用到 Finder。",
+    "Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.": "Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.",
+    "Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.": "Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.",
+    "Set it to Finder with": "Set it to Finder with",
+    "@LaunchMe": "@LaunchMe",
+    "Select @LaunchMe and try this prompt:": "选择 @LaunchMe，然后试试以下提示词：",
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
   },
   "pageOverrides": {
     "pricing/index.html": {

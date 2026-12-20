@@ -52,20 +52,22 @@ def sitemaps(out, locales, translations, sources):
     return files
 
 
-def run(target):
-    build_download(ROOT)  # Shared payload for stable links, also for standalone/local builds.
+def run(target, cache=None, inputs=None, download=True, keep_stage=False):
+    if download:
+        build_download(ROOT)  # Shared payload for standalone/local builds.
     build.SKIP_OUTDATED = True
     stage = ROOT / '.localization-stage'
     if stage.exists():
         shutil.rmtree(stage)
-    build.build(stage)  # non-preview: published pages only, no noindex, hreflang included
-    locales, sources, translations = build.load_inputs(False)
+    inputs = inputs or build.load_inputs(False,cache=cache)
+    build.build(stage,cache=cache,inputs=inputs)  # non-preview, no noindex, hreflang included
+    locales, sources, translations = inputs
     for code, rel in build.OUTDATED:
         print(f'WARNING outdated translation skipped (English fallback): {code}/{rel}', file=sys.stderr)
     manifest = json.loads((stage / 'manifest.json').read_text())
     if manifest.get('previewOnly'):
         raise ValueError('Refusing to publish a preview build')
-    validate(stage)  # canonical, hreflang reciprocity, x-default, dependencies, no noindex
+    validate(stage,cache=cache)  # common graph checks run even when page HTML is reused
     extra = sitemaps(stage, locales, translations, sources)
     for rel, text in extra.items():
         (stage / rel).parent.mkdir(parents=True, exist_ok=True)
@@ -84,10 +86,12 @@ def run(target):
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, destination)
         copied += 1
-    shutil.rmtree(stage)
+    if not keep_stage:
+        shutil.rmtree(stage)
     published = sum(1 for e in translations.values() if e['status'] == 'published')
     print(f'Published build: {published} localized pages, {copied} files written to {target}. '
           f'Sitemap index: {ORIGIN}/sitemaps/index.xml')
+    return stage
 
 
 if __name__ == '__main__':

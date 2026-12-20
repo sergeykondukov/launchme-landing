@@ -9,6 +9,7 @@
  * DMG path: scripts/site-config.mjs (shared with Sparkle / hero / article CTAs).
  */
 import fs from 'node:fs';
+import { shouldBuildPage } from './build-targets.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -217,6 +218,7 @@ function main() {
 
   let updated = 0;
   for (const [rel, cfg] of Object.entries(PAGE_HEADERS)) {
+    if (!shouldBuildPage(rel)) continue;
     const filePath = path.join(ROOT, rel);
     if (!fs.existsSync(filePath)) {
       console.warn(`skip (missing): ${rel}`);

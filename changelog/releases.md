@@ -1,3 +1,16 @@
+# 4.02.0 | 2026-12-20
+
+## New Features
+- Animated app icons: Set animated icons using MP4, MOV, M4V, or GIF files.
+- ChatGPT plugin: Generate and apply animated app icons created with code, such as 2D graphics.
+- Color picker: Automatically scan colors with the True Tone sensor in an updated interface.
+- Pocket: Drag and drop images from your browser into Pocket.
+- Pocket: Copy and paste with Cmd+C and Cmd+V.
+
+## Bug Fixes
+- Fixed long delays when preparing image previews in Clipboard.
+- New screenshots are prepared in Clipboard without delays.
+
 # 4.01.0 | 2026-12-18
 
 ## New Features

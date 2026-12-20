@@ -10,6 +10,21 @@ export const chatgptPluginPage = {
       'The LaunchMe ChatGPT Plugin turns an icon idea into a custom look for your apps. Ask for an icon for any application in your LaunchMe catalog, from Finder to your favorite editor, or request matching icons for all your apps at once.',
       'Describe the colors, materials and mood you want: plush 3D, soft clay, stained glass, pixel art or a Christmas theme. ChatGPT creates the images, and LaunchMe applies them to the right apps automatically. Ask for no background and the workflow handles background removal too, without a separate manual upload.',
     ] },
+    { title: 'Create animated app icons', paragraphs: [
+      'The ChatGPT Plugin can also generate and apply animated app icons. Ask for animations that can be created with code, such as looping 2D graphics. LaunchMe supports MP4, MOV, M4V and GIF files for animated app icons.',
+      'Select @LaunchMe and try this prompt:',
+    ], prompt: {
+      paragraphs: [
+        'Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.',
+        'Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.',
+        'Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.',
+      ],
+      action: 'Set it to Finder with',
+    }, video: {
+      src: '/images/features-own-page/chatgpt-plugin/chatgpt-plugin-animated-icon.mp4', width: 1280, height: 828,
+      label: 'ChatGPT Plugin animated app icon demonstration',
+      caption: 'Create an animated icon with ChatGPT and apply it to Finder in LaunchMe.',
+    } },
     { title: 'Connect from LaunchMe, then select @LaunchMe', paragraphs: [
       'Open settings from the LaunchMe Dock or Notch, or open the Settings Panel in the main launcher window. Find MCP Plugin and click Connect ChatGPT. With the ChatGPT desktop app installed, LaunchMe sets up the connection for you.',
       'After ChatGPT restarts to load the plugin, open a new local chat and mention @LaunchMe in your request. Describe the icon and name the app. ChatGPT and LaunchMe handle generation, background removal when requested, and installation. Keep LaunchMe running while they work.',

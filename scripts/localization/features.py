@@ -10,8 +10,10 @@ def searchable_text(source):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', source))).strip()
 
 
-def localize_search(output):
+def localize_search(output, selected=None):
     for path, source in list(output.items()):
+        if selected is not None and path not in selected:
+            continue
         if path != 'features/index.html' and not path.endswith('/features/index.html'):
             continue
 

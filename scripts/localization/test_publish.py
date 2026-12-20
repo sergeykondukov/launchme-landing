@@ -1,6 +1,9 @@
 import re
 import shutil
 import unittest
+import os
+import json
+from pathlib import Path
 from xml.etree import ElementTree
 
 import publish
@@ -12,12 +15,21 @@ NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 class PublishBuildTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        existing=os.environ.get('LOCALIZATION_TEST_BUILD')
+        cls.existing=bool(existing)
+        if existing:
+            cls.out=Path(existing).resolve()
+            manifest=json.loads((cls.out/'manifest.json').read_text())
+            if manifest.get('previewOnly'):
+                raise ValueError('Publication tests require the actual production build')
+            return
         cls.out = ROOT / '.localization-publish-test'
         publish.run(cls.out)
 
     @classmethod
     def tearDownClass(cls):
-        shutil.rmtree(cls.out, ignore_errors=True)
+        if not cls.existing:
+            shutil.rmtree(cls.out, ignore_errors=True)
 
     def test_sitemap_index_lists_each_language_and_files_exist(self):
         index = ElementTree.parse(self.out / 'sitemaps/index.xml').getroot()

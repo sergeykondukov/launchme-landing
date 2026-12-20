@@ -17,6 +17,11 @@ on:
       - main
   # Lets you run the workflow manually from the Actions tab (useful after changing secrets).
   workflow_dispatch:
+    inputs:
+      full_rebuild:
+        description: Rebuild and validate every page without cached results
+        type: boolean
+        default: false
 
 # Opt into Node 24 runtime for GitHub-hosted JavaScript actions ahead of Node 20 removal.
 env:
@@ -54,51 +59,32 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Verify localization safety and approved sales routes
-        run: |
-          pnpm run test:download
-          pnpm run test:pages
-          pnpm run test:features
-          pnpm run test:blog
-          pnpm run test:localization
-          pnpm run localization:validate
+      # Cache only disposable generated HTML and checks. Browser env config is rebuilt every run.
+      - name: Restore successful build results
+        id: site-cache
+        uses: actions/cache/restore@v5
+        with:
+          path: .site-cache
+          key: ${{ runner.os }}-site-v1-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            ${{ runner.os }}-site-v1-
 
-      - name: Verify Spaces catalog generator
-        run: pnpm run test:spaces
-
-      # Secrets you added in GitHub become env vars only for this step (they are not written into the repo).
-      - name: Build static assets (Supabase + Paddle config)
-        run: pnpm run build
+      # Build once, validate changed pages and their dependencies, and check the complete SEO graph.
+      # Publication contract tests consume this same build rather than generating another site.
+      - name: Build and check affected pages
+        run: pnpm run build:ci
         env:
+          SITE_FULL_REBUILD: ${{ inputs.full_rebuild && 'true' || 'false' }}
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
           NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
           PADDLE_CLIENT_TOKEN: ${{ secrets.PADDLE_CLIENT_TOKEN }}
           PADDLE_ENV: ${{ secrets.PADDLE_ENV }}
 
-      # Guardrail: fail deploy early if generated browser files are missing.
-      - name: Verify generated bundles exist
-        run: |
-          test -f js/account.bundle.js
-          test -f js/paddle-config.js
-          test -f spaces/catalog.json
-          test -f updates/LaunchMe.dmg
-
-      # Generators must preserve the English sources approved by each translation.
-      - name: Verify translation hashes after static generators
-        run: pnpm run localization:validate
-
-      # Generate the localized site from published translations AFTER the main build, so shared scripts
-      # (cookie consent, dock, header) and English pages are final. Fails on invalid canonical/hreflang/
-      # sitemap output. Writes only into the CI workspace — never committed.
-      - name: Build localized site (published translations, hreflang, sitemaps)
-        run: |
-          python3 scripts/localization/publish.py --into-site .
-          test -f sitemaps/index.xml
-          test -f de/index.html
-
-      # Apply after localization so shared metadata never invalidates translation source hashes.
-      - name: Prepare public Pages artifact and unify preview images
-        run: pnpm run build:pages
+      - name: Save successful build results
+        uses: actions/cache/save@v5
+        with:
+          path: .site-cache
+          key: ${{ steps.site-cache.outputs.cache-primary-key }}
 
       # The Pages artifact must be small; node_modules is huge and not served to visitors.
       - name: Remove node_modules before upload

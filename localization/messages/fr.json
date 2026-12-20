@@ -10527,7 +10527,25 @@
     "Last updated: Dec 16, 2026 · 9 min read": "Dernière mise à jour : 16 décembre 2026 · 9 min de lecture",
     "Color picker: Use the True Tone sensor to pick colors in the Colors category of Notch Clipboard.": "Sélecteur de couleurs : utilisez le capteur True Tone pour sélectionner des couleurs dans la catégorie Couleurs du presse-papiers de la Notch.",
     "Clipboard history: Clear the entire history or only the selected category.": "Historique du presse-papiers : effacez tout l’historique ou uniquement la catégorie sélectionnée.",
-    "December 18, 2026": "18 décembre 2026"
+    "December 18, 2026": "18 décembre 2026",
+    "December 20, 2026": "20 décembre 2026",
+    "Animated app icons: Set animated icons using MP4, MOV, M4V, or GIF files.": "Icônes d’apps animées : Définissez des icônes animées à partir de fichiers MP4, MOV, M4V ou GIF.",
+    "ChatGPT plugin: Generate and apply animated app icons created with code, such as 2D graphics.": "Plugin ChatGPT : Générez et appliquez des icônes d’apps animées créées avec du code, comme des graphismes 2D.",
+    "Color picker: Automatically scan colors with the True Tone sensor in an updated interface.": "Sélecteur de couleurs : Détectez automatiquement les couleurs avec le capteur True Tone dans une interface repensée.",
+    "Pocket: Drag and drop images from your browser into Pocket.": "Pocket : Glissez-déposez des images depuis votre navigateur dans Pocket.",
+    "Pocket: Copy and paste with Cmd+C and Cmd+V.": "Pocket : Copiez et collez avec Cmd+C et Cmd+V.",
+    "Fixed long delays when preparing image previews in Clipboard.": "Correction des longs délais de préparation des aperçus d’images dans le presse-papiers.",
+    "New screenshots are prepared in Clipboard without delays.": "Les nouvelles captures d’écran sont préparées dans le presse-papiers sans délai.",
+    "Create animated app icons": "Créez des icônes d’apps animées",
+    "The ChatGPT Plugin can also generate and apply animated app icons. Ask for animations that can be created with code, such as looping 2D graphics. LaunchMe supports MP4, MOV, M4V and GIF files for animated app icons.": "Le plugin ChatGPT peut aussi générer et appliquer des icônes d’apps animées. Demandez des animations réalisables avec du code, comme des graphismes 2D en boucle. LaunchMe prend en charge les fichiers MP4, MOV, M4V et GIF pour les icônes d’apps animées.",
+    "ChatGPT Plugin animated app icon demonstration": "Démonstration d’icônes d’apps animées avec le plugin ChatGPT",
+    "Create an animated icon with ChatGPT and apply it to Finder in LaunchMe.": "Créez une icône animée avec ChatGPT et appliquez-la à Finder dans LaunchMe.",
+    "Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.": "Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.",
+    "Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.": "Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.",
+    "Set it to Finder with": "Set it to Finder with",
+    "@LaunchMe": "@LaunchMe",
+    "Select @LaunchMe and try this prompt:": "Sélectionnez @LaunchMe et essayez ce prompt :",
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
   },
   "pageOverrides": {
     "pricing/index.html": {

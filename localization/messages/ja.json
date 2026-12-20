@@ -10527,7 +10527,25 @@
     "Last updated: Dec 16, 2026 · 9 min read": "最終更新：2026年12月16日 · 9分で読めます",
     "Color picker: Use the True Tone sensor to pick colors in the Colors category of Notch Clipboard.": "カラーピッカー：ノッチのクリップボードの「カラー」カテゴリで、True Toneセンサーを使って色を選択できます。",
     "Clipboard history: Clear the entire history or only the selected category.": "クリップボード履歴：すべての履歴、または選択したカテゴリだけを消去できます。",
-    "December 18, 2026": "2026年12月18日"
+    "December 18, 2026": "2026年12月18日",
+    "December 20, 2026": "2026年12月20日",
+    "Animated app icons: Set animated icons using MP4, MOV, M4V, or GIF files.": "動くアプリアイコン：MP4、MOV、M4V、GIF ファイルを使って、動くアイコンを設定できます。",
+    "ChatGPT plugin: Generate and apply animated app icons created with code, such as 2D graphics.": "ChatGPT プラグイン：2D グラフィックスなど、コードで作成した動くアプリアイコンを生成して適用できます。",
+    "Color picker: Automatically scan colors with the True Tone sensor in an updated interface.": "カラーピッカー：新しいインターフェースで、True Tone センサーを使って色を自動スキャンできます。",
+    "Pocket: Drag and drop images from your browser into Pocket.": "Pocket：ブラウザから Pocket に画像をドラッグ＆ドロップできます。",
+    "Pocket: Copy and paste with Cmd+C and Cmd+V.": "Pocket：Cmd+C と Cmd+V でコピー＆ペーストできます。",
+    "Fixed long delays when preparing image previews in Clipboard.": "クリップボードで画像プレビューの準備に時間がかかりすぎる問題を修正しました。",
+    "New screenshots are prepared in Clipboard without delays.": "新しく撮影したスクリーンショットが、クリップボードで遅延なく準備されるようになりました。",
+    "Create animated app icons": "動くアプリアイコンを作成",
+    "The ChatGPT Plugin can also generate and apply animated app icons. Ask for animations that can be created with code, such as looping 2D graphics. LaunchMe supports MP4, MOV, M4V and GIF files for animated app icons.": "ChatGPT プラグインでは、動くアプリアイコンの生成と適用もできます。ループする 2D グラフィックスなど、コードで作成できるアニメーションをリクエストしてください。LaunchMe は、動くアプリアイコン用に MP4、MOV、M4V、GIF ファイルをサポートしています。",
+    "ChatGPT Plugin animated app icon demonstration": "ChatGPT プラグインで動くアプリアイコンを作成するデモ",
+    "Create an animated icon with ChatGPT and apply it to Finder in LaunchMe.": "ChatGPT で動くアイコンを作成し、LaunchMe で Finder に適用できます。",
+    "Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.": "Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.",
+    "Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.": "Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.",
+    "Set it to Finder with": "Set it to Finder with",
+    "@LaunchMe": "@LaunchMe",
+    "Select @LaunchMe and try this prompt:": "@LaunchMe を選んで、次のプロンプトを試してください：",
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
   },
   "pageOverrides": {
     "pricing/index.html": {
