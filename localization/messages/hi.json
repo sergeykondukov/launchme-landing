@@ -10527,7 +10527,25 @@
     "Last updated: Dec 16, 2026 · 9 min read": "अंतिम अपडेट: 16 दिसंबर 2026 · पढ़ने में 9 मिनट",
     "Color picker: Use the True Tone sensor to pick colors in the Colors category of Notch Clipboard.": "रंग चुनें: नॉच क्लिपबोर्ड की रंग श्रेणी में True Tone सेंसर से रंग चुनें।",
     "Clipboard history: Clear the entire history or only the selected category.": "क्लिपबोर्ड इतिहास: पूरा इतिहास मिटाएँ या केवल चुनी हुई श्रेणी का इतिहास साफ़ करें।",
-    "December 18, 2026": "18 दिसंबर 2026"
+    "December 18, 2026": "18 दिसंबर 2026",
+    "December 20, 2026": "20 दिसंबर 2026",
+    "Animated app icons: Set animated icons using MP4, MOV, M4V, or GIF files.": "एनिमेटेड ऐप आइकन: MP4, MOV, M4V या GIF फ़ाइलों का उपयोग करके एनिमेटेड आइकन सेट करें।",
+    "ChatGPT plugin: Generate and apply animated app icons created with code, such as 2D graphics.": "ChatGPT प्लगइन: कोड से बनाए गए एनिमेटेड ऐप आइकन, जैसे 2D ग्राफ़िक्स, जनरेट करें और लागू करें।",
+    "Color picker: Automatically scan colors with the True Tone sensor in an updated interface.": "कलर पिकर: नए इंटरफ़ेस में True Tone सेंसर से रंगों को अपने आप स्कैन करें।",
+    "Pocket: Drag and drop images from your browser into Pocket.": "Pocket: अपने ब्राउज़र से इमेज खींचकर Pocket में छोड़ें।",
+    "Pocket: Copy and paste with Cmd+C and Cmd+V.": "Pocket: Cmd+C और Cmd+V से कॉपी और पेस्ट करें।",
+    "Fixed long delays when preparing image previews in Clipboard.": "क्लिपबोर्ड में इमेज प्रीव्यू तैयार करने में होने वाली लंबी देरी ठीक की गई है।",
+    "New screenshots are prepared in Clipboard without delays.": "नए स्क्रीनशॉट अब क्लिपबोर्ड में बिना देरी के तैयार होते हैं।",
+    "Create animated app icons": "एनिमेटेड ऐप आइकन बनाएँ",
+    "The ChatGPT Plugin can also generate and apply animated app icons. Ask for animations that can be created with code, such as looping 2D graphics. LaunchMe supports MP4, MOV, M4V and GIF files for animated app icons.": "ChatGPT प्लगइन एनिमेटेड ऐप आइकन भी जनरेट करके लागू कर सकता है। ऐसे एनिमेशन का अनुरोध करें जो कोड से बनाए जा सकें, जैसे लूप में चलने वाले 2D ग्राफ़िक्स। LaunchMe एनिमेटेड ऐप आइकन के लिए MP4, MOV, M4V और GIF फ़ाइलों को सपोर्ट करता है।",
+    "ChatGPT Plugin animated app icon demonstration": "ChatGPT प्लगइन से एनिमेटेड ऐप आइकन बनाने का प्रदर्शन",
+    "Create an animated icon with ChatGPT and apply it to Finder in LaunchMe.": "ChatGPT से एनिमेटेड आइकन बनाएँ और LaunchMe में उसे Finder पर लागू करें।",
+    "Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.": "Start with overlapping leaves completely hiding the bird. The foliage must extend beyond all four edges and corners, with no empty space or visible margins. The leaves smoothly part to reveal the bird peeking from behind them. The bird looks left, then right. At the end, the leaves close again, completely hiding the bird and returning to exactly the initial composition for a seamless loop.",
+    "Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.": "Keep the camera fixed, the character design consistent, and the motion smooth and playful. Fill the entire square canvas. No text, timestamps, borders, rounded corners, watermarks, or audio.",
+    "Set it to Finder with": "Set it to Finder with",
+    "@LaunchMe": "@LaunchMe",
+    "Select @LaunchMe and try this prompt:": "@LaunchMe चुनें और यह प्रॉम्प्ट आज़माएँ:",
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
   },
   "pageOverrides": {
     "pricing/index.html": {
