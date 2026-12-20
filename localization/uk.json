@@ -30831,7 +30831,7 @@
     },
     "features/index.html": {
       "status": "published",
-      "sourceHash": "a9c54cbb575b471b7c5b8f2980a711b719020563222eb7a86958bebf80d476d5",
+      "sourceHash": "a91fc22679b342b8bd7c31ec551089407bc77088687c10c39fb510343b6e1bb6",
       "units": {
         "text:00000": "Функції LaunchMe — Notch, Dock, лаунчер застосунків і музика для Mac",
         "attribute:00001": "Ознайомтеся з функціями LaunchMe для Mac: Notch і Dynamic Island, налаштовуваний Dock, повноекранний лаунчер застосунків і музичні віджети. Шукайте безплатні та PRO-функції.",

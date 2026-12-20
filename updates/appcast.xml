@@ -7,50 +7,33 @@
     <language>en</language>
     <!-- Newest release first (Sparkle reads the feed and picks the latest matching item). -->
     <item>
-      <title>Version 4.01.0</title>
-      <pubDate>Fri, 18 Dec 2026 10:51:36 +0000</pubDate>
-      <sparkle:version>190</sparkle:version>
-      <sparkle:shortVersionString>4.01.0</sparkle:shortVersionString>
+      <title>Version 4.02.0</title>
+      <pubDate>Sun, 20 Dec 2026 13:16:14 +0000</pubDate>
+      <sparkle:version>191</sparkle:version>
+      <sparkle:shortVersionString>4.02.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
       <description><![CDATA[
-      <h2>What's New in LaunchMe 4.0</h2>
+      <h2>What's New in LaunchMe 4.02.0</h2>
 
+      <h3>New Features</h3>
       <ul>
-        <li><strong>Ask AI:</strong> Chat with ChatGPT, Apple Cloud, Apple Cloud Pro, or Apple On-Device from the launcher, Dock, notch, or a dedicated window. Includes voice dictation, follow-up questions, and support for 18 languages.</li>
-        <li><strong>Full chat workspace:</strong> Local chat history, search, pinned chats, color tags, custom sections, bulk deletion, and context usage tracking with conversation summarization.</li>
-        <li><strong>Files and images:</strong> Attach documents and images, extract text from scanned PDFs and photos, and create images with Image Playground.</li>
-        <li><strong>Instant answers:</strong> Check Mac storage, memory, CPU usage, temperatures, fans, and unused apps. Look up calendar events or prepare a new event from a sentence.</li>
-        <li><strong>Business and Breaks insights:</strong> Get metric cards and AI analysis based on connected revenue services and your work and rest history.</li>
-        <li><strong>Smarter search tools:</strong> Natural-language calculations, percentages, unit and currency conversions, cryptocurrency prices, date calculations, multilingual file search, and translation.</li>
-        <li><strong>AI app icons:</strong> Generate custom app icons and apply them directly in LaunchMe.</li>
-        <li><strong>ChatGPT integration:</strong> Connect the ChatGPT desktop app to customize individual app icons or create matching icon sets for your active LaunchMe Space.</li>
-        <li><strong>Breaks:</strong> Track work and rest with schedules, manual overrides, statistics, Break Rhythm Score, demo mode, and interactive notch controls alongside music.</li>
-        <li><strong>Mirror widget:</strong> Use your camera as a mirror in the notch.</li>
-        <li><strong>Revenue notifications:</strong> Receive notch alerts for payments and free-trial activity, with RevenueCat chart-based event detection.</li>
-        <li><strong>Free-trial metrics:</strong> Track active trials, new trials, and trial conversion in Business widgets.</li>
-      </ul>
-
-      <h3>Improvements</h3>
-      <ul>
-        <li>Apple Notes search now keeps a persistent index, refreshes changed notes, and works without opening Notes.</li>
-        <li>Added outlines to large notch notifications and improved notch border visibility.</li>
-        <li>Unified compact notch activity layouts for music, timers, Pomodoro, breaks, and downloads.</li>
-        <li>Updated the LaunchMe app icon.</li>
+        <li><strong>Animated app icons:</strong> Set animated icons using MP4, MOV, M4V, or GIF files.</li>
+        <li><strong>ChatGPT plugin:</strong> Generate and apply animated app icons created with code, such as 2D graphics.</li>
+        <li><strong>Color picker:</strong> Automatically scan colors with the True Tone sensor in an updated interface.</li>
+        <li><strong>Pocket:</strong> Drag and drop images from your browser into Pocket.</li>
+        <li><strong>Pocket:</strong> Copy and paste with Cmd+C and Cmd+V.</li>
       </ul>
 
       <h3>Bug Fixes</h3>
       <ul>
-        <li>Fixed dragging clipboard items out of the notch when an invisible window intercepted the drag.</li>
-        <li>Fixed click handling for compact notch activities and controls.</li>
-        <li>Fixed download indicator layout in the notch.</li>
-        <li>Fixed compact calendar dates and text clipping in some locales.</li>
-        <li>Fixed launcher dismissal when opening separate windows.</li>
+        <li>Fixed long delays when preparing image previews in Clipboard.</li>
+        <li>New screenshots are prepared in Clipboard without delays.</li>
       </ul>
       ]]></description>
         <enclosure
-          url="https://launchmeapp.com/updates/LaunchMeDirect-4.01.0.dmg"
-          sparkle:edSignature="5ZUv+Fnhf7CTw4EVq9FeVpgfECw9M7f9/B2pFGc3LcHIbPbXnHrAxpahH+w5Xo0wGn8kcUaA3qhQ1PgszweJDw=="
-          length="57767284"
+          url="https://launchmeapp.com/updates/LaunchMeDirect-4.02.0.dmg"
+          sparkle:edSignature="3R4Q0wuGm7nN3npVc2VaQnoR9gZhtTWN5w6maaqggqp4My3uGMWEsZIEboi3rc61kdlt0Z2qTeR9eaZSxxvPBg=="
+          length="58045375"
           type="application/x-apple-diskimage"/>
       </item>
   </channel>

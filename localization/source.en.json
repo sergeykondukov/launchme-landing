@@ -156257,7 +156257,7 @@
     },
     "features/index.html": {
       "route": "/features/",
-      "sourceHash": "a9c54cbb575b471b7c5b8f2980a711b719020563222eb7a86958bebf80d476d5",
+      "sourceHash": "a91fc22679b342b8bd7c31ec551089407bc77088687c10c39fb510343b6e1bb6",
       "units": {
         "text:00000": "LaunchMe Features — Notch, Dock, Apps Launcher & Music for Mac",
         "attribute:00001": "Explore LaunchMe features for Mac: Notch and Dynamic Island, a customizable Dock, full screen apps launcher and music widgets. Search Free and PRO features.",
@@ -156576,9 +156576,9 @@
         "attribute:00314": "Back to top"
       },
       "scriptsRequiringReview": [
-        "/js/cookie-consent.js",
         "/js/video-playback.js",
         "/js/features.js",
+        "/js/cookie-consent.js",
         "/js/header-scroll.js",
         "/js/header-menu.js",
         "/js/interactive-footer.js"

@@ -30831,7 +30831,7 @@
     },
     "features/index.html": {
       "status": "published",
-      "sourceHash": "a9c54cbb575b471b7c5b8f2980a711b719020563222eb7a86958bebf80d476d5",
+      "sourceHash": "a91fc22679b342b8bd7c31ec551089407bc77088687c10c39fb510343b6e1bb6",
       "units": {
         "text:00000": "Mga Feature ng LaunchMe — Notch, Dock, app launcher, at musika para sa Mac",
         "attribute:00001": "Tuklasin ang mga feature ng LaunchMe para sa Mac: Notch at Dynamic Island, nako-customize na Dock, full-screen app launcher, at mga music widget. Maghanap ng mga libre at PRO na feature.",
