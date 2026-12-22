@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "Seleziona @LaunchMe e prova questo prompt:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "22 dicembre 2026",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Gestione delle finestre tramite Notch: trascina una finestra sulla tacca e disponila in metà, quarti, parte superiore e inferiore, terzi o quattro colonne.",
+    "Customizable shortcuts for window placement and centering.": "Scorciatoie personalizzabili per posizionare e centrare le finestre.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "Pannelli del Dock espansi al passaggio del puntatore per meteo, orologi mondiali, eventi del calendario, musica con testi, Breaks e metriche aziendali.",
+    "Notch widget gallery update with size options and style previews.": "Galleria dei widget di Notch aggiornata con opzioni di dimensione e anteprime degli stili.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Scorciatoie AI dedicate per aprire AI Chat in Notch o AI Input nel Dock.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Modifica delle cartelle del Dock: rinomina le cartelle create nel Dock e aggiungi o rimuovi app.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "Controlli di avvio all’accesso: abilita l’avvio automatico e scegli se aprire la finestra principale o avviare in background.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "Nuovo stile di calendario “Months”: un mese nei widget quadrati e due mesi nei widget larghi.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Corretto il ridimensionamento di più finestre sovrapposte al Dock, comprese le app che ripristinano l’altezza precedente.",
+    "Window placement now respects app minimum size limits.": "Il posizionamento delle finestre ora rispetta i limiti di dimensione minima delle app.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Corretto il contenuto delle previsioni che fuoriusciva dai limiti nello stile meteo Almanac.",
+    "Fixed the header layout in Large Notch.": "Corretto il layout dell’intestazione nel Notch grande.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Aggiunte guide uniformi per le autorizzazioni al controllo del Mac e all’accesso completo al disco.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "Ridotti gli aggiornamenti non necessari dell’interfaccia e ottimizzato il rendering dei pannelli del Dock. La generazione dei contorni è circa 3.2 volte più veloce nei benchmark interni."
   },
   "pageOverrides": {
     "pricing/index.html": {

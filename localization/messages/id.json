@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "Pilih @LaunchMe, lalu coba prompt ini:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "22 Desember 2026",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Pengelolaan jendela melalui Notch: seret jendela ke notch dan atur dalam setengah, seperempat, bagian atas dan bawah, sepertiga, atau empat kolom.",
+    "Customizable shortcuts for window placement and centering.": "Pintasan yang dapat disesuaikan untuk menempatkan dan memusatkan jendela.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "Panel Dock yang meluas saat kursor diarahkan untuk cuaca, jam dunia, acara kalender, musik dengan lirik, Breaks, dan metrik bisnis.",
+    "Notch widget gallery update with size options and style previews.": "Galeri widget Notch diperbarui dengan pilihan ukuran dan pratinjau gaya.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Pintasan AI khusus untuk membuka AI Chat di Notch atau AI Input di Dock.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Pengeditan folder Dock: ganti nama folder yang dibuat di Dock serta tambahkan atau hapus aplikasi.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "Kontrol mulai saat login: aktifkan peluncuran otomatis dan pilih apakah jendela utama dibuka atau aplikasi dimulai di latar belakang.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "Gaya kalender “Months” baru: satu bulan di widget persegi dan dua bulan di widget lebar.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Memperbaiki perubahan ukuran beberapa jendela yang menutupi Dock, termasuk aplikasi yang memulihkan tinggi sebelumnya.",
+    "Window placement now respects app minimum size limits.": "Penempatan jendela kini mematuhi batas ukuran minimum aplikasi.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Memperbaiki konten prakiraan yang meluap pada gaya cuaca Almanac.",
+    "Fixed the header layout in Large Notch.": "Memperbaiki tata letak header pada Notch besar.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Menambahkan panduan izin yang konsisten untuk kontrol Mac dan Akses Disk Penuh.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "Mengurangi pembaruan antarmuka yang tidak perlu dan mengoptimalkan rendering panel Dock. Pembuatan kontur sekitar 3.2 kali lebih cepat dalam tolok ukur internal."
   },
   "pageOverrides": {
     "pricing/index.html": {

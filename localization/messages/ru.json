@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "Выберите @LaunchMe и попробуйте этот промпт:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "22 декабря 2026 г.",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Управление окнами через Notch: перетащите окно к вырезу экрана и выберите размещение: половины, четверти, верх и низ, трети или четыре колонки.",
+    "Customizable shortcuts for window placement and centering.": "Настраиваемые сочетания клавиш для размещения и центрирования окон.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "Раскрывающиеся при наведении панели Dock для погоды, мировых часов, событий календаря, музыки с текстами песен, Breaks и бизнес-показателей.",
+    "Notch widget gallery update with size options and style previews.": "Обновлённая галерея виджетов Notch с выбором размеров и предпросмотром стилей.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Отдельные сочетания клавиш для открытия AI Chat в Notch или AI Input в Dock.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Редактирование папок Dock: переименовывайте созданные в Dock папки, добавляйте и удаляйте приложения.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "Настройки запуска при входе в систему: включите автоматический запуск и выберите, открывать главное окно или запускать приложение в фоне.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "Новый стиль календаря «Months»: один месяц в квадратных виджетах и два месяца в широких.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Исправлено изменение размеров нескольких окон, перекрывающих Dock, в том числе в приложениях, которые восстанавливают прежнюю высоту окна.",
+    "Window placement now respects app minimum size limits.": "При размещении окон теперь учитываются ограничения приложений на минимальный размер.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Исправлен выход содержимого прогноза за границы погодного стиля Almanac.",
+    "Fixed the header layout in Large Notch.": "Исправлено расположение заголовка в большом Notch.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Добавлены единообразные инструкции по разрешениям на управление Mac и полный доступ к диску.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "Сокращены лишние обновления интерфейса и оптимизирована отрисовка панелей Dock. По внутренним тестам генерация контуров ускорилась примерно в 3.2 раза."
   },
   "pageOverrides": {
     "index.html": {

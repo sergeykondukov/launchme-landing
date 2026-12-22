@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "Sélectionnez @LaunchMe et essayez ce prompt :",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "22 décembre 2026",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Gestion des fenêtres via Notch : faites glisser une fenêtre vers l’encoche et disposez-la en moitiés, quarts, haut et bas, tiers ou quatre colonnes.",
+    "Customizable shortcuts for window placement and centering.": "Raccourcis personnalisables pour placer et centrer les fenêtres.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "Panneaux du Dock agrandis au survol pour la météo, les horloges mondiales, les événements du calendrier, la musique avec paroles, Breaks et les indicateurs d’activité.",
+    "Notch widget gallery update with size options and style previews.": "Galerie de widgets Notch mise à jour avec des options de taille et des aperçus des styles.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Raccourcis IA dédiés pour ouvrir AI Chat dans Notch ou AI Input dans le Dock.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Modification des dossiers du Dock : renommez les dossiers créés dans le Dock et ajoutez ou retirez des apps.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "Options de démarrage à l’ouverture de session : activez le lancement automatique et choisissez d’ouvrir la fenêtre principale ou de démarrer en arrière-plan.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "Nouveau style de calendrier « Months » : un mois dans les widgets carrés et deux mois dans les widgets larges.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Correction du redimensionnement de plusieurs fenêtres chevauchant le Dock, y compris pour les apps qui rétablissent leur hauteur précédente.",
+    "Window placement now respects app minimum size limits.": "Le placement des fenêtres respecte désormais les limites de taille minimale des apps.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Correction du débordement des prévisions dans le style météo Almanac.",
+    "Fixed the header layout in Large Notch.": "Correction de la disposition de l’en-tête dans le grand Notch.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Ajout de guides cohérents pour les autorisations de contrôle du Mac et l’accès complet au disque.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "Réduction des mises à jour inutiles de l’interface et optimisation du rendu des panneaux du Dock. La génération des contours est environ 3.2 fois plus rapide dans les tests de performance internes."
   },
   "pageOverrides": {
     "pricing/index.html": {

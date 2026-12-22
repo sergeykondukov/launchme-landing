@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "Wähle @LaunchMe aus und probiere diesen Prompt:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "22. Dezember 2026",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Fensterverwaltung über die Notch: Ziehe ein Fenster zur Notch und ordne es in Hälften, Vierteln, oben und unten, Dritteln oder vier Spalten an.",
+    "Customizable shortcuts for window placement and centering.": "Anpassbare Tastenkürzel zum Platzieren und Zentrieren von Fenstern.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "Erweiterte Dock-Panels beim Darüberfahren mit dem Mauszeiger für Wetter, Weltuhren, Kalenderereignisse, Musik mit Liedtexten, Breaks und Geschäftskennzahlen.",
+    "Notch widget gallery update with size options and style previews.": "Aktualisierte Widget-Galerie in der Notch mit Größenoptionen und Stilvorschauen.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Eigene KI-Tastenkürzel zum Öffnen von AI Chat in der Notch oder AI Input im Dock.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Ordner im Dock bearbeiten: Benenne im Dock erstellte Ordner um und füge Apps hinzu oder entferne sie.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "Startoptionen bei der Anmeldung: Aktiviere den automatischen Start und wähle, ob sich das Hauptfenster öffnen oder LaunchMe im Hintergrund starten soll.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "Neuer Kalenderstil „Months“: ein Monat in quadratischen Widgets und zwei Monate in breiten Widgets.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Die Größenanpassung mehrerer Fenster, die das Dock überlappen, wurde korrigiert, auch bei Apps, die ihre vorherige Fensterhöhe wiederherstellen.",
+    "Window placement now respects app minimum size limits.": "Die Fensterplatzierung berücksichtigt jetzt die Mindestgrößen der Apps.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Überlaufende Vorhersageinhalte im Wetterstil Almanac wurden korrigiert.",
+    "Fixed the header layout in Large Notch.": "Das Layout der Kopfzeile in der großen Notch wurde korrigiert.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Einheitliche Anleitungen für Berechtigungen zur Mac-Steuerung und zum Festplattenvollzugriff hinzugefügt.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "Unnötige Aktualisierungen der Oberfläche reduziert und die Darstellung der Dock-Panels optimiert. Die Konturerzeugung ist in internen Benchmarks etwa 3.2× schneller."
   },
   "pageOverrides": {
     "pricing/index.html": {

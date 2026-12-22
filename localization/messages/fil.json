@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "Piliin ang @LaunchMe at subukan ang prompt na ito:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "Disyembre 22, 2026",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Pamamahala ng mga window sa pamamagitan ng Notch: i-drag ang window papunta sa notch at ayusin ito sa kalahati, sangkapat, itaas at ibaba, sangkatlo, o apat na column.",
+    "Customizable shortcuts for window placement and centering.": "Mga nako-customize na shortcut para sa pagpuwesto at pagsentro ng mga window.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "Mga pinalawak na Dock panel kapag itinapat ang cursor para sa lagay ng panahon, mga world clock, event sa kalendaryo, musikang may lyrics, Breaks, at mga sukatan ng negosyo.",
+    "Notch widget gallery update with size options and style previews.": "Na-update na Notch widget gallery na may mga pagpipilian sa laki at preview ng mga estilo.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Mga nakalaang AI shortcut para buksan ang AI Chat sa Notch o AI Input sa Dock.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Pag-edit ng mga folder sa Dock: palitan ang pangalan ng mga folder na ginawa sa Dock at magdagdag o mag-alis ng mga app.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "Mga kontrol sa pagsisimula sa pag-login: paganahin ang awtomatikong paglunsad at piliing buksan ang pangunahing window o magsimula sa background.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "Bagong estilo ng kalendaryong “Months”: isang buwan sa mga parisukat na widget at dalawang buwan sa mga malalapad na widget.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Naayos ang pagbabago ng laki ng maraming window na nakapatong sa Dock, kabilang ang mga app na ibinabalik ang dati nilang taas.",
+    "Window placement now respects app minimum size limits.": "Isinasaalang-alang na ng pagpuwesto ng mga window ang minimum na laki na pinapayagan ng mga app.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Naayos ang pag-apaw ng nilalaman ng forecast sa Almanac na estilo ng lagay ng panahon.",
+    "Fixed the header layout in Large Notch.": "Naayos ang layout ng header sa malaking Notch.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Nagdagdag ng pare-parehong mga gabay sa pahintulot para sa pagkontrol sa Mac at Full Disk Access.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "Binawasan ang mga hindi kailangang pag-update ng interface at in-optimize ang pag-render ng mga Dock panel. Humigit-kumulang 3.2 beses na mas mabilis ang pagbuo ng contour sa mga panloob na benchmark."
   },
   "pageOverrides": {
     "pricing/index.html": {
