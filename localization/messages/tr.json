@@ -10547,7 +10547,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "@LaunchMe'yi seçin ve bu istemi deneyin:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "22 Aralık 2026",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Notch üzerinden pencere yönetimi: Bir pencereyi çentiğe sürükleyip yarım, çeyrek, üst ve alt, üçte birlik veya dört sütunlu düzenlere yerleştirin.",
+    "Customizable shortcuts for window placement and centering.": "Pencere yerleşimi ve ortalama için özelleştirilebilir kısayollar.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "Hava durumu, dünya saatleri, takvim etkinlikleri, şarkı sözleriyle müzik, Breaks ve iş metrikleri için üzerine gelindiğinde genişleyen Dock panelleri.",
+    "Notch widget gallery update with size options and style previews.": "Boyut seçenekleri ve stil önizlemeleriyle güncellenen Notch araç takımı galerisi.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Notch'ta AI Chat veya Dock'ta AI Input açmak için özel yapay zekâ kısayolları.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Dock klasörlerini düzenleme: Dock'ta oluşturulan klasörleri yeniden adlandırın, uygulama ekleyin veya kaldırın.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "Oturum açılışında başlatma kontrolleri: Otomatik başlatmayı etkinleştirin ve ana pencerenin açılmasını veya arka planda başlatmayı seçin.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "Yeni “Months” takvim stili: Kare araç takımlarında bir ay, geniş araç takımlarında iki ay.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Önceki yüksekliğini geri yükleyen uygulamalar da dahil olmak üzere, Dock ile örtüşen birden fazla pencerenin yeniden boyutlandırılması düzeltildi.",
+    "Window placement now respects app minimum size limits.": "Pencere yerleşimi artık uygulamaların minimum boyut sınırlarına uyuyor.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Almanac hava durumu stilinde tahmin içeriğinin taşması düzeltildi.",
+    "Fixed the header layout in Large Notch.": "Büyük Notch'taki başlık düzeni düzeltildi.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Mac kontrolü ve Tam Disk Erişimi için tutarlı izin kılavuzları eklendi.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "Gereksiz arayüz güncellemeleri azaltıldı ve Dock panellerinin işlenmesi optimize edildi. Kontur oluşturma, dahili performans testlerinde yaklaşık 3.2 kat daha hızlı."
   },
   "pageOverrides": {
     "pricing/index.html": {

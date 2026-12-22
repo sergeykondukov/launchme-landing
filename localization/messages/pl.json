@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "Wybierz @LaunchMe i wypróbuj ten prompt:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "22 grudnia 2026",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Zarządzanie oknami przez Notch: przeciągnij okno do wcięcia ekranu i ułóż je w połówkach, ćwiartkach, na górze i na dole, w trzech częściach lub czterech kolumnach.",
+    "Customizable shortcuts for window placement and centering.": "Konfigurowalne skróty do rozmieszczania i wyśrodkowywania okien.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "Rozwijane po najechaniu kursorem panele Docka z pogodą, zegarami światowymi, wydarzeniami kalendarza, muzyką z tekstami, Breaks i wskaźnikami biznesowymi.",
+    "Notch widget gallery update with size options and style previews.": "Zaktualizowana galeria widżetów Notch z wyborem rozmiarów i podglądem stylów.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Dedykowane skróty AI do otwierania AI Chat w Notch lub AI Input w Docku.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Edycja folderów Docka: zmieniaj nazwy folderów utworzonych w Docku oraz dodawaj i usuwaj aplikacje.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "Ustawienia uruchamiania przy logowaniu: włącz automatyczny start i wybierz, czy otwierać główne okno, czy uruchamiać aplikację w tle.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "Nowy styl kalendarza „Months”: jeden miesiąc w kwadratowych widżetach i dwa miesiące w szerokich.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Naprawiono zmianę rozmiaru wielu okien nachodzących na Dock, w tym aplikacji przywracających poprzednią wysokość.",
+    "Window placement now respects app minimum size limits.": "Rozmieszczanie okien uwzględnia teraz ograniczenia minimalnego rozmiaru aplikacji.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Naprawiono wychodzenie treści prognozy poza obszar w stylu pogodowym Almanac.",
+    "Fixed the header layout in Large Notch.": "Naprawiono układ nagłówka w dużym Notch.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Dodano spójne instrukcje dotyczące uprawnień do sterowania Makiem i pełnego dostępu do dysku.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "Ograniczono niepotrzebne aktualizacje interfejsu i zoptymalizowano renderowanie paneli Docka. Generowanie konturów jest około 3.2 razy szybsze w wewnętrznych testach wydajności."
   },
   "pageOverrides": {
     "pricing/index.html": {

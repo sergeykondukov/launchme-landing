@@ -7,33 +7,44 @@
     <language>en</language>
     <!-- Newest release first (Sparkle reads the feed and picks the latest matching item). -->
     <item>
-      <title>Version 4.02.0</title>
-      <pubDate>Sun, 20 Dec 2026 13:16:14 +0000</pubDate>
-      <sparkle:version>191</sparkle:version>
-      <sparkle:shortVersionString>4.02.0</sparkle:shortVersionString>
+      <title>Version 4.03.0</title>
+      <pubDate>Tue, 22 Dec 2026 16:23:53 +0000</pubDate>
+      <sparkle:version>192</sparkle:version>
+      <sparkle:shortVersionString>4.03.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
       <description><![CDATA[
-      <h2>What's New in LaunchMe 4.02.0</h2>
+      <h2>What's New in LaunchMe 4.03.0</h2>
 
       <h3>New Features</h3>
       <ul>
-        <li><strong>Animated app icons:</strong> Set animated icons using MP4, MOV, M4V, or GIF files.</li>
-        <li><strong>ChatGPT plugin:</strong> Generate and apply animated app icons created with code, such as 2D graphics.</li>
-        <li><strong>Color picker:</strong> Automatically scan colors with the True Tone sensor in an updated interface.</li>
-        <li><strong>Pocket:</strong> Drag and drop images from your browser into Pocket.</li>
-        <li><strong>Pocket:</strong> Copy and paste with Cmd+C and Cmd+V.</li>
+        <li><strong>Window management through Notch:</strong> drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.</li>
+        <li>Customizable shortcuts for window placement and centering.</li>
+        <li>Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.</li>
+        <li>Notch widget gallery update with size options and style previews.</li>
+        <li>Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.</li>
+        <li><strong>Dock folder editing:</strong> rename folders created in the Dock and add or remove apps.</li>
+        <li><strong>Login startup controls:</strong> enable automatic launch and choose whether to open the main window or start in the background.</li>
+        <li><strong>New “Months” calendar style:</strong> one month in square widgets and two months in wide widgets.</li>
       </ul>
 
       <h3>Bug Fixes</h3>
       <ul>
-        <li>Fixed long delays when preparing image previews in Clipboard.</li>
-        <li>New screenshots are prepared in Clipboard without delays.</li>
+        <li>Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.</li>
+        <li>Window placement now respects app minimum size limits.</li>
+        <li>Fixed forecast content overflowing in the Almanac weather style.</li>
+        <li>Fixed the header layout in Large Notch.</li>
+      </ul>
+
+      <h3>Improvements</h3>
+      <ul>
+        <li>Added consistent permission guides for Mac control and Full Disk Access.</li>
+        <li>Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.</li>
       </ul>
       ]]></description>
         <enclosure
-          url="https://launchmeapp.com/updates/LaunchMeDirect-4.02.0.dmg"
-          sparkle:edSignature="3R4Q0wuGm7nN3npVc2VaQnoR9gZhtTWN5w6maaqggqp4My3uGMWEsZIEboi3rc61kdlt0Z2qTeR9eaZSxxvPBg=="
-          length="58045375"
+          url="https://launchmeapp.com/updates/LaunchMeDirect-4.03.0.dmg"
+          sparkle:edSignature="Fht+dpEO9j15Ah8XHAZ+UX+bA6poo6836H4l0sfNuQP/45qPqen+gLRld/Lvti3dhzB4fkJdoNR+hZKchMB5Bw=="
+          length="59115550"
           type="application/x-apple-diskimage"/>
       </item>
   </channel>

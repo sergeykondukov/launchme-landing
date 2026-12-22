@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "选择 @LaunchMe，然后试试以下提示词：",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "2026年12月22日",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "通过 Notch 管理窗口：将窗口拖到屏幕刘海处，即可按左右两半、四分区、上下两半、三等分或四列布局排列。",
+    "Customizable shortcuts for window placement and centering.": "可自定义窗口布局和居中的快捷键。",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "悬停即可展开 Dock 面板，查看天气、世界时钟、日历事件、带歌词的音乐、Breaks 和业务指标。",
+    "Notch widget gallery update with size options and style previews.": "更新了 Notch 小组件库，加入尺寸选项和样式预览。",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "新增专用 AI 快捷键，用于在 Notch 中打开 AI Chat 或在 Dock 中打开 AI Input。",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Dock 文件夹编辑：重命名在 Dock 中创建的文件夹，并添加或移除应用。",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "登录启动控制：启用自动启动，并选择打开主窗口或在后台启动。",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "新增“Months”日历样式：方形小组件显示一个月，宽版小组件显示两个月。",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "修复了多个窗口与 Dock 重叠时的尺寸调整问题，包括会恢复此前窗口高度的应用。",
+    "Window placement now respects app minimum size limits.": "窗口布局现在会遵守应用的最小尺寸限制。",
+    "Fixed forecast content overflowing in the Almanac weather style.": "修复了 Almanac 天气样式中预报内容溢出的问题。",
+    "Fixed the header layout in Large Notch.": "修复了大型 Notch 的标题栏布局。",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "为 Mac 控制权限和完全磁盘访问权限添加了统一的操作指南。",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "减少了不必要的界面更新，并优化了 Dock 面板渲染。在内部基准测试中，轮廓生成速度约提升至原来的 3.2 倍。"
   },
   "pageOverrides": {
     "pricing/index.html": {

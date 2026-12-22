@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "@LaunchMe を選んで、次のプロンプトを試してください：",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "2026年12月22日",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Notch からウインドウを管理：ウインドウをノッチにドラッグして、半分、4分割、上下、3分割、4列のレイアウトに配置できます。",
+    "Customizable shortcuts for window placement and centering.": "ウインドウの配置と中央揃えに使うショートカットをカスタマイズできます。",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "カーソルを合わせると Dock パネルが展開し、天気、世界時計、カレンダーの予定、歌詞付きの音楽、Breaks、ビジネス指標を確認できます。",
+    "Notch widget gallery update with size options and style previews.": "Notch ウィジェットギャラリーを更新し、サイズの選択肢とスタイルのプレビューを追加しました。",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Notch の AI Chat や Dock の AI Input を開く専用の AI ショートカット。",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Dock フォルダの編集：Dock で作成したフォルダの名前を変更し、アプリを追加または削除できます。",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "ログイン時の起動設定：自動起動を有効にして、メインウインドウを開くか、バックグラウンドで起動するかを選べます。",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "新しいカレンダースタイル「Months」：正方形のウィジェットには1か月、横長のウィジェットには2か月を表示します。",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Dock に重なる複数のウインドウのサイズ変更を修正しました。以前の高さを復元するアプリにも対応しています。",
+    "Window placement now respects app minimum size limits.": "ウインドウの配置で、アプリの最小サイズ制限が考慮されるようになりました。",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Almanac の天気スタイルで、予報の内容が表示領域からはみ出す問題を修正しました。",
+    "Fixed the header layout in Large Notch.": "大きい Notch のヘッダーレイアウトを修正しました。",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Mac の操作とフルディスクアクセスの権限について、統一されたガイドを追加しました。",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "不要なインターフェース更新を減らし、Dock パネルの描画を最適化しました。内部ベンチマークでは、輪郭生成が約3.2倍高速になっています。"
   },
   "pageOverrides": {
     "pricing/index.html": {

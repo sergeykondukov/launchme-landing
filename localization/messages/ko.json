@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "@LaunchMe를 선택하고 이 프롬프트를 사용해 보세요:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "2026년 12월 22일",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Notch를 통한 윈도우 관리: 윈도우를 노치로 드래그하여 절반, 4분할, 위아래, 3분할 또는 4열 레이아웃으로 배치하세요.",
+    "Customizable shortcuts for window placement and centering.": "윈도우 배치와 가운데 정렬을 위한 사용자화 가능한 단축키.",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "마우스를 올리면 확장되는 Dock 패널로 날씨, 세계 시계, 캘린더 이벤트, 가사가 있는 음악, Breaks, 비즈니스 지표를 확인하세요.",
+    "Notch widget gallery update with size options and style previews.": "크기 옵션과 스타일 미리보기가 추가된 Notch 위젯 갤러리.",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Notch에서 AI Chat을 열거나 Dock에서 AI Input을 여는 전용 AI 단축키.",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Dock 폴더 편집: Dock에서 만든 폴더의 이름을 바꾸고 앱을 추가하거나 제거하세요.",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "로그인 시 시작 설정: 자동 실행을 켜고 기본 윈도우를 열지, 백그라운드에서 시작할지 선택하세요.",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "새로운 “Months” 캘린더 스타일: 정사각형 위젯에는 한 달, 넓은 위젯에는 두 달을 표시합니다.",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "이전 높이를 복원하는 앱을 포함하여 Dock과 겹치는 여러 윈도우의 크기 조절 문제를 수정했습니다.",
+    "Window placement now respects app minimum size limits.": "윈도우 배치 시 이제 앱의 최소 크기 제한을 따릅니다.",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Almanac 날씨 스타일에서 예보 내용이 영역 밖으로 넘치는 문제를 수정했습니다.",
+    "Fixed the header layout in Large Notch.": "큰 Notch의 헤더 레이아웃을 수정했습니다.",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Mac 제어와 전체 디스크 접근 권한에 대한 일관된 안내를 추가했습니다.",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "불필요한 인터페이스 업데이트를 줄이고 Dock 패널 렌더링을 최적화했습니다. 내부 벤치마크에서 윤곽 생성 속도가 약 3.2배 빨라졌습니다."
   },
   "pageOverrides": {
     "pricing/index.html": {

@@ -10545,7 +10545,22 @@
     "Set it to Finder with": "Set it to Finder with",
     "@LaunchMe": "@LaunchMe",
     "Select @LaunchMe and try this prompt:": "@LaunchMe चुनें और यह प्रॉम्प्ट आज़माएँ:",
-    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression."
+    "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.": "Create a seamless 3-second animated square icon in a bold, flat 2D cartoon style. Use vivid green leaves, thick dark green outlines, a bright yellow bird, an orange beak, and half-closed white eyes with a curious, slightly suspicious expression.",
+    "December 22, 2026": "22 दिसंबर 2026",
+    "Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.": "Notch के ज़रिए विंडो प्रबंधन: विंडो को नॉच तक खींचें और उसे आधे हिस्सों, चौथाई हिस्सों, ऊपर और नीचे, तिहाई हिस्सों या चार कॉलम में व्यवस्थित करें।",
+    "Customizable shortcuts for window placement and centering.": "विंडो रखने और बीच में लाने के लिए कस्टमाइज़ किए जा सकने वाले शॉर्टकट।",
+    "Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.": "होवर करने पर खुलने वाले Dock पैनल में मौसम, विश्व घड़ियाँ, कैलेंडर इवेंट, गीत के बोल के साथ संगीत, Breaks और व्यावसायिक मेट्रिक्स देखें।",
+    "Notch widget gallery update with size options and style previews.": "आकार के विकल्पों और स्टाइल प्रीव्यू के साथ अपडेट की गई Notch विजेट गैलरी।",
+    "Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.": "Notch में AI Chat या Dock में AI Input खोलने के लिए अलग AI शॉर्टकट।",
+    "Dock folder editing: rename folders created in the Dock and add or remove apps.": "Dock फ़ोल्डर संपादन: Dock में बनाए गए फ़ोल्डर का नाम बदलें और ऐप जोड़ें या हटाएँ।",
+    "Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.": "लॉगिन पर शुरू होने के विकल्प: ऑटोमैटिक लॉन्च चालू करें और चुनें कि मुख्य विंडो खुले या ऐप बैकग्राउंड में शुरू हो।",
+    "New “Months” calendar style: one month in square widgets and two months in wide widgets.": "नया “Months” कैलेंडर स्टाइल: वर्गाकार विजेट में एक महीना और चौड़े विजेट में दो महीने।",
+    "Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.": "Dock के ऊपर आने वाली कई विंडो का आकार बदलने की समस्या ठीक की गई है, जिसमें पिछली ऊँचाई बहाल करने वाले ऐप भी शामिल हैं।",
+    "Window placement now respects app minimum size limits.": "विंडो का स्थान तय करते समय अब ऐप की न्यूनतम आकार सीमा का ध्यान रखा जाता है।",
+    "Fixed forecast content overflowing in the Almanac weather style.": "Almanac मौसम स्टाइल में पूर्वानुमान की सामग्री बाहर निकलने की समस्या ठीक की गई है।",
+    "Fixed the header layout in Large Notch.": "बड़े Notch में हेडर का लेआउट ठीक किया गया है।",
+    "Added consistent permission guides for Mac control and Full Disk Access.": "Mac नियंत्रण और फ़ुल डिस्क ऐक्सेस की अनुमतियों के लिए एक जैसे मार्गदर्शन जोड़े गए हैं।",
+    "Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.": "इंटरफ़ेस के अनावश्यक अपडेट कम किए गए हैं और Dock पैनल की रेंडरिंग को बेहतर बनाया गया है। आंतरिक बेंचमार्क में कंटूर जनरेशन लगभग 3.2 गुना तेज़ है।"
   },
   "pageOverrides": {
     "pricing/index.html": {

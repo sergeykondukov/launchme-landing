@@ -1,3 +1,25 @@
+# 4.03.0 | 2026-12-22
+
+## New Features
+- Window management through Notch: drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.
+- Customizable shortcuts for window placement and centering.
+- Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.
+- Notch widget gallery update with size options and style previews.
+- Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.
+- Dock folder editing: rename folders created in the Dock and add or remove apps.
+- Login startup controls: enable automatic launch and choose whether to open the main window or start in the background.
+- New “Months” calendar style: one month in square widgets and two months in wide widgets.
+
+## Bug Fixes
+- Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.
+- Window placement now respects app minimum size limits.
+- Fixed forecast content overflowing in the Almanac weather style.
+- Fixed the header layout in Large Notch.
+
+## Improvements
+- Added consistent permission guides for Mac control and Full Disk Access.
+- Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.
+
 # 4.02.0 | 2026-12-20
 
 ## New Features
