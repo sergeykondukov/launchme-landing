@@ -1,50 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>LaunchMe Direct updates</title>
+    <title>LaunchMe updates</title>
     <link>https://launchmeapp.com/updates/appcast.xml</link>
-    <description>LaunchMe Direct app updates</description>
+    <description>LaunchMe app updates</description>
     <language>en</language>
     <!-- Newest release first (Sparkle reads the feed and picks the latest matching item). -->
     <item>
-      <title>Version 4.03.0</title>
-      <pubDate>Tue, 22 Dec 2026 16:23:53 +0000</pubDate>
-      <sparkle:version>192</sparkle:version>
-      <sparkle:shortVersionString>4.03.0</sparkle:shortVersionString>
+      <title>Version 4.04.0</title>
+      <pubDate>Fri, 25 Dec 2026 11:34:12 +0000</pubDate>
+      <sparkle:version>193</sparkle:version>
+      <sparkle:shortVersionString>4.04.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
       <description><![CDATA[
-      <h2>What's New in LaunchMe 4.03.0</h2>
-
+      <h2>What’s New in LaunchMe 4.04.0</h2>
       <h3>New Features</h3>
       <ul>
-        <li><strong>Window management through Notch:</strong> drag a window to the notch and arrange it in halves, quarters, top and bottom, thirds, or four columns.</li>
-        <li>Customizable shortcuts for window placement and centering.</li>
-        <li>Expanded Dock panels on hover for weather, world clocks, calendar events, music with lyrics, Breaks and business metrics.</li>
-        <li>Notch widget gallery update with size options and style previews.</li>
-        <li>Dedicated AI shortcuts to open AI Chat in Notch or AI Input in Dock.</li>
-        <li><strong>Dock folder editing:</strong> rename folders created in the Dock and add or remove apps.</li>
-        <li><strong>Login startup controls:</strong> enable automatic launch and choose whether to open the main window or start in the background.</li>
-        <li><strong>New “Months” calendar style:</strong> one month in square widgets and two months in wide widgets.</li>
+      <li>Window gestures: hold Fn or your chosen shortcut and use your trackpad or Magic Mouse to arrange windows in halves, quarters, or thirds, or maximize them. Preview the placement before lifting your fingers to apply it.</li>
+      <li>Garage, a free desktop driving game: choose from 10 cars and explore summer and winter landscapes, with drifting, nitro, headlights, engine sounds, and tire tracks in the snow. AirPods driving controls: steer with head movements on compatible AirPods, or try experimental charging case controls.</li>
+      <li>Eject disks from the Dock: drag a removable drive or mounted volume onto the Trash to eject it.</li>
+      <li>Instant answers in Ask AI: see arithmetic results and supported local command responses as you type.</li>
+      <li>Sound feedback for color scanning, moving files to the Trash, emptying it, and ejecting disks.</li>
+      <li>New Calculator widget in the Dock - Tools: calculations, scientific mode, and currency and unit conversions right from the Dock. Includes keyboard input, calculation history, and a floating window.</li>
       </ul>
-
-      <h3>Bug Fixes</h3>
-      <ul>
-        <li>Fixed resizing of multiple windows overlapping the Dock, including apps that restore their previous height.</li>
-        <li>Window placement now respects app minimum size limits.</li>
-        <li>Fixed forecast content overflowing in the Almanac weather style.</li>
-        <li>Fixed the header layout in Large Notch.</li>
-      </ul>
-
       <h3>Improvements</h3>
       <ul>
-        <li>Added consistent permission guides for Mac control and Full Disk Access.</li>
-        <li>Reduced unnecessary interface updates and optimized Dock panel rendering. Contour generation is approximately 3.2× faster in internal benchmarks.</li>
+      <li>Smoother folder opening, closing, and page transitions, including folders with glass and custom icons.</li>
+      <li>More responsive app browsing when switching pages or opening large folders.</li>
+      <li>Sharper custom icons at your display’s resolution.</li>
+      <li>Glowing Beats now responds more naturally to bass, with refined pulses and wave motion.</li>
+      <li>Improved AirPods battery loading, with charging case battery shown separately.</li>
+      <li>Volume indicators now display an icon matching the connected headphones.</li>
+      </ul>
+      <h3>Bug Fixes</h3>
+      <ul>
+      <li>Fixed folder icons using the wrong size after changing display resolution.</li>
+      <li>Fixed Dock outline glitches when hover panels close.</li>
+      <li>Fixed keyboard focus when opening and closing Ask AI in the Dock.</li>
+      <li>Calendar events now refresh immediately after access is granted.</li>
+      <li>Fixed duplicate volume indicators when adjusting volume through widgets.</li>
+      <li>Fixed headphone connection notifications and volume indicators for connected audio devices.</li>
+      <li>Fixed the Ask AI icon appearing too large in the standard appearance.</li>
+      <li>Fixed Dock shadows</li>
       </ul>
       ]]></description>
         <enclosure
-          url="https://launchmeapp.com/updates/LaunchMeDirect-4.03.0.dmg"
-          sparkle:edSignature="Fht+dpEO9j15Ah8XHAZ+UX+bA6poo6836H4l0sfNuQP/45qPqen+gLRld/Lvti3dhzB4fkJdoNR+hZKchMB5Bw=="
-          length="59115550"
+          url="https://launchmeapp.com/updates/LaunchMeDirect-4.04.0.dmg"
+          sparkle:edSignature="8W95fV0lkoHY0Md7zJle2Qwgu+Sl5pHKzDF3LZuEpMaoZgAaxfo8aSD0ppv21WMfSoo4H+W6FXyL10Hdvb2MDw=="
+          length="70229640"
           type="application/x-apple-diskimage"/>
       </item>
   </channel>
