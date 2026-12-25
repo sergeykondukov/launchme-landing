@@ -1,3 +1,31 @@
+# 4.04.0 | 2026-12-25
+
+## New Features
+- Window gestures: hold Fn or your chosen shortcut and use your trackpad or Magic Mouse to arrange windows in halves, quarters, or thirds, or maximize them. Preview the placement before lifting your fingers to apply it.
+- Garage, a free desktop driving game: choose from 10 cars and explore summer and winter landscapes, with drifting, nitro, headlights, engine sounds, and tire tracks in the snow. AirPods driving controls: steer with head movements on compatible AirPods, or try experimental charging case controls.
+- Eject disks from the Dock: drag a removable drive or mounted volume onto the Trash to eject it.
+- Instant answers in Ask AI: see arithmetic results and supported local command responses as you type.
+- Sound feedback for color scanning, moving files to the Trash, emptying it, and ejecting disks.
+- New Calculator widget in the Dock - Tools: calculations, scientific mode, and currency and unit conversions right from the Dock. Includes keyboard input, calculation history, and a floating window.
+
+## Improvements
+- Smoother folder opening, closing, and page transitions, including folders with glass and custom icons.
+- More responsive app browsing when switching pages or opening large folders.
+- Sharper custom icons at your display’s resolution.
+- Glowing Beats now responds more naturally to bass, with refined pulses and wave motion.
+- Improved AirPods battery loading, with charging case battery shown separately.
+- Volume indicators now display an icon matching the connected headphones.
+
+## Bug Fixes
+- Fixed folder icons using the wrong size after changing display resolution.
+- Fixed Dock outline glitches when hover panels close.
+- Fixed keyboard focus when opening and closing Ask AI in the Dock.
+- Calendar events now refresh immediately after access is granted.
+- Fixed duplicate volume indicators when adjusting volume through widgets.
+- Fixed headphone connection notifications and volume indicators for connected audio devices.
+- Fixed the Ask AI icon appearing too large in the standard appearance.
+- Fixed Dock shadows
+
 # 4.03.0 | 2026-12-22
 
 ## New Features
