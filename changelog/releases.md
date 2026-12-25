@@ -6,6 +6,7 @@
 - Eject disks from the Dock: drag a removable drive or mounted volume onto the Trash to eject it.
 - Instant answers in Ask AI: see arithmetic results and supported local command responses as you type.
 - Sound feedback for color scanning, moving files to the Trash, emptying it, and ejecting disks.
+- New Calculator widget in the Dock - Tools: calculations, scientific mode, and currency and unit conversions right from the Dock. Includes keyboard input, calculation history, and a floating window.
 
 ## Improvements
 - Smoother folder opening, closing, and page transitions, including folders with glass and custom icons.
