@@ -1203,7 +1203,7 @@
     },
     "index.html": {
       "status": "published",
-      "sourceHash": "056e72c87ee190141ca18cf6f9ccbbc6d9dbd5d198eb20e3694943bc79aa624c",
+      "sourceHash": "7007259f27aa0c5afcedf2043375318290282a1803049719f6db300d98e0c654",
       "units": {
         "text:00000": "LaunchMe — Mac용 맞춤형 앱 런처",
         "attribute:00001": "LaunchMe는 macOS 26 Tahoe를 위한 최고의 Mac용 Launchpad 대안입니다. 전체 화면 런처, 폴더, 배경화면, 위젯 등을 제공합니다.",
